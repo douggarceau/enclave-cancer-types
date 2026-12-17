@@ -125,6 +125,16 @@ h1{font-size:44px;line-height:52px;font-weight:400;margin:0 0 50px;color:var(--i
 h2.sec,h2.dir{font-size:38px;line-height:44px;font-weight:400;letter-spacing:.57px;margin:0 0 50px;color:var(--ink)}
 h2.sec::after,h2.dir::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#ffa300}
 h2.dir{margin-bottom:24px}
+.pcards{margin:0 0 50px}
+.prow{display:flex;flex-wrap:wrap;gap:24px}
+.prow article{flex:0 1 calc((100% - 48px)/3);min-width:260px;border:.5px solid var(--line);padding-bottom:32px}
+.prow img{display:block;width:100%;height:auto;aspect-ratio:306/188;object-fit:cover}
+.pin{padding:24px 32px 0}
+.pin a{display:inline;color:var(--blue)}
+.pin h3{display:inline;font-size:24px;line-height:30px;font-weight:400;letter-spacing:.36px;margin:0}
+.pin h3 svg{width:9px;height:14px;fill:var(--blue);margin-left:10px;vertical-align:1px}
+.pin p{margin:12px 0 0}
+@media(max-width:860px){.prow article{flex-basis:100%}}
 .cards{margin:0 0 50px}
 .crow{display:flex;flex-wrap:wrap;gap:24px}
 .crow article{flex:1 1 280px;display:flex;flex-direction:column;border:.5px solid var(--line)}
@@ -147,6 +157,7 @@ h2.dir{margin-bottom:24px}
 <article><div class="cin"><h3>Find a Clinical Trial</h3><p>Search the National Cancer Institute's listings of cancer clinical trials for adults and children.</p><a class="pbtn" href="https://www.cancer.gov/research/participate/clinical-trials-search">Search clinical trials</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
 <article><div class="cin"><h3>Pediatric Oncology News</h3><p>Pediatric cancer research papers and clinical trial updates from PubMed and ClinicalTrials.gov, updated throughout the day.</p><a class="pbtn" href="https://douggarceau.github.io/irtc-site/">Read the news</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
 </div></section>
+<section class="pcards" aria-labelledby="rc"><h2 class="sec" id="rc">Cancer Research and Clinical Trials</h2><div class="prow"><article><img src="img/card-research.jpg" alt="Researchers reviewing tissue sample images together in a laboratory" width="782" height="480" loading="lazy"><div class="pin"><a href="https://douggarceau.github.io/irtc-site/"><h3>Pediatric Oncology News<svg viewBox="0 0 9 14" aria-hidden="true"><path d="M0 0l9 7-9 7z"/></svg></h3></a><p>Research papers, new trials and trial results in childhood cancer, gathered from PubMed and ClinicalTrials.gov.</p></div></article></div></section>
 <section id="types">
 <h2 class="dir">Cancer Types and Conditions A to Z</h2>
 <style>
