@@ -156,7 +156,7 @@ h2.dir{margin-bottom:24px}
 @media(max-width:700px){.hero h1{font-size:26px;line-height:32px;padding:8px 16px 8px 20px}.cta2{grid-template-columns:minmax(0,1fr)}.cta2 a{padding-right:72px}h2.dir{font-size:34px;line-height:40px}}
 </style>
 <main class="wrap">
-<div class="crumb"><span></span><div class="share"><div class="pwrap"><button type="button" id="printBtn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 2h12v6H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 8v3h8v-3H8zm10-5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>Print</button>
+<div class="crumb"><span></span><div class="share"><button type="button" id="listenBtn" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3V9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span id="listenLabel">Listen</span></button><button type="button" id="sizeBtn"><svg viewBox="0 0 24 24"><path d="M9 4h2l6 16h-2.2l-1.5-4H6.7l-1.5 4H3L9 4zm-1.6 10h5.2L10 7.1 7.4 14zM19 3h2v2h2v2h-2v2h-2V7h-2V5h2V3z"/></svg><span id="sizeLabel">Text size</span></button><div class="pwrap"><button type="button" id="printBtn" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M6 2h12v6H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 8v3h8v-3H8zm10-5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>Print</button>
 <div class="pmenu" id="printMenu" hidden><button type="button" id="printNow">Print this page</button><button type="button" id="savePdf">Save as PDF</button><p id="printNote">The PDF lists the cancer types shown on this page. Print it from your PDF viewer.</p><p id="pdfStatus" aria-live="polite"></p></div></div><a href="mailto:?subject=Enclave%20Global%20Cancer%20Resource%20Center"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Email</a></div></div>
 <div class="hero"><img src="hero.jpg" alt="Three clinicians reviewing research together at a computer" width="1536" height="604"><div class="tbox"><h1>Cancer Information and Resources</h1><div class="stripe"><i class="o"></i><i class="b"></i></div></div></div>
 <div class="hero-text"><p>Search adult and pediatric cancer types and blood disorders from A to Z, find clinical trials, and follow pediatric oncology news. Each cancer type opens its own page of research papers and clinical trial updates, refreshed daily, with links to the National Cancer Institute or MedlinePlus.</p></div>
@@ -300,6 +300,31 @@ h2.dir{margin-bottom:24px}
 <small>Copyright © 2026 Enclave. All rights reserved.</small></div>
 </div></div>
 </footer>
+<script>
+{
+const say=window.speechSynthesis, lb=document.getElementById("listenBtn"), ll=document.getElementById("listenLabel");
+if(!say||!lb){if(lb)lb.hidden=true;}else{
+  const stop=()=>{say.cancel();ll.textContent="Listen";lb.setAttribute("aria-pressed","false");};
+  const text=()=>{const sel=String(getSelection()||"").trim();if(sel)return sel;
+    const m=document.querySelector("main").cloneNode(true);
+    m.querySelectorAll("button,select,form,.share,.pmenu,script,style,.more,[hidden]").forEach(e=>e.remove());
+    return m.innerText.replace(/\s+\n/g,"\n").trim();};
+  lb.addEventListener("click",()=>{
+    if(say.speaking){stop();return;}
+    const parts=text().split(/(?<=[.!?])\s+|\n+/).map(s=>s.trim()).filter(Boolean);
+    if(!parts.length)return;
+    const v=say.getVoices().find(v=>/en(-|_)US/i.test(v.lang)&&/natural|enhanced|premium|google/i.test(v.name))||say.getVoices().find(v=>/^en/i.test(v.lang));
+    parts.forEach((s,i)=>{const u=new SpeechSynthesisUtterance(s);if(v)u.voice=v;u.rate=0.95;if(i===parts.length-1)u.onend=stop;say.speak(u);});
+    ll.textContent="Stop";lb.setAttribute("aria-pressed","true");
+  });
+  addEventListener("pagehide",()=>say.cancel());
+}
+const sb=document.getElementById("sizeBtn"),sl=document.getElementById("sizeLabel"),Z=[1,1.15,1.3];
+let z=0;try{z=Math.max(0,Z.indexOf(+localStorage.getItem("enclaveZoom")));}catch(_){}
+const apply=()=>{document.body.style.zoom=Z[z];sl.textContent=z?"Text size "+Math.round(Z[z]*100)+"%":"Text size";};
+if(sb){apply();sb.addEventListener("click",()=>{z=(z+1)%Z.length;apply();try{localStorage.setItem("enclaveZoom",Z[z]);}catch(_){}});}
+}
+</script>
 
 <script>
 {
