@@ -88,6 +88,27 @@ def trials(t):
     return out
 
 
+def build_pediatric():
+    """Combine the feeds of the pediatric-only cancer types into feeds/_pediatric.json, newest first."""
+    merged = {}
+    for t in TYPES:
+        if "pediatric" not in t["a"] or "adult" in t["a"]:
+            continue
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if not os.path.exists(path):
+            continue
+        for i in json.load(open(path, encoding="utf-8")).get("items", []):
+            m = merged.setdefault(i["id"], dict(i, types=[]))
+            if i["date"] > m["date"]:
+                m.update({k: v for k, v in i.items() if k != "types"})
+            if t["k"] not in [x["k"] for x in m["types"]]:
+                m["types"].append({"k": t["k"], "n": t["n"]})
+    items = sorted(merged.values(), key=lambda i: (i["date"], i["id"]), reverse=True)[:400]
+    json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "items": items},
+              open(os.path.join(FEEDS, "_pediatric.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(items)
+
+
 def main():
     ok = fail = 0
     for t in TYPES:
@@ -111,8 +132,11 @@ def main():
         ok += 1
     json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "types": ok, "failed": fail},
               open(os.path.join(FEEDS, "_status.json"), "w"), indent=1)
-    print(f"Updated {ok} cancer types, {fail} failed")
+    print(f"Updated {ok} cancer types, {fail} failed; pediatric news items: {build_pediatric()}")
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--pediatric-only"]:
+        print(build_pediatric())
+    else:
+        main()
