@@ -1,0 +1,29 @@
+name: Update cancer type feeds
+on:
+  schedule:
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "data/types.json", ".github/workflows/update-feeds.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/update_feeds.py
+      - name: Save new feeds
+        run: |
+          git config user.name "enclave-feeds"
+          git config user.email "publisher@islandnewsmedia.com"
+          git add feeds
+          git diff --cached --quiet || (git commit -m "Daily feed update $(date -u +%F)" && git pull --rebase && git push)
