@@ -135,6 +135,14 @@ h2.dir{margin-bottom:24px}
 .pin h3 svg{width:9px;height:14px;fill:var(--blue);margin-left:10px;vertical-align:1px}
 .pin p{margin:12px 0 0}
 @media(max-width:860px){.prow article{flex-basis:100%}}
+.half{background:var(--gray);padding:0 60px;margin:0 0 50px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}
+.half .tx{padding:60px 56px 60px 0;display:flex;flex-direction:column;justify-content:center}
+.half h2{font-size:28px;line-height:36px;font-weight:400;letter-spacing:.42px;margin:0 0 16px;color:var(--ink)}
+.half p{margin:0}
+.half .pbtn{align-self:flex-start;margin-top:32px}
+.half .im{padding:60px 0}
+.half img{display:block;width:100%;height:auto;aspect-ratio:413/283;object-fit:cover}
+@media(max-width:860px){.half{grid-template-columns:minmax(0,1fr);padding:0 20px}.half .tx{padding:32px 0 0}.half .im{padding:24px 0 32px}}
 .cards{margin:0 0 50px}
 .crow{display:flex;flex-wrap:wrap;gap:24px}
 .crow article{flex:1 1 280px;display:flex;flex-direction:column;border:.5px solid var(--line)}
@@ -157,7 +165,8 @@ h2.dir{margin-bottom:24px}
 <article><div class="cin"><h3>Find a Clinical Trial</h3><p>Search the National Cancer Institute's listings of cancer clinical trials for adults and children.</p><a class="pbtn" href="https://www.cancer.gov/research/participate/clinical-trials-search">Search clinical trials</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
 <article><div class="cin"><h3>Pediatric Oncology News</h3><p>Pediatric cancer research papers and clinical trial updates from PubMed and ClinicalTrials.gov, updated throughout the day.</p><a class="pbtn" href="https://douggarceau.github.io/irtc-site/">Read the news</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
 </div></section>
-<section class="pcards" aria-labelledby="rc"><h2 class="sec" id="rc">Cancer Research and Clinical Trials</h2><div class="prow"><article><img src="img/card-research.jpg" alt="Researchers reviewing tissue sample images together in a laboratory" width="782" height="480" loading="lazy"><div class="pin"><a href="https://douggarceau.github.io/irtc-site/"><h3>Pediatric Oncology News<svg viewBox="0 0 9 14" aria-hidden="true"><path d="M0 0l9 7-9 7z"/></svg></h3></a><p>Research papers, new trials and trial results in childhood cancer, gathered from PubMed and ClinicalTrials.gov.</p></div></article></div></section>
+<section class="pcards" aria-labelledby="rc"><h2 class="sec" id="rc">Cancer Research and Clinical Trials</h2><div class="prow"><article><img src="img/card-research.jpg" alt="Researchers reviewing tissue sample images together in a laboratory" width="782" height="480" loading="lazy"><div class="pin"><a href="https://douggarceau.github.io/irtc-site/"><h3>Pediatric Oncology News<svg viewBox="0 0 9 14" aria-hidden="true"><path d="M0 0l9 7-9 7z"/></svg></h3></a><p>Research papers, new trials and trial results in childhood cancer, gathered from PubMed and ClinicalTrials.gov.</p></div></article><article><img src="img/card-trials.jpg" alt="A research nurse reviewing clinical trial paperwork with a patient" width="782" height="480" loading="lazy"><div class="pin"><a href="https://www.cancer.gov/research/participate/clinical-trials-search"><h3>Clinical Trials<svg viewBox="0 0 9 14" aria-hidden="true"><path d="M0 0l9 7-9 7z"/></svg></h3></a><p>Search open cancer clinical trials for adults and children in the National Cancer Institute's listings.</p></div></article><article><img src="img/card-types.jpg" alt="A physician reading a medical reference book" width="782" height="480" loading="lazy"><div class="pin"><a href="#types" data-clear><h3>Cancer Types A to Z<svg viewBox="0 0 9 14" aria-hidden="true"><path d="M0 0l9 7-9 7z"/></svg></h3></a><p>151 cancers and blood disorders, each with its own page of daily research and clinical trial updates.</p></div></article></div></section>
+<section class="half" aria-labelledby="du"><div class="tx"><h2 id="du">Daily Research and Clinical Trial Updates</h2><p>Every cancer type on Enclave has its own page of new research papers from PubMed and clinical trial updates from ClinicalTrials.gov. Each page is checked once a day and lists the newest items first, with links to the original records.</p><a class="pbtn" href="#types" data-clear>Browse cancer types</a></div><div class="im"><img src="img/feature.jpg" alt="A researcher in safety glasses examining a sample plate in a laboratory" width="826" height="566" loading="lazy"></div></section>
 <section id="types">
 <h2 class="dir">Cancer Types and Conditions A to Z</h2>
 <style>
