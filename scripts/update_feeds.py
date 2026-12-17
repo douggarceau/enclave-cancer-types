@@ -88,6 +88,85 @@ def trials(t):
     return out
 
 
+GLOSS = "https://webapis.cancer.gov/glossary/v1/Terms/Cancer.gov/Patient/en/"
+STOP = set("""treatment treatments therapy therapies patient patients children child clinical research cancer cancers disease diseases
+study studies trial trials adult adults infant infants pediatric paediatric childhood adolescent adolescents survival women people family
+response risk stage normal tissue tissues analysis outcome outcomes results review systematic cohort retrospective prospective single center
+associated between following including compared versus effects effect management evaluation patterns quality report reports case cases
+program programs during before against without within after among across""".split())
+
+
+def lookup(term):
+    pretty = term.lower().replace(" ", "-")
+    url = GLOSS + urllib.parse.quote(pretty)
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "enclave-cancer-types/1.0 (publisher@islandnewsmedia.com)"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                d = json.loads(r.read().decode("utf-8"))
+                txt = (d.get("definition") or {}).get("text") or ""
+                if not txt:
+                    return False
+                return {"t": d.get("termName") or term, "d": txt.strip(), "p": ((d.get("pronunciation") or {}).get("key") or ""),
+                        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/" + (d.get("prettyUrlName") or pretty)}
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return False
+            time.sleep(2 * (attempt + 1))
+        except Exception:
+            time.sleep(2 * (attempt + 1))
+    return None  # unknown: try again next run
+
+
+def build_glossary(limit=6000):
+    """Plain-language definitions from the NCI Dictionary of Cancer Terms for medical words used on the site."""
+    import re
+    hp, mp = os.path.join(FEEDS, "_glossary_all.json"), os.path.join(FEEDS, "_glossary_miss.json")
+    hits = json.load(open(hp, encoding="utf-8")) if os.path.exists(hp) else {}
+    miss = set(json.load(open(mp, encoding="utf-8"))) if os.path.exists(mp) else set()
+    words = set()
+    texts = [t["n"] for t in TYPES]
+    for f in os.listdir(FEEDS):
+        if f.endswith(".json") and not f.startswith("_"):
+            texts += [i["title"] for i in json.load(open(os.path.join(FEEDS, f), encoding="utf-8")).get("items", [])]
+    for t in TYPES:  # multi-word names of the cancer types, e.g. "acute myeloid leukemia"
+        base = re.sub(r"^(Rare |Relapsed )?Childhood ", "", t["n"])
+        base = re.sub(r"\s*\([^)]*\)", "", base).strip().lower()
+        if " " in base:
+            words.add(base)
+        ws = re.findall(r"[a-z][a-z-]+", base)
+        for a, b in zip(ws, ws[1:]):
+            words.add(a + " " + b)
+    for tx in texts:
+        for w in re.findall(r"[A-Za-z][a-z]{6,}", tx):
+            w = w.lower()
+            if w not in STOP:
+                words.add(w)
+    todo = [w for w in sorted(words) if w not in hits and w not in miss][:limit]
+    for w in todo:
+        r = lookup(w)
+        if not r and w.endswith("s") and not w.endswith(("ss", "is", "us")):
+            r2 = lookup(w[:-1])
+            if r2:
+                r = r2
+        if r:
+            hits[w] = r
+        elif r is False:
+            miss.add(w)
+        time.sleep(0.12)
+    json.dump(hits, open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(sorted(miss), open(mp, "w", encoding="utf-8"), indent=0)
+    # small list of terms for the pages, plus definitions split by first letter
+    json.dump(sorted(hits, key=len, reverse=True), open(os.path.join(FEEDS, "_glossary_terms.json"), "w"), indent=0)
+    shards = {}
+    for w, r in hits.items():
+        shards.setdefault(w[0], {})[w] = r
+    os.makedirs(os.path.join(FEEDS, "glossary"), exist_ok=True)
+    for k, v in shards.items():
+        json.dump(v, open(os.path.join(FEEDS, "glossary", k + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(hits), len(todo)
+
+
 def build_pediatric():
     """Combine the feeds of the pediatric-only cancer types into feeds/_pediatric.json, newest first."""
     merged = {}
@@ -133,10 +212,16 @@ def main():
     json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "types": ok, "failed": fail},
               open(os.path.join(FEEDS, "_status.json"), "w"), indent=1)
     print(f"Updated {ok} cancer types, {fail} failed; pediatric news items: {build_pediatric()}")
+    try:
+        print("Glossary terms, new lookups:", build_glossary())
+    except Exception as e:
+        print("Glossary update failed:", e, file=sys.stderr)
 
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["--pediatric-only"]:
         print(build_pediatric())
+    elif sys.argv[1:] == ["--glossary-only"]:
+        print(build_glossary())
     else:
         main()

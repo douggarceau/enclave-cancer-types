@@ -99,7 +99,19 @@ ul{list-style:none;margin:0;padding:0}
 .pmenu{position:absolute;right:-60px;top:62px;z-index:5;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);width:250px;padding:8px 0}
 .pmenu button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 16px;font-size:16px;line-height:24px;color:var(--blue);cursor:pointer}
 .pmenu button:hover{background:var(--gray)}
-.pmenu a{display:block;padding:8px 16px;font-size:16px;line-height:24px;color:var(--blue)}.pmenu a:hover{background:var(--gray);text-decoration:none}.pmenu a[aria-current]{font-weight:700}.lmenu{right:auto;left:-40px;width:270px}
+.term{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;padding:0!important;border-bottom:1.5px dotted currentColor;cursor:help}
+.term:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.gpop{position:absolute;z-index:20;max-width:min(420px,calc(100vw - 32px));background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.18);padding:16px 18px;font-size:16px;line-height:24px;text-align:left}
+.gpop b{display:block;font-size:20px;line-height:26px;color:var(--navy);font-weight:700;margin:0 28px 2px 0}
+.gpop .pr{display:block;font-size:14px;color:#63666a;margin-bottom:8px}
+.gpop p{margin:0 0 10px}
+.gpop .gsrc{font-size:14px;line-height:20px}
+.gpop .gx{position:absolute;right:8px;top:6px;background:none;border:0;font-size:24px;line-height:24px;cursor:pointer;color:#333;padding:4px 8px}
+.gpop .gl{background:none;border:1px solid var(--blue);color:var(--blue);border-radius:6px;padding:4px 12px;font-size:14px;cursor:pointer;margin-right:12px}
+.tnote{font-size:14px;line-height:20px;margin:0 0 16px}
+
+.pmenu a{display:block;padding:8px 16px;font-size:16px;line-height:24px;color:var(--blue)}.pmenu a:hover{background:var(--gray);text-decoration:none}.pmenu a[aria-current]{font-weight:700}.lmenu{right:auto;left:-40px;width:290px;max-height:min(70vh,560px);overflow-y:auto}.lall{font-weight:700;border-top:1px solid var(--line);padding-top:10px!important;margin-top:8px!important}
+.readin{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;line-height:20px;margin-top:31px}.readin span{font-weight:700}.readin a{color:var(--blue)}.readin button{background:none;border:0;padding:0;color:var(--blue);font-size:14px;text-decoration:underline;cursor:pointer}
 .pmenu p{font-size:14px;line-height:20px;margin:4px 16px 6px;color:var(--ink)}.pmenu p:empty{display:none}
 @media print{.alert,.util,.menu,.share,.cta2,.cards,.msearch,aside,.bar,.more,.cta,.qbar,.foot,.hsearch,.quick{display:none!important}.grid{display:block}}
 h1{font-size:44px;line-height:52px;font-weight:400;margin:0 0 50px;color:var(--ink)}
@@ -155,9 +167,10 @@ h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;ba
 <section aria-labelledby="lh">
 <h2 class="sec" id="lh">Latest Research and Clinical Trials</h2>
 <div class="fbar"><p id="fupd">Updated daily, newest first.</p><label for="fkind">Show <select id="fkind"><option value="all">All updates</option><option value="paper">Research papers</option><option value="trial">Clinical trials</option></select></label></div>
+<p class="tnote" style="margin-top:12px">Tap any medical word with a dotted underline for a plain-language definition.</p>
 <div class="feed" id="feed"><p class="empty">Loading updates…</p></div>
 <div class="more" id="more" hidden><button type="button" id="moreBtn">Show more updates</button></div>
-<p class="src">Research papers come from PubMed at the National Library of Medicine. Clinical trials come from ClinicalTrials.gov. Each item links to its original record.</p>
+<p class="src">Research papers come from PubMed at the National Library of Medicine. Clinical trials come from ClinicalTrials.gov. Each item links to its original record. Definitions come from the National Cancer Institute's Dictionary of Cancer Terms.</p>
 </section>
 </main>
 
@@ -260,7 +273,7 @@ if(!say||!lb){if(lb)lb.hidden=true;}else{
   });
   addEventListener("pagehide",()=>say.cancel());
 }
-const LANGS=[["en","English"],["es","Español (Spanish)"],["zh-CN","中文 (Chinese)"],["vi","Tiếng Việt (Vietnamese)"],["tl","Tagalog"],["ar","العربية (Arabic)"],["ko","한국어 (Korean)"],["ru","Русский (Russian)"],["pt","Português (Portuguese)"],["ht","Kreyòl ayisyen (Haitian Creole)"]];
+const LANGS=[["en","English"],["es","Español (Spanish)"],["zh-CN","中文 (Chinese)"],["ko","한국어 (Korean)"],["vi","Tiếng Việt (Vietnamese)"],["tl","Tagalog"],["ar","العربية (Arabic)"],["ru","Русский (Russian)"],["pt","Português (Portuguese)"],["ht","Kreyòl ayisyen (Haitian Creole)"]],ALL=[["af", "Afrikaans"], ["sq", "Albanian"], ["am", "Amharic"], ["ar", "Arabic"], ["hy", "Armenian"], ["az", "Azerbaijani"], ["eu", "Basque"], ["be", "Belarusian"], ["bn", "Bengali"], ["bs", "Bosnian"], ["bg", "Bulgarian"], ["my", "Burmese"], ["ca", "Catalan"], ["ceb", "Cebuano"], ["ny", "Chichewa"], ["zh-CN", "Chinese (Simplified)"], ["zh-TW", "Chinese (Traditional)"], ["co", "Corsican"], ["hr", "Croatian"], ["cs", "Czech"], ["da", "Danish"], ["nl", "Dutch"], ["eo", "Esperanto"], ["et", "Estonian"], ["fi", "Finnish"], ["fr", "French"], ["fy", "Frisian"], ["gl", "Galician"], ["ka", "Georgian"], ["de", "German"], ["el", "Greek"], ["gu", "Gujarati"], ["ht", "Haitian Creole"], ["ha", "Hausa"], ["haw", "Hawaiian"], ["iw", "Hebrew"], ["hi", "Hindi"], ["hmn", "Hmong"], ["hu", "Hungarian"], ["is", "Icelandic"], ["ig", "Igbo"], ["id", "Indonesian"], ["ga", "Irish"], ["it", "Italian"], ["ja", "Japanese"], ["jw", "Javanese"], ["kn", "Kannada"], ["kk", "Kazakh"], ["km", "Khmer"], ["rw", "Kinyarwanda"], ["ko", "Korean"], ["ku", "Kurdish"], ["ky", "Kyrgyz"], ["lo", "Lao"], ["la", "Latin"], ["lv", "Latvian"], ["lt", "Lithuanian"], ["lb", "Luxembourgish"], ["mk", "Macedonian"], ["mg", "Malagasy"], ["ms", "Malay"], ["ml", "Malayalam"], ["mt", "Maltese"], ["mi", "Maori"], ["mr", "Marathi"], ["mn", "Mongolian"], ["ne", "Nepali"], ["no", "Norwegian"], ["or", "Odia"], ["ps", "Pashto"], ["fa", "Persian"], ["pl", "Polish"], ["pt", "Portuguese"], ["pa", "Punjabi"], ["ro", "Romanian"], ["ru", "Russian"], ["sm", "Samoan"], ["gd", "Scottish Gaelic"], ["sr", "Serbian"], ["st", "Sesotho"], ["sn", "Shona"], ["sd", "Sindhi"], ["si", "Sinhala"], ["sk", "Slovak"], ["sl", "Slovenian"], ["so", "Somali"], ["es", "Spanish"], ["su", "Sundanese"], ["sw", "Swahili"], ["sv", "Swedish"], ["tl", "Tagalog (Filipino)"], ["tg", "Tajik"], ["ta", "Tamil"], ["tt", "Tatar"], ["te", "Telugu"], ["th", "Thai"], ["tr", "Turkish"], ["tk", "Turkmen"], ["uk", "Ukrainian"], ["ur", "Urdu"], ["ug", "Uyghur"], ["uz", "Uzbek"], ["vi", "Vietnamese"], ["cy", "Welsh"], ["xh", "Xhosa"], ["yi", "Yiddish"], ["yo", "Yoruba"], ["zu", "Zulu"]];
 const lgb=document.getElementById("langBtn"),lgm=document.getElementById("langMenu"),lgl=document.getElementById("langLinks");
 if(lgb){
   const h=location.hostname, onTr=/translate\.goog$/.test(h), onSite=h==="douggarceau.github.io";
@@ -268,8 +281,12 @@ if(lgb){
   const qs=new URLSearchParams((onTr||onSite)?location.search:""), cur=qs.get("_x_tr_tl")||"en";
   [...qs.keys()].filter(k=>k.startsWith("_x_tr_")).forEach(k=>qs.delete(k));
   const q=qs.toString();
-  lgl.innerHTML=LANGS.map(([c,n])=>{const u=c==="en"?"https://douggarceau.github.io"+path+(q?"?"+q:""):"https://douggarceau-github-io.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
-    return '<a href="'+u+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';}).join("");
+  const url=c=>c==="en"?"https://douggarceau.github.io"+path+(q?"?"+q:""):"https://douggarceau-github-io.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
+  const link=([c,n])=>'<a href="'+url(c)+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';
+  lgl.innerHTML=LANGS.map(link).join("")+'<p class="lall">All languages</p>'+ALL.map(link).join("");
+  const rq=document.getElementById("readIn");
+  if(rq)rq.innerHTML='<span>Read this site in:</span> '+LANGS.slice(1,6).map(([c,n])=>'<a href="'+url(c)+'" lang="'+c+'">'+n.split(" (")[0]+'</a>').join(" ")+' <button type="button" id="moreLangs">More languages</button>';
+  document.getElementById("moreLangs")?.addEventListener("click",e=>{e.stopPropagation();lgm.hidden=false;lgb.setAttribute("aria-expanded","true");lgb.scrollIntoView({block:"nearest"});});
   lgb.addEventListener("click",()=>{lgm.hidden=!lgm.hidden;lgb.setAttribute("aria-expanded",!lgm.hidden);});
   document.addEventListener("click",e=>{if(!e.target.closest("#langBtn")&&!e.target.closest("#langMenu")){lgm.hidden=true;lgb.setAttribute("aria-expanded","false");}});
 }
@@ -277,6 +294,54 @@ const sb=document.getElementById("sizeBtn"),sl=document.getElementById("sizeLabe
 let z=0;try{z=Math.max(0,Z.indexOf(+localStorage.getItem("enclaveZoom")));}catch(_){}
 const apply=()=>{document.body.style.zoom=Z[z];sl.textContent=["Enlarge text","Enlarge more","Normal size"][z];};
 if(sb){apply();sb.addEventListener("click",()=>{z=(z+1)%Z.length;apply();try{localStorage.setItem("enclaveZoom",Z[z]);}catch(_){}});}
+}
+</script>
+<script>
+{
+const SEL="main";
+let TERMS=null,RX=null,BUSY=false;
+const SKIP="button,select,option,input,textarea,script,style,.term,.gpop,.pmenu,.share,.readin,.crumb,.tnote,.ages,.letters,.bar,.fbar,.nctl";
+function mark(root){
+  if(!RX)return;
+  const blocks=root.querySelectorAll("a,p,li,h1,h3,span,em,b");
+  const done=new WeakMap();
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>(!n.nodeValue.trim()||n.parentElement.closest(SKIP))?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const n of nodes){
+    const blk=n.parentElement.closest("a,p,li,h1,h3")||n.parentElement;
+    let seen=done.get(blk);if(!seen){seen=new Set();done.set(blk,seen);}
+    const txt=n.nodeValue;RX.lastIndex=0;let m,last=0,frag=null;
+    while((m=RX.exec(txt))){const key=m[1].toLowerCase();if(seen.has(key))continue;seen.add(key);
+      frag=frag||document.createDocumentFragment();frag.append(txt.slice(last,m.index));
+      const s=document.createElement("span");s.className="term";s.tabIndex=0;s.setAttribute("role","button");s.dataset.t=key;s.textContent=m[1];frag.append(s);last=m.index+m[1].length;}
+    if(frag){frag.append(txt.slice(last));n.replaceWith(frag);}
+  }
+}
+const shards={};
+function shard(k){return shards[k]||(shards[k]=fetch("feeds/glossary/"+encodeURIComponent(k)+".json").then(r=>r.ok?r.json():{}).catch(()=>({})));}
+let pop=null;
+function close(){if(pop){pop.remove();pop=null;}}
+async function show(el){
+  close();const key=el.dataset.t,g=(await shard(key[0]))[key];if(!g)return;
+  pop=document.createElement("div");pop.className="gpop";pop.setAttribute("role","dialog");pop.setAttribute("aria-label","Definition");
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  pop.innerHTML='<button type="button" class="gx" aria-label="Close definition">×</button><b>'+esc(g.t)+'</b>'+(g.p?'<span class="pr">'+esc(g.p)+'</span>':'')+'<p>'+esc(g.d)+'</p><button type="button" class="gl">Listen</button><span class="gsrc">Source: <a href="'+esc(g.u)+'" target="_blank" rel="noopener">NCI Dictionary of Cancer Terms</a></span>';
+  document.body.append(pop);
+  const r=el.getBoundingClientRect(),w=pop.offsetWidth;
+  pop.style.left=Math.max(16,Math.min(scrollX+r.left,scrollX+document.documentElement.clientWidth-w-16))+"px";
+  pop.style.top=(scrollY+r.bottom+8)+"px";
+  pop.querySelector(".gx").addEventListener("click",close);
+  pop.querySelector(".gl").addEventListener("click",()=>{if(window.speechSynthesis){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(g.t+". "+g.d));}});
+  pop.querySelector(".gx").focus();
+}
+document.addEventListener("click",e=>{const el=e.target.closest(".term");if(el){e.preventDefault();e.stopPropagation();show(el);return;}if(pop&&!e.target.closest(".gpop"))close();},true);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close();const el=e.target.closest&&e.target.closest(".term");if(el&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(el);}});
+fetch("feeds/_glossary_terms.json").then(r=>r.ok?r.json():[]).then(list=>{
+  if(!list.length)return;TERMS=list;
+  RX=new RegExp("\\b("+list.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/ /g,"\\s+")).join("|")+")\\b","gi");
+  const m=document.querySelector(SEL);if(!m)return;mark(m);
+  let tm=null;new MutationObserver(()=>{if(BUSY)return;clearTimeout(tm);tm=setTimeout(()=>{BUSY=true;mark(m);BUSY=false;},120);}).observe(m,{childList:true,subtree:true});
+}).catch(()=>{});
 }
 </script>
 
