@@ -417,12 +417,12 @@ if(!say||!lb){if(lb)lb.hidden=true;}else{
 const LANGS=[["en","English"],["es","Español (Spanish)"],["zh-CN","中文 (Chinese)"],["ko","한국어 (Korean)"],["vi","Tiếng Việt (Vietnamese)"],["tl","Tagalog"],["ar","العربية (Arabic)"],["ru","Русский (Russian)"],["pt","Português (Portuguese)"],["ht","Kreyòl ayisyen (Haitian Creole)"]],ALL=[["af", "Afrikaans"], ["sq", "Albanian"], ["am", "Amharic"], ["ar", "Arabic"], ["hy", "Armenian"], ["az", "Azerbaijani"], ["eu", "Basque"], ["be", "Belarusian"], ["bn", "Bengali"], ["bs", "Bosnian"], ["bg", "Bulgarian"], ["my", "Burmese"], ["ca", "Catalan"], ["ceb", "Cebuano"], ["ny", "Chichewa"], ["zh-CN", "Chinese (Simplified)"], ["zh-TW", "Chinese (Traditional)"], ["co", "Corsican"], ["hr", "Croatian"], ["cs", "Czech"], ["da", "Danish"], ["nl", "Dutch"], ["eo", "Esperanto"], ["et", "Estonian"], ["fi", "Finnish"], ["fr", "French"], ["fy", "Frisian"], ["gl", "Galician"], ["ka", "Georgian"], ["de", "German"], ["el", "Greek"], ["gu", "Gujarati"], ["ht", "Haitian Creole"], ["ha", "Hausa"], ["haw", "Hawaiian"], ["iw", "Hebrew"], ["hi", "Hindi"], ["hmn", "Hmong"], ["hu", "Hungarian"], ["is", "Icelandic"], ["ig", "Igbo"], ["id", "Indonesian"], ["ga", "Irish"], ["it", "Italian"], ["ja", "Japanese"], ["jw", "Javanese"], ["kn", "Kannada"], ["kk", "Kazakh"], ["km", "Khmer"], ["rw", "Kinyarwanda"], ["ko", "Korean"], ["ku", "Kurdish"], ["ky", "Kyrgyz"], ["lo", "Lao"], ["la", "Latin"], ["lv", "Latvian"], ["lt", "Lithuanian"], ["lb", "Luxembourgish"], ["mk", "Macedonian"], ["mg", "Malagasy"], ["ms", "Malay"], ["ml", "Malayalam"], ["mt", "Maltese"], ["mi", "Maori"], ["mr", "Marathi"], ["mn", "Mongolian"], ["ne", "Nepali"], ["no", "Norwegian"], ["or", "Odia"], ["ps", "Pashto"], ["fa", "Persian"], ["pl", "Polish"], ["pt", "Portuguese"], ["pa", "Punjabi"], ["ro", "Romanian"], ["ru", "Russian"], ["sm", "Samoan"], ["gd", "Scottish Gaelic"], ["sr", "Serbian"], ["st", "Sesotho"], ["sn", "Shona"], ["sd", "Sindhi"], ["si", "Sinhala"], ["sk", "Slovak"], ["sl", "Slovenian"], ["so", "Somali"], ["es", "Spanish"], ["su", "Sundanese"], ["sw", "Swahili"], ["sv", "Swedish"], ["tl", "Tagalog (Filipino)"], ["tg", "Tajik"], ["ta", "Tamil"], ["tt", "Tatar"], ["te", "Telugu"], ["th", "Thai"], ["tr", "Turkish"], ["tk", "Turkmen"], ["uk", "Ukrainian"], ["ur", "Urdu"], ["ug", "Uyghur"], ["uz", "Uzbek"], ["vi", "Vietnamese"], ["cy", "Welsh"], ["xh", "Xhosa"], ["yi", "Yiddish"], ["yo", "Yoruba"], ["zu", "Zulu"]];
 const lgb=document.getElementById("langBtn"),lgm=document.getElementById("langMenu"),lgl=document.getElementById("langLinks");
 if(lgb){
-  const h=location.hostname, onTr=/translate\.goog$/.test(h), onSite=h==="douggarceau.github.io";
-  const path=(onTr||onSite)?location.pathname:"/enclave-cancer-types/";
+  const h=location.hostname, onTr=/translate\.goog$/.test(h), onSite=/(^|\.)enclavecancer\.com$|^douggarceau\.github\.io$/.test(h);
+  const path=(onTr||onSite)?location.pathname.replace(/^\/enclave-cancer-types\//,"/"):"/";
   const qs=new URLSearchParams((onTr||onSite)?location.search:""), cur=qs.get("_x_tr_tl")||"en";
   [...qs.keys()].filter(k=>k.startsWith("_x_tr_")).forEach(k=>qs.delete(k));
   const q=qs.toString();
-  const url=c=>c==="en"?"https://douggarceau.github.io"+path+(q?"?"+q:""):"https://douggarceau-github-io.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
+  const url=c=>c==="en"?"https://enclavecancer.com"+path+(q?"?"+q:""):"https://enclavecancer-com.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
   const link=([c,n])=>'<a href="'+url(c)+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';
   lgl.innerHTML=LANGS.map(link).join("")+'<p class="lall">All languages</p>'+ALL.map(link).join("");
   const rq=document.getElementById("readIn");
@@ -461,7 +461,7 @@ if(ab)ab.addEventListener("click",()=>{
   document.body.appendChild(box);box.querySelector(".x").addEventListener("click",()=>box.remove());
   const ib=document.getElementById("appInstall");if(ib)ib.addEventListener("click",async()=>{dp.prompt();await dp.userChoice;dp=null;box.remove();});
 });
-if("serviceWorker" in navigator&&location.hostname==="douggarceau.github.io")navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&/enclavecancer\.com$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
 <script>
@@ -689,7 +689,7 @@ document.addEventListener("click",e=>{const r=e.target.closest("[data-rm]");if(!
 $("mfold").addEventListener("change",draw);
 $("mnewBtn").addEventListener("click",()=>{const v=$("mnew").value.trim();if(!v)return;const l=getList();if(!l.folders.includes(v))l.folders.push(v);putList(l);$("mnew").value="";draw();$("mfold").value=v;draw();say("Folder made.");});
 draw();
-const link=()=>{const d={items:getList().items,folders:getList().folders,follow:getF()};return "https://douggarceau.github.io/enclave-cancer-types/mylist.html#import="+btoa(unescape(encodeURIComponent(JSON.stringify(d)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");};
+const link=()=>{const d={items:getList().items,folders:getList().folders,follow:getF()};return "https://enclavecancer.com/mylist.html#import="+btoa(unescape(encodeURIComponent(JSON.stringify(d)))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");};
 $("mvCopy").addEventListener("click",async()=>{const ok=await copyText(link());$("mvCopy").textContent=ok?"Link copied":"Copy failed";});
 $("mvMail").addEventListener("click",()=>{location.href="mailto:?subject="+encodeURIComponent("My Enclave list")+"&body="+encodeURIComponent("Open this link on my other device to add my saved Enclave items:\n\n"+link());});
 /* this week */
@@ -709,10 +709,10 @@ Promise.all([fetch("data/types.json").then(r=>r.json()),fetch("feeds/_fda.json",
 bindCite(n=>{let c=0;for(const w of WEEK)for(const i of w.it){if(5000+c===n)return i;c++;}});
 $("wmail").addEventListener("click",()=>{let body="This week on Enclave for the cancer types I follow:\n";let c=0;
   WEEK.forEach(w=>{body+="\n"+w.t.n+"\n";w.it.slice(0,8).forEach(i=>{if(c<30){body+="- "+i.title+"\n  "+i.url+"\n";c++;}});if(!w.it.length)body+="- Nothing new this week.\n";});
-  body+="\nFull list: https://douggarceau.github.io/enclave-cancer-types/mylist.html";
+  body+="\nFull list: https://enclavecancer.com/mylist.html";
   location.href="mailto:?subject="+encodeURIComponent("This week on Enclave")+"&body="+encodeURIComponent(body);});
 $("wcal").addEventListener("click",()=>{const d=new Date(T0);d.setDate(d.getDate()+((8-d.getDay())%7||7));const s=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
-  addToCalendar({uid:"weekly-digest",title:"Check this week on Enclave",desc:"New research, trials, FDA approvals and grants for the cancer types I follow: https://douggarceau.github.io/enclave-cancer-types/mylist.html",url:"https://douggarceau.github.io/enclave-cancer-types/mylist.html",start:s,end:s,t1:"0800",t2:"0815",rrule:"FREQ=WEEKLY;BYDAY=MO",alarms:[["PT0M","Now"]],file:"Enclave weekly reminder"});});
+  addToCalendar({uid:"weekly-digest",title:"Check this week on Enclave",desc:"New research, trials, FDA approvals and grants for the cancer types I follow: https://enclavecancer.com/mylist.html",url:"https://enclavecancer.com/mylist.html",start:s,end:s,t1:"0800",t2:"0815",rrule:"FREQ=WEEKLY;BYDAY=MO",alarms:[["PT0M","Now"]],file:"Enclave weekly reminder"});});
 
 }
 </script>

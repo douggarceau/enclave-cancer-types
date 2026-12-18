@@ -218,7 +218,7 @@ def build_pediatric():
 
 
 
-SITE = "https://douggarceau.github.io/enclave-cancer-types/"
+SITE = "https://enclavecancer.com/"
 UA = {"User-Agent": "enclave-cancer-types/1.0 (publisher@islandnewsmedia.com)"}
 
 
