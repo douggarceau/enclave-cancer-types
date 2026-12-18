@@ -814,7 +814,7 @@ const waitT=setInterval(()=>{if(!T)return;clearInterval(waitT);
     if(s.rate)tiles.push([s.rate[0],"New cases per 100,000 "+s.rate[1]+" each year"]);
     if(!tiles.length)return jumpFix();
     $("knlist").innerHTML=tiles.map(([v,l])=>'<div><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join("")+(s.common?'<div><b style="font-size:19px;line-height:26px">'+esc(s.common.charAt(0).toUpperCase()+s.common.slice(1))+'</b><span>Age group diagnosed most often</span></div>':"");
-    $("knsrc").innerHTML='From the National Cancer Institute\'s SEER program: <a href="'+esc(s.url)+'" target="_blank" rel="noopener">Cancer Stat Facts, '+esc(s.name)+'</a>'+(s.broader?'. These figures cover '+esc(s.name.replace(/ Cancer$/,"").toLowerCase())+' cancer as a whole, a broader group that includes '+esc(T.n)+'.':'.');
+    $("knsrc").innerHTML='From the National Cancer Institute\'s SEER program: <a href="'+esc(s.url)+'" target="_blank" rel="noopener">Cancer Stat Facts, '+esc(s.name)+'</a>'+(s.broader?'. These figures are for '+esc(s.name)+' as a whole, a broader group that includes '+esc(T.n)+'.':'.');
     $("keynums").hidden=false;jumpFix();});
   fetch("feeds/experts/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=(f.items||[]).slice(0,8);
     if(m.length){$("exnote").textContent="Researchers with the most "+T.n+" papers in PubMed over the past three years, based on "+f.papers+" recent journal articles.";

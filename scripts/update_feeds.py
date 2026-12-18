@@ -545,7 +545,18 @@ FDA_URL = "https://www.fda.gov/drugs/resources-information-approved-drugs/oncolo
 
 def build_fda():
     import re, html as H
-    page = _fetch(FDA_URL, timeout=60).decode("utf-8", "replace")
+    page = ""
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(FDA_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; EnclaveCancerResources/1.0; +https://enclavecancer.com)",
+                                                           "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en-US,en;q=0.9"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                page = r.read().decode("utf-8", "replace")
+            break
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(10 * (attempt + 1))
     items = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
         cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)
@@ -741,26 +752,27 @@ def build_paperinfo(budget=900):
 
 # ---------- key numbers from NCI's SEER Cancer Stat Facts ----------
 SEER_MAP = [  # (type key pattern, Stat Facts page title pattern, figures cover a broader group)
-    (r"^acute-lymphoblastic-leukemia", r"^acute lymphocytic leukemia", False), (r"^acute-myeloid-leukemia", r"^acute myeloid leukemia", False),
-    (r"^anal-cancer$", r"^anal cancer", False), (r"^biliary-cancer$", r"gallbladder", True), (r"^bladder-cancer$", r"^bladder cancer", False),
-    (r"^bone-cancer", r"^bone and joint", True), (r"^brain-tumors$", r"^brain and other nervous system", False),
-    (r"^breast-cancer$", r"^(female )?breast cancer$", False), (r"^cervical-cancer$", r"^cervical cancer", False),
-    (r"^chronic-lymphocytic-leukemia", r"^chronic lymphocytic leukemia", False), (r"^chronic-myelogenous-leukemia", r"^chronic myeloid leukemia", False),
-    (r"^(colon|rectal)-cancer$", r"^colorectal cancer", True), (r"^endometrial-cancer$", r"^uterine cancer", True),
-    (r"^esophageal-cancer$", r"^esophageal cancer", False), (r"^follicular-lymphoma$", r"^follicular lymphoma", False),
-    (r"^(hepatocellular-carcinoma-hcc|intrahepatic-cholangiocarcinoma-icc)$", r"^liver and intrahepatic bile duct", True),
-    (r"^liver-cancer$", r"^liver and intrahepatic bile duct", False), (r"^hodgkin-lymphoma$", r"^hodgkin lymphoma", False),
-    (r"^kidney-cancer$", r"^kidney and renal pelvis", False), (r"^melanoma$", r"^melanoma of the skin", False),
-    (r"^mesothelioma$", r"^mesothelioma", False), (r"^mouth-oral-cavity-cancer$", r"^oral cavity and pharynx", True),
-    (r"^multiple-myeloma$", r"^myeloma", False), (r"^myelodysplastic", r"^myelodysplastic", False), (r"^mantle-cell-lymphoma$", r"^mantle cell", False),
-    (r"^marginal-zone-lymphoma$", r"^marginal zone", False), (r"^non-hodgkin-lymphoma$", r"^non-hodgkin lymphoma", False),
-    (r"^(non-small-cell-lung-cancer|small-cell-lung-cancer|egfr-mutant-lung-cancer)$", r"^lung and bronchus", True),
-    (r"^ovarian-cancer$", r"^ovarian cancer", False), (r"^pancreatic-cancer$", r"^pancreatic cancer", False),
-    (r"^penile-cancer$", r"^penile cancer", False), (r"^prostate-cancer$", r"^prostate cancer", False),
-    (r"^soft-tissue-sarcoma$", r"^soft tissue", False), (r"^stomach-gastric-cancer$", r"^stomach cancer", False),
-    (r"^testicular-cancer$", r"^testicular cancer", False), (r"^throat-laryngeal-cancer$", r"^laryn", False),
-    (r"^thyroid-cancer$", r"^thyroid cancer", False), (r"^vaginal-cancer$", r"^vaginal cancer", False), (r"^vulvar-cancer$", r"^vulvar cancer", False),
-    (r"^(childhood-)?(acute-lymphoblastic|acute-myeloid|.*leukemia)", r"^childhood leukemia", True)]
+    (r"^acute-lymphoblastic-leukemia", r"^acute lymphocytic", False), (r"^acute-myeloid-leukemia", r"^acute myeloid", False),
+    (r"^anal-cancer$", r"^anus|^anal", False), (r"^biliary-cancer$", r"gallbladder", True), (r"^bladder-cancer$", r"bladder", False),
+    (r"^bone-cancer", r"^bone", True), (r"^brain-tumors$", r"^brain", False),
+    (r"^breast-cancer$", r"^female breast|^breast", False), (r"^cervical-cancer$", r"^cervi", False),
+    (r"^chronic-lymphocytic-leukemia", r"^chronic lymphocytic", False), (r"^chronic-myelogenous-leukemia", r"^chronic myeloid", False),
+    (r"^(colon|rectal)-cancer$", r"^colo", True), (r"^endometrial-cancer$", r"^uter|^corpus|endometri", True),
+    (r"^esophageal-cancer$", r"^esophag", False), (r"^follicular-lymphoma$", r"^follicular", False),
+    (r"^(hepatocellular-carcinoma-hcc|intrahepatic-cholangiocarcinoma-icc)$", r"^liver", True),
+    (r"^liver-cancer$", r"^liver", False), (r"^hodgkin-lymphoma$", r"^hodgkin", False),
+    (r"^kidney-cancer$", r"^kidney", False), (r"^melanoma$", r"^melanoma", False),
+    (r"^mesothelioma$", r"mesothel", False), (r"^mouth-oral-cavity-cancer$", r"^oral cavity", True),
+    (r"^multiple-myeloma$", r"myeloma", False), (r"^myelodysplastic", r"myelodysplastic", False), (r"^mantle-cell-lymphoma$", r"^mantle", False),
+    (r"^marginal-zone-lymphoma$", r"^marginal", False), (r"^non-hodgkin-lymphoma$", r"^non-hodgkin", False),
+    (r"^(non-small-cell-lung-cancer|small-cell-lung-cancer|egfr-mutant-lung-cancer)$", r"^lung", True),
+    (r"^ovarian-cancer$", r"^ovar", False), (r"^pancreatic-cancer$", r"^pancrea", False),
+    (r"^penile-cancer$", r"^penis|^penile", False), (r"^prostate-cancer$", r"^prostate", False),
+    (r"^soft-tissue-sarcoma$", r"^soft tissue", False), (r"^stomach-gastric-cancer$", r"^stomach", False),
+    (r"^testicular-cancer$", r"^testi", False), (r"^throat-laryngeal-cancer$", r"^laryn", False),
+    (r"^thyroid-cancer$", r"^thyroid", False), (r"^vaginal-cancer$", r"^vagin", False), (r"^vulvar-cancer$", r"^vulv", False),
+    (r"^(relapsed-)?childhood-.*(astrocytoma|glioma|medulloblastoma|ependymoma|craniopharyngioma|germinoma|choroid|teratoid|ganglioglioma|neuroectodermal|brain)", r"^childhood brain", True),
+    (r"^(relapsed-)?(childhood-)?(acute-lymphoblastic|acute-myeloid|.*leukemia)", r"^childhood leukemia", True)]
 SEER_FALLBACK = {"Prostate Cancer": "prost", "Female Breast Cancer": "breast", "Lung and Bronchus Cancer": "lungb", "Colorectal Cancer": "colorect",
                  "Pancreatic Cancer": "pancreas", "Ovarian Cancer": "ovary", "Melanoma of the Skin": "melan", "Thyroid Cancer": "thyro",
                  "Kidney and Renal Pelvis Cancer": "kidrp", "Bladder Cancer": "urinb", "Liver and Intrahepatic Bile Duct Cancer": "livibd",
@@ -805,7 +817,7 @@ def build_seer():
     import re, html as H
     sp = os.path.join(FEEDS, "_seer.json")
     old = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
-    if old.get("fetched") and _age_days(old["fetched"]) < 30 and old.get("types"):
+    if old.get("fetched") and _age_days(old["fetched"]) < 30 and old.get("types") and old.get("v", 0) >= 2:
         return len(old["types"])
     pages = {}
     try:
@@ -837,13 +849,13 @@ def build_seer():
             if stats[name]:
                 out[t["k"]] = dict(stats[name], name=name, url=pages[name], broader=broader)
             break
-    print("SEER figures:", {n: sorted(v) for n, v in list(stats.items())[:6]})
-    json.dump({"fetched": _now(), "source": "NCI SEER Cancer Stat Facts", "types": out}, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print("SEER pages listed:", "; ".join(pages))
+    json.dump({"fetched": _now(), "v": 2, "source": "NCI SEER Cancer Stat Facts", "types": out}, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     return len(out)
 
 
 # ---------- expert finder: researchers publishing most on each cancer type (PubMed) ----------
-def build_experts(budget=900):
+def build_experts(budget=1500):
     import re
     import xml.etree.ElementTree as ET
     d = os.path.join(FEEDS, "experts")
@@ -852,8 +864,10 @@ def build_experts(budget=900):
     done = 0
     for t in TYPES:
         path = os.path.join(d, t["k"] + ".json")
-        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 30:
-            continue
+        if os.path.exists(path):
+            old = json.load(open(path, encoding="utf-8"))
+            if _age_days(old.get("fetched", "")) < 30 and old.get("v", 0) >= 2:
+                continue
         if time.time() - t0 > budget:
             break
         term = "(" + " OR ".join(f'"{p}"[tiab]' for p in t["q"]) + ")"
@@ -861,7 +875,7 @@ def build_experts(budget=900):
             term += " AND " + PED
         try:
             s = get(EUTILS + "esearch.fcgi", {"db": "pubmed", "term": term + " AND journal article[pt] NOT preprint[pt] NOT retracted publication[pt]",
-                                              "datetype": "pdat", "reldate": 1095, "sort": "pub_date", "retmax": 250, "retmode": "json", **NCBI}, pubmed=True)
+                                              "datetype": "pdat", "reldate": 1095, "sort": "relevance", "retmax": 500, "retmode": "json", **NCBI}, pubmed=True)
             ids = s.get("esearchresult", {}).get("idlist", [])
             total = int(s.get("esearchresult", {}).get("count", 0) or 0)
             people = {}
@@ -869,7 +883,7 @@ def build_experts(budget=900):
                 time.sleep(0.4)
                 req = urllib.request.Request(EUTILS + "efetch.fcgi", data=urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml", **NCBI}).encode(),
                                              headers=UA)
-                with urllib.request.urlopen(req, timeout=120) as r:
+                with urllib.request.urlopen(req, timeout=180) as r:
                     root = ET.fromstring(r.read())
                 for art in root.iter("PubmedArticle"):
                     pmid = art.findtext(".//PMID") or ""
@@ -902,7 +916,7 @@ def build_experts(budget=900):
                     break
                 out.append({"name": p["fore"] + " " + p["last"], "n": p["n"], "senior": p["senior"], "aff": p["aff"], "orcid": p["orcid"],
                             "url": "https://pubmed.ncbi.nlm.nih.gov/?term=" + urllib.parse.quote(f'{p["last"]} {p["init"] or p["fore"][:1]}[au] AND {term}')})
-            json.dump({"fetched": _now(), "type": t["n"], "papers": len(ids), "total": total, "years": 3, "items": out},
+            json.dump({"fetched": _now(), "v": 2, "type": t["n"], "papers": len(ids), "total": total, "years": 3, "items": out},
                       open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:
