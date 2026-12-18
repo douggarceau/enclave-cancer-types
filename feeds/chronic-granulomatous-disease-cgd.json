@@ -1,40 +1,14 @@
 {
 "name": "Chronic Granulomatous Disease (CGD)",
-"updated": "2026-12-18T02:16Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
-{
-"id": "pmid:43201463",
-"kind": "paper",
-"title": "Cepacia Syndrome in a Non-Cystic Fibrosis Patient Leading to a Novel Diagnosis of Chronic Granulomatous Disease: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43201463/",
-"date": "2026-12-17",
-"meta": "Respirology case reports · 2026 Dec",
-"c": {
-"au": [
-"Pollet E",
-"Bosteels C",
-"Adam V"
-],
-"more": false,
-"j": "Respirol Case Rep",
-"y": "2026 Dec",
-"v": "14",
-"i": "12",
-"p": "e70869",
-"doi": "10.1002/rcr2.70869",
-"pmid": "43201463"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13874588"
-}
-},
 {
 "id": "pmid:43201079",
 "kind": "paper",
 "title": "Outcomes of solid organ transplantation in adolescents and adults with inborn errors of immunity: a bicentre cohort study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201079/",
 "date": "2026-12-17",
+"pediatricQuery": true,
 "meta": "Frontiers in immunology · 2026",
 "c": {
 "au": [
@@ -60,85 +34,23 @@
 }
 },
 {
-"id": "pmid:43199010",
-"kind": "paper",
-"title": "Caution in interpreting longitudinal DHR stimulation index decline in female carriers of X-linked chronic granulomatous disease.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199010/",
-"date": "2026-12-16",
-"meta": "Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology · 2027 Jan",
-"c": {
-"au": [
-"Köker Özer N",
-"Yılmaz E",
-"Topal E"
-],
-"more": false,
-"j": "Ann Allergy Asthma Immunol",
-"y": "2027 Jan",
-"v": "138",
-"i": "1",
-"p": "128",
-"doi": "10.1016/j.anai.2026.08.028",
-"pmid": "43199010"
-},
-"x": {
-"pt": [
-"Letter"
-]
-}
-},
-{
-"id": "pmid:43192857",
-"kind": "paper",
-"title": "Nocardiosis in Immunocompromised Hosts: Epidemiology, Pathogene-sis, Clinical Spectrum, Diagnosis, Treatment, and Prophylaxis A Narra-tive Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43192857/",
-"date": "2026-12-15",
-"meta": "The American journal of the medical sciences · 2026 Dec 15",
-"c": {
-"au": [
-"Fulco E",
-"Stingo A",
-"Orlando G",
-"Arganese C"
-],
-"more": false,
-"j": "Am J Med Sci",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.amjms.2026.12.009",
-"pmid": "43192857"
-},
-"x": {
-"pt": [
-"Review"
-]
-}
-},
-{
-"id": "nct:NCT05189925",
-"kind": "trial",
-"title": "NADPH Oxidase Correction in mRNA-transfected Granulocyte-enriched Cells in Chronic Granulomatous Disease (CGD)",
-"url": "https://clinicaltrials.gov/study/NCT05189925",
-"date": "2026-12-15",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT05189925 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
 "id": "nct:NCT01962415",
 "kind": "trial",
 "title": "Reduced Intensity Conditioning for Non-Malignant Disorders Undergoing UCBT, BMT or PBSCT",
 "url": "https://clinicaltrials.gov/study/NCT01962415",
 "date": "2026-12-15",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT01962415 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Months",
+"maxAge": "55 Years",
+"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years"
 },
 {
 "id": "nct:NCT01852370",
@@ -146,11 +58,18 @@
 "title": "Sequential Cadaveric Lung and Bone Marrow Transplant for Immune Deficiency Diseases",
 "url": "https://clinicaltrials.gov/study/NCT01852370",
 "date": "2026-12-15",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT01852370 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "45 Years",
+"meta": "NCT01852370 · Enrolling by invitation · Age range: 5 Years to 45 Years"
 },
 {
 "id": "pmid:43167521",
@@ -158,6 +77,7 @@
 "title": "A Dorsal Swelling Unmasking Vertebral Aspergillosis in a Child with Chronic Granulomatous Disease.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167521/",
 "date": "2026-12-10",
+"pediatricQuery": true,
 "meta": "Indian journal of pediatrics · 2026 Dec 11",
 "c": {
 "au": [
@@ -188,23 +108,18 @@
 "title": "Part B- G1X-CGD (Lentiviral Vector Transduced CD34+ Cells) in Patients With X-Linked Chronic Granulomatous Disease",
 "url": "https://clinicaltrials.gov/study/NCT07113743",
 "date": "2026-12-10",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT07113743 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
-"id": "nct:NCT06325709",
-"kind": "trial",
-"title": "Base Editing for Mutation Repair in Hematopoietic Stem & Progenitor Cells for X-Linked Chronic Granulomatous Disease",
-"url": "https://clinicaltrials.gov/study/NCT06325709",
-"date": "2026-12-10",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT06325709 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "60 Years",
+"meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years"
 },
 {
 "id": "nct:NCT03910452",
@@ -212,11 +127,19 @@
 "title": "Haploidentical Transplant for People With Chronic Granulomatous Disease (CGD) Using Alemtuzumab, Busulfan and TBI With Post-Transplant Cyclophosphamide",
 "url": "https://clinicaltrials.gov/study/NCT03910452",
 "date": "2026-12-10",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT03910452 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years"
 },
 {
 "id": "nct:NCT02629120",
@@ -224,23 +147,19 @@
 "title": "High Dose Peripheral Blood Stem Cell Transplantation With Post Transplant Cyclophosphamide for Patients With Chronic Granulomatous Disease",
 "url": "https://clinicaltrials.gov/study/NCT02629120",
 "date": "2026-12-10",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT02629120 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
-"id": "nct:NCT00001405",
-"kind": "trial",
-"title": "Recruitment and Apheresis Collection of Peripheral Blood Hematopoietic Stem Cells, Mononuclear Cells and Granulocytes",
-"url": "https://clinicaltrials.gov/study/NCT00001405",
-"date": "2026-12-10",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT00001405 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years"
 },
 {
 "id": "pmid:43150534",
@@ -248,6 +167,7 @@
 "title": "X-Linked chronic granulomatous disease caused by a CYBB variant: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43150534/",
 "date": "2026-12-08",
+"pediatricQuery": true,
 "meta": "Medicine · 2026 Dec 4",
 "c": {
 "au": [
@@ -275,259 +195,24 @@
 }
 },
 {
-"id": "pmid:43144723",
-"kind": "paper",
-"title": "Neutrophil Extracellular Traps and diabetes: Can antidiabetic treatment \"sweeten\" NET-mediated pathology?",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43144723/",
-"date": "2026-12-06",
-"meta": "Diabetes research and clinical practice · 2026 Dec 6",
-"c": {
-"au": [
-"Adamidis PS",
-"Moschonas I",
-"Pantazi D",
-"Tselepis A",
-"Liamis G",
-"Liberopoulos E"
-],
-"more": false,
-"j": "Diabetes Res Clin Pract",
-"y": "2026 Dec 6",
-"v": "243",
-"i": "",
-"p": "113714",
-"doi": "10.1016/j.diabres.2026.113714",
-"pmid": "43144723"
-},
-"x": {
-"pt": [
-"Review"
-]
-}
-},
-{
-"id": "pmid:43117569",
-"kind": "paper",
-"title": "A girl with X-linked granulomatous disease due to CYBB skewed inactivation experienced successful haploidentical hematopoietic progenitor cell transplantation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43117569/",
-"date": "2026-12-01",
-"meta": "Biomedica : revista del Instituto Nacional de Salud · 2026 Oct 16",
-"c": {
-"au": [
-"Staines-Boone AT",
-"Cova-Guzmán TL",
-"Luna-Pacheco R",
-"Cortés-Flores DC",
-"González-Villarreal MG",
-"Salazar-Gálvez Y"
-],
-"more": true,
-"j": "Biomedica",
-"y": "2026 Oct 16",
-"v": "46",
-"i": "4",
-"p": "530-541",
-"doi": "10.7705/biomedica.8155",
-"pmid": "43117569"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13781386"
-}
-},
-{
-"id": "pmid:43117314",
-"kind": "paper",
-"title": "Chronic granulomatous disease confers an increased risk of thromboembolic complications.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43117314/",
-"date": "2026-12-01",
-"meta": "The Journal of allergy and clinical immunology · 2026 Nov 30",
-"c": {
-"au": [
-"Chow KL",
-"Lever C",
-"Moreira F",
-"O'Sullivan M",
-"Burns SO",
-"Tadros S"
-],
-"more": true,
-"j": "J Allergy Clin Immunol",
-"y": "2026 Nov 30",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.jaci.2026.10.020",
-"pmid": "43117314"
-},
-"x": {
-"pt": [
-"Letter"
-]
-}
-},
-{
-"id": "pmid:43117052",
-"kind": "paper",
-"title": "The VacA homolog differentially regulates conidiation via calcium homeostasis in Aspergillus nidulans and osmotic stress adaptation in Aspergillus fumigatus.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43117052/",
-"date": "2026-12-01",
-"meta": "Applied and environmental microbiology · 2026 Dec 1",
-"c": {
-"au": [
-"Su D",
-"Zheng L",
-"Zhang C",
-"Liu S",
-"Niu Z",
-"Wu J"
-],
-"more": true,
-"j": "Appl Environ Microbiol",
-"y": "2026 Dec 1",
-"v": "",
-"i": "",
-"p": "e0134626",
-"doi": "10.1128/aem.01346-26",
-"pmid": "43117052"
-},
-"x": {
-"pt": [],
-"oa": "https://doi.org/10.1128/aem.01346-26"
-}
-},
-{
-"id": "pmid:43107585",
-"kind": "paper",
-"title": "Congenital Phagocyte Disorders: From Phagocyte Biology to Molecular Diagnosis and Precision Medicine.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43107585/",
-"date": "2026-11-29",
-"meta": "Molecular diagnosis & therapy · 2026 Nov 29",
-"c": {
-"au": [
-"Zahar H",
-"Achiri W",
-"Aadam Z",
-"Benhsaien I",
-"El Bakkouri J",
-"Bousfiha AA"
-],
-"more": true,
-"j": "Mol Diagn Ther",
-"y": "2026 Nov 29",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s40291-026-00891-0",
-"pmid": "43107585"
-},
-"x": {
-"pt": [
-"Review"
-]
-}
-},
-{
-"id": "pmid:43107483",
-"kind": "paper",
-"title": "From Acute Defense to Chronic Subversion: A Temporal Two-Phase Model of Staphylococcus aureus Immune Evasion Targeting the Phagocyte Oxidative Burst.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43107483/",
-"date": "2026-11-29",
-"meta": "Immunity, inflammation and disease · 2026 Dec",
-"c": {
-"au": [
-"Khosrojerdi M",
-"Azad FJ",
-"Haghbin A",
-"Motlagh AV",
-"Azimian A"
-],
-"more": false,
-"j": "Immun Inflamm Dis",
-"y": "2026 Dec",
-"v": "14",
-"i": "12",
-"p": "",
-"doi": "10.1002/iid3.70600",
-"pmid": "43107483"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13816470"
-}
-},
-{
-"id": "nct:NCT03167437",
+"id": "nct:NCT02116764",
 "kind": "trial",
-"title": "An Open-Label, Proof of Consent Study of Vorinostat for the Treatment of Mdoerate-to-Severe Crohn s Disease and Maintenance Therapy With Ustekinumab",
-"url": "https://clinicaltrials.gov/study/NCT03167437",
-"date": "2026-11-27",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT03167437 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
-"id": "pmid:43094592",
-"kind": "paper",
-"title": "Case Report: Severe neonatal-onset chronic granulomatous disease associated with biallelic copy-number loss encompassing NCF1.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43094592/",
-"date": "2026-11-26",
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Wu F",
-"Kang Z",
-"Zheng Y",
-"Wen C",
-"Zhang F",
-"Zhang L"
+"title": "Analysis of Patients Treated for Chronic Granulomatous Disease Since January 1, 1995",
+"url": "https://clinicaltrials.gov/study/NCT02116764",
+"date": "2026-11-23",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
 ],
-"more": false,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1993664",
-"doi": "10.3389/fimmu.2026.1993664",
-"pmid": "43094592"
-},
-"x": {
-"pt": [
-"Case Reports"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
 ],
-"pmc": "PMC13796113"
-}
-},
-{
-"id": "pmid:43067831",
-"kind": "paper",
-"title": "Drug-induced transcriptional perturbations of developmental pathways in neural progenitor cells.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43067831/",
-"date": "2026-11-22",
-"meta": "In silico pharmacology · 2026",
-"c": {
-"au": [
-"Aldana HM",
-"de Souza ALR",
-"Pestana CR"
-],
-"more": false,
-"j": "In Silico Pharmacol",
-"y": "2026",
-"v": "14",
-"i": "3",
-"p": "291",
-"doi": "10.1007/s40203-026-00804-3",
-"pmid": "43067831"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13788132"
-}
+"minAge": "3 Years",
+"maxAge": "",
+"meta": "NCT02116764 · Completed · Age range: 3 Years or older"
 },
 {
 "id": "nct:NCT06253507",
@@ -535,40 +220,19 @@
 "title": "pCCLCHIM-p47 (Lentiviral Vector Transduced CD34 Plus Cells) in Patients With p47 Autosomal Recessive Chronic Granulomatous Disease (AR-CGD)",
 "url": "https://clinicaltrials.gov/study/NCT06253507",
 "date": "2026-11-18",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT06253507 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
-"id": "pmid:43041493",
-"kind": "paper",
-"title": "Case Report: Neonatal-onset NCF1-related chronic granulomatous disease with pulmonary Aspergillus infection: an apparent discordance between DHR response and molecular findings.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43041493/",
-"date": "2026-11-17",
-"meta": "Frontiers in pediatrics · 2026",
-"c": {
-"au": [
-"Shang H",
-"Mo Z",
-"Zou S"
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
 ],
-"more": false,
-"j": "Front Pediatr",
-"y": "2026",
-"v": "14",
-"i": "",
-"p": "1980485",
-"doi": "10.3389/fped.2026.1980485",
-"pmid": "43041493"
-},
-"x": {
-"pt": [
-"Case Reports"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
 ],
-"pmc": "PMC13771216"
-}
+"minAge": "3 Years",
+"maxAge": "65 Years",
+"meta": "NCT06253507 · Enrolling by invitation · Age range: 3 Years to 65 Years"
 },
 {
 "id": "nct:NCT00128973",
@@ -576,11 +240,58 @@
 "title": "Evaluation of Patients With Immune Function Abnormalities",
 "url": "https://clinicaltrials.gov/study/NCT00128973",
 "date": "2026-11-09",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT00128973 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT00128973 · Study recruiting · Age range: check registry"
+},
+{
+"id": "nct:NCT03645486",
+"kind": "trial",
+"title": "Lentiviral Gene Therapy for CGD",
+"url": "https://clinicaltrials.gov/study/NCT03645486",
+"date": "2026-11-02",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Guangdong"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03645486 · Not yet recruiting · Age range: check registry"
+},
+{
+"id": "nct:NCT01821781",
+"kind": "trial",
+"title": "Immune Disorder HSCT Protocol",
+"url": "https://clinicaltrials.gov/study/NCT01821781",
+"date": "2026-10-27",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Missouri"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "21 Years",
+"meta": "NCT01821781 · Completed · Age range: up to 21 Years"
 },
 {
 "id": "nct:NCT05463133",
@@ -588,11 +299,19 @@
 "title": "Allogeneic Hematopoietic Stem Cell Transplantation for Chronic Granulomatous Disease (CGD) With an Alemtuzumab, Busulfan and TBI-based Conditioning Regimen Combined With Cytokine (IL-6, +/- IFN-gamma) Antagonists",
 "url": "https://clinicaltrials.gov/study/NCT05463133",
 "date": "2026-10-13",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT05463133 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT05463133 · Study recruiting · Age range: 4 Years to 65 Years"
 },
 {
 "id": "nct:NCT07826767",
@@ -600,11 +319,19 @@
 "title": "Open-label Gene Therapy Study in p47-CGD",
 "url": "https://clinicaltrials.gov/study/NCT07826767",
 "date": "2026-09-17",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT07826767 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Switzerland|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Months",
+"maxAge": "",
+"meta": "NCT07826767 · Study recruiting · Age range: 18 Months or older"
 },
 {
 "id": "nct:NCT06605378",
@@ -612,11 +339,67 @@
 "title": "Prevalence of Antibodies and Cytokines in Participants With Chronic Granulomatous Disease",
 "url": "https://clinicaltrials.gov/study/NCT06605378",
 "date": "2026-08-17",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT06605378 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06605378 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07284641",
@@ -624,11 +407,18 @@
 "title": "Hematopoietic Stem Cell Transplantation (HSCT) for Common Variable Immunodeficiency (CVID) and Other Autoimmune Manifestations of Primary Immune Regulatory Disorders (PIRD)",
 "url": "https://clinicaltrials.gov/study/NCT07284641",
 "date": "2026-05-15",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT07284641 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "40 Years",
+"meta": "NCT07284641 · Study recruiting · Age range: 5 Years to 40 Years"
 },
 {
 "id": "nct:NCT06559176",
@@ -636,11 +426,23 @@
 "title": "A Study of the Safety and Efficacy of Prime Editing (PM359) in Participants With p47phox Autosomal Recessive Chronic Granulomatous Disease (CGD )",
 "url": "https://clinicaltrials.gov/study/NCT06559176",
 "date": "2026-04-06",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT06559176 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|California",
+"United States|Maryland",
+"United States|Tennessee",
+"Canada|Quebec",
+"United Kingdom|England"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Years",
+"maxAge": "",
+"meta": "NCT06559176 · Enrolling by invitation · Age range: 6 Years or older"
 },
 {
 "id": "nct:NCT05333471",
@@ -648,11 +450,18 @@
 "title": "Fecal Microbiota Transplantation for Chronic Granulomatous Disease-Associated Colitis",
 "url": "https://clinicaltrials.gov/study/NCT05333471",
 "date": "2026-03-31",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT05333471 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "10 Years",
+"maxAge": "60 Years",
+"meta": "NCT05333471 · Study recruiting · Age range: 10 Years to 60 Years"
 },
 {
 "id": "nct:NCT04528355",
@@ -660,23 +469,18 @@
 "title": "Data Collection Study of Patients With Non-Malignant Disorders Undergoing UCBT, BMT or PBSCT With RIC",
 "url": "https://clinicaltrials.gov/study/NCT04528355",
 "date": "2026-01-13",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT04528355 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
-},
-{
-"id": "nct:NCT03055247",
-"kind": "trial",
-"title": "Combination of Ibuprofen, G-CSF and Plerixafor as Stem Cells Mobilization Regimen in Patients Affected by X-CGD",
-"url": "https://clinicaltrials.gov/study/NCT03055247",
-"date": "2025-09-18",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT03055247 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Months",
+"maxAge": "60 Years",
+"meta": "NCT04528355 · Study recruiting · Age range: 2 Months to 60 Years"
 },
 {
 "id": "nct:NCT05207657",
@@ -684,11 +488,19 @@
 "title": "Lentiviral Gene Therapy for p47 AR-CGD",
 "url": "https://clinicaltrials.gov/study/NCT05207657",
 "date": "2023-05-16",
-"label": "Registry history",
-"st": "UNKNOWN",
-"loc": [],
-"meta": "NCT05207657 · Pediatric eligibility unverified. Check the live registry for ages and status.",
-"ageUnverified": true
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "23 Months",
+"maxAge": "",
+"meta": "NCT05207657 · Study recruiting · Age range: 23 Months or older"
 }
 ]
 }

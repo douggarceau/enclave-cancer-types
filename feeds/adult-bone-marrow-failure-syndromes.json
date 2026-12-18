@@ -1,6 +1,6 @@
 {
 "name": "Adult Bone Marrow Failure Syndromes",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "nct:NCT07999888",
@@ -13,7 +13,14 @@
 "loc": [
 "China|Tianjin Municipality"
 ],
-"meta": "NCT07999888 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07999888 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07786922",
@@ -24,11 +31,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"Japan|",
-"South Korea|",
-"Taiwan|"
+"Japan|"
 ],
-"meta": "NCT07786922 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07786922 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43190301",
@@ -36,6 +47,7 @@
 "title": "Hematological impacts of telomere biology disorders: current clinical approaches and where we should be heading.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190301/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Expert review of hematology · 2026 Dec 16",
 "c": {
 "au": [
@@ -65,6 +77,7 @@
 "title": "Exploring the efficiency of multi-target editing with single base editors in haematopoietic cell lines.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43189758/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Frontiers in genome editing · 2026",
 "c": {
 "au": [
@@ -100,7 +113,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07005297 · Not yet recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "99 Years",
+"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years"
 },
 {
 "id": "nct:NCT06430788",
@@ -117,7 +137,13 @@
 "United States|Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT06430788 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "25 Years",
+"meta": "NCT06430788 · Study recruiting · Age range: 0 Years to 25 Years"
 },
 {
 "id": "nct:NCT06303193",
@@ -130,7 +156,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06303193 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years"
 },
 {
 "id": "nct:NCT04232085",
@@ -143,7 +176,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT04232085 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "4 Months",
+"maxAge": "50 Years",
+"meta": "NCT04232085 · Study recruiting · Age range: 4 Months to 50 Years"
 },
 {
 "id": "nct:NCT01962415",
@@ -156,7 +195,13 @@
 "loc": [
 "United States|Pennsylvania"
 ],
-"meta": "NCT01962415 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Months",
+"maxAge": "55 Years",
+"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years"
 },
 {
 "id": "nct:NCT00027274",
@@ -169,7 +214,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00027274 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "100 Years",
+"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years"
 },
 {
 "id": "nct:NCT05687149",
@@ -182,7 +234,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05687149 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "90 Years",
+"meta": "NCT05687149 · Study recruiting · Age range: 8 Years to 90 Years"
 },
 {
 "id": "nct:NCT03520647",
@@ -195,7 +254,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03520647 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years"
 },
 {
 "id": "nct:NCT03173937",
@@ -208,7 +274,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03173937 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years"
 },
 {
 "id": "nct:NCT01174108",
@@ -221,7 +294,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01174108 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "80 Years",
+"meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years"
 },
 {
 "id": "pmid:43173972",
@@ -229,6 +309,7 @@
 "title": "Clonal Hematopoiesis and Clonal Evolution in Patients with Fanconi Anemia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173972/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Cancers · 2026 Dec 7",
 "c": {
 "au": [
@@ -259,6 +340,7 @@
 "title": "Diacerein-associated sustained hemoglobin response in relapsed/refractory severe aplastic anemia: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172291/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Medicine · 2026 Dec 11",
 "c": {
 "au": [
@@ -291,6 +373,7 @@
 "title": "Conservation of the Fanconi Anemia Genome Maintenance Pathway in the Model Nematode Caenorhabditis elegans.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168904/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Bioinformatics and biology insights · 2026",
 "c": {
 "au": [
@@ -346,19 +429,13 @@
 "Canada|",
 "Colombia|Santander Department",
 "Colombia|",
-"Czechia|",
 "France|",
 "Georgia|",
 "Germany|",
 "Greece|",
 "Hungary|",
-"India|Bihar",
-"India|Gujarat",
-"India|Rajasthan",
-"India|Telangana",
 "Ireland|",
 "Israel|",
-"Italy|Ancona",
 "Italy|",
 "Malaysia|",
 "Portugal|",
@@ -373,7 +450,14 @@
 "Ukraine|",
 "United Kingdom|"
 ],
-"meta": "NCT06056297 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT06056297 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT03016806",
@@ -386,7 +470,14 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT03016806 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Months",
+"maxAge": "75 Years",
+"meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years"
 },
 {
 "id": "nct:NCT07585136",
@@ -399,7 +490,12 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT07585136 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "25 Years",
+"meta": "NCT07585136 · Study recruiting · Age range: 18 Years to 25 Years"
 },
 {
 "id": "pmid:43159007",
@@ -407,6 +503,7 @@
 "title": "Fertility Preservation in Women with Non-Malignant Hematologic Disorders: Current Strategies and Clinical Considerations.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159007/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Reproductive sciences (Thousand Oaks, Calif.) · 2026 Dec 9",
 "c": {
 "au": [
@@ -437,6 +534,7 @@
 "title": "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43158024/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "American journal of hematology · 2026 Dec 9",
 "c": {
 "au": [
@@ -474,7 +572,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05012111 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "99 Years",
+"meta": "NCT05012111 · Study recruiting · Age range: 2 Years to 99 Years"
 },
 {
 "id": "nct:NCT01351545",
@@ -505,7 +610,6 @@
 "United States|Maryland",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Minnesota",
 "United States|Mississippi",
 "United States|Missouri",
 "United States|Nebraska",
@@ -516,7 +620,6 @@
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|Rhode Island",
 "United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
@@ -527,7 +630,14 @@
 "United States|West Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT01351545 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT01351545 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT01624805",
@@ -540,7 +650,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT01624805 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01624805 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43134971",
@@ -548,6 +664,7 @@
 "title": "Control of Intravascular and Extravascular Hemolysis With Iptacopan in Paroxysmal Nocturnal Hemoglobinuria (PNH): Insights From Two Cases With Clinical Challenges.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43134971/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "Case reports in hematology · 2026",
 "c": {
 "au": [
@@ -583,7 +700,13 @@
 "loc": [
 "United States|Pennsylvania"
 ],
-"meta": "NCT06839456 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "25 Years",
+"meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years"
 },
 {
 "id": "nct:NCT02143830",
@@ -594,11 +717,17 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|New York",
 "United States|Ohio",
 "United States|Washington"
 ],
-"meta": "NCT02143830 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Months",
+"maxAge": "",
+"meta": "NCT02143830 · Study recruiting · Age range: 3 Months or older"
 },
 {
 "id": "pmid:43123869",
@@ -606,6 +735,7 @@
 "title": "Radiation/Busulfan-Free Haplo-HSCT for Fanconi Anemia using Briquilimab and TCRαβ/CD19-Depleted Grafts.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43123869/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "Blood · 2026 Dec 1",
 "c": {
 "au": [
@@ -641,7 +771,14 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT05757310 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "75 Years",
+"meta": "NCT05757310 · Study recruiting · Age range: up to 75 Years"
 },
 {
 "id": "pmid:43120041",
@@ -649,6 +786,7 @@
 "title": "FADDosome blocks lymphoproliferative disorder in mice lacking CASP8-mediated apoptosis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43120041/",
 "date": "2026-12-01",
+"pediatricQuery": false,
 "meta": "Nature cell biology · 2026 Dec",
 "c": {
 "au": [
@@ -679,6 +817,7 @@
 "title": "Outcomes of telomere biology disorders with and without allogeneic haematopoietic stem cell transplantation: Real-world data from the Canadian Inherited Marrow Failure Registry (CIMFR).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43118898/",
 "date": "2026-12-01",
+"pediatricQuery": false,
 "meta": "British journal of haematology · 2026 Dec 1",
 "c": {
 "au": [
@@ -709,6 +848,7 @@
 "title": "Diagnostic Challenges in Hairy Cell Leukaemia: A Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43106692/",
 "date": "2026-11-28",
+"pediatricQuery": false,
 "meta": "Cancer reports (Hoboken, N.J.) · 2026 Dec",
 "c": {
 "au": [
@@ -741,6 +881,7 @@
 "title": "Fanconi Anemia in a Child With a Novel FANCD2 Start-Loss Variant: A Rare Case Report From Nepal.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43081268/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "Clinical case reports · 2026 Dec",
 "c": {
 "au": [
@@ -769,6 +910,7 @@
 "title": "Second allo-HSCT in dyskeratosis congenita patient with relapsed AML: a case report and literature review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43056514/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Current opinion in hematology · 2027 Jan 1",
 "c": {
 "au": [

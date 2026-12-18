@@ -1,6 +1,6 @@
 {
 "name": "Testicular Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:24Z",
 "items": [
 {
 "id": "pmid:43198475",
@@ -8,6 +8,7 @@
 "title": "Maternal smoking during pregnancy and risk of testicular germ cell tumours in sons.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198475/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Cancer epidemiology · 2026 Dec 16",
 "c": {
 "au": [
@@ -38,6 +39,7 @@
 "title": "From violation to revision: outcomes after scrotal violation in testicular germ cell tumours.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192816/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "BJU international · 2026 Dec 15",
 "c": {
 "au": [
@@ -67,6 +69,7 @@
 "title": "Infertility and subsequent negative health outcomes in men: a systematic umbrella review with meta-analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186776/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Human reproduction update · 2026 Dec 15",
 "c": {
 "au": [
@@ -102,7 +105,12 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT05836688 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "39 Years",
+"meta": "NCT05836688 · Study recruiting · Age range: 18 Years to 39 Years"
 },
 {
 "id": "pmid:43173960",
@@ -110,6 +118,7 @@
 "title": "Monitoring Testicular Cancer in Spain by Histological Group: A Multi-Decade Study from the Spanish Network of Cancer Registries (REDECAN).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43173960/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Cancers · 2026 Dec 6",
 "c": {
 "au": [
@@ -140,6 +149,7 @@
 "title": "Single-Port Extraperitoneal Robot-Assisted Retroperitoneal Lymph Node Dissection: A Novel Approach for Bilateral Template Dissection in Testicular Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170726/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "International braz j urol : official journal of the Brazilian Society of Urology · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -174,7 +184,13 @@
 "loc": [
 "Russia|Sankt-Peterburg"
 ],
-"meta": "NCT07988799 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07988799 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00104676",
@@ -189,7 +205,14 @@
 "France|",
 "Slovakia|"
 ],
-"meta": "NCT00104676 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "120 Years",
+"meta": "NCT00104676 · Completed · Age range: 16 Years to 120 Years"
 },
 {
 "id": "pmid:43157055",
@@ -197,6 +220,7 @@
 "title": "Male infertility as a marker of subsequent metabolic and oncologic disease.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43157055/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "BJUI compass · 2026 Dec",
 "c": {
 "au": [
@@ -227,6 +251,7 @@
 "title": "[Testicular Cancer: Key points for primary care].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43153132/",
 "date": "2026-12-08",
+"pediatricQuery": false,
 "meta": "MMW Fortschritte der Medizin · 2026 Dec",
 "c": {
 "au": [
@@ -303,7 +328,14 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03452774 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03452774 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07977710",
@@ -316,7 +348,14 @@
 "loc": [
 "Brazil|São Paulo"
 ],
-"meta": "NCT07977710 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07977710 · Enrolling by invitation · Age range: check registry"
 },
 {
 "id": "pmid:43138005",
@@ -324,6 +363,7 @@
 "title": "Circulating miR-371a-3p in Testicular Cancer: The Path From Biomarker Validation to Biomarker-Directed Care.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43138005/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "The Journal of urology · 2026 Dec 4",
 "c": {
 "au": [
@@ -352,6 +392,7 @@
 "title": "Laparoscopic Radical Orchiectomy Compared With Traditional Inguinal Radical Orchiectomy as an Alternative Method in the Management of Testicular Tumor.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43133986/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "Andrology · 2027 Jan",
 "c": {
 "au": [
@@ -382,6 +423,7 @@
 "title": "How to treat seminoma with radiotherapy in the modern era: a practical guide to patient selection, target volume definition, and treatment planning.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43132222/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology · 2026 Dec 3",
 "c": {
 "au": [
@@ -412,6 +454,7 @@
 "title": "A Cancer Cure Rate Model Based on Correlated Competing Causes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43130134/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "Biometrical journal. Biometrische Zeitschrift · 2026 Dec",
 "c": {
 "au": [
@@ -445,7 +488,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT05588700 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05588700 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43127477",
@@ -453,6 +502,7 @@
 "title": "Hyperaccurate three-dimensional models in robot-assisted retroperitoneal lymph node dissection for testicular cancer: a single-center comparative analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43127477/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "BMC urology · 2026 Dec 2",
 "c": {
 "au": [
@@ -482,6 +532,7 @@
 "title": "Short-Term Testosterone Therapy in Testicular Cancer Survivors to Lower Fat and Cardiometabolic Risk: A Double-Blind, Randomized, Placebo-Controlled Trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43120994/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "Andrology · 2027 Jan",
 "c": {
 "au": [
@@ -519,7 +570,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT06191575 · Suspended"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06191575 · Suspended · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07958197",
@@ -530,7 +587,13 @@
 "label": "Trial update",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07958197 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07958197 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00034424",
@@ -543,7 +606,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00034424 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "77 Years",
+"meta": "NCT00034424 · Completed · Age range: 12 Years to 77 Years"
 },
 {
 "id": "pmid:43102019",
@@ -551,6 +621,7 @@
 "title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43102019/",
 "date": "2026-11-27",
+"pediatricQuery": false,
 "meta": "Journal of the American Heart Association · 2026 Dec",
 "c": {
 "au": [
@@ -581,6 +652,7 @@
 "title": "Adjunctive Rosmarinic Acid Supplementation Improves Surgical Outcomes in Experimental Cryptorchidism.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43101263/",
 "date": "2026-11-27",
+"pediatricQuery": false,
 "meta": "Food science & nutrition · 2026 Dec",
 "c": {
 "au": [
@@ -615,7 +687,12 @@
 "loc": [
 "Canada|Ontario"
 ],
-"meta": "NCT06193369 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "40 Years",
+"meta": "NCT06193369 · Study recruiting · Age range: 18 Years to 40 Years"
 },
 {
 "id": "nct:NCT06515613",
@@ -627,22 +704,24 @@
 "st": "RECRUITING",
 "loc": [
 "United States|Arkansas",
-"United States|California",
 "United States|Colorado",
 "United States|Massachusetts",
 "United States|Nebraska",
-"United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
-"United States|Ohio",
 "United States|Oregon",
-"United States|Pennsylvania",
 "United States|Rhode Island",
 "United States|Tennessee",
 "United States|Texas",
 "United Kingdom|"
 ],
-"meta": "NCT06515613 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06515613 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07124000",
@@ -667,7 +746,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT07124000 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
 },
 {
 "id": "nct:NCT06828185",
@@ -680,7 +765,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT06828185 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06828185 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05969860",
@@ -694,7 +785,13 @@
 "United States|Florida",
 "United States|North Dakota"
 ],
-"meta": "NCT05969860 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02099734",
@@ -708,7 +805,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT02099734 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02099734 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05611307",
@@ -721,7 +824,13 @@
 "loc": [
 "United States|Indiana"
 ],
-"meta": "NCT05611307 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT05611307 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT06060873",
@@ -738,7 +847,13 @@
 "United States|New Jersey",
 "Canada|Ontario"
 ],
-"meta": "NCT06060873 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06060873 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07847190",
@@ -751,7 +866,14 @@
 "loc": [
 "Russia|"
 ],
-"meta": "NCT07847190 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT07847190 · Study recruiting · Age range: 16 Years or older"
 },
 {
 "id": "nct:NCT03382158",
@@ -764,7 +886,14 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT03382158 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "0 Minutes",
+"maxAge": "100 Years",
+"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years"
 },
 {
 "id": "nct:NCT06276491",
@@ -795,7 +924,14 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT06276491 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "",
+"meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older"
 },
 {
 "id": "nct:NCT06814496",
@@ -809,7 +945,13 @@
 "United States|Arizona",
 "United States|Washington"
 ],
-"meta": "NCT06814496 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT06814496 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT07852871",
@@ -822,7 +964,13 @@
 "loc": [
 "Canada|Ontario"
 ],
-"meta": "NCT07852871 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07852871 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07614620",
@@ -835,7 +983,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT07614620 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "49 Years",
+"meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years"
 },
 {
 "id": "nct:NCT07777887",
@@ -848,7 +1002,12 @@
 "loc": [
 "Russia|Sankt-Peterburg"
 ],
-"meta": "NCT07777887 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT07777887 · Study recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT06866964",
@@ -862,7 +1021,13 @@
 "United States|North Carolina",
 "United States|Wisconsin"
 ],
-"meta": "NCT06866964 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT06866964 · Study recruiting · Age range: 18 Years to 70 Years"
 }
 ]
 }

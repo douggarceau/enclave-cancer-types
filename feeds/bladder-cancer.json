@@ -1,6 +1,6 @@
 {
 "name": "Bladder Cancer",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "pmid:43204631",
@@ -8,6 +8,7 @@
 "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204631/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "PLoS computational biology · 2026 Dec 17",
 "c": {
 "au": [
@@ -45,7 +46,14 @@
 "South Korea|Jeonbuk-do",
 "South Korea|"
 ],
-"meta": "NCT06011954 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06011954 · Study recruiting · Age range: check registry"
 },
 {
 "id": "pmid:43195505",
@@ -53,6 +61,7 @@
 "title": "Biomaterial engineering of the bladder tumor microenvironment: From barrier navigation to immune reprogramming.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195505/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Materials today. Bio · 2027 Feb",
 "c": {
 "au": [
@@ -88,7 +97,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT07997899 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07997899 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07984171",
@@ -101,7 +116,13 @@
 "loc": [
 "Japan|"
 ],
-"meta": "NCT07984171 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07984171 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07061964",
@@ -120,7 +141,6 @@
 "United States|Connecticut",
 "United States|Florida",
 "United States|Georgia",
-"United States|Idaho",
 "United States|Illinois",
 "United States|Indiana",
 "United States|Iowa",
@@ -151,7 +171,13 @@
 "United States|Wisconsin",
 "United States|Wyoming"
 ],
-"meta": "NCT07061964 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07061964 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04564781",
@@ -167,7 +193,13 @@
 "Australia|",
 "Japan|Kyoto"
 ],
-"meta": "NCT04564781 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT04564781 · Study recruiting · Age range: 18 Years to 90 Years"
 },
 {
 "id": "nct:NCT03866382",
@@ -181,18 +213,14 @@
 "United States|Alabama",
 "United States|Alaska",
 "United States|Arizona",
-"United States|Arkansas",
 "United States|California",
-"United States|Colorado",
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
 "United States|Idaho",
 "United States|Illinois",
-"United States|Indiana",
 "United States|Iowa",
 "United States|Kansas",
-"United States|Kentucky",
 "United States|Louisiana",
 "United States|Maryland",
 "United States|Massachusetts",
@@ -202,11 +230,9 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|Nebraska",
-"United States|Nevada",
 "United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
-"United States|North Dakota",
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Oregon",
@@ -215,11 +241,15 @@
 "United States|Tennessee",
 "United States|Texas",
 "United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Puerto Rico|"
+"United States|Wisconsin"
 ],
-"meta": "NCT03866382 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01710293",
@@ -235,7 +265,13 @@
 "United States|Texas",
 "United States|Wisconsin"
 ],
-"meta": "NCT01710293 · Withdrawn"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "21 Years",
+"maxAge": "",
+"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older"
 },
 {
 "id": "nct:NCT07475806",
@@ -288,7 +324,13 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT07475806 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07475806 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06926374",
@@ -301,7 +343,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT06926374 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT03474107",
@@ -359,7 +407,13 @@
 "Taiwan|",
 "United Kingdom|"
 ],
-"meta": "NCT03474107 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03474107 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03244384",
@@ -422,7 +476,13 @@
 "United States|Wyoming",
 "Guam|"
 ],
-"meta": "NCT03244384 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03244384 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00001823",
@@ -435,7 +495,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00001823 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07829783",
@@ -459,7 +525,13 @@
 "Ukraine|Volyn Oblast",
 "Ukraine|"
 ],
-"meta": "NCT07829783 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07829783 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07419295",
@@ -554,7 +626,13 @@
 "United Kingdom|Hampshire",
 "United Kingdom|London, City of"
 ],
-"meta": "NCT07419295 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07419295 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07222488",
@@ -565,24 +643,21 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|California",
 "United States|New Jersey",
-"United States|South Carolina",
-"United States|Texas",
-"Austria|State of Vienna",
 "Belgium|Oost-Vlaanderen",
 "Canada|Quebec",
-"France|Val-de-Marne",
-"Greece|",
 "Israel|",
-"Italy|Veneto",
-"Netherlands|North Holland",
 "Norway|Akershus",
-"Spain|Andalusia",
 "Spain|Madrid, Comunidad de",
 "Turkey (Türkiye)|"
 ],
-"meta": "NCT07222488 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07222488 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06833073",
@@ -600,10 +675,8 @@
 "United States|Louisiana",
 "United States|Missouri",
 "United States|Nebraska",
-"United States|New York",
 "United States|Ohio",
 "United States|Oregon",
-"United States|Pennsylvania",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
@@ -622,8 +695,6 @@
 "Chile|Los Ríos Region",
 "Chile|Region M. de Santiago",
 "Chile|Valparaiso",
-"Chile|",
-"Colombia|Antioquia",
 "Colombia|Bogota D.C.",
 "Colombia|Departamento de Córdoba",
 "Colombia|Risaralda Department",
@@ -652,8 +723,6 @@
 "Netherlands|Gelderland",
 "Netherlands|South Holland",
 "Peru|Lima Province",
-"Peru|Lima region",
-"Peru|",
 "Poland|Greater Poland Voivodeship",
 "Poland|Lesser Poland Voivodeship",
 "Spain|Barcelona",
@@ -665,7 +734,13 @@
 "United Kingdom|London, City of",
 "United Kingdom|"
 ],
-"meta": "NCT06833073 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06833073 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07988461",
@@ -678,7 +753,13 @@
 "loc": [
 "Czechia|Czech Republic"
 ],
-"meta": "NCT07988461 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07988461 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07974850",
@@ -691,7 +772,13 @@
 "loc": [
 "Egypt|Cairo Governorate"
 ],
-"meta": "NCT07974850 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07974850 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07421700",
@@ -738,7 +825,13 @@
 "Spain|Catalunya [cataluña]",
 "Spain|"
 ],
-"meta": "NCT07421700 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07421700 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07090499",
@@ -756,8 +849,6 @@
 "United States|Texas",
 "Canada|Ontario",
 "Canada|Quebec",
-"China|Hunan",
-"China|Shandong",
 "Puerto Rico|Puerto RICO",
 "Spain|Barcelona [barcelona]",
 "Spain|Madrid",
@@ -765,7 +856,13 @@
 "United Kingdom|MANCHESTER",
 "United Kingdom|"
 ],
-"meta": "NCT07090499 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06995898",
@@ -791,7 +888,13 @@
 "United States|Washington",
 "United States|Wisconsin"
 ],
-"meta": "NCT06995898 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "45 Years",
+"maxAge": "75 Years",
+"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years"
 },
 {
 "id": "nct:NCT06630416",
@@ -804,7 +907,13 @@
 "loc": [
 "United States|Illinois"
 ],
-"meta": "NCT06630416 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06630416 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07860398",
@@ -817,7 +926,13 @@
 "loc": [
 "Denmark|"
 ],
-"meta": "NCT07860398 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07860398 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04585750",
@@ -834,14 +949,12 @@
 "United States|Delaware",
 "United States|Florida",
 "United States|Massachusetts",
-"United States|Michigan",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
@@ -862,7 +975,6 @@
 "Germany|Baden-Wurttemberg",
 "Germany|Bavaria",
 "Germany|Free and Hanseatic City of Hamburg",
-"Germany|Hesse",
 "Germany|North Rhine-Westphalia",
 "Italy|Lazio",
 "Italy|Lombardy",
@@ -875,7 +987,14 @@
 "United Kingdom|Middlesex",
 "United Kingdom|Tyne and Wear"
 ],
-"meta": "NCT04585750 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "pmid:43159547",
@@ -883,6 +1002,7 @@
 "title": "Comment to: 'RAC3 in Cisplatin-Treated Bladder Cancer: Predictive Biomarker or Prognostic Indicator?'.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159547/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Anti-cancer drugs · 2027 Jan 1",
 "c": {
 "au": [
@@ -909,6 +1029,7 @@
 "title": "Platelet Transfusion-Associated Sepsis Due to Morganella morganii in a Patient With Recurrent Bladder Cancer and Glanzmann Thrombasthenia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43109047/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "IJU case reports · 2027 Jan",
 "c": {
 "au": [
@@ -939,6 +1060,7 @@
 "title": "Spontaneous mycotic popliteal artery pseudoaneurysm following intravesical Bacillus Calmette-Guérin therapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43106862/",
 "date": "2026-11-29",
+"pediatricQuery": false,
 "meta": "Journal of vascular surgery cases and innovative techniques · 2027 Feb",
 "c": {
 "au": [
@@ -971,6 +1093,7 @@
 "title": "Machine learning-derived prognostic signature highlights ABCB9 as a key lysosome-associated driver in bladder cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072295/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1001,6 +1124,7 @@
 "title": "Phosphatidylserine-mediated transcytosis enables tumor-selective penetration of nanomedicines across urine-tumor barrier for bladder cancer therapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072148/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Biomaterials · 2027 Apr",
 "c": {
 "au": [
@@ -1030,6 +1154,7 @@
 "title": "Au-decorated Ag(3)PO(4) heterostructures as ROS-generating platforms for antitumor and antifungal applications.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43066994/",
 "date": "2026-11-21",
+"pediatricQuery": false,
 "meta": "Biomaterials advances · 2027 Mar",
 "c": {
 "au": [
@@ -1060,6 +1185,7 @@
 "title": "Re: Development and validation of a computational histology artificial intelligence-powered prognostic biomarker in muscle-invasive bladder cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064573/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Urologic oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1087,6 +1213,7 @@
 "title": "A urea-powered platelet micromotor initiates self-amplifying ECM remodeling to potentiate BCG immunotherapy in bladder cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43063630/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Biomaterials · 2027 Apr",
 "c": {
 "au": [
@@ -1116,6 +1243,7 @@
 "title": "[Retracted] Genipin inhibits the growth of human bladder cancer cells via inactivation of PI3K/Akt signaling.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43061387/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -1146,6 +1274,7 @@
 "title": "[Retracted] Role of the p38 MAPK signaling pathway in mediating interleukin‑28A‑induced migration of UMUC‑3 cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43059375/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "International journal of molecular medicine · 2027 Jan",
 "c": {
 "au": [
@@ -1173,6 +1302,7 @@
 "title": "Lactylation-driven NOP2 stabilization suppresses ferroptosis to promote cisplatin resistance via enhancing m5C-Dependent GLS1 mRNA stability in bladder cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057410/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2027 Jan 16",
 "c": {
 "au": [
@@ -1202,6 +1332,7 @@
 "title": "Granulomatous hepatitis following intravesical BCG: clinical insights from a favorable response to corticosteroid monotherapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43050871/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Diagnostic microbiology and infectious disease · 2027 Feb",
 "c": {
 "au": [
@@ -1230,6 +1361,7 @@
 "title": "Retraction notice to \"Downregulation of integrin-linked kinase inhibits epithelial-to-mesenchymal transition and metastasis in bladder cancer cells\" [Cell. Signal. 24 (2012) 1323-1332].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43045602/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Cellular signalling · 2027 Jan",
 "c": {
 "au": [

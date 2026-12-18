@@ -1,6 +1,6 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-18T02:16Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43204472",
@@ -8,6 +8,7 @@
 "title": "Tumor-Informed ctDNA in Gastrointestinal Cancers Review: Promise and Pitfalls.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204472/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "The oncologist · 2026 Dec 17",
 "c": {
 "au": [
@@ -33,6 +34,7 @@
 "title": "Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203486/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "JAMA oncology · 2026 Dec 17",
 "c": {
 "au": [
@@ -62,6 +64,7 @@
 "title": "Retraction Note: Prognostic significance of DNA ploidy, stroma fraction, and nucleotyping in stage IIIb colon cancer and their implications for adjuvant chemotherapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203392/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico · 2026 Dec 17",
 "c": {
 "au": [
@@ -91,6 +94,7 @@
 "title": "Gastrodin Attenuates Colon Cancer Progression by Modulating PI3K/Akt Signaling Mediated by IGF-I and FGF-II: Network Pharmacology-Guided Experimental Validation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202033/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Food science & nutrition · 2026 Dec",
 "c": {
 "au": [
@@ -127,7 +131,13 @@
 "United States|Arizona",
 "United States|California"
 ],
-"meta": "NCT08000018 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08000018 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07999511",
@@ -140,7 +150,13 @@
 "loc": [
 "China|Jiangsu"
 ],
-"meta": "NCT07999511 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT06490536",
@@ -167,7 +183,13 @@
 "Spain|Spain",
 "Spain|"
 ],
-"meta": "NCT06490536 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06490536 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02448173",
@@ -180,7 +202,13 @@
 "loc": [
 "United States|Florida"
 ],
-"meta": "NCT02448173 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02448173 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07996989",
@@ -193,7 +221,14 @@
 "loc": [
 "Egypt|Dakahlia Governorate"
 ],
-"meta": "NCT07996989 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07996989 · Completed · Age range: check registry"
 },
 {
 "id": "nct:NCT06802991",
@@ -206,7 +241,14 @@
 "loc": [
 "Denmark|"
 ],
-"meta": "NCT06802991 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06802991 · Study recruiting · Age range: check registry"
 },
 {
 "id": "pmid:43191941",
@@ -214,6 +256,7 @@
 "title": "Economic Sustainability of Circulating Tumor DNA-Guided Adjuvant Therapy in Stage II Colon Cancer: A Real-World Cost Analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191941/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "JCO oncology practice · 2026 Dec 15",
 "c": {
 "au": [
@@ -243,6 +286,7 @@
 "title": "Pre-Existing Mental Health Disorders and Receipt of Cancer Treatments Among Individuals With Breast and Colorectal Cancer in Taiwan.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191361/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "International journal of cancer · 2026 Dec 15",
 "c": {
 "au": [
@@ -270,6 +314,7 @@
 "title": "Adenocarcinoma Arising in a Colonic Interposition Graft After 56 Years With Pericolonic Thymic Tissue Causing a Tumor Staging Obstacle.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191022/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "International journal of surgical pathology · 2026 Dec 15",
 "c": {
 "au": [
@@ -295,6 +340,7 @@
 "title": "Dynamic Changes of Immuno-Nutritional Biomarkers Might Impact on the Outcomes of Adjuvant Chemotherapy for Advanced Colorectal Cancer in Elderly Patients.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43189866/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Annals of gastroenterological surgery · 2027 Jan",
 "c": {
 "au": [
@@ -328,7 +374,12 @@
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07995299 · Not yet recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT07995299 · Not yet recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT05970471",
@@ -341,7 +392,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT05970471 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05970471 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05308446",
@@ -385,7 +442,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT05308446 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05308446 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00451022",
@@ -398,7 +461,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00451022 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07991035",
@@ -411,7 +480,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07991035 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07991035 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07629960",
@@ -425,18 +500,18 @@
 "United States|Florida",
 "United States|Louisiana",
 "United States|Massachusetts",
-"United States|Michigan",
 "United States|New Jersey",
-"United States|New York",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Virginia",
-"Spain|Catalonia",
-"Spain|Madrid",
-"Spain|Navarre",
-"Spain|"
+"United States|Virginia"
 ],
-"meta": "NCT07629960 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06731894",
@@ -449,7 +524,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT06731894 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06731894 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43181431",
@@ -457,6 +538,7 @@
 "title": "Ensuring timely diagnosis of early-onset colorectal cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181431/",
 "date": "2026-12-13",
+"pediatricQuery": false,
 "meta": "Expert review of gastroenterology & hepatology · 2026 Dec 16",
 "c": {
 "au": [
@@ -484,6 +566,7 @@
 "title": "Prophylactic Intra-Abdominal Drain Placement and Postoperative Outcomes After Colectomy for Colon Cancer: A Nationwide Inpatient Database Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43178745/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Annals of gastroenterological surgery · 2027 Jan",
 "c": {
 "au": [
@@ -519,7 +602,13 @@
 "loc": [
 "United States|Missouri"
 ],
-"meta": "NCT07781774 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "45 Years",
+"maxAge": "75 Years",
+"meta": "NCT07781774 · Study recruiting · Age range: 45 Years to 75 Years"
 },
 {
 "id": "nct:NCT07318805",
@@ -536,13 +625,15 @@
 "United States|New York",
 "United States|Texas",
 "United States|Utah",
-"France|VAL-DE-MARNE",
-"France|",
-"Spain|Barcelona [barcelona]",
-"Spain|Madrid",
-"Spain|Valenciana, Comunitat"
+"Spain|Barcelona [barcelona]"
 ],
-"meta": "NCT07318805 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07318805 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07213609",
@@ -567,7 +658,13 @@
 "Spain|",
 "Sweden|"
 ],
-"meta": "NCT07213609 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07213609 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07808151",
@@ -580,20 +677,18 @@
 "loc": [
 "United States|California",
 "United States|Florida",
-"United States|Illinois",
 "United States|Maryland",
-"United States|Massachusetts",
 "United States|New York",
 "United States|Ohio",
-"United States|Tennessee",
-"United States|Washington",
-"Belgium|",
-"Italy|",
-"Netherlands|",
-"Spain|",
-"United Kingdom|"
+"United States|Washington"
 ],
-"meta": "NCT07808151 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07808151 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07981298",
@@ -606,7 +701,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07981298 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07230639",
@@ -619,7 +720,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT07230639 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07230639 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT07222800",
@@ -655,8 +762,6 @@
 "United States|North Carolina",
 "United States|Ohio",
 "United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
 "United States|Texas",
@@ -704,7 +809,6 @@
 "Germany|",
 "India|Gujarat",
 "India|Karnataka",
-"India|Maharashtra",
 "India|National Capital Territory of Delhi",
 "Israel|HA Merkaz",
 "Israel|HA Tsafon",
@@ -726,7 +830,6 @@
 "Poland|",
 "Puerto Rico|",
 "South Korea|Jeollanam-do",
-"South Korea|Kyǒnggi DO",
 "South Korea|Seoul Teukbyeolsi [seoul]",
 "South Korea|",
 "Spain|A Coruña [LA Coruña]",
@@ -738,7 +841,13 @@
 "Spain|",
 "Taiwan|"
 ],
-"meta": "NCT07222800 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07222800 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03452774",
@@ -791,7 +900,14 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03452774 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03452774 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07897721",
@@ -809,7 +925,13 @@
 "United States|Utah",
 "Puerto Rico|"
 ],
-"meta": "NCT07897721 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07897721 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07127874",
@@ -839,7 +961,13 @@
 "Spain|Madrid",
 "Spain|Valencia"
 ],
-"meta": "NCT07127874 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07127874 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43135342",
@@ -847,6 +975,7 @@
 "title": "Staple-Line Reinforcement at the Third Stapler Firing Is Associated With Reduced Postoperative Hematochezia After Intracorporeal Anastomosis in Robotic Colectomy for Colon Cancer: A Multicenter Propensity Score-Matched Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43135342/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "Annals of gastroenterological surgery · 2027 Jan",
 "c": {
 "au": [
@@ -939,7 +1068,13 @@
 "Puerto Rico|PR",
 "Puerto Rico|"
 ],
-"meta": "NCT05174169 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05174169 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07283939",
@@ -991,7 +1126,13 @@
 "Guam|",
 "Puerto Rico|"
 ],
-"meta": "NCT07283939 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07283939 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07143487",
@@ -1037,7 +1178,13 @@
 "United States|Wyoming",
 "Puerto Rico|"
 ],
-"meta": "NCT07143487 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07143487 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06530303",
@@ -1050,7 +1197,14 @@
 "loc": [
 "China|Beijing Municipality"
 ],
-"meta": "NCT06530303 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "90 Years",
+"meta": "NCT06530303 · Study recruiting · Age range: 16 Years to 90 Years"
 },
 {
 "id": "pmid:43068536",
@@ -1058,6 +1212,7 @@
 "title": "Exosomal proteomic profiling from specimen-derived blood reveals enriched prognostic biomarkers in colorectal cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43068536/",
 "date": "2026-11-22",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1088,6 +1243,7 @@
 "title": "Beyond cytotoxic chemotherapy: Aspirin and structured exercise to reduce colorectal cancer recurrence.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057175/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan",
 "c": {
 "au": [
@@ -1116,6 +1272,7 @@
 "title": "Serrated Pathway-Related Post-Colonoscopy Colorectal Cancer　Detected During Surveillance Colonoscopy: A Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054811/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "DEN open · 2027 Apr",
 "c": {
 "au": [
@@ -1146,6 +1303,7 @@
 "title": "Single-cell analysis of epithelial transcriptional states identifies stromal associations and candidate targets in colon cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43051093/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Neoplasia (New York, N.Y.) · 2027 Jan",
 "c": {
 "au": [

@@ -1,6 +1,6 @@
 {
 "name": "Endometrial Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43201407",
@@ -8,6 +8,7 @@
 "title": "ECbiomarker: A Clinically Annotated Knowledge Base of Diagnostic, Prognostic, and Treatment-Related Biomarkers in Endometrial Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201407/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Computational and structural biotechnology journal · 2026",
 "c": {
 "au": [
@@ -38,6 +39,7 @@
 "title": "Screening and early detection of gynecologic cancers in women with hereditary cancer syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200578/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics · 2026 Dec 16",
 "c": {
 "au": [
@@ -77,7 +79,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT07544680 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07544680 · Terminated · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07316361",
@@ -90,7 +98,14 @@
 "loc": [
 "Greece|Thessaloniki"
 ],
-"meta": "NCT07316361 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07316361 · Enrolling by invitation · Age range: check registry"
 },
 {
 "id": "nct:NCT07198074",
@@ -145,7 +160,13 @@
 "United States|West Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT07198074 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07198074 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07028242",
@@ -158,7 +179,12 @@
 "loc": [
 "Italy|Roma"
 ],
-"meta": "NCT07028242 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "45 Years",
+"meta": "NCT07028242 · Study recruiting · Age range: 18 Years to 45 Years"
 },
 {
 "id": "nct:NCT06906705",
@@ -171,7 +197,13 @@
 "loc": [
 "Italy|Roma"
 ],
-"meta": "NCT06906705 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT06795009",
@@ -187,7 +219,13 @@
 "United States|New Mexico",
 "United States|Oklahoma"
 ],
-"meta": "NCT06795009 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06795009 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06293898",
@@ -205,7 +243,6 @@
 "United States|Illinois",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Missouri",
 "United States|New Jersey",
 "United States|New York",
 "United States|Oregon",
@@ -214,7 +251,13 @@
 "United States|Virginia",
 "United States|Washington"
 ],
-"meta": "NCT06293898 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02912572",
@@ -228,7 +271,13 @@
 "United States|Illinois",
 "United States|Massachusetts"
 ],
-"meta": "NCT02912572 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02912572 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43199448",
@@ -236,6 +285,7 @@
 "title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199448/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Signal transduction and targeted therapy · 2026 Dec 17",
 "c": {
 "au": [
@@ -266,6 +316,7 @@
 "title": "Fatal spontaneous tumour lysis syndrome in a patient with advanced poorly differentiated uterine carcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199058/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "BMJ case reports · 2026 Dec 16",
 "c": {
 "au": [
@@ -294,6 +345,7 @@
 "title": "[¹⁸F]FDG PET/MRI in endometrial cancer: an illustrated review of diagnostic pearls and pitfalls.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197334/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Annals of nuclear medicine · 2026 Dec 16",
 "c": {
 "au": [
@@ -335,7 +387,13 @@
 "United States|Texas",
 "United States|Virginia"
 ],
-"meta": "NCT07227168 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06989112",
@@ -346,12 +404,9 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Arizona",
 "United States|Arkansas",
 "United States|California",
 "United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
 "United States|Illinois",
 "United States|Louisiana",
 "United States|Maryland",
@@ -360,10 +415,8 @@
 "United States|Minnesota",
 "United States|Mississippi",
 "United States|Missouri",
-"United States|Nevada",
 "United States|New Hampshire",
 "United States|New Jersey",
-"United States|New Mexico",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
@@ -375,15 +428,12 @@
 "United States|South Dakota",
 "United States|Texas",
 "United States|Virginia",
-"United States|Washington",
 "United States|Wisconsin",
 "Australia|",
 "Austria|",
 "Belgium|",
 "Brazil|",
 "Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
 "Canada|Ontario",
 "Canada|Quebec",
 "China|",
@@ -394,7 +444,6 @@
 "Hungary|",
 "Italy|",
 "Japan|",
-"Netherlands|",
 "Norway|",
 "Poland|",
 "South Korea|",
@@ -404,7 +453,13 @@
 "Taiwan|",
 "United Kingdom|"
 ],
-"meta": "NCT06989112 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06989112 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06952504",
@@ -550,13 +605,11 @@
 "Norway|Rogaland",
 "Norway|Troms",
 "Norway|",
-"Peru|Lima region",
 "Peru|",
 "Poland|Greater Poland Voivodeship",
 "Poland|Masovian Voivodeship",
 "Poland|Podlaskie Voivodeship",
 "Poland|Pomeranian Voivodeship",
-"Poland|Silesian Voivodeship",
 "Poland|Świętokrzyskie Voivodeship",
 "Puerto Rico|",
 "Singapore|Central Singapore",
@@ -564,9 +617,17 @@
 "South Korea|Taegu-Kwangyokshi",
 "South Korea|",
 "Spain|Barcelona",
-"Spain|Gerona"
+"Spain|Gerona",
+"Spain|",
+"Sweden|Skåne County"
 ],
-"meta": "NCT06952504 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06952504 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43190507",
@@ -574,6 +635,7 @@
 "title": "Adoptive cell therapy in gynecologic malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190507/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Current opinion in obstetrics & gynecology · 2026 Dec 15",
 "c": {
 "au": [
@@ -600,6 +662,7 @@
 "title": "Clinicopathological Features and Molecular Characterization of POLE Variants in Endometrial Cancer with Identification of Novel Alterations.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190450/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Medeniyet medical journal · 2026 Dec 15",
 "c": {
 "au": [
@@ -630,6 +693,7 @@
 "title": "Diagnostic Value of a Multimodal Ultrasound Signature in Endometrial Cancer: A Prospective Predictive Modeling Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190430/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Journal of ultrasound in medicine : official journal of the American Institute of Ultrasound in Medicine · 2026 Dec 15",
 "c": {
 "au": [
@@ -664,7 +728,13 @@
 "loc": [
 "Turkey (Türkiye)|"
 ],
-"meta": "NCT07583329 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07583329 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07022483",
@@ -711,7 +781,13 @@
 "Taiwan|",
 "Thailand|"
 ],
-"meta": "NCT07022483 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07022483 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06925724",
@@ -725,7 +801,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT06925724 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06925724 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06677112",
@@ -738,7 +820,13 @@
 "loc": [
 "United States|Kentucky"
 ],
-"meta": "NCT06677112 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06677112 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05655260",
@@ -751,7 +839,13 @@
 "loc": [
 "Finland|"
 ],
-"meta": "NCT05655260 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT05655260 · Study recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT01174121",
@@ -764,7 +858,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01174121 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years"
 },
 {
 "id": "nct:NCT05579366",
@@ -814,7 +914,13 @@
 "Japan|Yamagata",
 "South Korea|"
 ],
-"meta": "NCT05579366 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05564377",
@@ -833,7 +939,6 @@
 "United States|Colorado",
 "United States|Delaware",
 "United States|Florida",
-"United States|Georgia",
 "United States|Hawaii",
 "United States|Idaho",
 "United States|Illinois",
@@ -849,7 +954,6 @@
 "United States|Mississippi",
 "United States|Missouri",
 "United States|Montana",
-"United States|Nebraska",
 "United States|Nevada",
 "United States|New Jersey",
 "United States|New Mexico",
@@ -871,7 +975,14 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT05564377 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT05564377 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT04258449",
@@ -884,7 +995,13 @@
 "loc": [
 "Canada|Quebec"
 ],
-"meta": "NCT04258449 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06855706",
@@ -897,7 +1014,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT06855706 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06855706 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03832361",
@@ -910,7 +1033,13 @@
 "loc": [
 "United States|Connecticut"
 ],
-"meta": "NCT03832361 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT03832361 · Study recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "pmid:43148560",
@@ -918,6 +1047,7 @@
 "title": "Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43148560/",
 "date": "2026-12-07",
+"pediatricQuery": false,
 "meta": "Cell reports. Medicine · 2026 Dec 15",
 "c": {
 "au": [
@@ -948,6 +1078,7 @@
 "title": "Molecularly informed adjuvant treatment selection in endometrial cancer: a decision-specific systematic review of randomized trials and linked molecular analyses.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43131752/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "European journal of obstetrics, gynecology, and reproductive biology · 2027 Jan",
 "c": {
 "au": [
@@ -979,6 +1110,7 @@
 "title": "Group Sequential Methods for Window Mean Survival Time.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43127801/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "Pharmaceutical statistics · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -1007,6 +1139,7 @@
 "title": "Lactate metabolism and emerging lactylation mechanisms in endometrial cancer: Current evidence and translational perspectives.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43112619/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1038,6 +1171,7 @@
 "title": "NIR-II thermoelectric nanoplatform for metabolic reprogramming-enhanced cuproptosis in uterine tumors.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43056876/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Biomaterials · 2027 Apr",
 "c": {
 "au": [
@@ -1068,6 +1202,7 @@
 "title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054192/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Journal of immunotherapy and precision oncology · 2027 Feb",
 "c": {
 "au": [
@@ -1098,6 +1233,7 @@
 "title": "N(6)-methyladenosine reader IGF2BP3 promotes endometrial cancer progression via modification of circ-EPB41L2 expression.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43042158/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [

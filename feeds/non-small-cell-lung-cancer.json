@@ -1,6 +1,6 @@
 {
 "name": "Non-Small Cell Lung Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43202113",
@@ -8,6 +8,7 @@
 "title": "Impact of antibiotics and proton pump inhibitors on the efficacy of immune checkpoint inhibitors in non-small cell lung cancer: A retrospective cohort study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202113/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -39,7 +40,13 @@
 "loc": [
 "China|Shenzhen"
 ],
-"meta": "NCT07986914 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT07986914 · Completed · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT07939815",
@@ -50,12 +57,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Texas",
-"United States|Utah",
-"Canada|British Columbia",
-"Canada|Ontario"
+"United States|Utah"
 ],
-"meta": "NCT07939815 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07939815 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07659782",
@@ -88,7 +98,13 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT07659782 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07659782 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07513376",
@@ -190,7 +206,13 @@
 "United Kingdom|London, City of",
 "United Kingdom|"
 ],
-"meta": "NCT07513376 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07513376 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07491497",
@@ -215,13 +237,18 @@
 "United States|Texas",
 "United States|Utah",
 "United States|Virginia",
-"United States|Washington",
 "Australia|New South Wales",
 "Australia|Victoria",
 "France|",
 "United Kingdom|"
 ],
-"meta": "NCT07491497 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07491497 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07424547",
@@ -240,7 +267,13 @@
 "United States|Texas",
 "United States|Virginia"
 ],
-"meta": "NCT07424547 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07388524",
@@ -276,7 +309,13 @@
 "United States|Washington",
 "United States|Wisconsin"
 ],
-"meta": "NCT07388524 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07357597",
@@ -287,14 +326,10 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Arizona",
 "United States|Arkansas",
 "United States|California",
-"United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
 "United States|Indiana",
 "United States|Kentucky",
 "United States|Louisiana",
@@ -302,19 +337,22 @@
 "United States|Michigan",
 "United States|Minnesota",
 "United States|Missouri",
-"United States|Nevada",
-"United States|New Hampshire",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
 "United States|Pennsylvania",
-"United States|South Carolina",
 "United States|Tennessee",
 "United States|Virginia",
 "United States|West Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT07357597 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07357597 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07349537",
@@ -339,7 +377,13 @@
 "United States|Texas",
 "United States|Virginia"
 ],
-"meta": "NCT07349537 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07285434",
@@ -352,7 +396,14 @@
 "loc": [
 "Greece|Greece"
 ],
-"meta": "NCT07285434 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07285434 · Enrolling by invitation · Age range: check registry"
 },
 {
 "id": "nct:NCT07144280",
@@ -407,10 +458,7 @@
 "Brazil|Rio Grande do Sul",
 "Brazil|Santa Catarina",
 "Brazil|São Paulo",
-"Bulgaria|Haskovo",
-"Bulgaria|Pazardzhik",
 "Bulgaria|Sofia",
-"Bulgaria|Stara Zagora",
 "Canada|Alberta",
 "Canada|Ontario",
 "Canada|Quebec",
@@ -439,7 +487,6 @@
 "Denmark|Region Syddanmark",
 "Denmark|",
 "Finland|Northern Savonia",
-"Finland|Pohjanmaa",
 "Finland|Southwest Finland",
 "Finland|Uusimaa",
 "France|Brittany Region",
@@ -481,7 +528,6 @@
 "Italy|",
 "Japan|Fukuoka",
 "Japan|Hiroshima",
-"Japan|Hyōgo",
 "Japan|Kochi",
 "Japan|Kyoto",
 "Japan|Mie-ken",
@@ -501,7 +547,6 @@
 "Netherlands|South Holland",
 "Netherlands|Utrecht",
 "Poland|Lublin Voivodeship",
-"Poland|",
 "Poland|Łódź Voivodeship",
 "Puerto Rico|",
 "Slovakia|",
@@ -512,9 +557,21 @@
 "South Korea|Pusan-kwangyǒkshi",
 "South Korea|Seoul-teukbyeolsi [seoul]",
 "Spain|A Coruña [LA Coruña]",
-"Spain|BADAJOZ"
+"Spain|BADAJOZ",
+"Spain|Barcelona [barcelona]",
+"Spain|BARCELONA",
+"Spain|Catalunya [cataluña]",
+"Spain|GRANADA",
+"Spain|Madrid, Comunidad de",
+"Spain|SEVILLA"
 ],
-"meta": "NCT07144280 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07144280 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07140016",
@@ -531,13 +588,18 @@
 "United States|Illinois",
 "United States|Michigan",
 "United States|Missouri",
-"United States|New Jersey",
 "United States|Texas",
 "United States|Virginia",
 "France|",
 "Spain|"
 ],
-"meta": "NCT07140016 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07140016 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06899126",
@@ -588,7 +650,13 @@
 "Turkey (Türkiye)|",
 "United Kingdom|"
 ],
-"meta": "NCT06899126 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06899126 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06618287",
@@ -601,12 +669,10 @@
 "loc": [
 "United States|Alabama",
 "United States|Florida",
-"United States|Iowa",
 "United States|Missouri",
 "United States|New Jersey",
 "United States|Ohio",
 "United States|Oregon",
-"United States|Pennsylvania",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Washington",
@@ -620,11 +686,9 @@
 "Chile|Los Ríos Region",
 "Chile|Santiago Metropolitan",
 "Chile|Valparaiso",
-"France|Alpes-Maritimes",
 "France|Aquitaine",
 "France|Auvergne-Rhône-Alpes",
 "France|Bouches-du-Rhône",
-"France|Calvados",
 "France|Hérault",
 "France|Val-de-Marne",
 "France|",
@@ -637,17 +701,18 @@
 "Netherlands|",
 "Spain|A Coruña [La Coruña]",
 "Spain|Barcelona [Barcelona]",
-"Spain|Catalunya [Cataluña]",
 "Spain|Madrid, Comunidad de",
-"Spain|Valenciana, Comunitat",
 "Spain|",
-"Taiwan|",
 "United Kingdom|England",
-"United Kingdom|Glasgow City",
-"United Kingdom|West Midlands",
-"United Kingdom|"
+"United Kingdom|West Midlands"
 ],
-"meta": "NCT06618287 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06618287 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06617416",
@@ -660,7 +725,13 @@
 "loc": [
 "China|China"
 ],
-"meta": "NCT06617416 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06617416 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06606847",
@@ -673,7 +744,13 @@
 "loc": [
 "Russia|"
 ],
-"meta": "NCT06606847 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06606847 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06205927",
@@ -686,7 +763,13 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT06205927 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT06205927 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT06162221",
@@ -702,8 +785,6 @@
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Massachusetts",
-"United States|Michigan",
-"United States|Montana",
 "United States|Nebraska",
 "United States|New York",
 "United States|Ohio",
@@ -711,13 +792,6 @@
 "United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Austria|Austria",
-"Austria|",
-"Czechia|Czech Republic",
 "Denmark|",
 "France|Auvergne-Rhône-Alpes",
 "France|Bourgogne-Franche-Comté",
@@ -726,23 +800,21 @@
 "France|",
 "France|Île-de-France Region",
 "Germany|",
-"Greece|",
 "Italy|Emilia-Romagna",
 "Italy|",
 "Netherlands|",
-"South Korea|Gangnam-gu",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeonggido",
-"South Korea|Seocho-gu",
-"South Korea|Seodaemun-Gu",
 "Spain|Madrid",
 "Spain|Navarre",
 "Spain|Valencia",
-"Spain|",
-"Taiwan|Wenshan Dist",
-"Taiwan|"
+"Spain|"
 ],
-"meta": "NCT06162221 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06162221 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06096844",
@@ -760,12 +832,10 @@
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
-"United States|Hawaii",
 "United States|Idaho",
 "United States|Illinois",
 "United States|Indiana",
 "United States|Iowa",
-"United States|Kansas",
 "United States|Kentucky",
 "United States|Maine",
 "United States|Maryland",
@@ -775,7 +845,6 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|New Hampshire",
-"United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
 "United States|North Dakota",
@@ -792,7 +861,12 @@
 "United States|West Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT06096844 · Recruiting"
+"ageGroups": [
+"OLDER_ADULT"
+],
+"minAge": "70 Years",
+"maxAge": "",
+"meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older"
 },
 {
 "id": "nct:NCT05642195",
@@ -805,7 +879,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05642195 · Suspended"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT05570825",
@@ -818,7 +898,13 @@
 "loc": [
 "United States|Washington"
 ],
-"meta": "NCT05570825 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05570825 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04267848",
@@ -830,7 +916,6 @@
 "st": "RECRUITING",
 "loc": [
 "United States|Alaska",
-"United States|Arizona",
 "United States|Arkansas",
 "United States|California",
 "United States|Colorado",
@@ -856,7 +941,6 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|Nebraska",
-"United States|Nevada",
 "United States|New Hampshire",
 "United States|New Jersey",
 "United States|New Mexico",
@@ -876,11 +960,15 @@
 "United States|Virginia",
 "United States|Washington",
 "United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Guam|"
+"United States|Wisconsin"
 ],
-"meta": "NCT04267848 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43195654",
@@ -888,6 +976,7 @@
 "title": "Clinicopathological characteristics and mutation spectrum of rare NRAS-mutated non-small cell lung cancer: A single-center retrospective cohort study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195654/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -997,7 +1086,13 @@
 "United Kingdom|London, City of",
 "United Kingdom|"
 ],
-"meta": "NCT07431827 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07431827 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07284186",
@@ -1018,7 +1113,13 @@
 "United States|Texas",
 "United States|Virginia"
 ],
-"meta": "NCT07284186 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43170154",
@@ -1026,6 +1127,7 @@
 "title": "Emerging insights into TRIM35 as a novel target for cancer therapy: Proliferation, metabolism and immune modulation (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170154/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Oncology reports · 2027 Feb",
 "c": {
 "au": [
@@ -1058,6 +1160,7 @@
 "title": "Timely broad genomic profiling is associated with increased delivery of matched therapy in advanced NSCLC: a nationwide real-world study from Brazil.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43157126/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Lancet regional health. Americas · 2027 Mar",
 "c": {
 "au": [
@@ -1088,6 +1191,7 @@
 "title": "Low Dose-Averaged Linear Energy Transfer Contributes to Local Recurrence of Early-Stage Non-Small Cell Lung Cancer Treated With Carbon Ion Radiation Therapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43146247/",
 "date": "2026-12-07",
+"pediatricQuery": false,
 "meta": "Advances in radiation oncology · 2027 Feb",
 "c": {
 "au": [
@@ -1118,6 +1222,7 @@
 "title": "Adding Stereotactic Planning with Intentional Central Escalation to Stereotactic Body Radiation Therapy: Clinical Outcomes With Intentional Hotspot Design After Volumetric Modulated Arc Therapy Stereotactic Body Radiation Therapy for Early-Stage Non-Small Cell Lung Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43141302/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Advances in radiation oncology · 2027 Feb",
 "c": {
 "au": [
@@ -1148,6 +1253,7 @@
 "title": "Omitting compressive chest fixation after chest tube removal delivers benefits for patients undergoing uniportal video-assisted thoracoscopic lobectomy: A multi-centre, prospective, randomized controlled trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140867/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "International journal of nursing studies advances · 2027 Jun",
 "c": {
 "au": [
@@ -1178,6 +1284,7 @@
 "title": "HybridSERSNet: Explainable sequential classification of non-small cell lung cancer from extracellular vesicle SERS profiles.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43113260/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "Analytica chimica acta · 2027 Jan 8",
 "c": {
 "au": [
@@ -1207,6 +1314,7 @@
 "title": "An ALK-degrading Ceritinib-Iridium(III) complex for non-small cell lung cancer therapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43097867/",
 "date": "2026-11-26",
+"pediatricQuery": false,
 "meta": "Journal of inorganic biochemistry · 2027 Feb",
 "c": {
 "au": [
@@ -1236,6 +1344,7 @@
 "title": "NOP56-mediated 2'-O-methylation promotes ACOD1 to drive non-small cell lung cancer progression under glutamine deprivation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43078438/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "Experimental cell research · 2027 Jan 15",
 "c": {
 "au": [
@@ -1265,6 +1374,7 @@
 "title": "Discovery of HC9591, a selective macrocyclic EGFR (C797S) inhibitor with brain exposure in rats.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43077812/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "European journal of medicinal chemistry · 2027 Jan 15",
 "c": {
 "au": [
@@ -1294,6 +1404,7 @@
 "title": "Survival of Lung Cancer Patients With Private or Statutory Health Insurance: An Evaluation of Data From the CRISP Registry (AIO-TRK-0315) on Patients With Advanced Non-Small Cell Lung Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43074125/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "Deutsches Arzteblatt international · 2027 Jan 20",
 "c": {
 "au": [
@@ -1323,6 +1434,7 @@
 "title": "Valproic acid potentiates γδ T cell antitumor activity against non-small cell lung cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064061/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2027 Jan 16",
 "c": {
 "au": [
@@ -1350,6 +1462,7 @@
 "title": "Small molecule inhibitors targeting METTL3 in cancer: Preclinical and clinical advances, combination strategies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43051355/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "European journal of pharmacology · 2027 Jan 10",
 "c": {
 "au": [
@@ -1382,6 +1495,7 @@
 "title": "Isoalantolactone suppresses non-small cell lung cancer progression by inducing ferroptosis through HSC70-mediated GPX4 degradation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044743/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "European journal of pharmacology · 2027 Jan 10",
 "c": {
 "au": [

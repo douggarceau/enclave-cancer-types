@@ -1,6 +1,6 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "pmid:43204791",
@@ -8,6 +8,7 @@
 "title": "Teaching NeuroImage: Language Network-Guided Multimodal Resection of a Complex Perisylvian Glioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204791/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Neurology · 2027 Feb 9",
 "c": {
 "au": [
@@ -38,7 +39,13 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT07954778 · Not yet recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "21 Years",
+"meta": "NCT07954778 · Not yet recruiting · Age range: up to 21 Years"
 },
 {
 "id": "nct:NCT07703436",
@@ -49,17 +56,17 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
 "United States|Indiana",
-"United States|Louisiana",
-"United States|Massachusetts",
 "United States|New Jersey",
-"United States|New York",
-"United States|Ohio"
+"United States|New York"
 ],
-"meta": "NCT07703436 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07703436 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07077616",
@@ -72,7 +79,13 @@
 "loc": [
 "Greece|"
 ],
-"meta": "NCT07077616 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07077616 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06964737",
@@ -85,7 +98,13 @@
 "loc": [
 "United States|Ohio"
 ],
-"meta": "NCT06964737 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06964737 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06712875",
@@ -96,11 +115,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|District of Columbia",
-"United States|Illinois",
-"United States|New York"
+"United States|Illinois"
 ],
-"meta": "NCT06712875 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "26 Years",
+"meta": "NCT06712875 · Study recruiting · Age range: 1 Year to 26 Years"
 },
 {
 "id": "nct:NCT06599879",
@@ -113,7 +136,12 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT06599879 · Recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "6 Years",
+"maxAge": "14 Years",
+"meta": "NCT06599879 · Study recruiting · Age range: 6 Years to 14 Years"
 },
 {
 "id": "nct:NCT05669352",
@@ -126,7 +154,13 @@
 "loc": [
 "United States|Florida"
 ],
-"meta": "NCT05669352 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05588141",
@@ -137,10 +171,16 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Florida",
 "United States|Maryland"
 ],
-"meta": "NCT05588141 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "120 Years",
+"meta": "NCT05588141 · Study recruiting · Age range: 15 Years to 120 Years"
 },
 {
 "id": "nct:NCT05047913",
@@ -151,7 +191,13 @@
 "label": "Trial update",
 "st": "WITHDRAWN",
 "loc": [],
-"meta": "NCT05047913 · Withdrawn"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05047913 · Withdrawn · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04094610",
@@ -195,7 +241,13 @@
 "United Kingdom|England",
 "United Kingdom|"
 ],
-"meta": "NCT04094610 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
 },
 {
 "id": "nct:NCT01200134",
@@ -208,7 +260,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT01200134 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01200134 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43199118",
@@ -216,6 +274,7 @@
 "title": "[Evaluation of the Spatial Stability of Measurements in Motion Corrected Chemical Exchange Saturation Transfer Magnetic Resonance Imaging of Brain Tumors].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199118/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Nihon Hoshasen Gijutsu Gakkai zasshi · 2027",
 "c": {
 "au": [
@@ -250,7 +309,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT07455045 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT07455045 · Study recruiting · Age range: 18 Years to 70 Years"
 },
 {
 "id": "nct:NCT07416188",
@@ -263,7 +328,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07416188 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT07416188 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT07379463",
@@ -274,11 +345,16 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"China|Anhui",
 "China|Shandong",
 "China|Tianjin Municipality"
 ],
-"meta": "NCT07379463 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT07379463 · Study recruiting · Age range: 18 Years to 90 Years"
 },
 {
 "id": "nct:NCT07286903",
@@ -291,7 +367,13 @@
 "loc": [
 "Italy|"
 ],
-"meta": "NCT07286903 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07286903 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07243470",
@@ -304,7 +386,14 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT07243470 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT07243470 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT06159335",
@@ -317,7 +406,13 @@
 "loc": [
 "United States|Wisconsin"
 ],
-"meta": "NCT06159335 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06159335 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05432804",
@@ -342,11 +437,15 @@
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Pennsylvania",
-"United States|Utah",
-"United States|Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT05432804 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05432804 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04047264",
@@ -359,7 +458,13 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT04047264 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04047264 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02639325",
@@ -372,7 +477,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT02639325 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "99 Years",
+"meta": "NCT02639325 · Study recruiting · Age range: 8 Years to 99 Years"
 },
 {
 "id": "nct:NCT07326566",
@@ -408,7 +520,13 @@
 "United States|Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT07326566 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07326566 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06779890",
@@ -421,7 +539,13 @@
 "loc": [
 "Greece|"
 ],
-"meta": "NCT06779890 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT06779890 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT05417594",
@@ -436,17 +560,20 @@
 "United States|Illinois",
 "United States|Massachusetts",
 "United States|New York",
-"United States|Oregon",
 "United States|Texas",
-"United States|Virginia",
 "Australia|",
-"Germany|",
 "South Korea|",
 "Spain|",
 "Sweden|",
 "United Kingdom|"
 ],
-"meta": "NCT05417594 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years"
 },
 {
 "id": "nct:NCT04166409",
@@ -476,7 +603,6 @@
 "United States|Louisiana",
 "United States|Maine",
 "United States|Maryland",
-"United States|Massachusetts",
 "United States|Michigan",
 "United States|Minnesota",
 "United States|Mississippi",
@@ -504,10 +630,15 @@
 "Canada|Newfoundland and Labrador",
 "Canada|Nova Scotia",
 "Canada|Quebec",
-"Canada|",
-"Puerto Rico|"
+"Canada|"
 ],
-"meta": "NCT04166409 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "21 Years",
+"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years"
 },
 {
 "id": "pmid:43169981",
@@ -515,6 +646,7 @@
 "title": "Adult atypical teratoid/rhabdoid tumor of the cerebellopontine angle with internal auditory canal invasion.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169981/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -545,6 +677,7 @@
 "title": "A case of germline CDKN2A (p14ARF) mutation-associated thoracic glioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169941/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -576,6 +709,7 @@
 "title": "Presumed glioneuronal heterotopia mimicking an anterior skull base tumor in an adolescent: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169930/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -608,6 +742,7 @@
 "title": "Pseudoprogression after proton therapy in IDH-mutated glioma patients, a clinical perspective.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43163721/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Clinical and translational radiation oncology · 2027 Jan",
 "c": {
 "au": [
@@ -638,6 +773,7 @@
 "title": "Bidirectional state dynamics of niche-remodelling cells define MES-like cancer stemness in glioblastoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43153882/",
 "date": "2026-12-08",
+"pediatricQuery": false,
 "meta": "Neoplasia (New York, N.Y.) · 2027 Jan",
 "c": {
 "au": [
@@ -668,6 +804,7 @@
 "title": "Intracranial solitary fibrous tumor/hemangiopericytoma mimicking meningioma and high-grade glioma: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43141393/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -700,6 +837,7 @@
 "title": "Mobile phone use and brain tumour risk: Evidence from the UK Biobank Cohort.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43078184/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "Environmental research · 2027 Jan 15",
 "c": {
 "au": [
@@ -730,6 +868,7 @@
 "title": "Automated tool support for brain tumor diagnosis with explainability using MRI images.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072354/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Computational biology and chemistry · 2027 Feb",
 "c": {
 "au": [
@@ -755,6 +894,7 @@
 "title": "Multi-center validation of DeSURVAE for meningioma tumor segmentation on contrast-enhanced MRI: robustness, domain shift, and performance confounders.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072287/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Medical image analysis · 2027 Feb",
 "c": {
 "au": [
@@ -785,6 +925,7 @@
 "title": "JMJD6 establishes a hypoxia-adaptive JMJD6-SENP1-HIF-1α positive feedback circuit that modulates mesenchymal-associated phenotypes in glioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43067464/",
 "date": "2026-11-21",
+"pediatricQuery": false,
 "meta": "Cellular signalling · 2027 Feb",
 "c": {
 "au": [
@@ -814,6 +955,7 @@
 "title": "A five-gene programmed cell-death expression score is associated with overall survival in TCGA glioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057668/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Experimental cell research · 2027 Jan 15",
 "c": {
 "au": [
@@ -843,6 +985,7 @@
 "title": "The insular cortex and arousal: insights from a human focal lesion-based model.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43050960/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Clinical neurophysiology : official journal of the International Federation of Clinical Neurophysiology · 2027 Feb",
 "c": {
 "au": [
@@ -872,6 +1015,7 @@
 "title": "A micro-nano electrode array-based glioma-neuronal interaction model for modulating glutamate-mediated glioma-associated epilepsy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044445/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Biosensors & bioelectronics · 2027 Feb 15",
 "c": {
 "au": [

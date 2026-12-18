@@ -1,6 +1,6 @@
 {
 "name": "Myelodysplastic Syndromes (MDS)",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "nct:NCT06196203",
@@ -25,7 +25,13 @@
 "United States|Texas",
 "China|"
 ],
-"meta": "NCT06196203 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06196203 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05745285",
@@ -36,11 +42,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Florida",
-"United States|Illinois",
-"United States|Texas"
+"United States|Florida"
 ],
-"meta": "NCT05745285 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05589896",
@@ -60,7 +70,13 @@
 "United States|Texas",
 "United States|Utah"
 ],
-"meta": "NCT05589896 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT05564390",
@@ -96,7 +112,6 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|Nebraska",
-"United States|Nevada",
 "United States|New Hampshire",
 "United States|New Jersey",
 "United States|New Mexico",
@@ -125,7 +140,13 @@
 "Canada|Quebec",
 "Puerto Rico|"
 ],
-"meta": "NCT05564390 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05552469",
@@ -155,7 +176,13 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT05552469 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT05552469 · Active, not recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT04581512",
@@ -173,7 +200,13 @@
 "United Kingdom|UK",
 "United Kingdom|"
 ],
-"meta": "NCT04581512 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04581512 · Terminated · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43199578",
@@ -181,6 +214,7 @@
 "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199578/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Nature · 2026 Dec 16",
 "c": {
 "au": [
@@ -211,6 +245,7 @@
 "title": "Autoimmune Cytopenias in Myelodysplastic Syndromes and Chronic Myelomonocytic Leukaemia: Diagnostic Challenges and Practical Management.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196327/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "European journal of haematology · 2026 Dec 16",
 "c": {
 "au": [
@@ -247,7 +282,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT05476887 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05476887 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03862157",
@@ -260,7 +301,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT03862157 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03862157 · Terminated · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43192739",
@@ -268,6 +315,7 @@
 "title": "Clonal evolution and marrow vulnerability after CAR T-Cell therapy: Insights into secondary myeloid neoplasms.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43192739/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Transplant immunology · 2026 Dec 15",
 "c": {
 "au": [
@@ -302,7 +350,12 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT06829472 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "55 Years",
+"meta": "NCT06829472 · Study recruiting · Age range: 18 Years to 55 Years"
 },
 {
 "id": "nct:NCT06303193",
@@ -315,7 +368,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06303193 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years"
 },
 {
 "id": "nct:NCT05991908",
@@ -332,7 +392,13 @@
 "China|Shanghai Municipality",
 "China|"
 ],
-"meta": "NCT05991908 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "55 Years",
+"meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years"
 },
 {
 "id": "nct:NCT05554406",
@@ -367,8 +433,6 @@
 "United States|Mississippi",
 "United States|Missouri",
 "United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
 "United States|New Jersey",
 "United States|New Mexico",
 "United States|New York",
@@ -392,7 +456,12 @@
 "Canada|Quebec",
 "Puerto Rico|"
 ],
-"meta": "NCT05554406 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "59 Years",
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years"
 },
 {
 "id": "nct:NCT00923442",
@@ -405,7 +474,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00923442 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "120 Years",
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
 },
 {
 "id": "pmid:43186556",
@@ -413,6 +489,7 @@
 "title": "NLRP3 inflammasome as a therapeutic target for impaired erythropoiesis associated with TET2 deficiency.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186556/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Biochemical and biophysical research communications · 2026 Dec 11",
 "c": {
 "au": [
@@ -450,7 +527,13 @@
 "France|",
 "Spain|"
 ],
-"meta": "NCT07929740 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07929740 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07384715",
@@ -466,7 +549,13 @@
 "Spain|Madrid",
 "Spain|Valencia"
 ],
-"meta": "NCT07384715 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07384715 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07019155",
@@ -479,7 +568,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07019155 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "120 Years",
+"meta": "NCT07019155 · Study recruiting · Age range: 1 Month to 120 Years"
 },
 {
 "id": "nct:NCT03520647",
@@ -492,7 +588,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03520647 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years"
 },
 {
 "id": "nct:NCT03173937",
@@ -505,7 +608,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03173937 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years"
 },
 {
 "id": "nct:NCT02727803",
@@ -518,7 +628,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT02727803 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "80 Years",
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
 },
 {
 "id": "nct:NCT01174108",
@@ -531,7 +648,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01174108 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "80 Years",
+"meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years"
 },
 {
 "id": "pmid:43179982",
@@ -539,6 +663,7 @@
 "title": "Clinical and Molecular Determinants of Outcome after PTCy-Based Transplantation for Myelodysplastic Syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179982/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Transplantation and cellular therapy · 2026 Dec 12",
 "c": {
 "au": [
@@ -568,6 +693,7 @@
 "title": "Choosing and sequencing anemia-directed treatment options in lower-risk myelodysplastic syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171213/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -596,6 +722,7 @@
 "title": "Treatment of neutropenia: cytokines and beyond.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171200/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -624,6 +751,7 @@
 "title": "Straight to the point: targeted therapies in myelodysplastic syndromes and clonal cytopenia of undetermined significance.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171197/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -652,6 +780,7 @@
 "title": "Higher risk MDS: is two better than one?",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171180/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -679,6 +808,7 @@
 "title": "Principles for integrating genetic criteria into the classification of myeloid neoplasms and acute leukemias.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170815/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Blood · 2026 Dec 11",
 "c": {
 "au": [
@@ -709,6 +839,7 @@
 "title": "Classification Advancement Meeting recommendations towards a unified classification of myeloid neoplasms and acute leukemias.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170798/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Blood · 2026 Dec 11",
 "c": {
 "au": [
@@ -739,6 +870,7 @@
 "title": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170793/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Blood · 2026 Dec 11",
 "c": {
 "au": [
@@ -769,6 +901,7 @@
 "title": "Application of thrombopoietin receptor agonists in hematologic malignancies (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170155/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "International journal of molecular medicine · 2027 Feb",
 "c": {
 "au": [
@@ -802,7 +935,13 @@
 "loc": [
 "China|Tianjin Municipality"
 ],
-"meta": "NCT07894861 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07894861 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07760467",
@@ -815,7 +954,12 @@
 "loc": [
 "China|Hunan"
 ],
-"meta": "NCT07760467 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "45 Years",
+"meta": "NCT07760467 · Study recruiting · Age range: 18 Years to 45 Years"
 },
 {
 "id": "nct:NCT06577441",
@@ -853,14 +997,19 @@
 "United States|Oklahoma",
 "United States|Pennsylvania",
 "United States|South Carolina",
-"United States|Tennessee",
 "United States|Utah",
 "United States|Virginia",
 "United States|Washington",
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT06577441 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06577441 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05350748",
@@ -873,7 +1022,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05350748 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "120 Years",
+"meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years"
 },
 {
 "id": "nct:NCT04115241",
@@ -886,7 +1042,13 @@
 "loc": [
 "United States|Iowa"
 ],
-"meta": "NCT04115241 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT04115241 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT03016806",
@@ -899,7 +1061,14 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT03016806 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Months",
+"maxAge": "75 Years",
+"meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years"
 },
 {
 "id": "pmid:43163774",
@@ -907,6 +1076,7 @@
 "title": "Patient-reported fatigue adds prognostic information to IPSS-R in myelodysplastic syndromes: Development and external validation of the Fa-IPSS-R.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43163774/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "HemaSphere · 2026 Dec",
 "c": {
 "au": [
@@ -937,6 +1107,7 @@
 "title": "Clinical and molecular characteristics associated with megakaryocytic dysplasia in patients with myelodysplastic syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43043920/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Hematology (Amsterdam, Netherlands) · 2026 Dec 31",
 "c": {
 "au": [

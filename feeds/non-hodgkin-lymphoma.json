@@ -1,6 +1,6 @@
 {
 "name": "Non-Hodgkin Lymphoma",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43202349",
@@ -8,6 +8,7 @@
 "title": "Minimal disseminated disease, minimal residual disease, and PET-CT in pediatric high-risk mature B-cell non-Hodgkin lymphoma: an exploratory analysis from the JPLSG B-NHL14 trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202349/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Leukemia & lymphoma · 2026 Dec 17",
 "c": {
 "au": [
@@ -42,7 +43,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT07283822 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "95 Years",
+"meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years"
 },
 {
 "id": "nct:NCT07225985",
@@ -55,7 +62,13 @@
 "loc": [
 "United States|Washington"
 ],
-"meta": "NCT07225985 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07192471",
@@ -67,26 +80,18 @@
 "st": "RECRUITING",
 "loc": [
 "United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Iowa",
 "United States|Massachusetts",
 "United States|Missouri",
-"United States|New Jersey",
 "United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"Italy|Bergamo",
-"Italy|Bologna",
-"Italy|Torino",
-"Spain|Barcelona",
-"Spain|Madrid",
-"Spain|Navarre"
+"United States|Texas"
 ],
-"meta": "NCT07192471 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06446128",
@@ -99,7 +104,13 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT06446128 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04288726",
@@ -112,7 +123,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT04288726 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "75 Years",
+"meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years"
 },
 {
 "id": "nct:NCT06923397",
@@ -125,7 +143,13 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT06923397 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06923397 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06768905",
@@ -138,7 +162,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT06768905 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06768905 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06564038",
@@ -157,21 +187,25 @@
 "United States|Oregon",
 "United States|Pennsylvania",
 "United States|Rhode Island",
-"United States|Texas",
 "Australia|",
 "China|",
 "Czechia|",
 "Denmark|",
 "France|",
 "Germany|",
-"Italy|",
 "Japan|",
 "South Korea|",
 "Spain|",
 "Taiwan|",
 "United Kingdom|"
 ],
-"meta": "NCT06564038 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03698994",
@@ -223,7 +257,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03698994 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "pmid:43189678",
@@ -231,6 +271,7 @@
 "title": "HBV Seroprevalence Across Cancer Types.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43189678/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "MedComm · 2026 Dec",
 "c": {
 "au": [
@@ -261,6 +302,7 @@
 "title": "Histologic transformation redefines survival in marginal zone lymphoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188344/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Biomarker research · 2026 Dec 15",
 "c": {
 "au": [
@@ -297,7 +339,13 @@
 "loc": [
 "United States|Wisconsin"
 ],
-"meta": "NCT07335328 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT07335328 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT05907759",
@@ -310,7 +358,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05907759 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05907759 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT05602363",
@@ -333,7 +387,13 @@
 "United States|Texas",
 "United States|Wisconsin"
 ],
-"meta": "NCT05602363 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43186776",
@@ -341,6 +401,7 @@
 "title": "Infertility and subsequent negative health outcomes in men: a systematic umbrella review with meta-analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43186776/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Human reproduction update · 2026 Dec 15",
 "c": {
 "au": [
@@ -371,6 +432,7 @@
 "title": "Sex and racial differences in common cancers among people with HIV in the United States and Canada.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43185865/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America · 2026 Dec 14",
 "c": {
 "au": [
@@ -447,7 +509,13 @@
 "United Kingdom|Devon",
 "United Kingdom|"
 ],
-"meta": "NCT07519772 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06970496",
@@ -460,7 +528,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT06970496 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT06970496 · Study recruiting · Age range: 18 Years to 70 Years"
 },
 {
 "id": "nct:NCT06393738",
@@ -477,7 +551,6 @@
 "United States|New Jersey",
 "United States|New York",
 "United States|Ohio",
-"United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
 "Australia|Queensland",
@@ -495,7 +568,13 @@
 "Spain|Salamanca",
 "Spain|"
 ],
-"meta": "NCT06393738 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06318884",
@@ -506,11 +585,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"China|Beijing Municipality",
-"China|Henan",
-"China|Tianjin Municipality"
+"China|Beijing Municipality"
 ],
-"meta": "NCT06318884 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06318884 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05998642",
@@ -527,7 +610,13 @@
 "Canada|Quebec",
 "Canada|Saskatchewan"
 ],
-"meta": "NCT05998642 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05998642 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02727803",
@@ -540,7 +629,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT02727803 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "80 Years",
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
 },
 {
 "id": "pmid:43172239",
@@ -548,6 +644,7 @@
 "title": "Central nervous system progression in 3 patients with B-cell non-Hodgkin lymphoma treated with bispecific T-cell engager therapy: Three case reports.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172239/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Medicine · 2026 Dec 11",
 "c": {
 "au": [
@@ -578,6 +675,7 @@
 "title": "Beyond immune effector cell therapy: non-T-cell-engaging strategies in follicular lymphoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171247/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -606,6 +704,7 @@
 "title": "Beyond the uniform: understanding B-cell malignancy risks in military personnel.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171190/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -633,6 +732,7 @@
 "title": "The role of CAR T-cell therapy, novel targeted agents and emerging therapies in CNS lymphomas.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171182/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -661,6 +761,7 @@
 "title": "Primary diffuse large B-cell lymphoma of the patella in an 85-year-old patient: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169455/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Molecular and clinical oncology · 2027 Jan",
 "c": {
 "au": [
@@ -692,6 +793,7 @@
 "title": "Resistance to CD20 × CD3 bispecific antibodies in B-cell lymphoma: mechanisms and emerging therapeutic strategies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168847/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Blood neoplasia · 2027 Jan",
 "c": {
 "au": [
@@ -727,7 +829,13 @@
 "loc": [
 "Israel|"
 ],
-"meta": "NCT07989202 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06536049",
@@ -742,7 +850,13 @@
 "United States|Ohio",
 "United States|Virginia"
 ],
-"meta": "NCT06536049 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07607925",
@@ -765,7 +879,13 @@
 "Japan|",
 "Spain|"
 ],
-"meta": "NCT07607925 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07607925 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06090539",
@@ -781,21 +901,10 @@
 "United States|Florida",
 "United States|Massachusetts",
 "United States|Minnesota",
-"United States|Nebraska",
 "United States|New York",
-"United States|Rhode Island",
-"Chile|AN",
-"Chile|Metropolitana de Santiago",
-"Chile|Santiago Metropolitan",
 "China|Beijing Municipality",
 "China|Guangdong",
-"China|Henan",
-"China|Jiangsu",
 "China|Jiangxi",
-"China|Liaoning",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Zhejiang",
 "France|Aquitaine",
 "France|Nord",
 "France|Paris",
@@ -805,18 +914,12 @@
 "Germany|Saarland",
 "Germany|Saxony",
 "Germany|",
-"Greece|Achaḯa",
-"Greece|",
-"Hong Kong|",
-"Italy|",
-"Japan|Aichi-ken",
 "Japan|Tokyo",
 "Japan|Yamanashi",
 "Japan|",
 "Netherlands|Limburg",
 "Netherlands|North Holland",
 "Netherlands|",
-"South Korea|Seoul Teugbyeolsi",
 "South Korea|Seoul-teukbyeolsi [Seoul]",
 "Spain|Andalusia",
 "Spain|Barcelona [Barcelona]",
@@ -825,12 +928,15 @@
 "Spain|",
 "Switzerland|Canton Ticino",
 "Switzerland|",
-"Turkey (Türkiye)|",
-"United Kingdom|Hampshire",
-"United Kingdom|Lancashire",
-"United Kingdom|Midlothian"
+"United Kingdom|Lancashire"
 ],
-"meta": "NCT06090539 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06090539 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03223610",
@@ -843,7 +949,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03223610 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT03223610 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "pmid:43159311",
@@ -851,6 +963,7 @@
 "title": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159311/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Blood · 2026 Dec 13",
 "c": {
 "au": [
@@ -881,6 +994,7 @@
 "title": "Investigational drugs in early phase trials for Waldenström macroglobulinemia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43130376/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "Expert opinion on investigational drugs · 2026 Dec 10",
 "c": {
 "au": [
@@ -910,6 +1024,7 @@
 "title": "OTUB1 stabilizes SLC7A11 and suppresses ferroptosis in diffuse large B-cell lymphoma cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43084965/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -937,6 +1052,7 @@
 "title": "Arsenic trioxide inhibits high-grade human B-cell lymphoma cell lines by targeting zinc finger domain of BCL6 and triggering proteasomal degradation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057415/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Life sciences · 2027 Jan 1",
 "c": {
 "au": [

@@ -1,6 +1,6 @@
 {
 "name": "Gestational Trophoblastic Disease (GTD)",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "nct:NCT07989618",
@@ -13,7 +13,12 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07989618 · Not yet recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT07989618 · Not yet recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT05635344",
@@ -26,7 +31,13 @@
 "loc": [
 "United Kingdom|"
 ],
-"meta": "NCT05635344 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05635344 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43140575",
@@ -34,6 +45,7 @@
 "title": "Case Report: A new variant in KHDC3L gene in a patient with recurrent hydatidiform mole.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140575/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Frontiers in medicine · 2026",
 "c": {
 "au": [
@@ -66,6 +78,7 @@
 "title": "A Rare Complication of Molar Pregnancy: Uterine Perforation With Ileal Incarceration Following Suction Curettage.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43128476/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "Cureus · 2026 Nov",
 "c": {
 "au": [
@@ -96,6 +109,7 @@
 "title": "Complete hydatidiform mole in a duplicated uterus: A case report and review of Müllerian duct anomalies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43105738/",
 "date": "2026-11-28",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2026 Dec",
 "c": {
 "au": [
@@ -125,6 +139,7 @@
 "title": "Clinicopathological, Histomorphological, and Immunohistochemical Evaluation of Hydatidiform Mole: A Two-Year Tertiary Care Study From South India.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43094936/",
 "date": "2026-11-26",
+"pediatricQuery": false,
 "meta": "Sage open pathology · 2026 Jan-Dec",
 "c": {
 "au": [
@@ -155,6 +170,7 @@
 "title": "Neonatal surveillance and management following maternal choriocarcinoma: a case report and narrative review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43086739/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "BMC pregnancy and childbirth · 2026 Sep 3",
 "c": {
 "au": [
@@ -188,6 +204,7 @@
 "title": "Atypical placental site nodules: A Clinicopathologic study of 11 cases at an urban academic institution.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054874/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Gynecologic oncology reports · 2026 Oct",
 "c": {
 "au": [
@@ -220,6 +237,7 @@
 "title": "Partial Hydatidiform Mole Mimicking Incomplete Abortion with Severe Thyrotoxicosis Despite Relatively Low β-hCG: A Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43053904/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "International journal of women's health · 2026",
 "c": {
 "au": [
@@ -254,7 +272,12 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT05139095 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT05139095 · Study recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT03703271",
@@ -267,7 +290,13 @@
 "loc": [
 "China|Zhejiang"
 ],
-"meta": "NCT03703271 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "60 Years",
+"meta": "NCT03703271 · Study recruiting · Age range: 12 Years to 60 Years"
 },
 {
 "id": "nct:NCT06339827",
@@ -280,7 +309,13 @@
 "loc": [
 "United States|Michigan"
 ],
-"meta": "NCT06339827 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06339827 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06790706",
@@ -293,7 +328,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT06790706 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06790706 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02834013",
@@ -356,7 +397,13 @@
 "United States|Wyoming",
 "Guam|"
 ],
-"meta": "NCT02834013 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02834013 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01008501",
@@ -369,7 +416,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT01008501 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT01008501 · Active, not recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT03785574",
@@ -382,7 +436,13 @@
 "loc": [
 "China|Zhejiang"
 ],
-"meta": "NCT03785574 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "60 Years",
+"meta": "NCT03785574 · Study recruiting · Age range: up to 60 Years"
 },
 {
 "id": "nct:NCT07333326",
@@ -393,7 +453,12 @@
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07333326 · Not yet recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "45 Years",
+"meta": "NCT07333326 · Not yet recruiting · Age range: 18 Years to 45 Years"
 },
 {
 "id": "nct:NCT07202728",
@@ -405,17 +470,16 @@
 "st": "RECRUITING",
 "loc": [
 "China|Gansu",
-"China|Guangdong",
 "China|Hainan",
-"China|Hebei",
-"China|Henan",
-"China|Liaoning",
-"China|Shandong",
 "China|Shanghai Municipality",
-"China|Zhejiang",
 "China|"
 ],
-"meta": "NCT07202728 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT07202728 · Study recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT06169644",
@@ -428,7 +492,13 @@
 "loc": [
 "United Kingdom|South Yorkshire"
 ],
-"meta": "NCT06169644 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "55 Years",
+"meta": "NCT06169644 · Study recruiting · Age range: 16 Years to 55 Years"
 },
 {
 "id": "nct:NCT06028672",
@@ -441,7 +511,12 @@
 "loc": [
 "China|Beijing Municipality"
 ],
-"meta": "NCT06028672 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "60 Years",
+"meta": "NCT06028672 · Study recruiting · Age range: 18 Years to 60 Years"
 },
 {
 "id": "nct:NCT06681259",
@@ -454,7 +529,13 @@
 "loc": [
 "China|Hangzhou"
 ],
-"meta": "NCT06681259 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06681259 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02892877",
@@ -467,7 +548,14 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT02892877 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT02892877 · Study recruiting · Age range: check registry"
 }
 ]
 }

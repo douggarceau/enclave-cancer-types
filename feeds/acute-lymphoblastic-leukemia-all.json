@@ -1,6 +1,6 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "pmid:43200780",
@@ -8,6 +8,7 @@
 "title": "Prior blinatumomab exposure and sinusoidal obstruction syndrome/veno-occlusive disease after allogeneic transplantation following inotuzumab in acute lymphoblastic leukemia: exploratory retrospective analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200780/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Haematologica · 2026 Dec 17",
 "c": {
 "au": [
@@ -42,7 +43,13 @@
 "loc": [
 "Vietnam|"
 ],
-"meta": "NCT08001617 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08001617 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06795126",
@@ -55,7 +62,12 @@
 "loc": [
 "United States|Ohio"
 ],
-"meta": "NCT06795126 · Completed"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "2 Years",
+"maxAge": "8 Years",
+"meta": "NCT06795126 · Completed · Age range: 2 Years to 8 Years"
 },
 {
 "id": "nct:NCT06747910",
@@ -68,7 +80,13 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT06747910 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06747910 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06317662",
@@ -124,7 +142,12 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT06317662 · Recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "",
+"maxAge": "365 Days",
+"meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days"
 },
 {
 "id": "nct:NCT05602194",
@@ -180,7 +203,13 @@
 "Canada|Nova Scotia",
 "Canada|Ontario"
 ],
-"meta": "NCT05602194 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "40 Years",
+"meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years"
 },
 {
 "id": "nct:NCT05589896",
@@ -200,7 +229,13 @@
 "United States|Texas",
 "United States|Utah"
 ],
-"meta": "NCT05589896 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "pmid:43198057",
@@ -208,6 +243,7 @@
 "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia. Reply.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198057/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "The New England journal of medicine · 2026 Dec 17",
 "c": {
 "au": [
@@ -235,6 +271,7 @@
 "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198056/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "The New England journal of medicine · 2026 Dec 17",
 "c": {
 "au": [
@@ -264,6 +301,7 @@
 "title": "Blinatumomab in Pediatric Acute Lymphoblastic Leukemia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198055/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "The New England journal of medicine · 2026 Dec 17",
 "c": {
 "au": [
@@ -293,6 +331,7 @@
 "title": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197991/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Blood advances · 2026 Dec 16",
 "c": {
 "au": [
@@ -323,6 +362,7 @@
 "title": "CD19-Positive Extramedullary B-ALL Despite Molecular Bone Marrow MRD Negativity During Blinatumomab Treatment.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196463/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Pediatric blood & cancer · 2026 Dec 16",
 "c": {
 "au": [
@@ -358,7 +398,12 @@
 "loc": [
 "Denmark|"
 ],
-"meta": "NCT07780123 · Recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "2 Years",
+"maxAge": "7 Years",
+"meta": "NCT07780123 · Study recruiting · Age range: 2 Years to 7 Years"
 },
 {
 "id": "nct:NCT07328503",
@@ -371,7 +416,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07328503 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "65 Years",
+"meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years"
 },
 {
 "id": "nct:NCT06124157",
@@ -432,7 +484,6 @@
 "Australia|Victoria",
 "Australia|Western Australia",
 "Canada|Alberta",
-"Canada|British Columbia",
 "Canada|Manitoba",
 "Canada|Nova Scotia",
 "Canada|Ontario",
@@ -440,7 +491,13 @@
 "Canada|",
 "Puerto Rico|"
 ],
-"meta": "NCT06124157 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "366 Days",
+"maxAge": "46 Years",
+"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years"
 },
 {
 "id": "nct:NCT03589326",
@@ -519,7 +576,13 @@
 "Taiwan|Tainan CITY",
 "Turkey (Türkiye)|"
 ],
-"meta": "NCT03589326 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03589326 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43190734",
@@ -527,6 +590,7 @@
 "title": "A cryptic UQCC3::KMT2A rearrangement in acute lymphoblastic leukemia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190734/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Hematology (Amsterdam, Netherlands) · 2026 Dec 31",
 "c": {
 "au": [
@@ -562,7 +626,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07572136 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07572136 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT07109219",
@@ -574,24 +644,27 @@
 "st": "RECRUITING",
 "loc": [
 "United States|California",
-"United States|Florida",
 "United States|Illinois",
 "United States|Iowa",
-"United States|Massachusetts",
 "United States|Tennessee",
 "United States|Texas",
 "Australia|",
 "Canada|British Columbia",
 "Canada|Ontario",
-"Canada|Quebec",
-"China|",
 "Japan|",
 "South Korea|",
 "Spain|",
 "Taiwan|",
 "United Kingdom|"
 ],
-"meta": "NCT07109219 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT05621291",
@@ -610,7 +683,13 @@
 "United States|Utah",
 "United States|Washington"
 ],
-"meta": "NCT05621291 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "25 Years",
+"meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years"
 },
 {
 "id": "nct:NCT00923442",
@@ -623,7 +702,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00923442 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "120 Years",
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
 },
 {
 "id": "nct:NCT06560879",
@@ -636,7 +722,12 @@
 "loc": [
 "Mexico|Coyoacan"
 ],
-"meta": "NCT06560879 · Enrolling by invitation"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "6 Years",
+"maxAge": "17 Years",
+"meta": "NCT06560879 · Enrolling by invitation · Age range: 6 Years to 17 Years"
 },
 {
 "id": "nct:NCT06050850",
@@ -647,10 +738,14 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Kansas",
 "United States|Missouri"
 ],
-"meta": "NCT06050850 · Recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "2 Years",
+"maxAge": "12 Years",
+"meta": "NCT06050850 · Study recruiting · Age range: 2 Years to 12 Years"
 },
 {
 "id": "nct:NCT05996185",
@@ -664,7 +759,13 @@
 "United States|Connecticut",
 "United States|New York"
 ],
-"meta": "NCT05996185 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05996185 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02727803",
@@ -677,7 +778,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT02727803 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "80 Years",
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
 },
 {
 "id": "nct:NCT07989202",
@@ -690,7 +798,13 @@
 "loc": [
 "Israel|"
 ],
-"meta": "NCT07989202 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07856758",
@@ -703,7 +817,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT07856758 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07856758 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06074666",
@@ -717,7 +837,12 @@
 "United States|Georgia",
 "United States|New York"
 ],
-"meta": "NCT06074666 · Recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "3 Years",
+"maxAge": "9 Years",
+"meta": "NCT06074666 · Study recruiting · Age range: 3 Years to 9 Years"
 },
 {
 "id": "nct:NCT06061094",
@@ -730,7 +855,13 @@
 "loc": [
 "Germany|"
 ],
-"meta": "NCT06061094 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "65 Years",
+"meta": "NCT06061094 · Study recruiting · Age range: 18 Years to 65 Years"
 },
 {
 "id": "nct:NCT01087333",
@@ -743,7 +874,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01087333 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01087333 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06289673",
@@ -761,7 +898,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT06289673 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "18 Years",
+"meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years"
 },
 {
 "id": "pmid:43140905",
@@ -769,6 +912,7 @@
 "title": "Dasatinib-based induction and blinatumomab + TKI consolidation/maintenance for BCR::ABL1 (+) ALL: BLISSPhALL study results.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140905/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Blood neoplasia · 2027 Jan",
 "c": {
 "au": [
@@ -801,6 +945,7 @@
 "title": "The gut microbiome in acute leukemia: dysbiosis, host interactions and clinical translations-a narrative review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140808/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "IScience · 2026 Dec 22",
 "c": {
 "au": [
@@ -831,6 +976,7 @@
 "title": "Immobilization of Novel l‑asparaginase Variants on Functionalized Multiwalled Carbon Nanotubes Improves Stability, Resistance to Proteolytic Degradation, and Prolonged Antileukemic Activities.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43123977/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "Bioconjugate chemistry · 2026 Dec 16",
 "c": {
 "au": [
@@ -860,6 +1006,7 @@
 "title": "Blood cancer diagnosis using deep learning a systematic literature review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43110667/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -889,6 +1036,7 @@
 "title": "[Corrigendum] Ginsenoside Rh2 and Rg3 inhibit cell proliferation and induce apoptosis by increasing mitochondrial reactive oxygen species in human leukemia Jurkat cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43102052/",
 "date": "2026-11-27",
+"pediatricQuery": false,
 "meta": "Molecular medicine reports · 2027 Jan",
 "c": {
 "au": [
@@ -921,6 +1069,7 @@
 "title": "Hypoxia- and time-conditioned supporters undergo staged metabolic remodeling across distinct leukemic contexts.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43085689/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "Life sciences · 2027 Jan 1",
 "c": {
 "au": [
@@ -949,6 +1098,7 @@
 "title": "Oncogenic mechanisms and therapeutic potential of SALL4 in hematological malignancies (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054821/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -979,6 +1129,7 @@
 "title": "First report of a KMT2A::FOXR1 rearrangement in B-cell acute lymphoblastic leukemia: a case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43053469/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Hematology (Amsterdam, Netherlands) · 2026 Dec 31",
 "c": {
 "au": [

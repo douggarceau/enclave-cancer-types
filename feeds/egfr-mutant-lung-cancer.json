@@ -1,6 +1,6 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-18T02:16Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43204792",
@@ -8,6 +8,7 @@
 "title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204792/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 17",
 "c": {
 "au": [
@@ -37,6 +38,7 @@
 "title": "Datopotamab Deruxtecan in Locally Advanced/Metastatic Urothelial Cancer and Metastatic Castration-resistant Prostate Cancer: Results from the Phase 1 TROPION‑PanTumor01 Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199333/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "European urology · 2026 Dec 16",
 "c": {
 "au": [
@@ -66,6 +68,7 @@
 "title": "Clinical Outcomes and Pathologic Characteristics of Surgically Resected EGFR-Mutant Non-Small Cell Lung Cancer According to the Consolidation-to-Tumor Ratio: Case-Control Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194446/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Journal of thoracic imaging · 2026 Dec 16",
 "c": {
 "au": [
@@ -104,7 +107,6 @@
 "United States|California",
 "United States|Colorado",
 "United States|Connecticut",
-"United States|Delaware",
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
@@ -114,8 +116,6 @@
 "United States|Indiana",
 "United States|Iowa",
 "United States|Kansas",
-"United States|Kentucky",
-"United States|Maryland",
 "United States|Massachusetts",
 "United States|Michigan",
 "United States|Minnesota",
@@ -127,23 +127,25 @@
 "United States|New Mexico",
 "United States|New York",
 "United States|North Carolina",
-"United States|North Dakota",
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
 "United States|Washington",
 "United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming"
+"United States|Wisconsin"
 ],
-"meta": "NCT04181060 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43190902",
@@ -151,6 +153,7 @@
 "title": "The impact of KRAS or EGFR mutations on the efficacy of immune checkpoint inhibitors in advanced non-small-cell lung cancer: a meta-analysis and systematic review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190902/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico · 2026 Dec 15",
 "c": {
 "au": [
@@ -178,6 +181,7 @@
 "title": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190313/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Nanoscale · 2026 Dec 15",
 "c": {
 "au": [
@@ -207,6 +211,7 @@
 "title": "EATON: A Phase I Investigator-Initiated Trial of Nazartinib (EGF816) and Trametinib in EGFR-Mutant Non-Small Cell Lung Cancer (AIO-TRK-0216).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43188864/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Cancer research communications · 2026 Dec 14",
 "c": {
 "au": [
@@ -240,7 +245,13 @@
 "label": "Trial update",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07941583 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "65 Years",
+"meta": "NCT07941583 · Not yet recruiting · Age range: 18 Years to 65 Years"
 },
 {
 "id": "pmid:43184808",
@@ -248,6 +259,7 @@
 "title": "The potential of natural products for overcoming EGFR-TKI resistance in EGFR-mutant NSCLC: a pharmacological and in silico-based drug discovery.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43184808/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Investigational new drugs · 2026 Dec 14",
 "c": {
 "au": [
@@ -279,7 +291,13 @@
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07990996 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07990996 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43180424",
@@ -287,6 +305,7 @@
 "title": "Primary Tumor Resection as a Time-Dependent Exposure in Stage IV EGFR-Mutant Lung Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180424/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Annals of surgical oncology · 2026 Dec 12",
 "c": {
 "au": [
@@ -313,6 +332,7 @@
 "title": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172360/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "The Journal of biological chemistry · 2026 Dec 11",
 "c": {
 "au": [
@@ -342,6 +362,7 @@
 "title": "Targeting HDAC1 Overcomes Osimertinib Resistance and Triggers Immune Remodeling in Non-Small-Cell Lung Cancer via the STAT3-CSN3-PD-L1 Axis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168808/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Cancer communications (London, England) · 2026",
 "c": {
 "au": [
@@ -372,6 +393,7 @@
 "title": "Metabolic reprogramming in advanced EGFR-mutant non-small cell lung cancer: Resistance mechanisms, therapeutic vulnerabilities, and translational challenges.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166776/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Critical reviews in oncology/hematology · 2026 Dec 10",
 "c": {
 "au": [
@@ -403,6 +425,7 @@
 "title": "Discovery and structure-activity relationship of 2,4-diaminopyrimidine derivatives possessing oxadiazoles moiety via a PLK1/EGFR dual-target strategy to overcome osimertinib acquired resistance.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166144/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "European journal of medicinal chemistry · 2026 Dec 9",
 "c": {
 "au": [
@@ -432,6 +455,7 @@
 "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43139028/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "Cancer cell · 2026 Dec 14",
 "c": {
 "au": [
@@ -467,7 +491,13 @@
 "loc": [
 "Vietnam|Ho Chi Minh"
 ],
-"meta": "NCT07911449 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07911449 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05870319",
@@ -480,7 +510,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT05870319 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05870319 · Active, not recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT04545710",
@@ -493,7 +529,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT04545710 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04545710 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03667820",
@@ -507,7 +549,13 @@
 "United States|California",
 "United States|Texas"
 ],
-"meta": "NCT03667820 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT03667820 · Active, not recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT03122717",
@@ -520,7 +568,13 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT03122717 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03122717 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05142189",
@@ -547,7 +601,13 @@
 "Turkey (Türkiye)|",
 "United Kingdom|"
 ],
-"meta": "NCT05142189 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05142189 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43077812",
@@ -555,6 +615,7 @@
 "title": "Discovery of HC9591, a selective macrocyclic EGFR (C797S) inhibitor with brain exposure in rats.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43077812/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "European journal of medicinal chemistry · 2027 Jan 15",
 "c": {
 "au": [
@@ -607,7 +668,13 @@
 "Thailand|Bangkok Metropolis",
 "Thailand|Changwat Songkhla"
 ],
-"meta": "NCT07699328 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07699328 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43054699",
@@ -615,6 +682,7 @@
 "title": "Immunohistochemistry-quantified EGFR mutant protein expression percentage outperforms next-generation sequencing-derived mutational abundance for predicting tyrosine kinase inhibitor efficacy in non-small cell lung cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054699/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -653,7 +721,13 @@
 "South Korea|",
 "Taiwan|"
 ],
-"meta": "NCT07462377 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07462377 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05257967",
@@ -666,7 +740,13 @@
 "loc": [
 "Canada|British Columbia"
 ],
-"meta": "NCT05257967 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05257967 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07874490",
@@ -679,7 +759,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT07874490 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07874490 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07028489",
@@ -695,10 +781,15 @@
 "United States|Idaho",
 "United States|Illinois",
 "United States|New Mexico",
-"United States|Pennsylvania",
 "United States|Texas"
 ],
-"meta": "NCT07028489 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07028489 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04780568",
@@ -711,7 +802,13 @@
 "loc": [
 "United States|Ohio"
 ],
-"meta": "NCT04780568 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06106802",
@@ -724,7 +821,13 @@
 "loc": [
 "South Korea|Gangnam-gu"
 ],
-"meta": "NCT06106802 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "",
+"meta": "NCT06106802 · Study recruiting · Age range: 19 Years or older"
 },
 {
 "id": "nct:NCT07738172",
@@ -737,7 +840,13 @@
 "loc": [
 "Taiwan|Taipei City"
 ],
-"meta": "NCT07738172 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07738172 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07806604",
@@ -751,7 +860,13 @@
 "China|Beijing Municipality",
 "China|Shanghai Municipality"
 ],
-"meta": "NCT07806604 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07806604 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07535437",
@@ -765,7 +880,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT07535437 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07535437 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07348965",
@@ -778,7 +899,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT07348965 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07348965 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT04762199",
@@ -791,7 +918,13 @@
 "loc": [
 "United States|Georgia"
 ],
-"meta": "NCT04762199 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04762199 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05805631",
@@ -804,7 +937,13 @@
 "loc": [
 "Taiwan|Taiwan"
 ],
-"meta": "NCT05805631 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "20 Years",
+"maxAge": "",
+"meta": "NCT05805631 · Study recruiting · Age range: 20 Years or older"
 },
 {
 "id": "nct:NCT07362940",
@@ -817,7 +956,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07362940 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07362940 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT07323056",
@@ -830,7 +975,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07323056 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07323056 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07092202",
@@ -843,7 +994,13 @@
 "loc": [
 "China|Hubei"
 ],
-"meta": "NCT07092202 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07092202 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06924398",
@@ -856,7 +1013,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT06924398 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT06924398 · Study recruiting · Age range: 18 Years to 75 Years"
 }
 ]
 }

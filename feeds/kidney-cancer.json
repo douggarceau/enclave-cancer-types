@@ -1,6 +1,6 @@
 {
 "name": "Kidney Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43204505",
@@ -8,6 +8,7 @@
 "title": "UPFRONT CYTOREDUCTIVE NEPHRECTOMY WITH DEFERRED SYSTEMIC THERAPY FOR DE-NOVO METASTATIC RENAL CELL CARCINOMA.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204505/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "The Journal of urology · 2026 Dec 17",
 "c": {
 "au": [
@@ -42,7 +43,14 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT08001188 · Not yet recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT08001188 · Not yet recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07999459",
@@ -55,7 +63,13 @@
 "loc": [
 "China|Beijing Municipality"
 ],
-"meta": "NCT07999459 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07999459 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07990346",
@@ -66,7 +80,13 @@
 "label": "Trial update",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07990346 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT07990346 · Not yet recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT07590310",
@@ -79,7 +99,13 @@
 "loc": [
 "China|Haidian"
 ],
-"meta": "NCT07590310 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07590310 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT05239533",
@@ -93,7 +119,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT05239533 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05239533 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07307157",
@@ -106,7 +138,14 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT07307157 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07307157 · Completed · Age range: check registry"
 },
 {
 "id": "nct:NCT07195682",
@@ -117,27 +156,23 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Colorado",
 "United States|Massachusetts",
-"United States|Michigan",
 "United States|New York",
 "United States|Pennsylvania",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Washington",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
 "Canada|Alberta",
-"France|Aquitaine",
-"France|Nan",
 "France|Val-de-Marne",
-"Italy|",
 "Spain|Andalusia",
-"Spain|Barcelona [Barcelona]",
-"United Kingdom|"
+"Spain|Barcelona [Barcelona]"
 ],
-"meta": "NCT07195682 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07195682 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06722807",
@@ -150,7 +185,13 @@
 "loc": [
 "United States|Florida"
 ],
-"meta": "NCT06722807 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06722807 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03866382",
@@ -164,18 +205,14 @@
 "United States|Alabama",
 "United States|Alaska",
 "United States|Arizona",
-"United States|Arkansas",
 "United States|California",
-"United States|Colorado",
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
 "United States|Idaho",
 "United States|Illinois",
-"United States|Indiana",
 "United States|Iowa",
 "United States|Kansas",
-"United States|Kentucky",
 "United States|Louisiana",
 "United States|Maryland",
 "United States|Massachusetts",
@@ -185,11 +222,9 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|Nebraska",
-"United States|Nevada",
 "United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
-"United States|North Dakota",
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Oregon",
@@ -198,11 +233,15 @@
 "United States|Tennessee",
 "United States|Texas",
 "United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Puerto Rico|"
+"United States|Wisconsin"
 ],
-"meta": "NCT03866382 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03698994",
@@ -254,7 +293,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03698994 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "nct:NCT07510334",
@@ -267,7 +312,13 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT07510334 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07510334 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07301827",
@@ -280,7 +331,13 @@
 "loc": [
 "China|Hubei"
 ],
-"meta": "NCT07301827 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07301827 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06965192",
@@ -293,7 +350,13 @@
 "loc": [
 "United States|North Carolina"
 ],
-"meta": "NCT06965192 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06965192 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06926374",
@@ -306,7 +369,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT06926374 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT06302569",
@@ -319,7 +388,13 @@
 "loc": [
 "Italy|"
 ],
-"meta": "NCT06302569 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06302569 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00033137",
@@ -332,7 +407,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00033137 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT00033137 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "nct:NCT00001238",
@@ -345,7 +427,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00001238 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "pmid:43182305",
@@ -353,6 +442,7 @@
 "title": "Multidisciplinary resection of a renal cell carcinoma with cavoatrial tumor thrombus using cardiopulmonary bypass and deep hypothermic circulatory arrest.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43182305/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Journal of vascular surgery cases and innovative techniques · 2027 Feb",
 "c": {
 "au": [
@@ -390,7 +480,14 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT07814872 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07814872 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07297667",
@@ -405,7 +502,14 @@
 "Canada|Ontario",
 "Canada|Quebec"
 ],
-"meta": "NCT07297667 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "",
+"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older"
 },
 {
 "id": "nct:NCT07227402",
@@ -525,7 +629,13 @@
 "United Kingdom|Nottinghamshire",
 "United Kingdom|"
 ],
-"meta": "NCT07227402 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07227402 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43180638",
@@ -533,6 +643,7 @@
 "title": "Integrated evaluation of the CCCTC-binding factor across digestive system cancers reveals diagnostic, prognostic, and immune associations.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180638/",
 "date": "2026-12-13",
+"pediatricQuery": false,
 "meta": "3 Biotech · 2027 Jan",
 "c": {
 "au": [
@@ -563,6 +674,7 @@
 "title": "Lenvatinib plus Pembrolizumab Versus Sunitinib in Patients with Advanced Renal Cell Carcinoma with or without Bone Metastases: Analysis of the CLEAR Trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169522/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "European urology open science · 2027 Jan",
 "c": {
 "au": [
@@ -598,7 +710,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT06198296 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "21 Years",
+"meta": "NCT06198296 · Study recruiting · Age range: up to 21 Years"
 },
 {
 "id": "nct:NCT05969496",
@@ -611,7 +729,13 @@
 "loc": [
 "United States|Colorado"
 ],
-"meta": "NCT05969496 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05969496 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01109394",
@@ -622,13 +746,16 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Maryland",
-"United States|New York",
-"United States|North Carolina"
+"United States|Maryland"
 ],
-"meta": "NCT01109394 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Weeks",
+"maxAge": "",
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older"
 },
 {
 "id": "pmid:43164074",
@@ -636,6 +763,7 @@
 "title": "Editorial Comments to Cabozantinib Monotherapy for Metastatic Renal Cell Carcinoma Involving Hemodialysis: Two Case Reports.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164074/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "IJU case reports · 2027 Jan",
 "c": {
 "au": [
@@ -668,7 +796,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT07714018 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07714018 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04895709",
@@ -682,8 +816,6 @@
 "United States|California",
 "United States|Iowa",
 "United States|New Jersey",
-"United States|New York",
-"United States|Oregon",
 "United States|Tennessee",
 "United States|Texas",
 "Australia|New South Wales",
@@ -691,11 +823,8 @@
 "Australia|Victoria",
 "Australia|Western Australia",
 "Canada|Alberta",
-"Canada|British Columbia",
 "Canada|Ontario",
 "Canada|Quebec",
-"Canada|",
-"Germany|Baden-Wurttemberg",
 "Germany|",
 "Israel|Central District",
 "Israel|Northern District",
@@ -709,7 +838,13 @@
 "Spain|Madrid, Comunidad de",
 "Spain|"
 ],
-"meta": "NCT04895709 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04895709 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02402244",
@@ -772,7 +907,6 @@
 "Australia|New South Wales",
 "Australia|Queensland",
 "Australia|South Australia",
-"Australia|Tasmania",
 "Australia|Victoria",
 "Australia|Western Australia",
 "Canada|Alberta",
@@ -786,10 +920,15 @@
 "Canada|",
 "New Zealand|Auckland",
 "New Zealand|",
-"Puerto Rico|",
-"Saudi Arabia|"
+"Puerto Rico|"
 ],
-"meta": "NCT02402244 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years"
 },
 {
 "id": "pmid:43150948",
@@ -797,6 +936,7 @@
 "title": "Corrigendum to \"NDC80 status pinpoints mitotic kinase inhibitors as emerging therapeutic options in clear cell renal cell carcinoma\" [iScience 26 (2023) 106531].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43150948/",
 "date": "2026-12-08",
+"pediatricQuery": false,
 "meta": "IScience · 2026 Dec 22",
 "c": {
 "au": [
@@ -834,7 +974,13 @@
 "loc": [
 "Denmark|"
 ],
-"meta": "NCT06145139 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06145139 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43135755",
@@ -842,6 +988,7 @@
 "title": "Time-of-day of Immune Checkpoint Inhibitor Administration in Patients with Metastatic Clear Cell Renal Cell Carcinoma: The \"Tic-Tac\" Observational Retrospective Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43135755/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "European urology open science · 2027 Jan",
 "c": {
 "au": [
@@ -872,6 +1019,7 @@
 "title": "Fumarate hydratase-deficient uterine leiomyomas: a case control study of clinical presentation, surgical outcomes, and genetic evaluation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43110497/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "European journal of obstetrics, gynecology, and reproductive biology · 2027 Jan",
 "c": {
 "au": [
@@ -900,6 +1048,7 @@
 "title": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning, multi-omics and single-cell study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43106868/",
 "date": "2026-11-29",
+"pediatricQuery": false,
 "meta": "Cytotechnology · 2027 Feb",
 "c": {
 "au": [
@@ -930,6 +1079,7 @@
 "title": "Gallbladder Metastasis From Renal Cell Carcinoma Occurring Thirteen Years after Nephrectomy: A Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43080078/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "The Tokai journal of experimental and clinical medicine · 2026 Dec 20",
 "c": {
 "au": [
@@ -962,6 +1112,7 @@
 "title": "RNA-defined R-loop-associated malignant-cell states are accompanied by chromatin and antigen-presentation remodeling in clear cell renal cell carcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43077966/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -992,6 +1143,7 @@
 "title": "Impact of Concomitant Medication Use on Treatment Outcomes in Patients with Renal Cell Carcinoma Treated with Immune Checkpoint Inhibitors.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43067901/",
 "date": "2026-11-22",
+"pediatricQuery": false,
 "meta": "Journal of immunotherapy and precision oncology · 2027 Feb",
 "c": {
 "au": [
@@ -1022,6 +1174,7 @@
 "title": "Glutamine metabolic reprogramming remodels the immunosuppressive microenvironment and modulates immunotherapy response in renal cell carcinoma (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43059384/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Oncology reports · 2027 Jan",
 "c": {
 "au": [
@@ -1054,6 +1207,7 @@
 "title": "Beyond KEYNOTE-564 eligibility: A clinical decision aid to refine selection for adjuvant pembrolizumab in clear cell renal cell carcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43045592/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Urologic oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1083,6 +1237,7 @@
 "title": "Collecting duct carcinoma of the kidney presenting as hydronephrosis with renal calculi: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43041956/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Urology case reports · 2027 Jan",
 "c": {
 "au": [

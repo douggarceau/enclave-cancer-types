@@ -1,6 +1,6 @@
 {
 "name": "Ewing Sarcoma",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43201812",
@@ -8,6 +8,7 @@
 "title": "Sacral Ewing sarcoma presenting as progressive radiculopathy: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201812/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Radiology case reports · 2027 Jan-Feb",
 "c": {
 "au": [
@@ -40,6 +41,7 @@
 "title": "Extra-Osseous Ewing Sarcoma of the Sciatic Nerve, A Rare Peripheral Nerve Tumor: Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201479/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Clinical case reports · 2026 Dec",
 "c": {
 "au": [
@@ -74,7 +76,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT06029218 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06029218 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03698994",
@@ -126,7 +134,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03698994 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "nct:NCT00180947",
@@ -139,7 +153,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT00180947 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "25 Years",
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
 },
 {
 "id": "pmid:43190066",
@@ -147,6 +167,7 @@
 "title": "Management Challenges of Primary Bone Tumors in East Africa: A Narrative Review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190066/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Cancer management and research · 2026",
 "c": {
 "au": [
@@ -179,6 +200,7 @@
 "title": "Correction: An inducible ectopic expression system of EWSR1-FLI1 as a tool for understanding Ewing sarcoma oncogenesis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43185967/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "PloS one · 2026",
 "c": {
 "au": [
@@ -234,7 +256,13 @@
 "United States|Wisconsin",
 "Canada|Quebec"
 ],
-"meta": "NCT06541262 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "30 Years",
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years"
 },
 {
 "id": "nct:NCT04851119",
@@ -263,7 +291,13 @@
 "United States|Texas",
 "United States|Washington"
 ],
-"meta": "NCT04851119 · Suspended"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "30 Years",
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
 },
 {
 "id": "nct:NCT02243605",
@@ -276,7 +310,14 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT02243605 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT00186992",
@@ -289,7 +330,13 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT00186992 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years"
 },
 {
 "id": "pmid:43181506",
@@ -297,6 +344,7 @@
 "title": "Cycling hypoxia rewires mitochondrial fitness and redox remodelling to drive radioresistance in Ewing sarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181506/",
 "date": "2026-12-13",
+"pediatricQuery": false,
 "meta": "Cell death & disease · 2026 Dec 13",
 "c": {
 "au": [
@@ -327,6 +375,7 @@
 "title": "CHK1-targeted therapies in bone and soft tissue sarcomas: Preclinical rationale and emerging therapeutic potential.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180030/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Critical reviews in oncology/hematology · 2026 Dec 12",
 "c": {
 "au": [
@@ -358,6 +407,7 @@
 "title": "Growth Differentiation Factor 15 (GDF15) Tumor Expression as a Potential Prognostic Biomarker in Pediatric Brain and Solid Tumors.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43167232/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Pediatric blood & cancer · 2026 Dec 10",
 "c": {
 "au": [
@@ -388,6 +438,7 @@
 "title": "Tackling the purification of soluble and active Ewing sarcoma fusion protein EWS::FLI1.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166649/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Protein expression and purification · 2026 Dec 10",
 "c": {
 "au": [
@@ -432,7 +483,13 @@
 "United States|Ohio",
 "United States|Tennessee"
 ],
-"meta": "NCT02945800 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "30 Years",
+"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years"
 },
 {
 "id": "pmid:43161291",
@@ -440,6 +497,7 @@
 "title": "Dynamic oncogene activity metabolically reprograms the tryptophan-kynurenine-AHR axis driving immune evasion and tumor progression in Ewing sarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161291/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Signal transduction and targeted therapy · 2026 Dec 10",
 "c": {
 "au": [
@@ -470,6 +528,7 @@
 "title": "From Developmental Arrest to Genomic Chaos: How Genomic Alterations Shape Tumor Behavior and Prognosis in Rhabdomyosarcoma Ewing Sarcoma and Osteosarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43158936/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Current oncology reports · 2026 Dec 9",
 "c": {
 "au": [
@@ -497,6 +556,7 @@
 "title": "Ewing Sarcoma Diagnosed in a Child With Chronic Nonbacterial Osteomyelitis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43158406/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Pediatric blood & cancer · 2026 Dec 9",
 "c": {
 "au": [
@@ -524,6 +584,7 @@
 "title": "Clear Cell Sarcoma: Recognizing a Rare and Aggressive Mimic.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43157205/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Case reports in oncological medicine · 2026",
 "c": {
 "au": [
@@ -553,6 +614,7 @@
 "title": "Primary extraskeletal extradural spinal Ewing's sarcoma in children.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43154619/",
 "date": "2026-12-08",
+"pediatricQuery": false,
 "meta": "BMJ case reports · 2026 Dec 8",
 "c": {
 "au": [
@@ -580,6 +642,7 @@
 "title": "Response to the letter Re: \"Treatment effect heterogeneity of radiotherapy in localized Ewing sarcoma: A secondary analysis of the EURO-E.W.I.N.G. 99 and Ewing 2008 trial\".",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43148228/",
 "date": "2026-12-07",
+"pediatricQuery": false,
 "meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan",
 "c": {
 "au": [
@@ -613,7 +676,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT04671693 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "65 Years",
+"meta": "NCT04671693 · Active, not recruiting · Age range: 18 Years to 65 Years"
 },
 {
 "id": "nct:NCT06526897",
@@ -624,7 +693,14 @@
 "label": "Trial update",
 "st": "WITHDRAWN",
 "loc": [],
-"meta": "NCT06526897 · Withdrawn"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "85 Years",
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
 },
 {
 "id": "pmid:43126495",
@@ -632,6 +708,7 @@
 "title": "Ewing sarcoma in newborns and infants in the first year of life: a comprehensive review of the literature.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43126495/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "Expert review of anticancer therapy · 2026 Dec 10",
 "c": {
 "au": [
@@ -668,7 +745,13 @@
 "loc": [
 "China|Beijing Municipality"
 ],
-"meta": "NCT07066982 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "21 Years",
+"maxAge": "90 Years",
+"meta": "NCT07066982 · Study recruiting · Age range: 21 Years to 90 Years"
 },
 {
 "id": "nct:NCT06796543",
@@ -683,7 +766,13 @@
 "United States|Maryland",
 "United States|Minnesota"
 ],
-"meta": "NCT06796543 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "39 Years",
+"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years"
 },
 {
 "id": "nct:NCT06709495",
@@ -698,7 +787,13 @@
 "United States|Massachusetts",
 "United States|Pennsylvania"
 ],
-"meta": "NCT06709495 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "49 Years",
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years"
 },
 {
 "id": "nct:NCT07321912",
@@ -714,7 +809,13 @@
 "United States|Pennsylvania",
 "United States|Tennessee"
 ],
-"meta": "NCT07321912 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "50 Years",
+"meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years"
 },
 {
 "id": "nct:NCT06465199",
@@ -738,7 +839,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT06465199 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "26 Years",
+"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
 },
 {
 "id": "nct:NCT01050296",
@@ -751,7 +858,13 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT01050296 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years"
 },
 {
 "id": "nct:NCT07197554",
@@ -767,7 +880,14 @@
 "United States|New York",
 "United States|Texas"
 ],
-"meta": "NCT07197554 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT07197554 · Study recruiting · Age range: 16 Years or older"
 },
 {
 "id": "nct:NCT05734066",
@@ -792,7 +912,13 @@
 "United States|Texas",
 "Canada|Ontario"
 ],
-"meta": "NCT05734066 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "30 Years",
+"meta": "NCT05734066 · Study recruiting · Age range: 2 Years to 30 Years"
 },
 {
 "id": "nct:NCT06839703",
@@ -804,12 +930,17 @@
 "st": "RECRUITING",
 "loc": [
 "Germany|Lower Saxony",
-"Germany|Mecklenburg-Vorpommern",
 "Germany|North Rhine-Westfalia",
-"Germany|Rhineland-Palatinate",
-"Germany|State of Berlin"
+"Germany|Rhineland-Palatinate"
 ],
-"meta": "NCT06839703 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "",
+"meta": "NCT06839703 · Study recruiting · Age range: 12 Months or older"
 },
 {
 "id": "nct:NCT06395103",
@@ -840,7 +971,6 @@
 "Australia|Queensland",
 "Australia|Victoria",
 "Belgium|Oost-Vlaanderen",
-"Brazil|Paraná",
 "Brazil|Rio Grande do Sul",
 "Brazil|São Paulo",
 "Canada|Alberta",
@@ -885,7 +1015,13 @@
 "United Kingdom|Surrey",
 "United Kingdom|"
 ],
-"meta": "NCT06395103 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "25 Years",
+"meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years"
 },
 {
 "id": "nct:NCT07297979",
@@ -908,7 +1044,14 @@
 "Australia|Victoria",
 "Australia|Western Australia"
 ],
-"meta": "NCT07297979 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT07297979 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "nct:NCT02508038",
@@ -921,7 +1064,13 @@
 "loc": [
 "United States|Wisconsin"
 ],
-"meta": "NCT02508038 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "7 Months",
+"maxAge": "21 Years",
+"meta": "NCT02508038 · Study recruiting · Age range: 7 Months to 21 Years"
 },
 {
 "id": "nct:NCT06571734",
@@ -934,7 +1083,13 @@
 "loc": [
 "United States|Illinois"
 ],
-"meta": "NCT06571734 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06571734 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02013336",
@@ -950,7 +1105,13 @@
 "United States|Texas",
 "United States|Wisconsin"
 ],
-"meta": "NCT02013336 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "20 Years",
+"meta": "NCT02013336 · Study recruiting · Age range: 12 Months to 20 Years"
 },
 {
 "id": "nct:NCT05968768",
@@ -961,10 +1122,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"Poland|Mazowian",
-"Poland|"
+"Poland|Mazowian"
 ],
-"meta": "NCT05968768 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "21 Years",
+"meta": "NCT05968768 · Study recruiting · Age range: 2 Years to 21 Years"
 },
 {
 "id": "nct:NCT07188532",
@@ -978,7 +1144,14 @@
 "United States|Arizona",
 "United States|Minnesota"
 ],
-"meta": "NCT07188532 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT07188532 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "nct:NCT07194044",
@@ -991,18 +1164,23 @@
 "loc": [
 "United States|Alabama",
 "United States|Arizona",
-"United States|Connecticut",
 "United States|Florida",
 "United States|Georgia",
 "United States|Kentucky",
-"United States|Michigan",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
 "United States|Tennessee",
 "United States|Utah"
 ],
-"meta": "NCT07194044 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "",
+"meta": "NCT07194044 · Study recruiting · Age range: 1 Year or older"
 },
 {
 "id": "nct:NCT06926283",
@@ -1017,7 +1195,13 @@
 "China|Zhejiang",
 "China|"
 ],
-"meta": "NCT06926283 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT06926283 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT03715933",
@@ -1028,11 +1212,9 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Arizona",
 "United States|California",
 "United States|Colorado",
 "United States|Georgia",
-"United States|Illinois",
 "United States|Michigan",
 "United States|New York",
 "United States|Ohio",
@@ -1047,7 +1229,14 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT03715933 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "85 Years",
+"meta": "NCT03715933 · Study recruiting · Age range: 12 Years to 85 Years"
 }
 ]
 }

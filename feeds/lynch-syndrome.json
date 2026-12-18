@@ -1,6 +1,6 @@
 {
 "name": "Lynch Syndrome",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43200578",
@@ -8,6 +8,7 @@
 "title": "Screening and early detection of gynecologic cancers in women with hereditary cancer syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200578/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics · 2026 Dec 16",
 "c": {
 "au": [
@@ -39,6 +40,7 @@
 "title": "Clinical practice of universal screening and genetic testing for Lynch syndrome using MMR IHC testing: a single-center prospective study in Japan.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197051/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Familial cancer · 2026 Dec 16",
 "c": {
 "au": [
@@ -68,6 +70,7 @@
 "title": "Inflammatory rhabdomyoblastic tumour: clinicopathological analysis, including rhabdomyosarcomatous transformation in patients with Lynch syndrome.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194584/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Histopathology · 2026 Dec 15",
 "c": {
 "au": [
@@ -98,6 +101,7 @@
 "title": "From genetic risk to sustained prevention: Implementing surveillance and adherence in high-risk cancer populations.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191070/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "Tumori · 2026 Dec 15",
 "c": {
 "au": [
@@ -129,6 +133,7 @@
 "title": "Patient-level detection gains and number needed to scope in AI-assisted Lynch syndrome surveillance.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43187314/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver · 2026 Dec 14",
 "c": {
 "au": [
@@ -156,6 +161,7 @@
 "title": "Participant experiences of the DNA Screen nationwide adult genomic screening pilot.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43182866/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Genetics in medicine : official journal of the American College of Medical Genetics · 2026 Dec 14",
 "c": {
 "au": [
@@ -186,6 +192,7 @@
 "title": "Family History of Cancer, Features Suggestive of Lynch Syndrome and Self-Reported Dietary Habits in Patients Treated for Colorectal Cancer in Western Romania: A Single-Centre Questionnaire Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43174527/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Diagnostics (Basel, Switzerland) · 2026 Dec 4",
 "c": {
 "au": [
@@ -216,6 +223,7 @@
 "title": "RNA and long-read sequencing establish the pathogenicity of an MSH2 exons 1-6 duplication: Characterisation of a potential UK founder mutation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171987/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Cancer genetics · 2026 Dec 3",
 "c": {
 "au": [
@@ -251,7 +259,13 @@
 "loc": [
 "United States|Michigan"
 ],
-"meta": "NCT07542405 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07542405 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43164098",
@@ -259,6 +273,7 @@
 "title": "Atypical Prenatal cfDNA Results Prompt Discovery of an Adrenal Neuroblastoma in a Pregnant Patient With Lynch Syndrome.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43164098/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "American journal of medical genetics. Part A · 2026 Dec 10",
 "c": {
 "au": [
@@ -290,6 +305,7 @@
 "title": "Microsatellite instability testing in gastrointestinal cancers: current standards, challenges and future directions.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43163837/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "ESMO gastrointestinal oncology · 2026 Dec",
 "c": {
 "au": [
@@ -319,6 +335,7 @@
 "title": "Malignant gastrocolic fistula with jejunal invasion revealing confirmed Lynch syndrome: a case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43157856/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "International journal of surgery case reports · 2026 Dec",
 "c": {
 "au": [
@@ -351,6 +368,7 @@
 "title": "Medullary carcinoma presenting as an obstructive colonic mass requiring emergency surgery: a case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43157559/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "International journal of surgery case reports · 2026 Dec",
 "c": {
 "au": [
@@ -385,7 +403,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03805919 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "30 Years",
+"maxAge": "75 Years",
+"meta": "NCT03805919 · Study recruiting · Age range: 30 Years to 75 Years"
 },
 {
 "id": "pmid:43143445",
@@ -393,6 +417,7 @@
 "title": "Beyond adenoma positivity: Clarifying the incremental value of artificial intelligence in lynch syndrome surveillance.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43143445/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver · 2026 Dec 5",
 "c": {
 "au": [
@@ -421,6 +446,7 @@
 "title": "Tumor-Proximal Cell-Free DNA Sequencing Enables Sensitive Detection of Endometrial Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43138530/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "JCO precision oncology · 2026 Dec",
 "c": {
 "au": [
@@ -450,6 +476,7 @@
 "title": "Intramucosal Adenocarcinoma in a Colonic Urinary Conduit in a Patient With Lynch Syndrome.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43135860/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "ACG case reports journal · 2026 Dec",
 "c": {
 "au": [
@@ -486,7 +513,13 @@
 "loc": [
 "United States|North Carolina"
 ],
-"meta": "NCT07304063 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07304063 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05419011",
@@ -510,7 +543,13 @@
 "United States|Texas",
 "Puerto Rico|"
 ],
-"meta": "NCT05419011 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05419011 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02978625",
@@ -538,7 +577,13 @@
 "United States|Texas",
 "United States|Utah"
 ],
-"meta": "NCT02978625 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02978625 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02912559",
@@ -603,7 +648,14 @@
 "Germany|",
 "Puerto Rico|"
 ],
-"meta": "NCT02912559 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT02912559 · Active, not recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT07937696",
@@ -620,7 +672,13 @@
 "United States|Pennsylvania",
 "United States|Texas"
 ],
-"meta": "NCT07937696 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07937696 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07811193",
@@ -631,97 +689,30 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Arizona",
-"United States|Michigan",
-"United States|West Virginia",
 "Argentina|Buenos Aires",
-"Argentina|Córdoba Province",
-"Argentina|Río Negro Province",
-"Argentina|Santa Fe Province",
-"Belgium|Brussels Capital",
-"Belgium|Flemish Brabant",
-"Belgium|Hainaut",
-"Belgium|Oost-Vlaaanderen",
-"Belgium|West-Vlaanderen",
-"Brazil|Espírito Santo",
-"Brazil|Goiás",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"China|Anhui",
 "China|Beijing Municipality",
-"China|Fujian",
 "China|Guangdong",
-"China|Heilongjiang",
-"China|Hubei",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Sichuan",
-"China|Yunnan",
 "China|Zhejiang",
-"France|Bourgogne-Franche-Comté",
-"France|Brittany Region",
-"France|Provence-Alpes-Côte d'Azur Region",
-"Germany|Baden-Wurttemberg",
-"Germany|Bavaria",
-"Germany|Free and Hanseatic City of Hamburg",
-"Germany|Hesse",
-"Germany|Lower Saxony",
-"Germany|North Rhine-Westphalia",
-"Germany|State of Berlin",
-"Greece|Attica",
-"Greece|Thessaloniki",
-"Greece|",
 "Hong Kong|Hong Kong SAR",
 "Hong Kong|Kowloon",
-"Hong Kong|New Territories",
-"Italy|Campania",
-"Italy|Lazio",
-"Italy|Lombardy",
-"Italy|Milan",
 "Malaysia|Kuala Lumpur",
-"Malaysia|Pulau Pinang",
 "Malaysia|Sabah",
 "Malaysia|Sarawak",
 "Malaysia|Selangor",
-"Mexico|Jalisco",
-"Mexico|Mexico City",
-"Mexico|Nuevo León",
-"Netherlands|South Holland",
-"Poland|Greater Poland Voivodeship",
-"Poland|Lesser Poland Voivodeship",
-"Poland|Lower Silesian Voivodeship",
-"Poland|Masovian Voivodeship",
-"Poland|Opole Voivodeship",
-"Poland|Podkarpackie Voivodeship",
-"Poland|Podlaskie Voivodeship",
-"Poland|Łódź Voivodeship",
-"Portugal|Beira Litoral",
-"Portugal|Lisbon District",
-"Portugal|Porto District",
 "Singapore|Singapore",
 "South Korea|Gyeonggi-do",
 "South Korea|Seoul",
-"Spain|A Coruña",
-"Spain|Barcelona",
-"Spain|Catalonia",
-"Spain|Madrid",
-"Spain|Málaga",
-"Spain|Valencia",
-"Switzerland|Canton of Zurich",
-"Taiwan|Kaohsiung",
-"Taiwan|Keelung",
-"Taiwan|Taichung",
 "Taiwan|Tainan",
 "Taiwan|Taipei",
-"Turkey (Türkiye)|Ankara",
-"Turkey (Türkiye)|Edirne",
-"Turkey (Türkiye)|Gaziantep",
-"Turkey (Türkiye)|Istanbul",
-"Turkey (Türkiye)|Samsun",
-"United Kingdom|Greater London",
-"United Kingdom|West Midlands"
+"United Kingdom|Greater London"
 ],
-"meta": "NCT07811193 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07811193 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07936682",
@@ -732,7 +723,13 @@
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07936682 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07936682 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05129605",
@@ -745,7 +742,13 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT05129605 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "35 Years",
+"maxAge": "",
+"meta": "NCT05129605 · Study recruiting · Age range: 35 Years or older"
 },
 {
 "id": "nct:NCT05411718",
@@ -758,7 +761,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT05411718 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05411718 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06898996",
@@ -773,7 +782,13 @@
 "United States|Michigan",
 "United States|New York"
 ],
-"meta": "NCT06898996 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "20 Years",
+"maxAge": "80 Years",
+"meta": "NCT06898996 · Study recruiting · Age range: 20 Years to 80 Years"
 },
 {
 "id": "nct:NCT02705846",
@@ -786,7 +801,13 @@
 "loc": [
 "United Kingdom|Surrey"
 ],
-"meta": "NCT02705846 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02705846 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02000089",
@@ -805,7 +826,13 @@
 "United States|Ohio",
 "United States|Pennsylvania"
 ],
-"meta": "NCT02000089 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02000089 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05772130",
@@ -818,7 +845,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT05772130 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05772130 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06726642",
@@ -835,7 +868,14 @@
 "Canada|Ontario",
 "Canada|Quebec"
 ],
-"meta": "NCT06726642 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "90 Years",
+"meta": "NCT06726642 · Study recruiting · Age range: up to 90 Years"
 },
 {
 "id": "nct:NCT07411599",
@@ -848,7 +888,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT07411599 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07411599 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03702309",
@@ -861,7 +907,13 @@
 "loc": [
 "Canada|Ontario"
 ],
-"meta": "NCT03702309 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03702309 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07194551",
@@ -874,7 +926,13 @@
 "loc": [
 "Canada|British Columbia"
 ],
-"meta": "NCT07194551 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "30 Years",
+"maxAge": "",
+"meta": "NCT07194551 · Study recruiting · Age range: 30 Years or older"
 },
 {
 "id": "nct:NCT05410977",
@@ -886,7 +944,6 @@
 "st": "RECRUITING",
 "loc": [
 "United States|Arizona",
-"United States|California",
 "United States|Colorado",
 "United States|Florida",
 "United States|Massachusetts",
@@ -894,7 +951,13 @@
 "United States|Pennsylvania",
 "United States|Washington"
 ],
-"meta": "NCT05410977 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05410977 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07106359",
@@ -907,7 +970,13 @@
 "loc": [
 "United States|Alabama"
 ],
-"meta": "NCT07106359 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07106359 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04494945",
@@ -920,7 +989,13 @@
 "loc": [
 "United States|Oregon"
 ],
-"meta": "NCT04494945 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04494945 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06914726",
@@ -933,7 +1008,13 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT06914726 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06914726 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02012699",
@@ -963,7 +1044,13 @@
 "United States|Ohio",
 "United States|Wisconsin"
 ],
-"meta": "NCT02012699 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "110 Years",
+"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years"
 },
 {
 "id": "nct:NCT07201012",
@@ -976,7 +1063,14 @@
 "loc": [
 "France|Gard"
 ],
-"meta": "NCT07201012 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07201012 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT03050268",
@@ -989,7 +1083,14 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT03050268 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03050268 · Study recruiting · Age range: check registry"
 }
 ]
 }

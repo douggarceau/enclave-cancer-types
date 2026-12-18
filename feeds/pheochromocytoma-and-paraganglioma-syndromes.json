@@ -1,6 +1,6 @@
 {
 "name": "Pheochromocytoma and Paraganglioma Syndromes",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43197039",
@@ -8,6 +8,7 @@
 "title": "[Abdominal incidentaloma].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197039/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Innere Medizin (Heidelberg, Germany) · 2026 Dec 16",
 "c": {
 "au": [
@@ -38,6 +39,7 @@
 "title": "The functional landscape across the structural hierarchy of flavonoids: dissecting subclasses with an artificial mixture strategy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195563/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "RSC advances · 2026 Dec 15",
 "c": {
 "au": [
@@ -68,6 +70,7 @@
 "title": "Phenotype-dependent central and peripheral arterial stiffening in pheochromocytoma and paraganglioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195417/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Journal of the Endocrine Society · 2027 Jan",
 "c": {
 "au": [
@@ -98,6 +101,7 @@
 "title": "Active Surveillance and Lower Cranial Nerve Outcomes of Vagal Paraganglioma: A Multicenter Cohort Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194500/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Head & neck · 2026 Dec 15",
 "c": {
 "au": [
@@ -128,6 +132,7 @@
 "title": "BRD4 maintains chromaffin-cell identity and promotes pheochromocytoma progression through a SMAD2-dependent transcriptional program.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191585/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "The Journal of clinical investigation · 2026 Dec 15",
 "c": {
 "au": [
@@ -163,7 +168,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00001238 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "nct:NCT04924075",
@@ -180,9 +192,6 @@
 "United States|Maryland",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Missouri",
-"United States|New York",
-"United States|Pennsylvania",
 "United States|Tennessee",
 "United States|Texas",
 "Australia|New South Wales",
@@ -191,57 +200,42 @@
 "Canada|Ontario",
 "Chile|Region M. de Santiago",
 "China|Beijing Municipality",
-"China|Guangdong",
 "China|Shanghai Municipality",
-"China|Sichuan",
-"Denmark|Capital Region",
-"Denmark|Region Syddanmark",
 "France|Alsace",
 "France|Auvergne-Rhône-Alpes",
-"France|Bouches-du-Rhone",
 "France|Paris",
 "France|",
-"France|Île-de-France Region",
 "Germany|Baden-Wurttemberg",
 "Germany|Bavaria",
-"Germany|North Rhine-Westphalia",
 "Germany|",
 "Hungary|",
 "Israel|",
-"Italy|Campania",
 "Italy|Lombardy",
 "Italy|Tuscany",
 "Italy|",
-"Japan|Hokkaido",
-"Japan|Kanagawa",
-"Japan|Kochi",
-"Japan|Tokyo",
 "Japan|",
 "Netherlands|",
-"Norway|",
 "Portugal|Lisbon District",
 "Portugal|",
-"Russia|Baskortostan, Respublika",
-"Russia|Leningradskaya Oblast'",
-"Russia|Moscow",
 "Singapore|Central Singapore",
-"South Korea|Seoul",
 "Spain|Asturias",
 "Spain|Madrid, Comunidad de",
 "Spain|",
-"Sweden|Skåne County",
-"Sweden|Stockholm County",
-"Sweden|Uppsala County",
-"Sweden|Västra Götaland County",
 "Turkey (Türkiye)|Adana",
 "Turkey (Türkiye)|İzmir",
 "Turkey (Türkiye)|",
 "United Kingdom|Cambridgeshire",
-"United Kingdom|England",
 "United Kingdom|Glasgow City",
 "United Kingdom|London, City of"
 ],
-"meta": "NCT04924075 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "pmid:43172260",
@@ -249,6 +243,7 @@
 "title": "Primary pulmonary paraganglioma: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172260/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Medicine · 2026 Dec 11",
 "c": {
 "au": [
@@ -281,6 +276,7 @@
 "title": "Pulmonary metastatic paraganglioma: A case report and literature review of diagnostic and therapeutic challenges.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43172237/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Medicine · 2026 Dec 11",
 "c": {
 "au": [
@@ -314,6 +310,7 @@
 "title": "Hormonal crosstalk in the adrenal gland: from biological principles to clinical implications.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168088/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "European journal of endocrinology · 2026 Dec 11",
 "c": {
 "au": [
@@ -345,7 +342,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03206060 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT03206060 · Study recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT02402244",
@@ -408,7 +411,6 @@
 "Australia|New South Wales",
 "Australia|Queensland",
 "Australia|South Australia",
-"Australia|Tasmania",
 "Australia|Victoria",
 "Australia|Western Australia",
 "Canada|Alberta",
@@ -422,10 +424,15 @@
 "Canada|",
 "New Zealand|Auckland",
 "New Zealand|",
-"Puerto Rico|",
-"Saudi Arabia|"
+"Puerto Rico|"
 ],
-"meta": "NCT02402244 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years"
 },
 {
 "id": "nct:NCT01660984",
@@ -438,7 +445,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01660984 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Months",
+"maxAge": "",
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older"
 },
 {
 "id": "pmid:43161162",
@@ -446,6 +460,7 @@
 "title": "Re: Alessandro Parente, Kevin Verhoeff, Yanbo Wang, et al. Robotic and Laparoscopic Adrenalectomy for Pheochromocytoma: An International Multicenter Study. Eur Urol Focus 2025;11:118-25.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161162/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "European urology focus · 2026 Dec 9",
 "c": {
 "au": [
@@ -477,6 +492,7 @@
 "title": "One Disease, Heterogeneous Phenotype: Revealing Inter-Lesional Uptake and Textural Heterogeneity in Multifocal PPGLs Using SSTR-PET.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159289/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Endocrine-related cancer · 2026 Dec 9",
 "c": {
 "au": [
@@ -506,6 +522,7 @@
 "title": "Head and Neck Paragangliomas: An Educational Review of Current Radiotherapy Approaches.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159280/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Endocrine-related cancer · 2026 Dec 9",
 "c": {
 "au": [
@@ -535,6 +552,7 @@
 "title": "Phenotypic characterization of the RET V804M variant in a Brazilian family: frequent C-cell abnormalities and indolent medullary thyroid carcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43158397/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Archives of endocrinology and metabolism · 2026 Dec 9",
 "c": {
 "au": [
@@ -565,6 +583,7 @@
 "title": "Preoperative belzutifan for recalcitrant hypertensive emergency in secretory noradrenergic paraganglioma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43129410/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "JCEM case reports · 2027 Jan",
 "c": {
 "au": [
@@ -610,7 +629,13 @@
 "Singapore|",
 "Spain|"
 ],
-"meta": "NCT04895748 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT04895748 · Terminated · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT07961551",
@@ -623,7 +648,12 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT07961551 · Not yet recruiting"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "8 Years",
+"maxAge": "17 Years",
+"meta": "NCT07961551 · Not yet recruiting · Age range: 8 Years to 17 Years"
 },
 {
 "id": "pmid:43095322",
@@ -631,6 +661,7 @@
 "title": "Successful treatment of symptomatic locally recurrent unresectable pheochromocytoma with percutaneous ablations.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43095322/",
 "date": "2026-11-26",
+"pediatricQuery": false,
 "meta": "JCEM case reports · 2027 Jan",
 "c": {
 "au": [
@@ -667,7 +698,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT07743138 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07743138 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04284774",
@@ -727,7 +764,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT04284774 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "nct:NCT05702944",
@@ -740,7 +783,13 @@
 "loc": [
 "South Korea|"
 ],
-"meta": "NCT05702944 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "70 Years",
+"meta": "NCT05702944 · Study recruiting · Age range: 19 Years to 70 Years"
 },
 {
 "id": "nct:NCT06503146",
@@ -753,7 +802,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06503146 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "pmid:43045206",
@@ -761,6 +816,7 @@
 "title": "Surgery for Middle Mediastinal Masses.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43045206/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Thoracic surgery clinics · 2027 Feb",
 "c": {
 "au": [
@@ -794,7 +850,13 @@
 "loc": [
 "United Kingdom|UK"
 ],
-"meta": "NCT06870396 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06870396 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07920198",
@@ -807,7 +869,13 @@
 "loc": [
 "Italy|Modena"
 ],
-"meta": "NCT07920198 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07920198 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06041516",
@@ -820,7 +888,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06041516 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06041516 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT03160274",
@@ -833,7 +907,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT03160274 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03160274 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07907341",
@@ -846,7 +927,14 @@
 "loc": [
 "China|Hunan"
 ],
-"meta": "NCT07907341 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "14 Years",
+"maxAge": "85 Years",
+"meta": "NCT07907341 · Study recruiting · Age range: 14 Years to 85 Years"
 },
 {
 "id": "nct:NCT04081701",
@@ -859,7 +947,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT04081701 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT04081701 · Study recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT07282587",
@@ -879,7 +973,13 @@
 "United States|Pennsylvania",
 "United States|Utah"
 ],
-"meta": "NCT07282587 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07282587 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07200245",
@@ -892,7 +992,13 @@
 "loc": [
 "France|Lorraine"
 ],
-"meta": "NCT07200245 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07200245 · Study recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "nct:NCT06427798",
@@ -905,7 +1011,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06427798 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06427798 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT05636618",
@@ -932,7 +1044,13 @@
 "United States|Washington",
 "United States|Wisconsin"
 ],
-"meta": "NCT05636618 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT05636618 · Study recruiting · Age range: 18 Years to 90 Years"
 },
 {
 "id": "nct:NCT00004847",
@@ -945,7 +1063,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00004847 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "120 Years",
+"meta": "NCT00004847 · Study recruiting · Age range: 3 Years to 120 Years"
 },
 {
 "id": "nct:NCT06479811",
@@ -958,7 +1083,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06479811 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06479811 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT05944237",
@@ -971,7 +1102,13 @@
 "loc": [
 "United Kingdom|"
 ],
-"meta": "NCT05944237 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05944237 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06377033",
@@ -984,7 +1121,13 @@
 "loc": [
 "United States|Pennsylvania"
 ],
-"meta": "NCT06377033 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06377033 · Study recruiting · Age range: 18 Years or older"
 }
 ]
 }

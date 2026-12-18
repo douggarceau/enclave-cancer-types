@@ -1,6 +1,6 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "nct:NCT07815704",
@@ -13,7 +13,13 @@
 "loc": [
 "United States|Colorado"
 ],
-"meta": "NCT07815704 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "89 Years",
+"meta": "NCT07815704 · Study recruiting · Age range: 18 Years to 89 Years"
 },
 {
 "id": "nct:NCT07793201",
@@ -26,7 +32,13 @@
 "loc": [
 "Italy|Roma"
 ],
-"meta": "NCT07793201 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07793201 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07779538",
@@ -41,7 +53,13 @@
 "China|Hangzhou",
 "China|Kunming"
 ],
-"meta": "NCT07779538 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07779538 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07587580",
@@ -54,7 +72,13 @@
 "loc": [
 "Italy|Roma"
 ],
-"meta": "NCT07587580 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07587580 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07504588",
@@ -83,7 +107,13 @@
 "United States|Washington",
 "United States|Wisconsin"
 ],
-"meta": "NCT07504588 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07504588 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07424547",
@@ -102,7 +132,13 @@
 "United States|Texas",
 "United States|Virginia"
 ],
-"meta": "NCT07424547 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06906705",
@@ -115,7 +151,13 @@
 "loc": [
 "Italy|Roma"
 ],
-"meta": "NCT06906705 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT06293898",
@@ -133,7 +175,6 @@
 "United States|Illinois",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Missouri",
 "United States|New Jersey",
 "United States|New York",
 "United States|Oregon",
@@ -142,7 +183,13 @@
 "United States|Virginia",
 "United States|Washington"
 ],
-"meta": "NCT06293898 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05984875",
@@ -155,7 +202,13 @@
 "loc": [
 "Switzerland|"
 ],
-"meta": "NCT05984875 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05984875 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05721976",
@@ -168,7 +221,13 @@
 "loc": [
 "United States|Florida"
 ],
-"meta": "NCT05721976 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "21 Years",
+"maxAge": "",
+"meta": "NCT05721976 · Study recruiting · Age range: 21 Years or older"
 },
 {
 "id": "pmid:43195557",
@@ -176,6 +235,7 @@
 "title": "Optimal examined lymph node count for clinical stage I ovarian clear cell carcinoma: A retrospective cohort with population-based validation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43195557/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "European journal of obstetrics & gynecology and reproductive biology: X · 2027 Mar",
 "c": {
 "au": [
@@ -209,30 +269,27 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"China|Anhui",
 "China|Beijing Municipality",
-"China|Chongqing Municipality",
 "China|Fujian",
-"China|Guangdong",
-"China|Guangxi",
-"China|Hainan",
 "China|Heilongjiang",
-"China|Henan",
 "China|Hubei",
 "China|Hunan",
 "China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
 "China|Liaoning",
 "China|Shandong",
 "China|Shanghai Municipality",
-"China|Shanxi",
 "China|Sichuan",
 "China|Tianjin Municipality",
 "China|Yunnan",
 "China|Zhejiang"
 ],
-"meta": "NCT07821606 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07821606 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05417594",
@@ -247,17 +304,20 @@
 "United States|Illinois",
 "United States|Massachusetts",
 "United States|New York",
-"United States|Oregon",
 "United States|Texas",
-"United States|Virginia",
 "Australia|",
-"Germany|",
 "South Korea|",
 "Spain|",
 "Sweden|",
 "United Kingdom|"
 ],
-"meta": "NCT05417594 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years"
 },
 {
 "id": "nct:NCT04847063",
@@ -270,7 +330,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT04847063 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT04847063 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT04503265",
@@ -286,7 +352,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT04503265 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03762733",
@@ -299,7 +371,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT03762733 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01174121",
@@ -312,7 +390,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01174121 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years"
 },
 {
 "id": "nct:NCT07859215",
@@ -325,7 +409,13 @@
 "loc": [
 "United States|Nevada"
 ],
-"meta": "NCT07859215 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07859215 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07743164",
@@ -357,7 +447,13 @@
 "Sweden|Västra Götaland County",
 "Taiwan|"
 ],
-"meta": "NCT07743164 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07743164 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07564141",
@@ -394,7 +490,13 @@
 "Poland|",
 "Spain|"
 ],
-"meta": "NCT07564141 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07564141 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04918186",
@@ -410,7 +512,13 @@
 "Canada|Ontario",
 "Canada|Quebec"
 ],
-"meta": "NCT04918186 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04918186 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04840589",
@@ -421,13 +529,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Oregon",
 "United States|Pennsylvania"
 ],
-"meta": "NCT04840589 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04840589 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04258449",
@@ -440,7 +550,13 @@
 "loc": [
 "Canada|Quebec"
 ],
-"meta": "NCT04258449 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43178682",
@@ -448,6 +564,7 @@
 "title": "Retrospective Analysis of Topotecan Plus Platinum-Based Combination Therapy in Recurrent Epithelial Ovarian Cancer: A Real-World Experience.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43178682/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "World journal of oncology · 2027",
 "c": {
 "au": [
@@ -478,6 +595,7 @@
 "title": "Unraveling long non‑coding RNA‑regulated drug resistance in gynecological cancers (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170139/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Oncology reports · 2027 Feb",
 "c": {
 "au": [
@@ -509,6 +627,7 @@
 "title": "From genetic susceptibility to malignant epithelial states: An integrated analysis identifies CLPTM1L and USE1 as key genes in high-grade serous ovarian cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43135567/",
 "date": "2026-12-04",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -539,6 +658,7 @@
 "title": "Bilateral Ovarian Endometrioid Carcinoma Diagnosed in Pregnancy: A Case Report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43116348/",
 "date": "2026-12-01",
+"pediatricQuery": false,
 "meta": "Iranian journal of pathology · 2027 Jan 1",
 "c": {
 "au": [
@@ -569,6 +689,7 @@
 "title": "A histology-specific textbook oncologic outcome for CRS+HIPEC: Development through a national Delphi consensus and preliminary survival validation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43111145/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2027 Jan",
 "c": {
 "au": [
@@ -599,6 +720,7 @@
 "title": "Combination therapy with investigational ATR inhibitors achieves durable tumor control through liposome-mediated coordination of molecular inhibition.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43078215/",
 "date": "2026-11-24",
+"pediatricQuery": false,
 "meta": "Journal of controlled release : official journal of the Controlled Release Society · 2027 Jan",
 "c": {
 "au": [
@@ -629,6 +751,7 @@
 "title": "PARP inhibitor maintenance with or without anti-angiogenic therapy in recurrent ovarian cancer: A real-world propensity score-adjusted cohort study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072293/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -659,6 +782,7 @@
 "title": "Novel ICT-based fluorescent probes for β-galactosidase detection and imaging in ovarian cancer cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43067292/",
 "date": "2026-11-21",
+"pediatricQuery": false,
 "meta": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy · 2027 Mar 5",
 "c": {
 "au": [
@@ -687,6 +811,7 @@
 "title": "The evaluation of the potential application of friedelin as an alternative to estrogen in an ovariectomized rat model.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064283/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "European journal of pharmacology · 2027 Jan 10",
 "c": {
 "au": [
@@ -716,6 +841,7 @@
 "title": "Carboplatin tissue pharmacokinetics following intraperitoneal and systemic treatment: a microdialysis porcine study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064275/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "European journal of pharmacology · 2027 Jan 12",
 "c": {
 "au": [
@@ -746,6 +872,7 @@
 "title": "AKT as a central node integrating multidrug resistance mechanisms in ovarian Cancer.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43064176/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Cellular signalling · 2027 Feb",
 "c": {
 "au": [
@@ -777,6 +904,7 @@
 "title": "Bidirectional regulatory roles of COMMD1 in tumorigenesis and progression: Translational prospects as a diagnostic and therapeutic target (Review).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43059391/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Oncology reports · 2027 Jan",
 "c": {
 "au": [
@@ -809,6 +937,7 @@
 "title": "Current perspectives of CAR-T cells therapy in peritoneal carcinomatosis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057069/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2027 Jan",
 "c": {
 "au": [
@@ -839,6 +968,7 @@
 "title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054192/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Journal of immunotherapy and precision oncology · 2027 Feb",
 "c": {
 "au": [

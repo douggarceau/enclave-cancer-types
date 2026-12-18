@@ -1,6 +1,6 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:24Z",
 "items": [
 {
 "id": "pmid:43203500",
@@ -8,6 +8,7 @@
 "title": "Validation of Instrument for Assessing Observation or Surgery for Patients With Thyroid Lesions.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203500/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "JAMA otolaryngology-- head & neck surgery · 2026 Dec 17",
 "c": {
 "au": [
@@ -37,6 +38,7 @@
 "title": "Clinical significance of 18F-choline uptake in thyroid nodules: implications for diagnosis and clinical management.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201822/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "JCEM case reports · 2027 Jan",
 "c": {
 "au": [
@@ -69,6 +71,7 @@
 "title": "MCT4-Dependent Lactate Signaling Is Linked to SPP1(+) Tumor-Associated Macrophages in Papillary Thyroid Carcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201466/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Cancer communications (London, England) · 2026",
 "c": {
 "au": [
@@ -104,7 +107,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06991738 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT06991738 · Not yet recruiting · Age range: 18 Years to 100 Years"
 },
 {
 "id": "pmid:43199678",
@@ -112,6 +121,7 @@
 "title": "TGFβ blockade overcomes BRAF/MEK inhibitor resistance in BRAF-mutant anaplastic thyroid cancer with clonal hematopoiesis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199678/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Nature cancer · 2026 Dec 16",
 "c": {
 "au": [
@@ -142,6 +152,7 @@
 "title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199448/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Signal transduction and targeted therapy · 2026 Dec 17",
 "c": {
 "au": [
@@ -172,6 +183,7 @@
 "title": "[Risk factors for secondary cancers among patients with myeloproliferative neoplasms].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199239/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Zhonghua yi xue za zhi · 2026 Dec 22",
 "c": {
 "au": [
@@ -206,7 +218,13 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT07999017 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07999017 · Completed · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT04624477",
@@ -223,7 +241,13 @@
 "Canada|Ontario",
 "Canada|Quebec"
 ],
-"meta": "NCT04624477 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04624477 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00435851",
@@ -236,7 +260,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT00435851 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00435851 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07777536",
@@ -249,7 +279,13 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT07777536 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07777536 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07485569",
@@ -262,7 +298,13 @@
 "loc": [
 "Netherlands|"
 ],
-"meta": "NCT07485569 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07485569 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02839655",
@@ -275,7 +317,13 @@
 "loc": [
 "France|Val de Marne"
 ],
-"meta": "NCT02839655 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02839655 · Terminated · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01837745",
@@ -288,7 +336,13 @@
 "loc": [
 "France|Val de Marne"
 ],
-"meta": "NCT01837745 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01837745 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00001160",
@@ -301,7 +355,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00001160 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "98 Years",
+"meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years"
 },
 {
 "id": "pmid:43182560",
@@ -309,6 +370,7 @@
 "title": "Combined inhibition of ERRγ and Akt using DN200434 and MK2206 attenuates growth and triggers apoptosis in anaplastic thyroid cancer cells and 3D spheroids.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43182560/",
 "date": "2026-12-14",
+"pediatricQuery": false,
 "meta": "Biochemistry and biophysics reports · 2027 Mar",
 "c": {
 "au": [
@@ -345,7 +407,13 @@
 "United States|Florida",
 "United States|Texas"
 ],
-"meta": "NCT07218315 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07218315 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06207188",
@@ -360,7 +428,14 @@
 "United States|Florida",
 "United States|Minnesota"
 ],
-"meta": "NCT06207188 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "",
+"meta": "NCT06207188 · Completed · Age range: 8 Years or older"
 },
 {
 "id": "nct:NCT07536412",
@@ -373,7 +448,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07536412 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07536412 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01247597",
@@ -386,7 +467,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01247597 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "99 Years",
+"meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years"
 },
 {
 "id": "nct:NCT07969494",
@@ -399,7 +487,14 @@
 "loc": [
 "Italy|Italy"
 ],
-"meta": "NCT07969494 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07969494 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07270237",
@@ -413,7 +508,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT07270237 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07270237 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07977437",
@@ -426,7 +527,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT07977437 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07977437 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06440850",
@@ -439,7 +546,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT06440850 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06440850 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43141018",
@@ -447,6 +560,7 @@
 "title": "Global patterns and trends in head and neck cancer burden from 1990 to 2021.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43141018/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "IScience · 2026 Dec 22",
 "c": {
 "au": [
@@ -477,6 +591,7 @@
 "title": "The Role of Physical Activity in Thyroid Disorders and Thyroid Cancer: A Narrative Review.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140204/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Endocrinology, diabetes & metabolism · 2027 Jan",
 "c": {
 "au": [
@@ -514,7 +629,14 @@
 "loc": [
 "United Kingdom|"
 ],
-"meta": "NCT07440290 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "",
+"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older"
 },
 {
 "id": "nct:NCT07971782",
@@ -527,7 +649,13 @@
 "loc": [
 "South Korea|Seoul Special City"
 ],
-"meta": "NCT07971782 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "",
+"meta": "NCT07971782 · Enrolling by invitation · Age range: 19 Years or older"
 },
 {
 "id": "nct:NCT05503797",
@@ -569,7 +697,6 @@
 "France|",
 "France|Île-de-France Region",
 "Germany|Baden-Wurttemberg",
-"Germany|Hesse",
 "Germany|",
 "Italy|Forli-Cesena",
 "Italy|Naples",
@@ -586,12 +713,18 @@
 "Spain|A Coruña",
 "Spain|Valencia",
 "Spain|",
-"Sweden|Skåne County",
 "Sweden|Stockholm County",
 "United Kingdom|England",
 "United Kingdom|"
 ],
-"meta": "NCT05503797 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "",
+"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older"
 },
 {
 "id": "nct:NCT07405320",
@@ -604,7 +737,13 @@
 "loc": [
 "New Zealand|Auckland"
 ],
-"meta": "NCT07405320 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07405320 · Enrolling by invitation · Age range: 18 Years to 75 Years"
 },
 {
 "id": "pmid:43116366",
@@ -612,6 +751,7 @@
 "title": "Immunohistochemical Differentiation of Follicular Variant of Papillary Thyroid Carcinoma from Follicular Adenoma Using HBME-1, CK19, and CD56.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43116366/",
 "date": "2026-12-01",
+"pediatricQuery": false,
 "meta": "Iranian journal of pathology · 2027 Jan 1",
 "c": {
 "au": [
@@ -643,6 +783,7 @@
 "title": "Invasive Encapsulated Follicular Variant of Papillary Thyroid Carcinoma (IEFVPTC) with Angioinvasion: A Case Report and Management Implications.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43116361/",
 "date": "2026-12-01",
+"pediatricQuery": false,
 "meta": "Iranian journal of pathology · 2027 Jan 1",
 "c": {
 "au": [
@@ -676,6 +817,7 @@
 "title": "Loss of NKX2-1 predisposes thyroid to neoplasm development through regulation of oxidative stress.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43110237/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2027 Jan 28",
 "c": {
 "au": [
@@ -711,7 +853,13 @@
 "loc": [
 "Belgium|"
 ],
-"meta": "NCT07960914 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07960914 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06146764",
@@ -724,7 +872,13 @@
 "loc": [
 "China|Guangdong"
 ],
-"meta": "NCT06146764 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06146764 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07959952",
@@ -738,7 +892,13 @@
 "United States|New Jersey",
 "United States|New York"
 ],
-"meta": "NCT07959952 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07959952 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07357571",
@@ -751,7 +911,14 @@
 "loc": [
 "China|Guangzhou"
 ],
-"meta": "NCT07357571 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07357571 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT06356272",
@@ -764,7 +931,13 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT06356272 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06356272 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05126706",
@@ -777,7 +950,13 @@
 "loc": [
 "South Korea|"
 ],
-"meta": "NCT05126706 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "70 Years",
+"meta": "NCT05126706 · Study recruiting · Age range: 19 Years to 70 Years"
 },
 {
 "id": "pmid:43072566",
@@ -785,6 +964,7 @@
 "title": "Lineage-state immunometabolism in thyroid cancer: a framework for pharmacological research.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072566/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Biochemical pharmacology · 2027 Jan",
 "c": {
 "au": [
@@ -814,6 +994,7 @@
 "title": "The TGF-β/SMAD4 signaling pathway promotes the progression of papillary thyroid cancer by regulating IGF2BP2-mediated m6A modification of SPRY1 mRNA.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43061467/",
 "date": "2026-11-20",
+"pediatricQuery": false,
 "meta": "Genes & diseases · 2027 Mar",
 "c": {
 "au": [
@@ -844,6 +1025,7 @@
 "title": "Cancer-associated fibroblasts promote thyroid cancer progression and reduce radioiodide uptake via lactylation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43050718/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Drug resistance updates : reviews and commentaries in antimicrobial and anticancer chemotherapy · 2027 Jan",
 "c": {
 "au": [

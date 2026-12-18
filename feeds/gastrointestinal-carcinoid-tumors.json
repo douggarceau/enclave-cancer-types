@@ -1,6 +1,6 @@
 {
 "name": "Gastrointestinal Carcinoid Tumors",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "nct:NCT04993261",
@@ -13,7 +13,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT04993261 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04993261 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07291752",
@@ -24,7 +30,14 @@
 "label": "New trial",
 "st": "COMPLETED",
 "loc": [],
-"meta": "NCT07291752 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07291752 · Completed · Age range: check registry"
 }
 ]
 }

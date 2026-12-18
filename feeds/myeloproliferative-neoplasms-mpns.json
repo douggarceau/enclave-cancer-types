@@ -1,6 +1,6 @@
 {
 "name": "Myeloproliferative Neoplasms (MPNs)",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "nct:NCT08000863",
@@ -13,7 +13,13 @@
 "loc": [
 "Germany|"
 ],
-"meta": "NCT08000863 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08000863 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05745285",
@@ -24,11 +30,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Florida",
-"United States|Illinois",
-"United States|Texas"
+"United States|Florida"
 ],
-"meta": "NCT05745285 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05589896",
@@ -48,7 +58,13 @@
 "United States|Texas",
 "United States|Utah"
 ],
-"meta": "NCT05589896 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT05564390",
@@ -84,7 +100,6 @@
 "United States|Missouri",
 "United States|Montana",
 "United States|Nebraska",
-"United States|Nevada",
 "United States|New Hampshire",
 "United States|New Jersey",
 "United States|New Mexico",
@@ -113,7 +128,13 @@
 "Canada|Quebec",
 "Puerto Rico|"
 ],
-"meta": "NCT05564390 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43199239",
@@ -121,6 +142,7 @@
 "title": "[Risk factors for secondary cancers among patients with myeloproliferative neoplasms].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199239/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Zhonghua yi xue za zhi · 2026 Dec 22",
 "c": {
 "au": [
@@ -163,7 +185,13 @@
 "United States|Texas",
 "United States|Washington"
 ],
-"meta": "NCT06985147 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06985147 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05883904",
@@ -176,7 +204,13 @@
 "loc": [
 "Italy|"
 ],
-"meta": "NCT05883904 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05883904 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05123365",
@@ -189,7 +223,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT05123365 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05123365 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04378855",
@@ -202,7 +242,13 @@
 "loc": [
 "Italy|"
 ],
-"meta": "NCT04378855 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04378855 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03862157",
@@ -215,7 +261,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT03862157 · Terminated"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03862157 · Terminated · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06303193",
@@ -228,7 +280,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06303193 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years"
 },
 {
 "id": "nct:NCT05554406",
@@ -263,8 +322,6 @@
 "United States|Mississippi",
 "United States|Missouri",
 "United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
 "United States|New Jersey",
 "United States|New Mexico",
 "United States|New York",
@@ -288,7 +345,12 @@
 "Canada|Quebec",
 "Puerto Rico|"
 ],
-"meta": "NCT05554406 · Recruiting"
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "59 Years",
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years"
 },
 {
 "id": "nct:NCT07722611",
@@ -312,7 +374,13 @@
 "Poland|Greater Poland Voivodeship",
 "Spain|"
 ],
-"meta": "NCT07722611 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07722611 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02727803",
@@ -325,7 +393,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT02727803 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "80 Years",
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
 },
 {
 "id": "pmid:43181193",
@@ -333,6 +408,7 @@
 "title": "Holding things together between visits: A qualitative study of symptom-management work among people with myeloproliferative neoplasms.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181193/",
 "date": "2026-12-13",
+"pediatricQuery": false,
 "meta": "European journal of oncology nursing : the official journal of European Oncology Nursing Society · 2026 Dec 12",
 "c": {
 "au": [
@@ -362,6 +438,7 @@
 "title": "Differences in Extramacular Drusen Topography Between Myeloproliferative Neoplasms and Intermediate Age-Related Macular Degeneration.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43180880/",
 "date": "2026-12-13",
+"pediatricQuery": false,
 "meta": "Clinical ophthalmology (Auckland, N.Z.) · 2026",
 "c": {
 "au": [
@@ -392,6 +469,7 @@
 "title": "Long-Term Outcomes After Recanalization in Non-cirrhotic Patients with Chronic Portal and Splanchnic Vein Thrombosis and Selective TIPS Placement.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179932/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Journal of vascular and interventional radiology : JVIR · 2026 Dec 12",
 "c": {
 "au": [
@@ -421,6 +499,7 @@
 "title": "Clones and clots: clonal hematopoiesis in the management of venous thromboembolism.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171233/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -450,6 +529,7 @@
 "title": "Preventing progression and overcoming resistance in MPNs.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171223/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -478,6 +558,7 @@
 "title": "Mechanisms of clonal persistence and progression in MPN.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171211/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -506,6 +587,7 @@
 "title": "Mutation-targeted therapies in MPN: a new dawn?",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43171199/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
 "c": {
 "au": [
@@ -535,6 +617,7 @@
 "title": "Watch and wait for a cancer to evolve while waiting for the randomized trial? Lessons from the interferon-alpha2 story in the myeloproliferative neoplasms.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169500/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "HemaSphere · 2026 Dec",
 "c": {
 "au": [
@@ -565,7 +648,13 @@
 "loc": [
 "Qatar|"
 ],
-"meta": "NCT07681258 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT07681258 · Study recruiting · Age range: 18 Years to 99 Years"
 },
 {
 "id": "nct:NCT07623200",
@@ -576,62 +665,28 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Alabama",
-"United States|Arizona",
 "United States|California",
 "United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kansas",
-"United States|Louisiana",
 "United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
 "United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
 "United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
 "Australia|New South Wales",
 "Australia|Queensland",
-"Australia|South Australia",
 "Australia|Victoria",
 "Australia|",
-"Austria|",
-"Belgium|",
-"Canada|British Columbia",
 "Canada|Ontario",
-"Canada|Quebec",
-"Czechia|",
-"France|",
-"Georgia|",
-"Germany|",
-"Hungary|",
-"Italy|",
 "Japan|",
-"Netherlands|",
-"New Zealand|",
-"Norway|",
-"Poland|",
-"Singapore|",
-"South Korea|",
-"Spain|",
-"Switzerland|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
+"South Korea|"
 ],
-"meta": "NCT07623200 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07623200 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07429266",
@@ -673,7 +728,13 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT07429266 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07429266 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07357727",
@@ -787,7 +848,13 @@
 "United Kingdom|",
 "Vietnam|"
 ],
-"meta": "NCT07357727 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07357727 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43165061",
@@ -795,6 +862,7 @@
 "title": "Proceedings of the 2025 society for hematopathology/European association for hematopathology workshop session 3: juvenile myelomonocytic leukemia (JMML) and myeloproliferative neoplasms (MPN) in children.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43165061/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Journal of hematopathology · 2026 Dec 10",
 "c": {
 "au": [
@@ -827,7 +895,13 @@
 "loc": [
 "Germany|Lower Saxony"
 ],
-"meta": "NCT06743035 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06743035 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06541249",
@@ -840,7 +914,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT06541249 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06541249 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04176198",
@@ -890,7 +970,13 @@
 "Spain|",
 "United Kingdom|"
 ],
-"meta": "NCT04176198 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04176198 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02402244",
@@ -953,7 +1039,6 @@
 "Australia|New South Wales",
 "Australia|Queensland",
 "Australia|South Australia",
-"Australia|Tasmania",
 "Australia|Victoria",
 "Australia|Western Australia",
 "Canada|Alberta",
@@ -967,10 +1052,15 @@
 "Canada|",
 "New Zealand|Auckland",
 "New Zealand|",
-"Puerto Rico|",
-"Saudi Arabia|"
+"Puerto Rico|"
 ],
-"meta": "NCT02402244 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years"
 },
 {
 "id": "pmid:43161585",
@@ -978,6 +1068,7 @@
 "title": "Myeloproliferative Neoplasm-Unclassifiable, Revisited: Diagnostic Reclassification and Outcomes in a Population-Based Cohort.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161585/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "American journal of hematology · 2026 Dec 9",
 "c": {
 "au": [
@@ -1010,6 +1101,7 @@
 "title": "Combined targeting of KDM4 histone demethylases reduces JAK2(V617F)-driven myeloproliferation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43161287/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Leukemia · 2026 Dec 9",
 "c": {
 "au": [
@@ -1040,6 +1132,7 @@
 "title": "Characteristics and outcomes for patients with concomitant myeloproliferative neoplasms (MPN) and autoimmune disorders.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159843/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Leukemia research · 2026 Dec 4",
 "c": {
 "au": [
@@ -1071,6 +1164,7 @@
 "title": "Identifying clinically relevant co-morbidities of polycythemia vera.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43159117/",
 "date": "2026-12-09",
+"pediatricQuery": false,
 "meta": "Expert review of hematology · 2026 Dec 11",
 "c": {
 "au": [
@@ -1106,7 +1200,13 @@
 "Australia|Western Australia",
 "Uzbekistan|"
 ],
-"meta": "NCT07529951 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07529951 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07469891",
@@ -1135,7 +1235,13 @@
 "Spain|Malaga",
 "Spain|"
 ],
-"meta": "NCT07469891 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07469891 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03452774",
@@ -1188,7 +1294,14 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03452774 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03452774 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT01351545",
@@ -1219,7 +1332,6 @@
 "United States|Maryland",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Minnesota",
 "United States|Mississippi",
 "United States|Missouri",
 "United States|Nebraska",
@@ -1230,7 +1342,6 @@
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|Rhode Island",
 "United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
@@ -1241,7 +1352,14 @@
 "United States|West Virginia",
 "United States|Wisconsin"
 ],
-"meta": "NCT01351545 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT01351545 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT06327100",
@@ -1254,7 +1372,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT06327100 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06327100 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43072369",
@@ -1262,6 +1386,7 @@
 "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43072369/",
 "date": "2026-11-23",
+"pediatricQuery": false,
 "meta": "Immunity · 2026 Dec 8",
 "c": {
 "au": [

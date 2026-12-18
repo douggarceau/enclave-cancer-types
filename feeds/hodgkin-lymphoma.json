@@ -1,6 +1,6 @@
 {
 "name": "Hodgkin Lymphoma",
-"updated": "2026-12-18T02:17Z",
+"updated": "2026-12-18T03:23Z",
 "items": [
 {
 "id": "pmid:43203381",
@@ -8,6 +8,7 @@
 "title": "Neuropsychiatric Manifestations of Lymphoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43203381/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Current oncology reports · 2026 Dec 17",
 "c": {
 "au": [
@@ -37,6 +38,7 @@
 "title": "Multidisciplinary Management of Relapsed Hodgkin Lymphoma With Fontan Circulation, Intracardiac Thrombus, and Severe Cytopenias.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202747/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "JACC. Case reports · 2026 Dec 16",
 "c": {
 "au": [
@@ -68,6 +70,7 @@
 "title": "Successful Treatment of Mepolizumab-Refractory Hypereosinophilia in Hodgkin Lymphoma With Benralizumab.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202517/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "European journal of haematology · 2026 Dec 17",
 "c": {
 "au": [
@@ -99,6 +102,7 @@
 "title": "Minimal disseminated disease, minimal residual disease, and PET-CT in pediatric high-risk mature B-cell non-Hodgkin lymphoma: an exploratory analysis from the JPLSG B-NHL14 trial.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202349/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Leukemia & lymphoma · 2026 Dec 17",
 "c": {
 "au": [
@@ -128,6 +132,7 @@
 "title": "Response to Comment on: \"Nivolumab with doxorubicin, vinblastine, and dacarbazine in older adults with classic Hodgkin lymphoma: do S1826 results hold up in the real world?\".",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43200767/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Haematologica · 2026 Dec 17",
 "c": {
 "au": [
@@ -159,7 +164,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT07283822 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "95 Years",
+"meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years"
 },
 {
 "id": "nct:NCT07225985",
@@ -172,7 +183,13 @@
 "loc": [
 "United States|Washington"
 ],
-"meta": "NCT07225985 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07192471",
@@ -184,26 +201,18 @@
 "st": "RECRUITING",
 "loc": [
 "United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Iowa",
 "United States|Massachusetts",
 "United States|Missouri",
-"United States|New Jersey",
 "United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"Italy|Bergamo",
-"Italy|Bologna",
-"Italy|Torino",
-"Spain|Barcelona",
-"Spain|Madrid",
-"Spain|Navarre"
+"United States|Texas"
 ],
-"meta": "NCT07192471 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06642792",
@@ -216,7 +225,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT06642792 · Completed"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06642792 · Completed · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06446128",
@@ -229,7 +244,13 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT06446128 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05589896",
@@ -249,7 +270,13 @@
 "United States|Texas",
 "United States|Utah"
 ],
-"meta": "NCT05589896 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT04288726",
@@ -262,7 +289,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT04288726 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "75 Years",
+"meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years"
 },
 {
 "id": "pmid:43197991",
@@ -270,6 +304,7 @@
 "title": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197991/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Blood advances · 2026 Dec 16",
 "c": {
 "au": [
@@ -300,6 +335,7 @@
 "title": "Nutritional Status and Hematopoietic Stem Cell Transplantation Outcomes in Young Adults: A Retrospective Cohort Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196139/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Journal of adolescent and young adult oncology · 2026 Dec 16",
 "c": {
 "au": [
@@ -334,7 +370,13 @@
 "loc": [
 "United States|Massachusetts"
 ],
-"meta": "NCT06923397 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06923397 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06768905",
@@ -347,7 +389,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT06768905 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06768905 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06564038",
@@ -366,21 +414,25 @@
 "United States|Oregon",
 "United States|Pennsylvania",
 "United States|Rhode Island",
-"United States|Texas",
 "Australia|",
 "China|",
 "Czechia|",
 "Denmark|",
 "France|",
 "Germany|",
-"Italy|",
 "Japan|",
 "South Korea|",
 "Spain|",
 "Taiwan|",
 "United Kingdom|"
 ],
-"meta": "NCT06564038 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03698994",
@@ -432,7 +484,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03698994 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "pmid:43191360",
@@ -440,6 +498,7 @@
 "title": "Age-Specific Risk of Hodgkin Lymphoma Following Childhood Adenotonsillar Surgery: A Nationwide Cohort Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43191360/",
 "date": "2026-12-15",
+"pediatricQuery": false,
 "meta": "International journal of cancer · 2026 Dec 15",
 "c": {
 "au": [
@@ -474,7 +533,13 @@
 "loc": [
 "United States|Wisconsin"
 ],
-"meta": "NCT07335328 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT07335328 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT06091865",
@@ -498,9 +563,7 @@
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
-"United States|Texas",
 "United States|Utah",
-"United States|Wisconsin",
 "Australia|New South Wales",
 "Australia|Queensland",
 "Australia|Victoria",
@@ -544,8 +607,6 @@
 "Germany|Saarland",
 "Germany|Saxony",
 "Germany|",
-"Ireland|Leinster",
-"Ireland|",
 "Israel|Tel Aviv",
 "Israel|",
 "Italy|Forli-Cesena",
@@ -589,7 +650,13 @@
 "Turkey (Türkiye)|",
 "United Kingdom|"
 ],
-"meta": "NCT06091865 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06091865 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05907759",
@@ -602,7 +669,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT05907759 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05907759 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT05675410",
@@ -672,7 +745,13 @@
 "Canada|",
 "Puerto Rico|"
 ],
-"meta": "NCT05675410 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "60 Years",
+"meta": "NCT05675410 · Study recruiting · Age range: 5 Years to 60 Years"
 },
 {
 "id": "nct:NCT05602363",
@@ -695,7 +774,13 @@
 "United States|Texas",
 "United States|Wisconsin"
 ],
-"meta": "NCT05602363 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01676805",
@@ -706,10 +791,15 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Maryland",
-"Jamaica|"
+"United States|Maryland"
 ],
-"meta": "NCT01676805 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01676805 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT00923442",
@@ -722,7 +812,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT00923442 · Enrolling by invitation"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "120 Years",
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
 },
 {
 "id": "nct:NCT07519772",
@@ -777,7 +874,13 @@
 "United Kingdom|Devon",
 "United Kingdom|"
 ],
-"meta": "NCT07519772 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07202052",
@@ -791,7 +894,13 @@
 "Australia|South Australia",
 "Australia|Victoria"
 ],
-"meta": "NCT07202052 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07202052 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06393738",
@@ -808,7 +917,6 @@
 "United States|New Jersey",
 "United States|New York",
 "United States|Ohio",
-"United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
 "Australia|Queensland",
@@ -826,7 +934,13 @@
 "Spain|Salamanca",
 "Spain|"
 ],
-"meta": "NCT06393738 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06150664",
@@ -847,7 +961,13 @@
 "United States|Tennessee",
 "United States|Washington"
 ],
-"meta": "NCT06150664 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06150664 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06091254",
@@ -863,7 +983,6 @@
 "United States|Indiana",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Mississippi",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
@@ -871,17 +990,11 @@
 "United States|Texas",
 "United States|Utah",
 "United States|Virginia",
-"United States|Wisconsin",
 "Australia|New South Wales",
-"Australia|Queensland",
 "Australia|South Australia",
 "Australia|Victoria",
 "Austria|Osterreich",
 "Austria|",
-"Belgium|Antwerp",
-"Belgium|Hainaut",
-"Belgium|Oost-Vlaanderen",
-"Belgium|",
 "Brazil|Estado de Bahia",
 "Brazil|Minas Gerais",
 "Brazil|Rio Grande do Norte",
@@ -896,15 +1009,11 @@
 "Czechia|",
 "France|Brittany Region",
 "France|Centre-Val de Loire",
-"France|Pays de la Loire Region",
 "France|Provence-Alpes-Côte d'Azur Region",
-"France|Vienne",
 "France|",
 "France|Île-de-France Region",
-"Germany|Baden-Wurttemberg",
 "Germany|Bavaria",
 "Germany|Gmund",
-"Germany|Hesse",
 "Germany|Rhineland-Palatinate",
 "Germany|Saxony",
 "Germany|",
@@ -921,39 +1030,36 @@
 "Poland|Wielkopolska",
 "Poland|",
 "South Korea|Gyeonggi-do",
-"South Korea|Jeollabuk-do",
 "South Korea|",
 "Spain|A Coruna",
 "Spain|Andalusia",
-"Spain|Asturias",
-"Spain|Balearic Islands",
 "Spain|Bizkaia",
 "Spain|Cantabria",
-"Spain|Galicia",
 "Spain|Madrid",
-"Spain|Murcia",
 "Spain|Navarre",
 "Spain|",
-"Switzerland|Canton of Aargau",
 "Switzerland|Canton of St. Gallen",
 "Switzerland|Schweiz",
 "Switzerland|",
-"Taiwan|Chiayi County",
 "Taiwan|Guishan District",
 "Taiwan|",
 "Turkey (Türkiye)|Ankara",
 "Turkey (Türkiye)|Central Anatolia",
-"Turkey (Türkiye)|Mersin",
 "Turkey (Türkiye)|Suleymanpasa",
 "Turkey (Türkiye)|",
 "United Kingdom|Cornwall",
-"United Kingdom|Devon",
 "United Kingdom|Dorset",
 "United Kingdom|Lanarkshire",
 "United Kingdom|Norfolk",
 "United Kingdom|"
 ],
-"meta": "NCT06091254 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06091254 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05998642",
@@ -970,7 +1076,13 @@
 "Canada|Quebec",
 "Canada|Saskatchewan"
 ],
-"meta": "NCT05998642 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05998642 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT02727803",
@@ -983,7 +1095,14 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT02727803 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "80 Years",
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
 },
 {
 "id": "pmid:43178994",
@@ -991,6 +1110,7 @@
 "title": "Dosimetric Predictors of Cardiotoxicity After Thoracic Radiotherapy: A Systematic Review, Meta-Analysis and Global South Standardization Proposal.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43178994/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "World journal of oncology · 2027",
 "c": {
 "au": [
@@ -1021,6 +1141,7 @@
 "title": "Primary diffuse large B-cell lymphoma of the patella in an 85-year-old patient: A case report.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169455/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Molecular and clinical oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1052,6 +1173,7 @@
 "title": "Resistance to CD20 × CD3 bispecific antibodies in B-cell lymphoma: mechanisms and emerging therapeutic strategies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168847/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Blood neoplasia · 2027 Jan",
 "c": {
 "au": [
@@ -1082,6 +1204,7 @@
 "title": "[What's new in Hodgkin lymphomas?].",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168504/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "Annales de pathologie · 2027 Jan",
 "c": {
 "au": [
@@ -1110,6 +1233,7 @@
 "title": "Outcomes after immune checkpoint inhibitors and radiotherapy without immediate transplantation in relapsed or refractory classical Hodgkin lymphoma: a retrospective cohort study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43140449/",
 "date": "2026-12-05",
+"pediatricQuery": false,
 "meta": "Clinical and translational radiation oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1140,6 +1264,7 @@
 "title": "OTUB1 stabilizes SLC7A11 and suppresses ferroptosis in diffuse large B-cell lymphoma cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43084965/",
 "date": "2026-11-25",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1167,6 +1292,7 @@
 "title": "Arsenic trioxide inhibits high-grade human B-cell lymphoma cell lines by targeting zinc finger domain of BCL6 and triggering proteasomal degradation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057415/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Life sciences · 2027 Jan 1",
 "c": {
 "au": [

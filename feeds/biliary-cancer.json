@@ -1,6 +1,6 @@
 {
 "name": "Biliary Cancer",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "pmid:43204528",
@@ -8,6 +8,7 @@
 "title": "From mutagens to mechanisms: Mapping mutational sources and selective pressures in intrahepatic and other cholangiocarcinomas.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43204528/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "PLoS genetics · 2026 Dec",
 "c": {
 "au": [
@@ -37,6 +38,7 @@
 "title": "Emergent aorto-hepatic bypass for recurrent hepatic artery rupture following extended left hepatectomy for Klatskin tumor.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202178/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "Journal of surgical case reports · 2026 Dec",
 "c": {
 "au": [
@@ -79,7 +81,6 @@
 "United States|Illinois",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Missouri",
 "United States|New Jersey",
 "United States|New York",
 "United States|Oregon",
@@ -88,7 +89,13 @@
 "United States|Virginia",
 "United States|Washington"
 ],
-"meta": "NCT06293898 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43199793",
@@ -96,6 +103,7 @@
 "title": "Treatment Sequencing in Advanced Biliary Tract Cancer: A Real-World Analysis of Second- and Third-Line Therapy and Genomic Landscape.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199793/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "The oncologist · 2026 Dec 16",
 "c": {
 "au": [
@@ -125,6 +133,7 @@
 "title": "Incremental diagnostic accuracy of molecular testing of ERCP-obtained biliary specimens compared with conventional cytology or histopathology in indeterminate biliary strictures: a diagnostic accuracy systematic review and meta-analysis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199620/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Surgical endoscopy · 2026 Dec 16",
 "c": {
 "au": [
@@ -152,6 +161,7 @@
 "title": "Intrahepatic cholangiocarcinoma metastasising to the thyroid gland.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43199065/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "BMJ case reports · 2026 Dec 16",
 "c": {
 "au": [
@@ -180,6 +190,7 @@
 "title": "From Hepatopancreatoduodenectomy to Laparoscopic Left Hemihepatectomy with Total Caudate Lobectomy: Neoadjuvant Therapy Enables Surgical De-escalation for Bismuth Type IIIb Hilar Cholangiocarcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198851/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract · 2026 Dec 16",
 "c": {
 "au": [
@@ -206,6 +217,7 @@
 "title": "Artificial intelligence-driven multi-omics and multi-modal integration: a new paradigm for precision diagnosis and treatment of cholangiocarcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198302/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Translational oncology · 2026 Dec 16",
 "c": {
 "au": [
@@ -242,7 +254,13 @@
 "loc": [
 "China|Zhejiang"
 ],
-"meta": "NCT07996937 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07996937 · Not yet recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT07994428",
@@ -255,7 +273,13 @@
 "loc": [
 "United States|Minnesota"
 ],
-"meta": "NCT07994428 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "22 Years",
+"maxAge": "",
+"meta": "NCT07994428 · Not yet recruiting · Age range: 22 Years or older"
 },
 {
 "id": "nct:NCT07962617",
@@ -268,7 +292,13 @@
 "loc": [
 "United States|Texas"
 ],
-"meta": "NCT07962617 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07962617 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07715903",
@@ -281,7 +311,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT07715903 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years"
 },
 {
 "id": "nct:NCT06539377",
@@ -294,7 +330,13 @@
 "loc": [
 "Germany|Thuringia"
 ],
-"meta": "NCT06539377 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06539377 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT01915225",
@@ -307,7 +349,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01915225 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older"
 },
 {
 "id": "nct:NCT07990736",
@@ -320,7 +369,13 @@
 "loc": [
 "Netherlands|"
 ],
-"meta": "NCT07990736 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07990736 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04005339",
@@ -336,7 +391,13 @@
 "United States|Missouri",
 "United States|New York"
 ],
-"meta": "NCT04005339 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04005339 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43169344",
@@ -344,6 +405,7 @@
 "title": "Geographic disparities in the welfare burden of gallbladder and biliary tract cancer across Asia.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43169344/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "IScience · 2026 Dec 22",
 "c": {
 "au": [
@@ -378,7 +440,13 @@
 "loc": [
 "United States|Ohio"
 ],
-"meta": "NCT07780838 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07780838 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07213791",
@@ -401,13 +469,15 @@
 "United States|North Carolina",
 "United States|Pennsylvania",
 "United States|Texas",
-"United States|Wisconsin",
-"China|",
-"Germany|",
-"Japan|",
-"Netherlands|"
+"United States|Wisconsin"
 ],
-"meta": "NCT07213791 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07213791 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06282575",
@@ -419,20 +489,11 @@
 "st": "RECRUITING",
 "loc": [
 "United States|California",
-"United States|Colorado",
 "United States|Florida",
 "United States|Georgia",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Massachusetts",
 "United States|Michigan",
-"United States|Minnesota",
-"United States|New Jersey",
 "United States|New York",
 "United States|Oregon",
-"United States|South Carolina",
-"United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
 "Argentina|Buenos Altes",
@@ -441,8 +502,6 @@
 "Argentina|Santa Fe Province",
 "Argentina|Tucumán Province",
 "Argentina|",
-"Belgium|Antwerpen",
-"Belgium|Vlaams-Brabant",
 "Brazil|Rio Grande do Norte",
 "Brazil|Rio Grande do Sul",
 "Brazil|São Paulo",
@@ -462,20 +521,13 @@
 "China|Shandong",
 "China|Sichuan",
 "China|",
-"Czechia|",
-"Finland|",
 "France|Cedex 9",
 "France|Cedex",
 "France|",
 "Germany|Baden-Wurttemberg",
-"Germany|Baden-Wuttemberg",
 "Germany|Bavaria",
 "Germany|Hesse",
-"Germany|Nieder-Sachsen",
-"Germany|Saxony",
-"Germany|Schleswig-Holstein",
 "Germany|",
-"India|Karnataka",
 "India|Maharashtra",
 "India|Telangana",
 "India|Uttar Pradesh",
@@ -501,24 +553,21 @@
 "Japan|Yamaguchi",
 "Japan|Ôsaka",
 "Portugal|",
-"Puerto Rico|",
-"Romania|Bihor County",
-"Romania|Dolj",
-"Romania|",
-"Serbia|",
 "South Korea|Gyeonggi-do",
 "South Korea|",
 "Spain|A Coruna",
 "Spain|",
-"Sweden|",
 "Taiwan|",
-"Turkey (Türkiye)|Fatih",
-"Turkey (Türkiye)|Sihhiye",
-"Turkey (Türkiye)|",
 "United Kingdom|England",
 "United Kingdom|Scotland"
 ],
-"meta": "NCT06282575 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06282575 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05489211",
@@ -530,34 +579,32 @@
 "st": "RECRUITING",
 "loc": [
 "United States|California",
-"United States|Indiana",
-"United States|Kansas",
-"United States|Massachusetts",
 "United States|Michigan",
 "United States|New Jersey",
 "United States|New Mexico",
 "United States|New York",
 "United States|Ohio",
-"United States|Oregon",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Wisconsin",
-"Canada|Ontario",
-"Canada|Quebec",
 "China|",
 "France|",
-"Germany|",
 "Italy|",
 "Japan|",
 "Poland|",
 "South Korea|",
 "Spain|",
-"Switzerland|",
 "Taiwan|",
 "Turkey (Türkiye)|",
 "United Kingdom|"
 ],
-"meta": "NCT05489211 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT05489211 · Study recruiting · Age range: 18 Years to 130 Years"
 },
 {
 "id": "nct:NCT07488676",
@@ -589,7 +636,13 @@
 "Japan|Chiba",
 "Japan|Tokyo"
 ],
-"meta": "NCT07488676 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07488676 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06001658",
@@ -602,7 +655,13 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT06001658 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06001658 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04585750",
@@ -619,14 +678,12 @@
 "United States|Delaware",
 "United States|Florida",
 "United States|Massachusetts",
-"United States|Michigan",
 "United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
 "United States|Virginia",
@@ -647,7 +704,6 @@
 "Germany|Baden-Wurttemberg",
 "Germany|Bavaria",
 "Germany|Free and Hanseatic City of Hamburg",
-"Germany|Hesse",
 "Germany|North Rhine-Westphalia",
 "Italy|Lazio",
 "Italy|Lombardy",
@@ -660,7 +716,14 @@
 "United Kingdom|Middlesex",
 "United Kingdom|Tyne and Wear"
 ],
-"meta": "NCT04585750 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT07984470",
@@ -673,7 +736,13 @@
 "loc": [
 "China|Jiangsu"
 ],
-"meta": "NCT07984470 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT07984470 · Study recruiting · Age range: 18 Years to 80 Years"
 },
 {
 "id": "nct:NCT07229625",
@@ -686,7 +755,13 @@
 "loc": [
 "China|Zhejiang"
 ],
-"meta": "NCT07229625 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07229625 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT07260175",
@@ -699,7 +774,13 @@
 "loc": [
 "Germany|"
 ],
-"meta": "NCT07260175 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07260175 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03452774",
@@ -752,7 +833,14 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03452774 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT03452774 · Study recruiting · Age range: check registry"
 },
 {
 "id": "nct:NCT07767994",
@@ -765,7 +853,13 @@
 "loc": [
 "China|Shannxi"
 ],
-"meta": "NCT07767994 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07767994 · Study recruiting · Age range: 18 Years to 75 Years"
 },
 {
 "id": "nct:NCT06943521",
@@ -776,14 +870,19 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|California",
 "United States|Michigan",
 "United States|Ohio",
 "United States|Texas",
 "Japan|Tokyo",
 "Japan|"
 ],
-"meta": "NCT06943521 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06943521 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06760819",
@@ -794,27 +893,21 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Alabama",
 "United States|California",
 "United States|Florida",
 "United States|Massachusetts",
-"United States|Michigan",
 "United States|Ohio",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Washington",
 "United States|Wisconsin",
 "Australia|New South Wales",
 "Australia|Queensland",
-"Canada|Nova Scotia",
 "Canada|Ontario",
-"Canada|Quebec",
 "China|Beijing Municipality",
 "China|Hunan",
 "China|Shanghai Municipality",
 "China|Zhejiang",
 "Denmark|Capital Region / Region Hovedstaden",
-"Denmark|Central Denmark Region / Region Midtjylland",
 "Denmark|Region of Southern Denmark / Region Syddanmark",
 "France|Auvergne-Rhône-Alpes",
 "France|Brittany Region",
@@ -822,7 +915,6 @@
 "France|New Aquitaine",
 "France|Occitanie",
 "France|Île-de-France Region",
-"Italy|Emilia-Romagna",
 "Italy|Lazio",
 "Italy|Lombardy",
 "Japan|Aichi-ken",
@@ -838,7 +930,13 @@
 "Switzerland|Canton of Geneva",
 "Switzerland|Canton of Zurich"
 ],
-"meta": "NCT06760819 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06760819 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06270706",
@@ -850,7 +948,6 @@
 "st": "RECRUITING",
 "loc": [
 "United States|Arizona",
-"United States|Connecticut",
 "United States|District of Columbia",
 "United States|Georgia",
 "United States|Michigan",
@@ -869,7 +966,13 @@
 "Spain|Madrid",
 "Spain|Pozuelo de Alarcón"
 ],
-"meta": "NCT06270706 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06270706 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT06252753",
@@ -983,7 +1086,13 @@
 "United Arab Emirates|Abu Dhabi Emirate",
 "United Arab Emirates|Dubai"
 ],
-"meta": "NCT06252753 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT06252753 · Study recruiting · Age range: 18 Years to 130 Years"
 },
 {
 "id": "pmid:43122176",
@@ -991,6 +1100,7 @@
 "title": "Targeting PYCR2-PP2Ac-eIF2α Axis Enhances the Efficacy of KRAS(G12D) Inhibition in Cholangiocarcinoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43122176/",
 "date": "2026-12-02",
+"pediatricQuery": false,
 "meta": "International journal of biological sciences · 2027",
 "c": {
 "au": [
@@ -1022,6 +1132,7 @@
 "title": "Senescence-driven immune dysfunction in hepatobiliary cancer: From microenvironmental mechanisms to therapeutic insights.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43103656/",
 "date": "2026-11-27",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2027 Jan 28",
 "c": {
 "au": [
@@ -1054,6 +1165,7 @@
 "title": "Current perspectives of CAR-T cells therapy in peritoneal carcinomatosis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43057069/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1084,6 +1196,7 @@
 "title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43054192/",
 "date": "2026-11-19",
+"pediatricQuery": false,
 "meta": "Journal of immunotherapy and precision oncology · 2027 Feb",
 "c": {
 "au": [
@@ -1114,6 +1227,7 @@
 "title": "Progress in incidence, mortality, survival, and premature mortality of hepatobiliary cancer overall and by subtype in China 2010-2024: a population-based study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43051478/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2027 Jan 16",
 "c": {
 "au": [
@@ -1144,6 +1258,7 @@
 "title": "Independent prognostic factors after resection of combined hepatocellular-cholangiocarcinoma: An updated systematic review and meta-analysis of adjusted time-to-event evidence.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43050982/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2027 Jan",
 "c": {
 "au": [
@@ -1173,6 +1288,7 @@
 "title": "Neoplasia in Cirrhosis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43045307/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Clinics in liver disease · 2027 Feb",
 "c": {
 "au": [

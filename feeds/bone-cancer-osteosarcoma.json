@@ -1,6 +1,6 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-18T02:15Z",
+"updated": "2026-12-18T03:22Z",
 "items": [
 {
 "id": "pmid:43202535",
@@ -8,6 +8,7 @@
 "title": "FOXC2 transcription factor-driven remodeling of the tumor immune microenvironment: novel insights into the polarization of tumor-associated macrophages(†).",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43202535/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "The Journal of pathology · 2026 Dec 17",
 "c": {
 "au": [
@@ -32,6 +33,7 @@
 "title": "Synergistic anti-tumor and osteogenic potential of bimetallic Cu/Sr/CS/HA scaffolds.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43201833/",
 "date": "2026-12-17",
+"pediatricQuery": false,
 "meta": "RSC advances · 2026 Dec 16",
 "c": {
 "au": [
@@ -67,7 +69,13 @@
 "loc": [
 "United States|Connecticut"
 ],
-"meta": "NCT08000330 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08000330 · Not yet recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43198899",
@@ -75,6 +83,7 @@
 "title": "Sympathetic Innervation Drives Osteosarcoma Progression via β-Adrenergic Pathways.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43198899/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Cancer letters · 2026 Dec 16",
 "c": {
 "au": [
@@ -104,6 +113,7 @@
 "title": "RBM5 impairs Wnt/β-catenin-mediated glycolysis in osteosarcoma by promoting TRIB3 mRNA degradation.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197301/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Journal of bioenergetics and biomembranes · 2026 Dec 16",
 "c": {
 "au": [
@@ -131,6 +141,7 @@
 "title": "Primary tumour resection is associated with improved survival in patients with metastatic extremity bone sarcoma: a population-based study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43197063/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "International orthopaedics · 2026 Dec 16",
 "c": {
 "au": [
@@ -160,6 +171,7 @@
 "title": "A Cellular Senescence-Related Prognostic Signature Defines Distinct Intercellular Communication and Immune States in Osteosarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43196458/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "International journal of immunogenetics · 2026 Dec 16",
 "c": {
 "au": [
@@ -189,6 +201,7 @@
 "title": "Retraction Note: ALKBH5-mediated m(6)A demethylation of lncRNA PVT1 plays an oncogenic role in osteosarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43194109/",
 "date": "2026-12-16",
+"pediatricQuery": false,
 "meta": "Cancer cell international · 2026 Dec 16",
 "c": {
 "au": [
@@ -221,7 +234,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT06029218 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06029218 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT05691478",
@@ -232,67 +251,25 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
 "United States|Illinois",
 "United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
 "United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
 "United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
 "United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
 "Australia|New South Wales",
 "Australia|Queensland",
 "Australia|South Australia",
 "Australia|Victoria",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|Saskatchewan",
-"Canada|",
 "New Zealand|Auckland",
 "New Zealand|"
 ],
-"meta": "NCT05691478 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "40 Years",
+"meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years"
 },
 {
 "id": "nct:NCT04635865",
@@ -305,7 +282,13 @@
 "loc": [
 "Hong Kong|Hong Kong"
 ],
-"meta": "NCT04635865 · Active, not recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04635865 · Active, not recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT03698994",
@@ -357,7 +340,13 @@
 "United States|Wisconsin",
 "Puerto Rico|"
 ],
-"meta": "NCT03698994 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
 },
 {
 "id": "nct:NCT00180947",
@@ -370,7 +359,13 @@
 "loc": [
 "France|"
 ],
-"meta": "NCT00180947 · Completed"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "25 Years",
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
 },
 {
 "id": "nct:NCT07995429",
@@ -381,7 +376,13 @@
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
-"meta": "NCT07995429 · Not yet recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "85 Years",
+"meta": "NCT07995429 · Not yet recruiting · Age range: 18 Years to 85 Years"
 },
 {
 "id": "nct:NCT01200680",
@@ -394,7 +395,14 @@
 "loc": [
 "United States|Maryland"
 ],
-"meta": "NCT01200680 · Active, not recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Years",
+"maxAge": "99 Years",
+"meta": "NCT01200680 · Active, not recruiting · Age range: 6 Years to 99 Years"
 },
 {
 "id": "nct:NCT07801222",
@@ -408,7 +416,14 @@
 "United States|California",
 "Moldova|"
 ],
-"meta": "NCT07801222 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older"
 },
 {
 "id": "nct:NCT07707024",
@@ -421,7 +436,13 @@
 "loc": [
 "United States|California"
 ],
-"meta": "NCT07707024 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07707024 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04851119",
@@ -450,7 +471,13 @@
 "United States|Texas",
 "United States|Washington"
 ],
-"meta": "NCT04851119 · Suspended"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "30 Years",
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
 },
 {
 "id": "pmid:43179378",
@@ -458,6 +485,7 @@
 "title": "A Tumorigenesis Model of Osteosarcoma and Neuroblastoma Derived from Human iPSC-Derived Cranial Neural Crest Cells.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179378/",
 "date": "2026-12-12",
+"pediatricQuery": false,
 "meta": "Methods in molecular biology (Clifton, N.J.) · 2027",
 "c": {
 "au": [
@@ -486,6 +514,7 @@
 "title": "Transgelins are required for peripheral actomyosin organization and cell mechanics.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43170713/",
 "date": "2026-12-11",
+"pediatricQuery": false,
 "meta": "The Journal of cell biology · 2027 Feb 1",
 "c": {
 "au": [
@@ -515,6 +544,7 @@
 "title": "[Retracted] A furin inhibitor downregulates osteosarcoma cell migration by downregulating the expression levels of MT1-MMP via the Wnt signaling pathway.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43163285/",
 "date": "2026-12-10",
+"pediatricQuery": false,
 "meta": "Oncology letters · 2027 Jan",
 "c": {
 "au": [
@@ -548,7 +578,13 @@
 "loc": [
 "China|"
 ],
-"meta": "NCT07981298 · Enrolling by invitation"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07129226",
@@ -561,7 +597,13 @@
 "loc": [
 "United States|Ohio"
 ],
-"meta": "NCT07129226 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07129226 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT07056946",
@@ -575,7 +617,12 @@
 "Egypt|Cairo Governorate",
 "Egypt|"
 ],
-"meta": "NCT07056946 · Enrolling by invitation"
+"ageGroups": [
+"CHILD"
+],
+"minAge": "5 Years",
+"maxAge": "12 Years",
+"meta": "NCT07056946 · Enrolling by invitation · Age range: 5 Years to 12 Years"
 },
 {
 "id": "nct:NCT07888244",
@@ -588,7 +635,14 @@
 "loc": [
 "China|Shanghai Municipality"
 ],
-"meta": "NCT07888244 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07888244 · Study recruiting · Age range: check registry"
 },
 {
 "id": "pmid:43131762",
@@ -596,6 +650,7 @@
 "title": "Extracellular vimentin vaccination demonstrates safety and survival benefit in the translational setting of canine osteosarcoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43131762/",
 "date": "2026-12-03",
+"pediatricQuery": false,
 "meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan",
 "c": {
 "au": [
@@ -631,7 +686,13 @@
 "loc": [
 "China|Beijing Municipality"
 ],
-"meta": "NCT07066982 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "21 Years",
+"maxAge": "90 Years",
+"meta": "NCT07066982 · Study recruiting · Age range: 21 Years to 90 Years"
 },
 {
 "id": "nct:NCT06796543",
@@ -646,7 +707,13 @@
 "United States|Maryland",
 "United States|Minnesota"
 ],
-"meta": "NCT06796543 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "39 Years",
+"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years"
 },
 {
 "id": "nct:NCT06709495",
@@ -661,7 +728,13 @@
 "United States|Massachusetts",
 "United States|Pennsylvania"
 ],
-"meta": "NCT06709495 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "49 Years",
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years"
 },
 {
 "id": "nct:NCT06129903",
@@ -673,10 +746,15 @@
 "st": "RECRUITING",
 "loc": [
 "United States|New Jersey",
-"United States|New York",
-"United States|Texas"
+"United States|New York"
 ],
-"meta": "NCT06129903 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06129903 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43109538",
@@ -684,6 +762,7 @@
 "title": "Radiographic Characteristics of Neoplastic Bone Lesions: Correlation With Diagnostic Yield of Ultrasound-Guided Fine Needle Aspirates-A Retrospective Study.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43109538/",
 "date": "2026-11-30",
+"pediatricQuery": false,
 "meta": "Veterinary radiology & ultrasound : the official journal of the American College of Veterinary Radiology and the International Veterinary Radiology Association · 2027 Jan",
 "c": {
 "au": [
@@ -716,7 +795,13 @@
 "loc": [
 "United States|Tennessee"
 ],
-"meta": "NCT07502885 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "20 Years",
+"meta": "NCT07502885 · Study recruiting · Age range: 5 Years to 20 Years"
 },
 {
 "id": "nct:NCT07321912",
@@ -732,7 +817,13 @@
 "United States|Pennsylvania",
 "United States|Tennessee"
 ],
-"meta": "NCT07321912 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "50 Years",
+"meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years"
 },
 {
 "id": "nct:NCT06492954",
@@ -746,7 +837,13 @@
 "United States|Georgia",
 "United States|Texas"
 ],
-"meta": "NCT06492954 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "50 Years",
+"meta": "NCT06492954 · Study recruiting · Age range: up to 50 Years"
 },
 {
 "id": "nct:NCT07729059",
@@ -759,7 +856,14 @@
 "loc": [
 "Germany|"
 ],
-"meta": "NCT07729059 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "",
+"meta": "NCT07729059 · Study recruiting · Age range: 15 Years or older"
 },
 {
 "id": "nct:NCT06465199",
@@ -783,7 +887,13 @@
 "United States|Tennessee",
 "United States|Texas"
 ],
-"meta": "NCT06465199 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "26 Years",
+"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
 },
 {
 "id": "nct:NCT03295981",
@@ -798,18 +908,19 @@
 "United States|Florida",
 "United States|Indiana",
 "United States|Iowa",
-"United States|Kansas",
 "United States|Maryland",
 "United States|Massachusetts",
 "United States|Missouri",
-"United States|North Carolina",
-"United States|Ohio",
 "United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Washington",
-"Canada|Quebec"
+"United States|Pennsylvania"
 ],
-"meta": "NCT03295981 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03295981 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "pmid:43051087",
@@ -817,6 +928,7 @@
 "title": "Cross-cancer transcriptomic integration reveals shared and hepatocellular carcinoma specific programs of pulmonary metastasis.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43051087/",
 "date": "2026-11-18",
+"pediatricQuery": false,
 "meta": "Computational biology and chemistry · 2027 Feb",
 "c": {
 "au": [
@@ -851,7 +963,13 @@
 "loc": [
 "United States|New York"
 ],
-"meta": "NCT06165419 · Recruiting"
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06165419 · Study recruiting · Age range: 18 Years or older"
 },
 {
 "id": "nct:NCT04616560",
@@ -862,18 +980,14 @@
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Alabama",
 "United States|California",
-"United States|Colorado",
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
 "United States|Illinois",
-"United States|Indiana",
 "United States|Maryland",
 "United States|Massachusetts",
 "United States|Michigan",
-"United States|Minnesota",
 "United States|Missouri",
 "United States|New York",
 "United States|North Carolina",
@@ -882,10 +996,15 @@
 "United States|Pennsylvania",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Utah",
 "United States|Washington"
 ],
-"meta": "NCT04616560 · Recruiting"
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years"
 },
 {
 "id": "pmid:43044744",
@@ -893,6 +1012,7 @@
 "title": "Insulin plays a key role in dysregulation of energy homeostasis in tumor-bearing mice that is ameliorated by olanzapine and diazoxide.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044744/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "European journal of pharmacology · 2027 Jan 10",
 "c": {
 "au": [
@@ -920,6 +1040,7 @@
 "title": "Dual-organelle-targeted nanomedicine orchestrates immunogenic cell death and cGAS-STING for immunity-strengthened metastatic osteosarcoma therapy.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43044702/",
 "date": "2026-11-17",
+"pediatricQuery": false,
 "meta": "Acta biomaterialia · 2027 Jan",
 "c": {
 "au": [
