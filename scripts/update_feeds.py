@@ -1458,7 +1458,7 @@ def build_patient_index():
 
 STEPS = [("Paper details (papers, open-access lookups, retracted)", "build_paperinfo"), ("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
          ("NCI summaries matched", "build_pdq"), ("Plain-language summaries fetched", "build_patient"), 
-         ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Key numbers (SEER) matched", "build_seer"), ("Expert lists built", "build_experts"), ("Today's top five", "build_top5"), ("Glossary terms, new lookups", "build_glossary"), ("Patient list descriptions", "build_patient_index"), ("News reader feeds", "build_rss")]
+         ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Key numbers (SEER) matched", "build_seer"), ("Expert lists built", "build_experts"), ("Today's top five", "build_top5"), ("Glossary terms, new lookups", "build_glossary"), ("Patient list descriptions", "build_patient_index"), ("Resource links checked (links, answering)", "build_resources"), ("News reader feeds", "build_rss")]
 
 
 def run_steps(only=None):
@@ -1483,6 +1483,116 @@ def run_steps(only=None):
             print(label, "failed:", e, file=sys.stderr)
             raise
     return results
+
+
+# ---------- resources for everyday readers (links only) ----------
+RESOURCE_HOSTS = {"www.cancer.gov", "cancer.gov", "medlineplus.gov", "seer.cancer.gov", "www.fda.gov", "clinicaltrials.gov",
+                  "www.cancer.org", "www.nccn.org", "childrensoncologygroup.org", "www.uspreventiveservicestaskforce.org", "www.cdc.gov"}
+LINK_OK_DAYS = 14
+
+
+def _type_links():
+    """Official plain-language links for each cancer type, from sources the update already uses."""
+    pdq = json.load(open(os.path.join(FEEDS, "_pdq.json"), encoding="utf-8")).get("types", {}) if os.path.exists(os.path.join(FEEDS, "_pdq.json")) else {}
+    seer = json.load(open(os.path.join(FEEDS, "_seer.json"), encoding="utf-8")).get("types", {}) if os.path.exists(os.path.join(FEEDS, "_seer.json")) else {}
+    out = {}
+    for t in TYPES:
+        links = []
+        info = t.get("info") or {}
+        if info.get("url"):
+            links.append({"t": info.get("label", "").split(": ", 1)[-1] or t["n"], "src": "National Cancer Institute", "u": info["url"]})
+        entries = pdq.get(t["k"]) or []
+        for e in [e for e in entries if not e.get("related")][:3] or entries[:2]:
+            if e.get("patient"):
+                links.append({"t": e.get("t", "Treatment") + " (PDQ), patient version", "src": "National Cancer Institute",
+                              "u": e["patient"], **({"note": "covers a related or broader group"} if e.get("related") else {})})
+        pp = os.path.join(FEEDS, "patient", t["k"] + ".json")
+        mlp = (json.load(open(pp, encoding="utf-8")).get("mlp") or {}) if os.path.exists(pp) else {}
+        if mlp.get("url"):
+            links.append({"t": mlp.get("title") or t["n"], "src": "MedlinePlus (National Library of Medicine)", "u": mlp["url"]})
+        s = seer.get(t["k"]) or {}
+        if s.get("url"):
+            links.append({"t": "Cancer Stat Facts: " + s.get("name", t["n"]), "src": "National Cancer Institute SEER Program", "u": s["url"],
+                          **({"note": "statistics for a broader group"} if s.get("broader") else {})})
+        seen, kept = set(), []
+        for l in links:
+            parts = urllib.parse.urlsplit(l["u"])
+            if l["u"] not in seen and parts.scheme == "https" and parts.hostname in RESOURCE_HOSTS:
+                seen.add(l["u"])
+                kept.append(l)
+        out[t["k"]] = kept
+    return out
+
+
+def _resource_doc():
+    return json.load(open(os.path.join(ROOT, "data", "resources.json"), encoding="utf-8"))
+
+
+def build_resources(budget=420):
+    """Check every resource link. A link is published only while it answers with its page."""
+    from concurrent.futures import ThreadPoolExecutor
+    path = os.path.join(FEEDS, "_links.json")
+    state = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    urls = {l["u"] for g in _resource_doc()["groups"] for l in g["links"]}
+    urls |= {l["u"] for links in _type_links().values() for l in links}
+    urls = sorted(u for u in urls if urllib.parse.urlsplit(u).scheme == "https" and urllib.parse.urlsplit(u).hostname in RESOURCE_HOSTS)
+    t0 = time.time()
+
+    def probe(url):
+        if time.time() - t0 > budget:
+            return url, None, ""
+        req = urllib.request.Request(url, headers=dict(UA, Accept="text/html,application/xhtml+xml"))
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                final = r.geturl()
+                r.read(2048)
+                return url, r.status, final
+        except urllib.error.HTTPError as e:
+            return url, e.code, ""
+        except Exception:
+            return url, 0, ""
+    now = _now()
+    ok = 0
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for url, code, final in ex.map(probe, urls):
+            if code is None:
+                continue  # out of time: keep the last result
+            rec = state.get(url, {})
+            req_path, fin = urllib.parse.urlsplit(url), urllib.parse.urlsplit(final or url)
+            # A redirect to another site or to a home page means the page is gone.
+            moved_away = bool(final) and (fin.hostname != req_path.hostname or (fin.path in ("", "/") and req_path.path not in ("", "/")))
+            good = code == 200 and not moved_away
+            rec.update(code=code, checked=now, final=final if final != url else "")
+            if good:
+                rec["lastOk"] = now
+                ok += 1
+            state[url] = rec
+    state = {u: state[u] for u in urls if u in state}
+    patient.save(path, state)
+    return len(urls), ok
+
+
+def _link_ok(state, url):
+    if urllib.parse.urlsplit(url).hostname == "clinicaltrials.gov" and "/search?" in url:
+        return True  # a search address on a checked site
+    return _age_days((state.get(url) or {}).get("lastOk", "")) <= LINK_OK_DAYS
+
+
+def resources_payload():
+    path = os.path.join(FEEDS, "_links.json")
+    state = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    groups = []
+    for g in _resource_doc()["groups"]:
+        links = [l for l in g["links"] if _link_ok(state, l["u"])]
+        if links:
+            groups.append({"h": g["h"], "links": links})
+    types, by_type = {}, _type_links()
+    for t in TYPES:
+        links = [l for l in by_type[t["k"]] if _link_ok(state, l["u"])]
+        links.append({"t": "Clinical trials for " + t["n"], "src": "ClinicalTrials.gov (National Library of Medicine)",
+                      "u": "https://clinicaltrials.gov/search?cond=" + urllib.parse.quote(t["q"][0])})
+        types[t["k"]] = links
+    return {"updated": _now(), "groups": groups, "types": types}
 
 
 DESIGN_TITLE = re.compile(r"\b(?:systematic review|meta-analys[ie]s|meta-analytic|umbrella review)\b", re.I)
@@ -1605,6 +1715,7 @@ def build_original():
         json.dump({"updated": updated, "registry": reg.version, "sources": source_report(),
                    "items": items}, f, ensure_ascii=False, separators=(",", ":"))
     patient.save(os.path.join(out_dir, "sites.json"), {"updated": updated, "items": sites})
+    patient.save(os.path.join(out_dir, "resources.json"), resources_payload())
     return len(items)
 
 

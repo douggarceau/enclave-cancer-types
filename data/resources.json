@@ -1,0 +1,65 @@
+{
+ "note": "Resources page links, owner's instruction of 2026-12-18 (more resources for everyday readers, as links). Links only, to government health agencies and national cancer organizations. The daily update checks every link (scripts/update_feeds.py build_resources) and publishes only links that answered with their page in the last 14 days.",
+ "groups": [
+  {
+   "h": "Learn about cancer",
+   "links": [
+    {"t": "What Is Cancer?", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/understanding/what-is-cancer"},
+    {"t": "Cancer types A to Z", "src": "National Cancer Institute", "u": "https://www.cancer.gov/types"},
+    {"t": "Cancer", "src": "MedlinePlus (National Library of Medicine)", "u": "https://medlineplus.gov/cancer.html"},
+    {"t": "Dictionary of Cancer Terms", "src": "National Cancer Institute", "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms"},
+    {"t": "Cancer Staging", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/diagnosis-staging/staging"},
+    {"t": "Cancer types", "src": "American Cancer Society", "u": "https://www.cancer.org/cancer/types.html"}
+   ]
+  },
+  {
+   "h": "Treatment",
+   "links": [
+    {"t": "Types of Cancer Treatment", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/treatment/types"},
+    {"t": "Drugs Approved for Different Types of Cancer", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/treatment/drugs"},
+    {"t": "Side Effects of Cancer Treatment", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/treatment/side-effects"},
+    {"t": "Questions to Ask Your Doctor About Treatment", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/treatment/questions"},
+    {"t": "Guidelines for Patients", "src": "National Comprehensive Cancer Network", "u": "https://www.nccn.org/patientresources/patient-resources/guidelines-for-patients"},
+    {"t": "Oncology and hematologic malignancy approval notices", "src": "U.S. Food and Drug Administration", "u": "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"}
+   ]
+  },
+  {
+   "h": "Clinical trials",
+   "links": [
+    {"t": "What Are Clinical Trials?", "src": "National Cancer Institute", "u": "https://www.cancer.gov/research/participate/clinical-trials/what-are-clinical-trials"},
+    {"t": "Find an NCI-supported clinical trial", "src": "National Cancer Institute", "u": "https://www.cancer.gov/research/participate/clinical-trials-search"},
+    {"t": "Search all registered clinical studies", "src": "ClinicalTrials.gov (National Library of Medicine)", "u": "https://clinicaltrials.gov/"}
+   ]
+  },
+  {
+   "h": "Childhood cancers",
+   "links": [
+    {"t": "Childhood Cancers", "src": "National Cancer Institute", "u": "https://www.cancer.gov/types/childhood-cancers"},
+    {"t": "Patients and families", "src": "Children's Oncology Group", "u": "https://childrensoncologygroup.org/patients-families"}
+   ]
+  },
+  {
+   "h": "Screening and prevention",
+   "links": [
+    {"t": "Cancer Screening", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/screening"},
+    {"t": "Cancer Causes and Prevention", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/causes-prevention"},
+    {"t": "Genetic Testing for Inherited Cancer Susceptibility Syndromes", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet"},
+    {"t": "Recommendation topics", "src": "U.S. Preventive Services Task Force", "u": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics"}
+   ]
+  },
+  {
+   "h": "Cancer statistics",
+   "links": [
+    {"t": "Cancer Stat Facts", "src": "National Cancer Institute SEER Program", "u": "https://seer.cancer.gov/statfacts/"},
+    {"t": "U.S. Cancer Statistics", "src": "Centers for Disease Control and Prevention", "u": "https://www.cdc.gov/united-states-cancer-statistics/"}
+   ]
+  },
+  {
+   "h": "Finding a cancer center",
+   "links": [
+    {"t": "NCI-Designated Cancer Centers", "src": "National Cancer Institute", "u": "https://www.cancer.gov/research/infrastructure/cancer-centers/find"},
+    {"t": "How to Find a Doctor or Treatment Facility", "src": "National Cancer Institute", "u": "https://www.cancer.gov/about-cancer/managing-care/services/doctor-facility"}
+   ]
+  }
+ ]
+}

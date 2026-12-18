@@ -181,7 +181,7 @@ function render(){
   $('oRSS').hidden=!rss;
   if(rss){$('oRSS').href='feeds/rss/'+topic+'.xml';$('oRSS').title=labels[topic]+' RSS'}
   tabs(view==='papers'?'research':view==='trials'?'trials':'home');
-  recount();draw()
+  recount();plain();draw()
 }
 function directory(){
   const tokens=fold($('dQuery').value).split(' ').filter(Boolean);
@@ -245,9 +245,33 @@ async function meetings(){
 }
 /* ---------- navigation bar ---------- */
 function tabs(name){for(const b of document.querySelectorAll('.fbtab')){const on=b.dataset.view===name;b.classList.toggle('on',on);on?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')}}
-function show(section){$('oHome').hidden=section==='meetings';$('oMeet').hidden=section!=='meetings'}
+function show(section){$('oHome').hidden=section!=='home';$('oMeet').hidden=section!=='meetings';$('oRes').hidden=section!=='resources'}
+/* ---------- resources for everyday readers (links checked daily by the update) ---------- */
+let res=null;
+function resLinks(list){
+  return list.map(l=>{const li=make('li'),a=link(l.t,l.u);li.append(a,make('small',l.src+(l.note?' · '+l.note:'')));return li})
+}
+function plain(){
+  const links=res&&diagnoses.has(topic)?res.types[topic]||[]:[];
+  $('oPlain').hidden=!links.length;
+  $('oPlainList').replaceChildren(...resLinks(links));
+}
+function resources(){
+  if(!res){$('rEntries').replaceChildren(make('p','Resources could not load. Refresh the page.','o-empty'));return}
+  $('rEntries').replaceChildren(...res.groups.flatMap(g=>{const ul=make('ul',null,'o-rlist');ul.append(...resLinks(g.links));return [make('h3',g.h),ul]}));
+  const box=$('rType');
+  if(box.options.length<2){
+    const kids=topics.flatMap(t=>t.children).sort((a,b)=>a.label.localeCompare(b.label));
+    const group=(label,list)=>{const g=document.createElement('optgroup');g.label=label;g.append(...list.map(c=>new Option(c.label,c.id)));return g};
+    box.append(group('Adult cancers A to Z',kids.filter(c=>!isChild(c))),group('Childhood cancers A to Z',kids.filter(isChild)));
+    box.onchange=()=>{const links=res.types[box.value]||[];$('rTypeLinks').hidden=!links.length;$('rTypeLinks').replaceChildren(...resLinks(links))};
+  }
+  if(diagnoses.has(topic)&&!box.value){box.value=topic;box.onchange()}
+}
+function openResources(){show('resources');tabs('resources');history.replaceState({},'',location.pathname+location.search+'#resources');resources();$('oRes').scrollIntoView({block:'start'})}
 for(const b of document.querySelectorAll('.fbtab'))b.addEventListener('click',()=>{
   const v=b.dataset.view;
+  if(v==='resources'){openResources();return}
   if(v==='meetings'){show('meetings');tabs('meetings');history.replaceState({},'',location.pathname+location.search+'#meetings');meetings().catch(()=>$('mEntries').replaceChildren(make('p','Meetings could not load. Refresh the page.','o-empty')));return}
   if(location.hash)history.replaceState({},'',location.pathname+location.search);
   if(v==='groups'){show('home');tabs('groups');const m=$('cancerMenu');m.open=true;m.scrollIntoView({block:'start'});m.querySelector('summary').focus();return}
@@ -274,6 +298,7 @@ function searchBar(){
 }
 async function start(){
   const [tree,data]=await Promise.all([load('topics'),load('latest')]);
+  res=await load('resources').catch(()=>null);
   topics=tree.groups.slice().sort((a,b)=>a.label.localeCompare(b.label));
   for(const t of topics)t.children.sort((a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'}));
   labels={all:'All cancer types'};
@@ -302,6 +327,7 @@ async function start(){
   addEventListener('popstate',()=>{restore();menu();render()});
   render();ticker();searchBar();
   if(location.hash==='#meetings')document.querySelector('.fbtab[data-view="meetings"]').click();
+  else if(location.hash==='#resources')openResources();
   else if(location.hash==='#groups')document.querySelector('.fbtab[data-view="groups"]').click();
   setupDirectory().catch(()=>{$('dNote').hidden=false})
 }

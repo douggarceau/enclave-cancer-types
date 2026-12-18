@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://enclavecancer.com/"
 CHANGELOG = "scripts/lastmod.json"
 PAGES = {
-    "index.html": ["feeds/original/latest.json", "feeds/original/topics.json", "feeds/original/sites.json", "data/conferences.json"],
+    "index.html": ["feeds/original/latest.json", "feeds/original/topics.json", "feeds/original/sites.json", "data/conferences.json",
+                   "feeds/original/resources.json"],
     "corrections.html": ["data/corrections.json"],
     "privacy.html": [],
 }

@@ -78,3 +78,19 @@ a.fbtab{text-decoration:none}
 /* Adult cancers and Childhood cancers are separate sections of the menu (owner's instruction, 2026-12-18) */
 #oTree .o-section{margin-top:8px;padding-top:8px;border-top:1px solid #d5dde8}
 #oTree .o-section>.o-line>.o-choice{font-weight:800;color:#13294A}
+/* Resources for everyday readers: plain list rows of links (owner's instruction, 2026-12-18) */
+#oHome .o-plain{margin:2px 0 16px;padding:2px 0 2px 14px;border-left:3px solid #1f4e8c}
+.o-plain h3{font:800 .75rem/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:#13294A;margin:4px 0 6px}
+.o-plain ul,.o-rlist{list-style:none;margin:0;padding:0}
+.o-plain li,.o-rlist li{padding:7px 0;border-bottom:1px solid #e1e7ef}
+.o-plain li:last-child{border-bottom:0}
+.o-plain a,.o-rlist a{font:600 .98rem/1.35 var(--f-label);color:#1f4e8c;text-decoration:none}
+.o-plain a:hover,.o-rlist a:hover{text-decoration:underline}
+.o-plain small,.o-rlist small{display:block;margin-top:2px;color:#4a5a70;font:500 .8rem/1.35 var(--f-label)}
+.o-res h3{font:700 1.15rem/1.3 var(--f-display);color:#0A1428;margin:26px 0 4px}
+.o-res .o-pick{display:block;font:800 .75rem/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:#13294A;margin:4px 0 6px}
+.o-res select.o-pickbox{display:block;width:100%;max-width:560px;font-size:1rem;min-height:46px;margin:0 0 10px;border:2px solid #13294A;border-radius:6px;padding:0 10px;background:#fff;color:#0A1428}
+#rTypeLinks{max-width:760px;margin-bottom:8px}
+.o-res select.o-pickbox{font-family:var(--f-label)}
+/* Six tabs fit one row on phones (Resources tab added 2026-12-18) */
+@media(max-width:580px){.fbtab em{font-size:clamp(.66rem,2.95vw,.875rem);letter-spacing:-.025em}}

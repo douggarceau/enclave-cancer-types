@@ -42,7 +42,14 @@ content does not belong on the same site.
   pages, trial finder, grants and the rest, kept intact on the GitHub branch
   `archive/current-enclave` (commit f38af3b). Restore it only on Doug Garceau's instruction.
 
-Do not add patient-facing content to the live site. The research database (`feeds/`) and
+Do not add patient-facing content to the live site. One exception, on Doug Garceau's
+instruction of 2026-12-18 ("more resources for every day people", "links"): the
+**Resources** tab and the "Plain-language information" list above a cancer type's feed.
+These are links only, to government health agencies and national cancer organizations
+(`data/resources.json`, plus each cancer type's NCI, PDQ, MedlinePlus and SEER pages). The
+daily update checks every link (`build_resources`, `feeds/_links.json`) and publishes only
+links that answered in the last 14 days. No summaries, no advice, no support-group or
+help-line listings. The research database (`feeds/`) and
 the daily update still build the data the archived version needs, so it can be restored
 with current data.
 

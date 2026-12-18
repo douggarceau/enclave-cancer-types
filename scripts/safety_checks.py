@@ -20,6 +20,8 @@ else:
 ROOT = Path(__file__).resolve().parents[1]
 # Fail closed: only specific evidence publishes. Abstract-only and query-only matches are held.
 ACCEPT_RULES = {"specific-mention"}
+RESOURCE_HOSTS = {"www.cancer.gov", "cancer.gov", "medlineplus.gov", "seer.cancer.gov", "www.fda.gov", "clinicaltrials.gov",
+                  "www.cancer.org", "www.nccn.org", "childrensoncologygroup.org", "www.uspreventiveservicestaskforce.org", "www.cdc.gov"}
 SENSITIVE_FIELD = re.compile(r'<(?:input|textarea|select)[^>]*(?:name|id)="[^"]*(?:diagnos|birth|dob|ssn|social|insurance|mrn|medical.?record|patient.?id)[^"]*"', re.I)
 NOT_ADVICE = re.compile(r"not (?:give|provide) medical advice|not medical advice|does not provide medical advice", re.I)
 
@@ -127,6 +129,17 @@ def run(types, root=ROOT):
             check(kind != "retracted", "Retracted article on the research page: " + i["url"])
             # A flag keeps a notice out of the ticker and labels it in the list.
             check(kind not in pms.NOTICE_KINDS or i.get("flag"), "Unflagged notice on the research page: " + i["url"])
+    # Resources: links only, https, to the listed agencies and organizations, each checked recently.
+    links_state = json.loads((root / "feeds" / "_links.json").read_text(encoding="utf8")) if (root / "feeds" / "_links.json").exists() else {}
+    res = read("feeds/original/resources.json")
+    for link in [l for g in res["groups"] for l in g["links"]] + [l for v in res["types"].values() for l in v]:
+        parts = urlsplit(link["u"])
+        check(parts.scheme == "https" and parts.hostname in RESOURCE_HOSTS, "Resource link outside the allowed sites: " + link["u"])
+        check((parts.hostname == "clinicaltrials.gov" and parts.path == "/search") or
+              c.age_days((links_state.get(link["u"]) or {}).get("lastOk", "")) is not None and
+              c.age_days(links_state[link["u"]]["lastOk"]) <= 14, "Resource link not checked recently: " + link["u"])
+        check(not c.advice_phrases(link["t"] + " " + link.get("note", "")), "Advice wording in a resource link")
+        counts["resourceLinks"] += 1
     for path in (root / "feeds" / "rss").glob("*.xml"):
         for title in re.findall(r"<item><title>(.*?)</title>", path.read_text(encoding="utf8")):
             check(pms.notice_kind(title) != "retracted", "Retracted article in news reader feed " + path.name)
