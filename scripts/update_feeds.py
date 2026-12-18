@@ -16,7 +16,7 @@ FEEDS = os.path.join(ROOT, "feeds")
 os.makedirs(FEEDS, exist_ok=True)
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 NCBI = {"tool": "enclave-cancer-types", "email": "publisher@islandnewsmedia.com"}
-KEEP = 60
+KEEP = 80
 PED = '(child*[tiab] OR pediatric[tiab] OR paediatric[tiab] OR adolescen*[tiab] OR infant*[tiab])'
 STATUS = {"RECRUITING": "Recruiting", "NOT_YET_RECRUITING": "Not yet recruiting", "ACTIVE_NOT_RECRUITING": "Active, not recruiting",
           "COMPLETED": "Completed", "TERMINATED": "Terminated", "WITHDRAWN": "Withdrawn", "SUSPENDED": "Suspended",
@@ -61,30 +61,56 @@ def papers(t):
         if not added:
             continue
         journal = d.get("fulljournalname") or d.get("source") or ""
+        au = [a.get("name", "") for a in d.get("authors", []) if a.get("authtype", "Author") == "Author" and a.get("name")]
+        doi = next((x.get("value") for x in d.get("articleids", []) if x.get("idtype") == "doi"), "")
+        cite = {"au": au[:6], "more": len(au) > 6, "j": d.get("source") or journal, "y": d.get("pubdate", ""), "v": d.get("volume", ""),
+                "i": d.get("issue", ""), "p": d.get("pages", ""), "doi": doi, "pmid": i}
         out.append({"id": "pmid:" + i, "kind": "paper", "title": d["title"].strip(), "url": f"https://pubmed.ncbi.nlm.nih.gov/{i}/",
-                    "date": added, "meta": (journal[:1].upper() + journal[1:]) + (" · " + d["pubdate"] if d.get("pubdate") else "")})
+                    "date": added, "meta": (journal[:1].upper() + journal[1:]) + (" · " + d["pubdate"] if d.get("pubdate") else ""), "c": cite})
     return out
 
 
-def trials(t):
-    params = {"query.cond": " OR ".join(f'"{p}"' for p in t["q"]), "sort": "LastUpdatePostDate:desc", "pageSize": 10,
-              "fields": "NCTId,BriefTitle,OverallStatus,LastUpdatePostDate,StudyFirstPostDate"}
+OPEN = {"RECRUITING", "ENROLLING_BY_INVITATION"}
+
+
+def _trial_query(t, extra, size, with_loc):
+    fields = "NCTId,BriefTitle,OverallStatus,LastUpdatePostDate,StudyFirstPostDate" + (",LocationCountry,LocationState" if with_loc else "")
+    params = {"query.cond": " OR ".join(f'"{p}"' for p in t["q"]), "sort": "LastUpdatePostDate:desc", "pageSize": size, "fields": fields, **extra}
     if t.get("ped"):
         params["aggFilters"] = "ages:child"
-    r = get("https://clinicaltrials.gov/api/v2/studies", params)
-    out = []
-    for s in r.get("studies", []):
+    return get("https://clinicaltrials.gov/api/v2/studies", params).get("studies", [])
+
+
+def trials(t):
+    studies = []
+    for extra, size in (({}, 10), ({"filter.overallStatus": "RECRUITING|ENROLLING_BY_INVITATION"}, 20)):
+        try:
+            studies += _trial_query(t, extra, size, True)
+        except urllib.error.HTTPError as e:
+            if e.code != 400:
+                raise
+            studies += _trial_query(t, extra, size, False)
+    out, seen = [], set()
+    for s in studies:
         p = s.get("protocolSection", {})
         nct = p.get("identificationModule", {}).get("nctId")
         title = p.get("identificationModule", {}).get("briefTitle")
         sm = p.get("statusModule", {})
         upd = sm.get("lastUpdatePostDateStruct", {}).get("date")
         first = sm.get("studyFirstPostDateStruct", {}).get("date")
-        if not (nct and title and upd):
+        if not (nct and title and upd) or nct in seen:
             continue
+        seen.add(nct)
+        st = sm.get("overallStatus", "")
+        locs = []
+        for l in p.get("contactsLocationsModule", {}).get("locations", []) or []:
+            k = (l.get("country") or "") + "|" + (l.get("state") or "")
+            if l.get("country") and k not in locs:
+                locs.append(k)
         label = "New trial" if first == upd else "Trial update"
         out.append({"id": "nct:" + nct, "kind": "trial", "title": title.strip(), "url": f"https://clinicaltrials.gov/study/{nct}",
-                    "date": upd, "label": label, "meta": nct + " · " + STATUS.get(sm.get("overallStatus", ""), sm.get("overallStatus", "").replace("_", " ").title())})
+                    "date": upd, "label": label, "st": st, "loc": locs[:150],
+                    "meta": nct + " · " + STATUS.get(st, st.replace("_", " ").title())})
     return out
 
 
@@ -118,7 +144,7 @@ def lookup(term):
     return None  # unknown: try again next run
 
 
-def build_glossary(limit=6000):
+def build_glossary(limit=1500, budget=720):
     """Plain-language definitions from the NCI Dictionary of Cancer Terms for medical words used on the site."""
     import re
     hp, mp = os.path.join(FEEDS, "_glossary_all.json"), os.path.join(FEEDS, "_glossary_miss.json")
@@ -143,7 +169,10 @@ def build_glossary(limit=6000):
             if w not in STOP:
                 words.add(w)
     todo = [w for w in sorted(words) if w not in hits and w not in miss][:limit]
+    t0 = time.time()
     for w in todo:
+        if time.time() - t0 > budget:
+            break  # the rest are looked up on the next daily run
         r = lookup(w)
         if not r and w.endswith("s") and not w.endswith(("ss", "is", "us")):
             r2 = lookup(w[:-1])
@@ -188,6 +217,416 @@ def build_pediatric():
     return len(items)
 
 
+
+SITE = "https://douggarceau.github.io/enclave-cancer-types/"
+UA = {"User-Agent": "enclave-cancer-types/1.0 (publisher@islandnewsmedia.com)"}
+
+
+def _now():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+
+
+def _age_days(stamp):
+    try:
+        return (datetime.now(timezone.utc) - datetime.strptime(stamp[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc)).days
+    except Exception:
+        return 9999
+
+
+def _fetch(url, data=None, timeout=40, method=None):
+    req = urllib.request.Request(url, data=data, headers=dict(UA, **({"Content-Type": "application/json"} if data else {})), method=method)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def _strip(html):
+    import re, html as H
+    t = re.sub(r"<\s*(br|/p|/li|/h\d)\s*/?>", "\n", html or "", flags=re.I)
+    t = re.sub(r"<li[^>]*>", "\n• ", t, flags=re.I)
+    t = re.sub(r"<[^>]+>", "", t)
+    t = H.unescape(t).replace("\xa0", " ")
+    return [re.sub(r"[ \t]+", " ", x).strip() for x in t.split("\n") if x.strip()]
+
+
+# ---------- feeds for news readers (RSS) ----------
+def _rss(title, link, desc, items):
+    from xml.sax.saxutils import escape as e
+    from email.utils import format_datetime
+    def rfc(d):
+        try:
+            return format_datetime(datetime.strptime(d[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc))
+        except Exception:
+            return ""
+    body = "".join(f"<item><title>{e(i['title'])}</title><link>{e(i['url'])}</link><guid isPermaLink=\"false\">{e(i['id'])}</guid>"
+                   f"<pubDate>{rfc(i.get('date', ''))}</pubDate><description>{e(i.get('meta', ''))}</description></item>" for i in items)
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{e(title)}</title><link>{e(link)}</link>'
+            f"<description>{e(desc)}</description><language>en-us</language><lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>{body}</channel></rss>\n")
+
+
+def build_rss():
+    d = os.path.join(FEEDS, "rss")
+    os.makedirs(d, exist_ok=True)
+    n = 0
+    for t in TYPES:
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if not os.path.exists(path):
+            continue
+        items = json.load(open(path, encoding="utf-8")).get("items", [])[:30]
+        open(os.path.join(d, t["k"] + ".xml"), "w", encoding="utf-8").write(
+            _rss("Enclave: " + t["n"], SITE + "type.html?t=" + t["k"], "New research papers and clinical trial updates for " + t["n"] + ", checked daily.", items))
+        n += 1
+    pp = os.path.join(FEEDS, "_pediatric.json")
+    if os.path.exists(pp):
+        open(os.path.join(d, "_pediatric.xml"), "w", encoding="utf-8").write(
+            _rss("Enclave: Pediatric Oncology News", SITE + "news.html", "New pediatric cancer research papers and clinical trial updates, checked daily.",
+                 json.load(open(pp, encoding="utf-8")).get("items", [])[:50]))
+    gp = os.path.join(FEEDS, "_grants.json")
+    if os.path.exists(gp):
+        g = json.load(open(gp, encoding="utf-8")).get("items", [])
+        g = sorted(g, key=lambda x: x.get("posted", ""), reverse=True)[:50]
+        open(os.path.join(d, "_grants.xml"), "w", encoding="utf-8").write(
+            _rss("Enclave: Research Grants", SITE + "grants.html", "Open and forecast cancer research funding opportunities from Grants.gov.",
+                 [{"id": "grant:" + x["id"], "title": x["title"], "url": x["url"], "date": x.get("posted", ""),
+                   "meta": x.get("agency", "") + (" · Closes " + x["close"] if x.get("close") else "")} for x in g]))
+    fp = os.path.join(FEEDS, "_fda.json")
+    if os.path.exists(fp):
+        open(os.path.join(d, "_fda.xml"), "w", encoding="utf-8").write(
+            _rss("Enclave: FDA Cancer Drug Approvals", SITE + "fda.html", "FDA oncology and hematologic malignancy approval notifications.",
+                 json.load(open(fp, encoding="utf-8")).get("items", [])[:50]))
+    return n
+
+
+# ---------- research grants (Grants.gov) ----------
+GG = "https://api.grants.gov/v1/api/"
+GRANT_WORDS = ["cancer", "oncology", "tumor", "leukemia", "lymphoma", "neoplasm", "carcinoma", "sarcoma", "glioma", "neuroblastoma", "myeloma", "pediatric cancer"]
+NCI_ALN = {"93.393", "93.394", "93.395", "93.396", "93.397", "93.398", "93.399", "93.353"}
+CANCER_RE = None
+
+
+def _cancer_re():
+    import re
+    global CANCER_RE
+    if CANCER_RE is None:
+        CANCER_RE = re.compile(r"\b(cancers?|oncolog\w*|tumou?rs?|leuk[a]?emias?|lymphomas?|neoplas\w*|carcinomas?|sarcomas?|gliomas?|glioblastoma|"
+                               r"\w*blastomas?|myelomas?|metasta\w*|malignan\w*)\b", re.I)
+    return CANCER_RE
+
+
+def _gg(endpoint, body):
+    for attempt in range(3):
+        try:
+            d = json.loads(_fetch(GG + endpoint, json.dumps(body).encode(), timeout=60).decode("utf-8"))
+            return d.get("data") or {}
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
+def _mdy(s):
+    try:
+        return datetime.strptime(s.strip()[:10], "%m/%d/%Y").strftime("%Y-%m-%d")
+    except Exception:
+        return ""
+
+
+def build_grants(budget=900):
+    import re
+    t0 = time.time()
+    hits = {}
+    for kw in GRANT_WORDS:
+        start = 0
+        while start < 500:
+            d = _gg("search2", {"keyword": kw, "oppStatuses": "forecasted|posted", "rows": 100, "startRecordNum": start})
+            hs = d.get("oppHits") or []
+            for h in hs:
+                if h.get("id"):
+                    hits[str(h["id"])] = h
+            start += len(hs)
+            if not hs or start >= int(d.get("hitCount") or 0):
+                break
+            time.sleep(0.4)
+        time.sleep(0.4)
+    cp = os.path.join(FEEDS, "_grants_cache.json")
+    cache = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
+    rx = _cancer_re()
+    out = []
+    fetched = 0
+    for gid, h in hits.items():
+        alns = {v for k, v in h.items() if isinstance(v, list) for v in v if isinstance(v, str) and re.fullmatch(r"\d\d\.\d{3}", v)}
+        strong = bool(rx.search(h.get("title", ""))) or bool(alns & NCI_ALN)
+        c = cache.get(gid)
+        if (not c or _age_days(c.get("fetched", "")) > 7) and time.time() - t0 < budget:
+            try:
+                d = _gg("fetchOpportunity", {"opportunityId": int(gid)})
+                syn = d.get("synopsis") or d.get("forecast") or {}
+                desc = " ".join(_strip(syn.get("synopsisDesc") or syn.get("forecastDesc") or ""))
+                c = {"fetched": _now()[:10], "desc": desc[:4000],
+                     "cname": (syn.get("agencyContactName") or "").strip(), "cemail": (syn.get("agencyContactEmail") or "").strip(),
+                     "cphone": (syn.get("agencyContactPhone") or "").strip(), "ceiling": str(syn.get("awardCeiling") or "").strip(),
+                     "total": str(syn.get("estimatedFunding") or "").strip(), "elig": " ".join(_strip(syn.get("applicantEligibilityDesc") or ""))[:600],
+                     "progs": [x.get("programTitle", "") for x in (d.get("cfdas") or []) if x.get("programTitle")],
+                     "datedesc": " ".join(_strip(syn.get("responseDateDesc") or ""))[:400]}
+                cache[gid] = c
+                fetched += 1
+                time.sleep(0.3)
+            except Exception as e:
+                print("grant detail failed", gid, e, file=sys.stderr)
+        c = c or {}
+        if not strong and len(rx.findall(c.get("desc", ""))) < 3:
+            continue  # not a cancer research opportunity
+        email = c.get("cemail", "")
+        if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[A-Za-z]{2,}", email or ""):
+            email = ""
+        out.append({"id": gid, "num": h.get("number", ""), "title": (h.get("title") or "").strip(), "agency": h.get("agency") or h.get("agencyName") or "",
+                    "agencyCode": h.get("agencyCode", ""), "status": h.get("oppStatus", ""), "posted": _mdy(h.get("openDate", "")),
+                    "close": _mdy(h.get("closeDate", "")), "url": "https://www.grants.gov/search-results-detail/" + gid,
+                    "contact": {"name": c.get("cname", "")[:120], "email": email, "phone": c.get("cphone", "")[:40]},
+                    "ceiling": c.get("ceiling", ""), "total": c.get("total", ""), "desc": c.get("desc", "")[:700],
+                    "progs": c.get("progs", [])[:4], "datedesc": c.get("datedesc", "")})
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    out = [g for g in out if not g["close"] or g["close"] >= today]
+    out.sort(key=lambda g: (g["close"] == "", g["close"] or "9999", g["title"]))
+    keep = {g["id"] for g in out}
+    cache = {k: v for k, v in cache.items() if k in keep or _age_days(v.get("fetched", "")) < 30}
+    json.dump(cache, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump({"updated": _now(), "items": out}, open(os.path.join(FEEDS, "_grants.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out), fetched
+
+
+# ---------- plain-language summaries for patients (MedlinePlus) ----------
+def build_patient(budget=600):
+    import re
+    import xml.etree.ElementTree as ET
+    d = os.path.join(FEEDS, "patient")
+    os.makedirs(d, exist_ok=True)
+    t0 = time.time()
+    done = 0
+    for t in TYPES:
+        path = os.path.join(d, t["k"] + ".json")
+        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 30:
+            continue
+        if time.time() - t0 > budget:
+            break
+        q = re.sub(r"\s*\([^)]*\)", "", t["n"]).replace("Rare ", "").replace("Relapsed ", "").strip()
+        try:
+            x = _fetch("https://wsearch.nlm.nih.gov/ws/query?" + urllib.parse.urlencode({"db": "healthTopics", "term": q, "retmax": 3}), timeout=30)
+            root = ET.fromstring(x)
+            res = None
+            qw = {w for w in re.findall(r"[a-z]+", q.lower()) if len(w) > 3 and w not in ("childhood", "cancer", "tumors", "tumor", "adult")}
+            for doc in root.iter("document"):
+                f = {c.get("name"): (c.text or "") for c in doc.findall("content")}
+                title = " ".join(_strip(f.get("title", "")))
+                summ = _strip(f.get("FullSummary", ""))
+                blob = (title + " " + " ".join(summ) + " " + " ".join(_strip(f.get("altTitle", "")))).lower()
+                if summ and (not qw or any(w in blob for w in qw)):
+                    res = {"title": title, "url": doc.get("url", ""), "summary": summ[:40]}
+                    break
+            json.dump({"fetched": _now(), "type": t["n"], "mlp": res}, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            done += 1
+        except Exception as e:
+            print("patient summary failed", t["n"], e, file=sys.stderr)
+        time.sleep(0.8)  # MedlinePlus allows 85 requests a minute
+    return done
+
+
+# ---------- NCI PDQ summaries (patient and health professional versions) ----------
+def build_pdq(budget=600):
+    import re, html as H
+    pp = os.path.join(FEEDS, "_pdq.json")
+    old = json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else {}
+    if old.get("fetched") and _age_days(old["fetched"]) < 30 and old.get("types"):
+        return len(old["types"])
+    t0 = time.time()
+    pages, checked = {}, {}
+    out = {}
+    for t in TYPES:
+        u = t["info"]["url"]
+        if "cancer.gov/types" not in u or time.time() - t0 > budget:
+            continue
+        if u not in pages:
+            try:
+                html = _fetch(u, timeout=40).decode("utf-8", "replace")
+                links = {}
+                for href, txt in re.findall(r'<a[^>]+href="((?:https://www\.cancer\.gov)?/types/[^"#?]+/patient/[^"#?]+-pdq)"[^>]*>(.*?)</a>', html, re.S):
+                    href = href if href.startswith("http") else "https://www.cancer.gov" + href
+                    txt = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", txt))).strip()
+                    if txt and href not in links:
+                        links[href] = txt
+                pages[u] = links
+            except Exception as e:
+                print("pdq page failed", u, e, file=sys.stderr)
+                pages[u] = {}
+            time.sleep(0.5)
+        base = re.sub(r"\s*\([^)]*\)", "", t["n"]).lower()
+        words = {w for w in re.findall(r"[a-z]+", base) if len(w) > 2 and w not in ("childhood", "rare", "relapsed", "and", "the", "cancer", "tumors", "tumor")}
+        child = t["n"].startswith(("Childhood", "Rare Childhood", "Relapsed Childhood"))
+        scored = []
+        for href, txt in pages[u].items():
+            lw = set(re.findall(r"[a-z]+", txt.lower()))
+            sc = len(words & lw) + (1 if child == ("child" in href) else -2)
+            if words & lw:
+                scored.append((sc, href, txt))
+        scored.sort(reverse=True)
+        res = []
+        for sc, href, txt in scored[:2]:
+            hp = href.replace("/patient/", "/hp/")
+            if hp not in checked:
+                try:
+                    _fetch(hp, timeout=30, method="HEAD")
+                    checked[hp] = True
+                except Exception:
+                    checked[hp] = False
+                time.sleep(0.3)
+            res.append({"t": txt, "patient": href, "hp": hp if checked[hp] else ""})
+        if res:
+            out[t["k"]] = res
+    json.dump({"fetched": _now(), "types": out}, open(pp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out)
+
+
+# ---------- licensed clinicians listed at their own request, checked against the NPI registry ----------
+def build_clinicians():
+    import re
+    src = os.path.join(ROOT, "data", "clinicians.json")
+    req = json.load(open(src, encoding="utf-8")) if os.path.exists(src) else []
+    out = []
+    for c in req:
+        npi = re.sub(r"\D", "", str(c.get("npi", "")))
+        if len(npi) != 10:
+            continue
+        try:
+            r = json.loads(_fetch("https://npiregistry.cms.hhs.gov/api/?" + urllib.parse.urlencode({"version": "2.1", "number": npi}), timeout=30).decode("utf-8"))
+            res = (r.get("results") or [None])[0]
+            if not res or res.get("enumeration_type") != "NPI-1":
+                continue
+            b = res.get("basic", {})
+            if b.get("status", "A") != "A" or b.get("last_name", "").lower() != str(c.get("last", "")).strip().lower():
+                continue
+            tx = next((x for x in res.get("taxonomies", []) if x.get("primary")), (res.get("taxonomies") or [{}])[0])
+            out.append({"name": " ".join(x for x in [b.get("first_name", "").title(), b.get("last_name", "").title()] if x) + (", " + b["credential"] if b.get("credential") else ""),
+                        "npi": npi, "specialty": tx.get("desc", ""), "state": tx.get("state", ""), "institution": c.get("institution", ""),
+                        "email": c.get("email", ""), "phone": c.get("phone", ""), "web": c.get("web", ""), "types": c.get("types", []), "checked": _now()[:10]})
+        except Exception as e:
+            print("NPI check failed", npi, e, file=sys.stderr)
+        time.sleep(0.3)
+    json.dump({"updated": _now(), "items": out}, open(os.path.join(FEEDS, "_clinicians.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out)
+
+
+
+# ---------- FDA cancer drug approvals ----------
+FDA_URL = "https://www.fda.gov/drugs/resources-information-approved-drugs/oncology-cancer-hematologic-malignancies-approval-notifications"
+
+
+def build_fda():
+    import re, html as H
+    page = _fetch(FDA_URL, timeout=60).decode("utf-8", "replace")
+    items = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)
+        if len(cells) < 2:
+            continue
+        m = re.search(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', cells[0], re.S)
+        if not m:
+            continue
+        url = m.group(1) if m.group(1).startswith("http") else "https://www.fda.gov" + m.group(1)
+        title = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", m.group(2)))).strip()
+        summ = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", cells[1] if len(cells) > 2 else ""))).strip()
+        dm = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", re.sub(r"<[^>]+>", " ", cells[-1]))
+        date = f"{dm.group(3)}-{int(dm.group(1)):02d}-{int(dm.group(2)):02d}" if dm else ""
+        if title:
+            items.append({"id": "fda:" + url.rstrip("/").split("/")[-1][:80], "kind": "fda", "title": title, "url": url, "date": date, "meta": summ[:600]})
+    if not items:
+        raise RuntimeError("no approvals found on the FDA page")
+    seen, out = set(), []
+    for i in items:
+        if i["id"] not in seen:
+            seen.add(i["id"])
+            out.append(i)
+    out.sort(key=lambda i: i["date"], reverse=True)
+    json.dump({"updated": _now(), "source": FDA_URL, "items": out[:300]}, open(os.path.join(FEEDS, "_fda.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out)
+
+
+# ---------- NIH-funded projects (NIH RePORTER) ----------
+def build_funded(budget=900):
+    d = os.path.join(FEEDS, "funded")
+    os.makedirs(d, exist_ok=True)
+    t0 = time.time()
+    fy = datetime.now(timezone.utc).year
+    done = 0
+    for t in TYPES:
+        path = os.path.join(d, t["k"] + ".json")
+        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 7:
+            continue
+        if time.time() - t0 > budget:
+            break
+        body = {"criteria": {"advanced_text_search": {"operator": "and", "search_field": "projecttitle,terms", "search_text": t["q"][0]},
+                             "fiscal_years": [fy, fy - 1], "include_active_projects": True, "exclude_subprojects": True},
+                "include_fields": ["ApplId", "ProjectNum", "ProjectTitle", "Organization", "PrincipalInvestigators", "FiscalYear", "AwardAmount",
+                                   "AgencyIcAdmin", "ProjectStartDate", "ProjectEndDate"],
+                "offset": 0, "limit": 25, "sort_field": "award_amount", "sort_order": "desc"}
+        try:
+            r = json.loads(_fetch("https://api.reporter.nih.gov/v2/projects/search", json.dumps(body).encode(), timeout=60).decode("utf-8"))
+            out = []
+            for p in r.get("results", []) or []:
+                org = p.get("organization") or {}
+                ic = p.get("agency_ic_admin") or {}
+                out.append({"id": str(p.get("appl_id", "")), "num": p.get("project_num", ""), "title": (p.get("project_title") or "").strip(),
+                            "pis": [x.get("full_name", "").title() for x in (p.get("principal_investigators") or []) if x.get("full_name")][:4],
+                            "org": (org.get("org_name") or "").title(), "city": (org.get("org_city") or "").title(), "state": org.get("org_state") or "",
+                            "fy": p.get("fiscal_year"), "amount": p.get("award_amount"), "ic": ic.get("name") or ic.get("abbreviation") or "",
+                            "start": (p.get("project_start_date") or "")[:10], "end": (p.get("project_end_date") or "")[:10],
+                            "url": "https://reporter.nih.gov/project-details/" + str(p.get("appl_id", ""))})
+            json.dump({"fetched": _now(), "type": t["n"], "total": (r.get("meta") or {}).get("total", len(out)), "items": out},
+                      open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            done += 1
+        except Exception as e:
+            print("funded projects failed", t["n"], e, file=sys.stderr)
+        time.sleep(1.1)  # NIH asks for no more than one request a second
+    return done
+
+
+# ---------- NCI questions to ask your doctor ----------
+QPAGES = [("About your diagnosis", "Questions to Ask Your Doctor about Your Diagnosis", "https://www.cancer.gov/about-cancer/diagnosis-staging/questions"),
+          ("About your treatment", "Questions to Ask Your Doctor about Your Treatment", "https://www.cancer.gov/about-cancer/treatment/questions")]
+
+
+def build_questions():
+    import re, html as H
+    seed = json.load(open(os.path.join(ROOT, "data", "questions.json"), encoding="utf-8"))
+    groups = []
+    for g, src, url in QPAGES:
+        page = _fetch(url, timeout=40).decode("utf-8", "replace")
+        body = page[page.find("<main"):] if "<main" in page else page
+        qs = []
+        for li in re.findall(r"<li[^>]*>(.*?)</li>", body, re.S | re.I):
+            t = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", li))).strip()
+            if t.endswith("?") and 8 < len(t) < 220 and t not in qs:
+                qs.append(t)
+        old = next((x for x in seed["groups"] if x["g"] == g), {"q": []})
+        groups.append({"g": g, "src": src, "url": url, "q": qs if len(qs) >= len(old["q"]) else old["q"]})
+        time.sleep(0.5)
+    groups += [x for x in seed["groups"] if x["g"] not in {g for g, _, _ in QPAGES}]
+    json.dump({"source": "National Cancer Institute", "updated": _now(), "groups": groups}, open(os.path.join(FEEDS, "_questions.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return sum(len(x["q"]) for x in groups)
+
+STEPS = [("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
+         ("Plain-language summaries fetched", "build_patient"), ("NCI summaries matched", "build_pdq"),
+         ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Glossary terms, new lookups", "build_glossary"), ("News reader feeds", "build_rss")]
+
+
+def run_steps(only=None):
+    for label, fn in STEPS:
+        if only and fn not in only:
+            continue
+        try:
+            print(label + ":", globals()[fn]())
+        except Exception as e:
+            print(label, "failed:", e, file=sys.stderr)
+
+
 def main():
     ok = fail = 0
     for t in TYPES:
@@ -211,17 +650,17 @@ def main():
         ok += 1
     json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "types": ok, "failed": fail},
               open(os.path.join(FEEDS, "_status.json"), "w"), indent=1)
-    print(f"Updated {ok} cancer types, {fail} failed; pediatric news items: {build_pediatric()}")
-    try:
-        print("Glossary terms, new lookups:", build_glossary())
-    except Exception as e:
-        print("Glossary update failed:", e, file=sys.stderr)
+    print(f"Updated {ok} cancer types, {fail} failed")
+    run_steps()
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--pediatric-only"]:
+    args = sys.argv[1:]
+    if args == ["--pediatric-only"]:
         print(build_pediatric())
-    elif sys.argv[1:] == ["--glossary-only"]:
+    elif args == ["--glossary-only"]:
         print(build_glossary())
+    elif args and args[0] == "--only":
+        run_steps(set(args[1:]))
     else:
         main()
