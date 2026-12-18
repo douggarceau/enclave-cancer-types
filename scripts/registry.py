@@ -126,6 +126,33 @@ def ncit_concept(net, code):
     return data if isinstance(data, dict) and data.get("code") == code else None
 
 
+def retired(concept):
+    return concept.get("active") is False or any(
+        str(p.get("type")) == "Concept_Status" and "Retired" in str(p.get("value"))
+        for p in concept.get("properties") or [] if isinstance(p, dict))
+
+
+def inherited_morphology(net, concept, levels=2):
+    """ICD-O-3 morphology declared by the nearest NCIt ancestors (is-a), when the concept has none."""
+    frontier, seen = [p.get("code") for p in concept.get("parents") or [] if isinstance(p, dict)], set()
+    for _ in range(levels):
+        found, nxt = [], []
+        for code in frontier[:4]:
+            if not code or code in seen or not NCIT_CODE.fullmatch(code):
+                continue
+            seen.add(code)
+            parent = ncit_concept(net, code)
+            if not parent or retired(parent):
+                continue
+            morph = [m for m in parse_maps(parent)[0] if m["axis"] == "morphology"]
+            found += [dict(m, relation="inherited from NCIt parent " + code + " " + (parent.get("name") or "")) for m in morph]
+            nxt += [p.get("code") for p in parent.get("parents") or [] if isinstance(p, dict)]
+        if found:
+            return found
+        frontier = nxt
+    return []
+
+
 def parse_maps(concept):
     """ICD-O-3 and ICD-10-CM targets that the NCIt concept itself declares."""
     icdo, icd10cm = [], []
@@ -212,6 +239,14 @@ def build_entry(net, seed, siblings):
     for name in seed["ncitNames"]:
         found = ncit_search(net, name)
         pick, why = pick_concept(found, name)
+        if not pick and why.startswith("several"):
+            # Several concepts carry the name. Keep only active, non-retired ones.
+            target = norm(name)
+            same = [c for c in found if norm(c.get("name")) == target] or \
+                   [c for c in found if any(norm(x.get("name")) == target for x in c.get("synonyms") or [])]
+            live = [d for d in (ncit_concept(net, c["code"]) for c in same[:6]) if d and not retired(d)]
+            if len({d["code"] for d in live}) == 1:
+                pick, why = live[0], why.replace("several concepts share", "one active concept among several with")
         decisions.append({"step": "ncit-search", "input": name, "result": pick["code"] if pick else why})
         if pick:
             concept, how = ncit_concept(net, pick["code"]), why
@@ -221,8 +256,7 @@ def build_entry(net, seed, siblings):
         decisions.append({"step": "ncit", "result": "unresolved: identifiers withheld"})
         return entry
     problems = []
-    if concept.get("active") is False or any(str(p.get("type")) == "Concept_Status" and "Retired" in str(p.get("value"))
-                                               for p in concept.get("properties") or [] if isinstance(p, dict)):
+    if retired(concept):
         problems.append("concept is retired")
     cname = norm(concept.get("name"))
     if seed["population"] == "pediatric" and cname.startswith("adult "):
@@ -235,6 +269,15 @@ def build_entry(net, seed, siblings):
     morph = [m for m in icdo if m["axis"] == "morphology"]
     if seed["morphologyCheck"] and morph and not all(in_ranges(m["code"], seed["morphologyCheck"]) for m in morph):
         problems.append("ICD-O-3 morphology outside the expected family: " + ", ".join(m["code"] for m in morph))
+    if not morph and seed["specificity"] != "category":
+        # Inherited codes are kept only when they fall inside the expected histology family;
+        # otherwise they are too broad to record for this diagnosis.
+        inherited = inherited_morphology(net, concept)
+        if seed["morphologyCheck"]:
+            inherited = [m for m in inherited if in_ranges(m["code"], seed["morphologyCheck"])]
+        else:
+            inherited = [dict(m, broader=True) for m in inherited]
+        icdo += inherited
     if problems:
         decisions.append({"step": "cross-validation", "result": "conflict: " + "; ".join(problems)})
         entry["codes"]["ncitCandidate"] = {"code": concept["code"], "name": concept.get("name"), "status": "withheld for review"}
@@ -249,8 +292,10 @@ def build_entry(net, seed, siblings):
     decisions.append({"step": "ncit", "result": concept["code"] + " " + (concept.get("name") or "")})
 
     if icdo:
-        entry["codes"]["icdo3"] = [dict(m, source="NCIt map", identifiesSubtype=(m["axis"] == "morphology" and seed["specificity"] != "category"))
-                                   for m in icdo]
+        entry["codes"]["icdo3"] = [dict(m, source="NCIt map", identifiesSubtype=(
+            m["axis"] == "morphology" and seed["specificity"] != "category" and not m.get("broader")
+            and (not seed["morphologyCheck"] or in_ranges(m["code"], seed["morphologyCheck"]))))
+            for m in icdo]
     else:
         decisions.append({"step": "icd-o-3", "result": "NCIt declares no ICD-O-3 map: not recorded"})
     cm = []

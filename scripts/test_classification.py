@@ -62,6 +62,11 @@ class Context(unittest.TestCase):
     def test_non_prefix(self):
         self.assertEqual(run("thymoma-thymic-malignancies", "Immunosuppressants in non-thymoma myasthenia gravis")["decision"], "quarantine")
 
+    def test_singular_and_plural(self):
+        self.assertEqual(run("childhood-germ-cell-tumors", "Chemotherapy for high risk pediatric germ cell tumor")["decision"], "accept")
+        self.assertEqual(run("histiocytosis", "Emapalumab in secondary hemophagocytic lymphohistiocytosis")["decision"], "accept")
+        self.assertEqual(run("myeloproliferative-neoplasms-mpns", "Sapablursen in polycythemia vera")["decision"], "accept")
+
     def test_no_mention_with_full_indexing_is_rejected(self):
         self.assertEqual(run("melanoma", "Venetoclax pharmacokinetics in rat plasma", abstract="A UHPLC assay.")["rule"], "no-evidence")
 

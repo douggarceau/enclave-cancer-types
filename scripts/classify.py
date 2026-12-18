@@ -41,7 +41,11 @@ def fold(text):
 
 
 def _term_pattern(term):
-    t = re.escape(fold(term).strip())
+    """Singular and plural forms: "germ cell tumors" also matches "germ cell tumor"."""
+    base = fold(term).strip()
+    if len(base) > 4 and base.endswith("s") and not base.endswith(("ss", "us", "is")):
+        base = base[:-1]
+    t = re.escape(base)
     t = t.replace(r"\-", r"[- ]?").replace(r"\ ", r"[- ]")
     return t + r"(?:s|es)?"
 

@@ -192,6 +192,23 @@ class RegistryBuild(unittest.TestCase):
         e = registry.build_entry(FakeNet({"C4917": C4917}, {}), SCLC_SEED, {"C4917": "non-small-cell-lung-cancer"})
         self.assertEqual(e["status"], "quarantined")
 
+    def test_morphology_inherited_from_parent_only_within_family(self):
+        bare = dict(C4917, maps=[], parents=[{"code": "C3915", "name": "Small Cell Carcinoma"}, {"code": "C4878", "name": "Lung Carcinoma"}])
+        small = {"code": "C3915", "name": "Small Cell Carcinoma", "active": True, "synonyms": [], "parents": [],
+                 "maps": [{"targetCode": "8041/3", "targetTerminology": "ICDO3", "type": "Has Synonym"}]}
+        lung = {"code": "C4878", "name": "Lung Carcinoma", "active": True, "synonyms": [], "parents": [],
+                "maps": [{"targetCode": "8010/3", "targetTerminology": "ICDO3", "type": "Has Synonym"}]}
+        e = registry.build_entry(FakeNet({"C4917": bare, "C3915": small, "C4878": lung}, {}), SCLC_SEED, {})
+        codes = [(m["code"], m["identifiesSubtype"]) for m in e["codes"]["icdo3"]]
+        self.assertEqual(codes, [("8041/3", True)])
+        self.assertIn("inherited from NCIt parent C3915", e["codes"]["icdo3"][0]["relation"])
+
+    def test_active_concept_chosen_among_duplicates(self):
+        old = dict(C4917, code="C1", active=False)
+        net = FakeNet({"C1": old, "C4917": C4917}, {})
+        e = registry.build_entry(net, SCLC_SEED, {})
+        self.assertEqual(e["codes"]["ncit"]["code"], "C4917")
+
     def test_check_rejects_unsourced_codes(self):
         bad = {"diagnoses": [{"key": "x", "status": "verified", "specificity": "disease", "exclusiveWith": [],
                               "codes": {"ncit": {"code": "C4917", "source": "memory"}}}]}

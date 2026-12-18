@@ -1,9 +1,10 @@
 {
  "updated": "2026-12-18",
  "statusKey": {
-  "operational": "Running in production and covered by tests.",
-  "tested offline; first production run pending": "Built and passing tests; not yet confirmed in a live daily run.",
+  "operational": "Passed its tests and ran in production.",
   "partial": "Covers part of the objective; the gap is stated.",
+  "built and tested; nothing to verify yet": "Built and passing tests; there is no content of this kind to act on yet.",
+  "not operational: no reviewer assigned": "The objective is not met; the gap is stated.",
   "not operational": "The objective is not met; the gap is stated."
  },
  "controls": [
@@ -11,109 +12,121 @@
    "id": 1,
    "name": "Canonical disease identifiers",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "scripts/registry.py builds data/registry/diseases.json: NCIt concept per diagnosis from the NCI EVS API, versioned; every published record carries the registry version and NCIt code (cls).",
    "tests": "scripts/test_controls.py RegistryBuild",
-   "limits": "Codes exist only after the first live registry build. Unresolved diagnoses stay quarantined with no codes."
+   "limits": "Codes exist only after the first live registry build. Unresolved diagnoses stay quarantined with no codes. First live build (registry 0.10.0) verified NCIt codes for 132 of 151 diagnoses; 19 stayed quarantined without codes.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 2,
    "name": "Cross-validation between terminology systems",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Registry build rejects retired concepts, adult/childhood population mismatches, a concept shared with an exclusive sibling, and ICD-O-3 morphology outside the expected family; records MeSH-NCIt shared terms; confirms each ICD-10-CM code in the current table.",
    "tests": "test_controls.RegistryBuild",
-   "limits": "Morphology families are checked for 55 histology-defined diagnoses."
+   "limits": "Morphology families are checked for 55 histology-defined diagnoses. In production it rejected a retired NCIt concept (mesothelioma) and left unresolved names quarantined.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 3,
    "name": "Cancer subtype protection",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "classify.py: exclusive siblings (e.g. small cell vs non-small cell lung cancer, Hodgkin vs non-Hodgkin); broader terms, site-only codes and shared MeSH headings never identify a subtype; FDA notices gated too.",
    "tests": "test_classification.Subtypes",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 4,
    "name": "Adult and pediatric age validation",
    "area": "Classification",
-   "status": "operational (registry ages); MeSH check-tag rule tested offline",
+   "status": "operational",
    "implementation": "Existing registry age-group and age-limit rules for trials and papers; added PubMed MeSH check tags (Child, Adult, ...) with an exception for childhood-cancer survivorship.",
    "tests": "test_feed_relevance, test_classification.Ages",
-   "limits": ""
+   "limits": "In production, 12 records were rejected for the wrong age group.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 5,
    "name": "Contextual disease recognition",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Mentions after 'non-', 'excluding', 'except', 'other than', 'without' (not 'with or without') and similar do not count; all-caps titles do not match abbreviations.",
    "tests": "test_classification.Context",
-   "limits": "Rule-based, English only."
+   "limits": "Rule-based, English only.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 6,
    "name": "Quarantine of ambiguous records",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Records mentioned only in an exclusion, or led by a conflicting subtype, or containing outside-text instructions, are withheld and listed in feeds/_quarantine.json.",
    "tests": "Integration run on the full feed tree",
-   "limits": ""
+   "limits": "In production, 4 records were withheld for review.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 7,
    "name": "Continuous revalidation",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Every daily run re-screens all retained and fresh records (including feeds whose source failed) against the current registry; feeds record the registry version used.",
    "tests": "safety_checks.run",
-   "limits": ""
+   "limits": "All 4,166 published records were re-screened in production.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 8,
    "name": "Traceable classification decisions",
    "area": "Classification",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Each record's cls names registry version, rule and evidence (title, abstract, keyword, condition or MeSH); feeds/_classification.json logs every decision by rule.",
    "tests": "test_classification.Traceability",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 9,
    "name": "Retraction and correction detection",
    "area": "Scientific reliability",
-   "status": "operational (PubMed publication types); linked-notice detection tested offline",
+   "status": "operational",
    "implementation": "Publication types (Retracted Publication, Expression of Concern, Published Erratum) plus PubMed CommentsCorrections links (retraction, correction, expression of concern, update). Retracted papers are labeled and excluded from Top 5 and Expert Finder counts.",
    "tests": "test_controls.Signals",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 10,
    "name": "Evidence grading",
    "area": "Scientific reliability",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "pubmed_signals.grade: study type from PubMed publication types and MeSH (systematic review, randomized/phase 3, early-phase, observational, case report, laboratory or animal, review, commentary, preprint) with its main limitation, shown as a tag.",
    "tests": "test_controls.Signals.test_grades",
-   "limits": "Grades describe study design only, not individual study quality."
+   "limits": "Grades describe study design only, not individual study quality. Most papers added in the last few days are not yet indexed for study type by PubMed and show no grade.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 11,
    "name": "Clinical trial recruitment and lifecycle verification",
    "area": "Scientific reliability",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Status must be a registry status; closed studies cannot be labeled recruiting; recruiting studies not updated in over two years are labeled as such. Only this run's registry records are published.",
    "tests": "test_controls.Lifecycle",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 12,
    "name": "Source and publication identifier authentication",
    "area": "Scientific reliability",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "PMID, NCT, DOI and PMC formats; each link must equal the identifier's official record address; PubMed replies are matched to the requested PMID.",
    "tests": "test_controls.Identifiers",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 13,
@@ -128,28 +141,31 @@
    "id": 14,
    "name": "Numerical, statistical and population validation",
    "area": "Scientific reliability",
-   "status": "operational (SEER checks); record checks tested offline",
+   "status": "operational",
    "implementation": "Dates, publication years and trial age limits checked on every record; existing SEER percentage, period and cohort-population checks.",
    "tests": "test_controls.Numbers, test_seer",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 15,
    "name": "Conflicting-evidence identification",
    "area": "Scientific reliability",
-   "status": "partial",
+   "status": "partial (operational for linked notices)",
    "implementation": "Formally linked notices are detected and shown: expressions of concern, retractions, corrections, updated versions and published comments.",
    "tests": "test_controls.Signals",
-   "limits": "Contradictory findings between independent studies are not detected."
+   "limits": "Contradictory findings between independent studies are not detected.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 16,
    "name": "Automatic publication circuit breaker",
    "area": "Scientific reliability",
-   "status": "operational (whole-tree validation); outage breaker tested offline",
+   "status": "operational",
    "implementation": "Nothing publishes unless the full candidate tree validates. The run also stops, keeping the last verified version, when more than 20% of diagnosis refreshes fail or sources return under 30% of the previous run's records. The registry keeps its last verified build on any service failure.",
    "tests": "test_controls.Breaker",
-   "limits": ""
+   "limits": "The whole-tree validation passed in production. The outage breaker has not tripped.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 17,
@@ -158,25 +174,28 @@
    "status": "operational",
    "implementation": "No accounts, no patient records; preferences stay in the browser; the validator rejects any form field asking for diagnosis, birth date, insurance or record numbers.",
    "tests": "test_privacy.cjs, safety_checks",
-   "limits": "The homepage view counter (hits.sh) is disclosed on the privacy page."
+   "limits": "The homepage view counter (hits.sh) is disclosed on the privacy page.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 18,
    "name": "Protection against prompt injection from external material",
    "area": "Clinical, privacy and operational",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Titles, abstracts and registry conditions are scanned for instructions aimed at an AI or a browser; matches are quarantined; all page rendering escapes source text. CLAUDE.md states that outside text is data.",
    "tests": "test_controls.Injection",
-   "limits": "No language model processes outside text in the update today."
+   "limits": "No language model processes outside text in the update today. Nothing has been flagged in production. No language model processes outside text in the update today.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 19,
    "name": "Least-privilege permissions and secure deployment credentials",
    "area": "Clinical, privacy and operational",
-   "status": "tested",
+   "status": "operational",
    "implementation": "Workflows default to no permissions; only the feed job may write repository contents; checks run read-only; actions pinned to versions; repository scanned for keys and tokens.",
    "tests": "test_security",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 20,
@@ -191,19 +210,21 @@
    "id": 21,
    "name": "Source freshness and staleness monitoring",
    "area": "Clinical, privacy and operational",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "feeds/_freshness.json lists every source's age against its limit; stale sources are reported in the run status and as warnings.",
    "tests": "safety_checks.freshness",
-   "limits": ""
+   "limits": "No stale sources in the first production check.",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 22,
    "name": "Separation of research information and personal medical advice",
    "area": "Clinical, privacy and operational",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "Every page must show the information-only notice; Enclave's own text is scanned for personal-advice wording.",
    "tests": "safety_checks.run",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
    "id": 23,
@@ -218,10 +239,11 @@
    "id": 24,
    "name": "Public correction reporting and accountability",
    "area": "Clinical, privacy and operational",
-   "status": "tested offline; first production run pending",
+   "status": "operational",
    "implementation": "corrections.html: how listings are checked and withdrawn, the corrections log (data/corrections.json), the latest daily check counts, and Contact the Publisher for errors.",
    "tests": "Layout lock and page checks",
-   "limits": ""
+   "limits": "",
+   "verified": "production run 2026-12-18 11:33 UTC"
   }
  ]
 }

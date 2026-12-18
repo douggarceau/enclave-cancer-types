@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "note": "Curated inputs for scripts/registry.py. Names here are search inputs and cross-checks only. Identifiers are taken solely from the official terminology services and stored in data/registry/diseases.json after verification.",
  "groups": [
   {
@@ -172,7 +172,10 @@
    "specificity": "category",
    "synonyms": [
     "Adult Bone Marrow Failure Syndromes",
-    "bone marrow failure"
+    "bone marrow failure",
+    "aplastic anemia",
+    "aplastic anaemia",
+    "bone marrow failure syndrome"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -499,9 +502,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Adrenal Tumors",
-    "Pediatric Adrenal Tumors",
-    "Adrenal Tumors"
+    "Childhood Adrenal Gland Neoplasm",
+    "Adrenal Gland Neoplasm"
    ],
    "meshNames": [
     "Adrenal Gland Neoplasms"
@@ -736,9 +738,8 @@
    ],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Atypical Teratoid Rhabdoid Tumor",
-    "Pediatric Atypical Teratoid Rhabdoid Tumor",
-    "Atypical Teratoid Rhabdoid Tumor"
+    "Childhood Atypical Teratoid/Rhabdoid Tumor",
+    "Atypical Teratoid/Rhabdoid Tumor"
    ],
    "meshNames": [
     "Rhabdoid Tumor"
@@ -805,9 +806,8 @@
     "gastrointestinal-carcinoid-tumors"
    ],
    "ncitNames": [
-    "Childhood Carcinoid Tumors",
-    "Pediatric Carcinoid Tumors",
-    "Carcinoid Tumors"
+    "Childhood Carcinoid Tumor",
+    "Carcinoid Tumor"
    ],
    "meshNames": [
     "Carcinoid Tumor"
@@ -971,9 +971,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Desmoid Tumors",
-    "Pediatric Desmoid Tumors",
-    "Desmoid Tumors"
+    "Desmoid-Type Fibromatosis",
+    "Desmoid Tumor"
    ],
    "meshNames": [
     "Fibromatosis, Aggressive"
@@ -1221,16 +1220,18 @@
    "specificity": "category",
    "synonyms": [
     "Childhood Germ Cell Tumors",
-    "Germ Cell Tumors"
+    "Germ Cell Tumors",
+    "germ cell tumor",
+    "germ cell neoplasm",
+    "germ cell cancer"
    ],
    "abbreviations": [],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Germ Cell Tumors",
-    "Pediatric Germ Cell Tumors",
-    "Germ Cell Tumors"
+    "Childhood Germ Cell Tumor",
+    "Germ Cell Tumor"
    ],
    "meshNames": [
     "Neoplasms, Germ Cell and Embryonal"
@@ -1337,7 +1338,9 @@
    "abbreviations": [
     "HLH"
    ],
-   "narrowerThan": [],
+   "narrowerThan": [
+    "histiocytosis"
+   ],
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
@@ -1469,6 +1472,7 @@
    "populationVariantOf": [],
    "ncitNames": [
     "Childhood Immune Thrombocytopenia",
+    "Immune Thrombocytopenic Purpura",
     "Immune Thrombocytopenia"
    ],
    "meshNames": [
@@ -1586,9 +1590,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Low-Grade Gliomas",
-    "Pediatric Low-Grade Gliomas",
-    "Low-Grade Gliomas"
+    "Childhood Low Grade Glioma",
+    "Low Grade Glioma"
    ],
    "meshNames": [],
    "morphologyCheck": []
@@ -1669,8 +1672,8 @@
    "populationVariantOf": [],
    "ncitNames": [
     "Childhood Malignant Rhabdoid Tumor",
-    "Pediatric Malignant Rhabdoid Tumor",
-    "Malignant Rhabdoid Tumor"
+    "Malignant Rhabdoid Tumor",
+    "Extrarenal Rhabdoid Tumor"
    ],
    "meshNames": [
     "Rhabdoid Tumor"
@@ -1893,9 +1896,9 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Neuroendocrine Tumors",
-    "Pediatric Neuroendocrine Tumors",
-    "Neuroendocrine Tumors"
+    "Childhood Neuroendocrine Neoplasm",
+    "Neuroendocrine Neoplasm",
+    "Neuroendocrine Tumor"
    ],
    "meshNames": [
     "Neuroendocrine Tumors"
@@ -2035,7 +2038,9 @@
    "synonyms": [
     "Childhood Ovarian Tumors",
     "ovarian tumor",
-    "ovarian germ cell tumor"
+    "ovarian germ cell tumor",
+    "ovarian cancer",
+    "ovarian neoplasm"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -2068,9 +2073,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Pancreatic Tumors",
-    "Pediatric Pancreatic Tumors",
-    "Pancreatic Tumors"
+    "Childhood Pancreatic Neoplasm",
+    "Pancreatic Neoplasm"
    ],
    "meshNames": [
     "Pancreatic Neoplasms"
@@ -2120,9 +2124,8 @@
     "pheochromocytoma-and-paraganglioma-syndromes"
    ],
    "ncitNames": [
-    "Childhood Pheochromocytoma and Paraganglioma Tumors",
-    "Pediatric Pheochromocytoma and Paraganglioma Tumors",
-    "Pheochromocytoma and Paraganglioma Tumors"
+    "Childhood Pheochromocytoma",
+    "Pheochromocytoma"
    ],
    "meshNames": [
     "Pheochromocytoma",
@@ -2368,7 +2371,8 @@
    "specificity": "category",
    "synonyms": [
     "Childhood Soft Tissue Sarcomas",
-    "soft tissue sarcoma"
+    "soft tissue sarcoma",
+    "soft-tissue sarcoma"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -2377,9 +2381,8 @@
     "soft-tissue-sarcoma"
    ],
    "ncitNames": [
-    "Childhood Soft Tissue Sarcomas",
-    "Pediatric Soft Tissue Sarcomas",
-    "Soft Tissue Sarcomas"
+    "Childhood Soft Tissue Sarcoma",
+    "Soft Tissue Sarcoma"
    ],
    "meshNames": [
     "Sarcoma"
@@ -2481,16 +2484,17 @@
    "synonyms": [
     "Childhood Testicular Tumors",
     "testicular tumor",
-    "testicular germ cell tumor"
+    "testicular germ cell tumor",
+    "testicular cancer",
+    "testicular neoplasm"
    ],
    "abbreviations": [],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Testicular Tumors",
-    "Pediatric Testicular Tumors",
-    "Testicular Tumors"
+    "Childhood Testicular Neoplasm",
+    "Testicular Neoplasm"
    ],
    "meshNames": [
     "Testicular Neoplasms"
@@ -2520,9 +2524,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Childhood Thalamic and Hypothalamic Astrocytoma",
-    "Pediatric Thalamic and Hypothalamic Astrocytoma",
-    "Thalamic and Hypothalamic Astrocytoma"
+    "Childhood Thalamic Astrocytoma",
+    "Thalamic Astrocytoma"
    ],
    "meshNames": [],
    "morphologyCheck": []
@@ -2570,7 +2573,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
-    "Leukocyte Disorder"
+    "Leukocyte Disorder",
+    "White Blood Cell Disorder"
    ],
    "meshNames": [],
    "morphologyCheck": []
@@ -3082,7 +3086,11 @@
    "population": "adult",
    "specificity": "category",
    "synonyms": [
-    "Histiocytosis"
+    "Histiocytosis",
+    "histiocytic disorder",
+    "histiocytic neoplasm",
+    "Erdheim-Chester disease",
+    "Rosai-Dorfman disease"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -3414,6 +3422,8 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "ncitNames": [
+    "Malignant Mesothelioma",
+    "Pleural Malignant Mesothelioma",
     "Mesothelioma"
    ],
    "meshNames": [
@@ -3513,7 +3523,12 @@
    "population": "adult",
    "specificity": "category",
    "synonyms": [
-    "Myeloproliferative Neoplasms"
+    "Myeloproliferative Neoplasms",
+    "myeloproliferative neoplasm",
+    "polycythemia vera",
+    "essential thrombocythemia",
+    "primary myelofibrosis",
+    "myelofibrosis"
    ],
    "abbreviations": [
     "MPNs"
@@ -4116,7 +4131,8 @@
     "Thymoma/Thymic Malignancies",
     "thymoma",
     "thymic carcinoma",
-    "thymic epithelial tumor"
+    "thymic epithelial tumor",
+    "thymic cancer"
    ],
    "abbreviations": [],
    "narrowerThan": [],

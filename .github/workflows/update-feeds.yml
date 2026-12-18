@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "!scripts/lastmod.json", "data/**", "!data/registry/diseases.json", "type.html", ".github/workflows/update-feeds.yml"]
+    paths: ["scripts/**", "!scripts/lastmod.json", "data/**", "!data/registry/diseases.json", "!data/controls.json", "!data/corrections.json", "type.html", ".github/workflows/update-feeds.yml"]
 permissions: {}
 concurrency:
   group: feeds
