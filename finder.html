@@ -41,6 +41,11 @@ ul{list-style:none;margin:0;padding:0}
 .gpanel li em{font-style:normal;font-weight:700;color:#ffc65c}
 .gpanel .pbtn{background:#fff;color:var(--navy);border-color:#fff}.gpanel .pbtn:hover{background:var(--navy);color:#fff}
 .gpanel .gcount{font-weight:700;color:#fff}
+.fbm{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+.fbb{background:#fff;color:#1a1a1a;max-width:460px;width:100%;padding:28px 28px 24px;border-top:6px solid #00629b;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.fbb p{font-size:20px;line-height:28px;margin:0 0 20px}.fbacts{display:flex;gap:12px}
+.fbacts button{font:700 16px/20px inherit;padding:12px 28px;border:2px solid #00629b;background:#fff;color:#00629b;cursor:pointer;border-radius:4px}
+.fbacts button[data-a="no"]{background:#00629b;color:#fff}
 .top5{margin:0 0 50px}.top5 ol{list-style:none;margin:0;padding:0;counter-reset:t5;border-top:1px solid var(--line)}
 .top5 li{counter-increment:t5;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
 .top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#00629b;font-weight:300}
@@ -103,6 +108,7 @@ html.dark .newtag{background:#ffa300!important;color:#111!important}
 <li><a href="patients.html">For Patients</a></li>
 <li><a href="clinicians.html">For Doctors and Clinicians</a></li>
 <li><a href="mylist.html" id="myListLink">My List</a></li>
+<li id="fbLi" hidden><a href="feedback.html"><b>Daily Feedback</b></a></li>
 <li><button type="button" class="ub" id="appBtn" aria-haspopup="dialog">Get the app</button></li>
 <li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li>
 <li><a class="pill" href="https://douggarceau.com/independent-media/">Help cover the costs</a></li>
@@ -404,6 +410,7 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <li><a href="index.html#types">Cancer Types A to Z</a></li>
 <li><a href="#disclaimer">Medical Disclaimer</a></li>
 <li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li>
+<li><a href="mailto:publisher@islandnewsmedia.com?subject=Enclave%20demo%20video&amp;body=Please%20send%20me%20the%20link%20to%20the%20Enclave%20demo%20video.%0A%0AName%3A%0AOrganization%3A">Request the Demo Video</a></li>
 </ul></div>
 </div></div>
 <div class="base"><div class="wrap">
@@ -485,6 +492,29 @@ if(ab)ab.addEventListener("click",()=>{
   document.body.appendChild(box);box.querySelector(".x").addEventListener("click",()=>box.remove());
   const ib=document.getElementById("appInstall");if(ib)ib.addEventListener("click",async()=>{dp.prompt();await dp.userChoice;dp=null;box.remove();});
 });
+{
+const TK="enclaveTester",FK="enclaveFeedback",SK="enclaveFbSkip";
+const td=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+const st={get:k=>{try{return localStorage.getItem(k);}catch(_){return null;}},set:(k,v)=>{try{localStorage.setItem(k,v);}catch(_){}},del:k=>{try{localStorage.removeItem(k);}catch(_){}}};
+const qp=new URLSearchParams(location.search).get("tester");
+if(qp==="on"||/feedback\.html$/.test(location.pathname))st.set(TK,"1");if(qp==="off")st.del(TK);
+if(st.get(TK)==="1"){
+  const li=document.getElementById("fbLi");if(li)li.hidden=false;
+  const doneToday=()=>{try{return JSON.parse(st.get(FK)||"[]").some(x=>x.date===td());}catch(_){return false;}};
+  const need=()=>!doneToday()&&st.get(SK)!==td()&&!/feedback\.html$/.test(location.pathname);
+  let internal=false,asked=false;const t0=Date.now();
+  document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(a&&a.origin===location.origin&&a.target!=="_blank")internal=true;},true);
+  document.addEventListener("submit",()=>{internal=true;},true);
+  window.addEventListener("beforeunload",e=>{if(internal||!need()||Date.now()-t0<20000)return;e.preventDefault();e.returnValue="";});
+  const ask=()=>{if(asked||!need())return;asked=true;
+    const d=document.createElement("div");d.className="fbm";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","fbmq");
+    d.innerHTML='<div class="fbb"><p id="fbmq">Do you want to leave the site without filling out the daily feedback?</p><div class="fbacts"><button type="button" data-a="yes">Yes</button><button type="button" data-a="no">No</button></div></div>';
+    document.body.appendChild(d);d.querySelector('[data-a="no"]').focus();
+    d.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;if(b.dataset.a==="yes"){st.set(SK,td());d.remove();}else location.href="feedback.html";});
+    d.addEventListener("keydown",e=>{if(e.key==="Escape")d.remove();});};
+  document.addEventListener("mouseout",e=>{if(!e.relatedTarget&&e.clientY<=0&&Date.now()-t0>20000)ask();});
+}
+}
 if("serviceWorker" in navigator&&/enclavecancer\.com$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>
@@ -674,8 +704,8 @@ function ptags(i){if(i.kind!=="paper"||!i.x)return "";const pt=i.x.pt||[],t=[];
   if(isTop(i))t.push('<em class="ptag top">Top journal</em>');
   return '<p class="ptags">'+t.join("")+'</p>';}
 function ftBtn(i){if(i.kind!=="paper")return "";const u=freeUrl(i),x=i.x||{};
-  if(u)return '<a class="ab" href="'+esc(u)+'" target="_blank" rel="noopener">Free full text</a>';
-  if(x.pmc&&x.emb)return '<span class="dl">Free full text from '+fmt(x.emb)+'</span>';return "";}
+  if(u)return '<a class="ab" href="'+esc(u)+'" target="_blank" rel="noopener">Read the full text</a>';
+  if(x.pmc&&x.emb)return '<span class="dl">Full text opens '+fmt(x.emb)+'</span>';return "";}
 function expRow(p){return '<li><b>'+esc(p.name)+'</b><span>'+esc(p.aff||"Affiliation not listed")+'</span><span>'+p.n+' papers in the past three years'+(p.senior?', '+p.senior+' as senior (last) author':'')+'</span><div class="acts"><a class="ab" href="'+esc(p.url)+'" target="_blank" rel="noopener">See their papers on PubMed</a>'+(p.orcid?'<a class="ab" href="https://orcid.org/'+esc(p.orcid)+'" target="_blank" rel="noopener">ORCID profile</a>':'')+'</div></li>';}
 function jumpFix(){const j=$("jump");if(!j)return;j.querySelectorAll("a").forEach(a=>{const t=document.querySelector(a.getAttribute("href"));a.hidden=!t||t.hidden;});}
 function itemRow(i,idx,extra,nw){
