@@ -748,7 +748,7 @@ const waitT=setInterval(()=>{if(!T)return;clearInterval(waitT);
   $("fundall").href="funded.html?t="+encodeURIComponent(T.k);
   fetch("feeds/_fda.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=(f.items||[]).filter(x=>fdaMatch(T,x)).slice(0,5);
     if(m.length){$("fdabox").hidden=false;$("fdalist").innerHTML=m.map((x,n)=>itemRow(x,9000+n)).join("");}});
-  fetch("feeds/funded/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=(f.items||[]).slice(0,5);
+  fetch("feeds/funded/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const sn=new Set(),m=(f.items||[]).filter(p=>{const c=(p.num||"").replace(/^\d/,"").replace(/-.*$/,"");if(sn.has(c))return false;sn.add(c);return true;}).slice(0,5);
     if(m.length){$("fundbox").hidden=false;$("fundlist").innerHTML=m.map(fundRow).join("");}});
 },200);
 $("pmoreBtn").addEventListener("click",()=>{const o=$("pmore").hidden;$("pmore").hidden=!o;$("pmoreBtn").textContent=o?"Show less":"Learn more";$("pmoreBtn").setAttribute("aria-expanded",o);});
