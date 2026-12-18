@@ -10,7 +10,8 @@
    "city": "Cold Spring Harbor",
    "lat": 40.857,
    "lon": -73.465,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "Massachusetts Institute of Technology",
@@ -22,7 +23,8 @@
    "city": "Cambridge",
    "lat": 42.36,
    "lon": -71.094,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "Purdue University Center for Cancer Research",
@@ -34,7 +36,8 @@
    "city": "West Lafayette",
    "lat": 40.426,
    "lon": -86.914,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "Salk Institute",
@@ -46,7 +49,8 @@
    "city": "La Jolla",
    "lat": 32.887,
    "lon": -117.246,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "Sanford Burnham Prebys Medical Discovery Institute",
@@ -58,7 +62,8 @@
    "city": "La Jolla",
    "lat": 32.902,
    "lon": -117.24,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "The Jackson Laboratory Cancer Center",
@@ -70,7 +75,8 @@
    "city": "Bar Harbor",
    "lat": 44.387,
    "lon": -68.204,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "The Wistar Institute",
@@ -82,19 +88,22 @@
    "city": "Philadelphia",
    "lat": 39.951,
    "lon": -75.196,
-   "country": "United States"
+   "country": "United States",
+   "researchOnly": true
   },
   {
    "n": "University of Illinois Urbana-Champaign",
    "type": "Basic",
    "addr": "405 N. Mathews Ave.",
    "st": "Illinois",
-   "phone": "",
+   "phone": "(217) 300-6100",
    "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find/ccil",
    "city": "Urbana",
    "lat": 40.11,
    "lon": -88.228,
-   "country": "United States"
+   "country": "United States",
+   "phoneSource": "https://cancer.illinois.edu/contact/",
+   "researchOnly": true
   },
   {
    "n": "Medical University of South Carolina",
@@ -118,7 +127,9 @@
    "city": "Gainesville",
    "lat": 29.64,
    "lon": -82.344,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://ufhealth.org/specialties/pediatric-cancer"
   },
   {
    "n": "University of Hawaii",
@@ -161,24 +172,28 @@
    "type": "Clinical",
    "addr": "800 NE 10th Street, SCC 6043",
    "st": "Oklahoma",
-   "phone": "",
+   "phone": "(855) 750-2273",
    "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find/stephenson",
    "city": "Oklahoma City",
    "lat": 35.481,
    "lon": -97.497,
-   "country": "United States"
+   "country": "United States",
+   "phoneSource": "https://www.ouhealth.com/stephenson-cancer-center/contact-us/"
   },
   {
    "n": "University of Rochester",
    "type": "Clinical",
    "addr": "601 Elmwood Ave",
    "st": "New York",
-   "phone": "",
-   "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find",
+   "phone": "(585) 275-5830",
+   "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find/wilmot",
    "city": "Rochester",
    "lat": 43.122,
    "lon": -77.625,
-   "country": "United States"
+   "country": "United States",
+   "phoneSource": "https://www.urmc.rochester.edu/cancer-institute/make-an-appointment",
+   "ped": true,
+   "pedURL": "https://www.urmc.rochester.edu/conditions-and-treatments/pediatric-hematology-oncology"
   },
   {
    "n": "University of Texas Health Science Center at San Antonio",
@@ -226,7 +241,9 @@
    "city": "Duarte",
    "lat": 34.13,
    "lon": -117.971,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.cityofhope.org/locations/los-angeles/departments-and-services/childrens-cancer-center"
   },
   {
    "n": "Case Western Reserve University",
@@ -262,7 +279,9 @@
    "city": "Boston",
    "lat": 42.337,
    "lon": -71.108,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.dana-farber.org/cancer-care/treatment/pediatric-outpatient-care"
   },
   {
    "n": "Dartmouth Cancer Center",
@@ -286,7 +305,9 @@
    "city": "Durham",
    "lat": 36.004,
    "lon": -78.937,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.dukecancerinstitute.org/cancer-types/pediatric-cancers"
   },
   {
    "n": "Fox Chase Cancer Center",
@@ -306,11 +327,13 @@
    "addr": "P.O. Box 19024",
    "st": "Washington",
    "phone": "(206) 667-4305",
-   "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find",
+   "url": "https://www.cancer.gov/research/infrastructure/cancer-centers/find/fredhutchcrc",
    "city": "Seattle",
    "lat": 47.627,
    "lon": -122.331,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.seattlechildrens.org/clinics/cancer/"
   },
   {
    "n": "Georgetown University Medical Center",
@@ -358,7 +381,9 @@
    "city": "Baltimore",
    "lat": 39.297,
    "lon": -76.593,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.hopkinsmedicine.org/kimmel-cancer-center/cancers-we-treat/pediatric"
   },
   {
    "n": "Mayo Clinic",
@@ -370,7 +395,9 @@
    "city": "Rochester",
    "lat": 44.022,
    "lon": -92.467,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.mayoclinic.org/departments-centers/pediatric-hematology-oncology/sections/overview/ovc-20564333"
   },
   {
    "n": "Memorial Sloan Kettering Cancer Center",
@@ -382,7 +409,9 @@
    "city": "New York",
    "lat": 40.764,
    "lon": -73.956,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.mskcc.org/pediatrics"
   },
   {
    "n": "Moffitt Cancer Center",
@@ -442,7 +471,9 @@
    "city": "Buffalo",
    "lat": 42.899,
    "lon": -78.866,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.roswellpark.org/cancer/pediatric/treatment"
   },
   {
    "n": "Rutgers Biomedical and Health Sciences",
@@ -466,7 +497,9 @@
    "city": "Memphis",
    "lat": 35.153,
    "lon": -90.044,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.stjude.org/care-treatment/treatment/childhood-cancer.html"
   },
   {
    "n": "Stanford University",
@@ -478,7 +511,9 @@
    "city": "Stanford",
    "lat": 37.433,
    "lon": -122.175,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.stanfordchildrens.org/en/services/oncology.html"
   },
   {
    "n": "The Ohio State University",
@@ -538,7 +573,9 @@
    "city": "Los Angeles",
    "lat": 34.066,
    "lon": -118.446,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.uclahealth.org/departments/pediatrics/divisions-services/pediatric-hematologyoncology"
   },
   {
    "n": "University of California, Davis",
@@ -550,7 +587,9 @@
    "city": "Sacramento",
    "lat": 38.553,
    "lon": -121.456,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://health.ucdavis.edu/cancer/specialties/pediatric-oncology"
   },
   {
    "n": "University of California, Irvine",
@@ -586,7 +625,9 @@
    "city": "San Francisco",
    "lat": 37.768,
    "lon": -122.391,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.ucsfbenioffchildrens.org/care/cancer"
   },
   {
    "n": "University of Chicago Comprehensive Cancer Center",
@@ -598,7 +639,9 @@
    "city": "Chicago",
    "lat": 41.789,
    "lon": -87.604,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.uchicagomedicine.org/comer/landing-pages/pediatric-cancer"
   },
   {
    "n": "University of Colorado Cancer Center",
@@ -766,7 +809,9 @@
    "city": "Charlottesville",
    "lat": 38.031,
    "lon": -78.499,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://childrens.uvahealth.com/specialties/pediatric-cancer"
   },
   {
    "n": "University of Wisconsin Carbone Cancer Center",
@@ -802,7 +847,9 @@
    "city": "Houston",
    "lat": 29.707,
    "lon": -95.397,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.mdanderson.org/patients-family/diagnosis-treatment/care-centers-clinics/childrens-cancer-hospital.html"
   },
   {
    "n": "Vanderbilt University",
@@ -814,7 +861,9 @@
    "city": "Nashville",
    "lat": 36.142,
    "lon": -86.802,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.childrenshospitalvanderbilt.org/condition/pediatric-malignancies"
   },
   {
    "n": "Virginia Commonwealth University",
@@ -886,7 +935,9 @@
    "city": "New Haven",
    "lat": 41.304,
    "lon": -72.936,
-   "country": "United States"
+   "country": "United States",
+   "ped": true,
+   "pedURL": "https://www.yalemedicine.org/departments/pediatric-hematology-and-oncology-program"
   }
  ],
  "funders": [
@@ -928,7 +979,7 @@
   {
    "n": "Alex's Lemonade Stand Foundation",
    "note": "Pediatric cancer research grants, including Young Investigator, Innovation, 'A' Award and Reach grants.",
-   "url": "https://alexslemonade.org/researchers-reviewers/applicants",
+   "url": "https://www.alexslemonade.org/researchers-reviewers/applicants",
    "email": "Grants@AlexsLemonade.org",
    "ped": true
   },
@@ -1075,7 +1126,8 @@
    "url": "https://www.sickkids.ca/en/care-services/clinical-departments/haematology-oncology-cancer/",
    "lat": 43.657,
    "lon": -79.388,
-   "ped": true
+   "ped": true,
+   "pedURL": "https://www.sickkids.ca/en/care-services/clinical-departments/haematology-oncology-cancer/"
   },
   {
    "n": "The Royal Marsden",
@@ -1097,7 +1149,8 @@
    "url": "https://www.gustaveroussy.fr/en",
    "lat": 48.795,
    "lon": 2.353,
-   "ped": false
+   "ped": true,
+   "pedURL": "https://www.gustaveroussy.fr/en/discover-pediatrics"
   },
   {
    "n": "National Center for Tumor Diseases (NCT) Heidelberg",
@@ -1130,7 +1183,8 @@
    "url": "https://www.prinsesmaximacentrum.nl/en",
    "lat": 52.087,
    "lon": 5.178,
-   "ped": true
+   "ped": true,
+   "pedURL": "https://www.prinsesmaximacentrum.nl/en"
   },
   {
    "n": "Peter MacCallum Cancer Centre",
@@ -1220,7 +1274,8 @@
    "url": "https://khcc.jo/en/contact-us",
    "lat": 32.012,
    "lon": 35.872,
-   "ped": false
+   "ped": true,
+   "pedURL": "https://www.khcc.jo/en/pediatric-oncology"
   }
  ]
 }

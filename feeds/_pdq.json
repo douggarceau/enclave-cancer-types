@@ -1,611 +1,893 @@
 {
-"fetched": "2026-12-18T00:28Z",
+"v": 4,
+"checked": "2026-12-17",
 "types": {
 "acute-lymphoblastic-leukemia-all": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Acute Lymphoblastic Leukemia Treatment",
+"patient": "https://www.cancer.gov/types/leukemia/patient/adult-all-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq",
+"related": false
 }
 ],
 "acute-myeloid-leukemia-aml": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Acute Myeloid Leukemia Treatment",
+"patient": "https://www.cancer.gov/types/leukemia/patient/adult-aml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq",
+"related": false
+}
+],
+"adrenocortical-carcinoma": [
+{
+"t": "Adrenocortical Carcinoma",
+"patient": "https://www.cancer.gov/types/adrenocortical",
+"hp": "https://www.cancer.gov/types/adrenocortical/hp/adrenocortical-treatment-pdq",
+"related": false
+}
+],
+"anal-cancer": [
+{
+"t": "Treatment for Anal Cancer",
+"patient": "https://www.cancer.gov/types/anal/treatment",
+"hp": "https://www.cancer.gov/types/anal/hp/anal-treatment-pdq",
+"related": false
+}
+],
+"biliary-cancer": [
+{
+"t": "Bile Duct Cancer Treatment",
+"patient": "https://www.cancer.gov/types/liver/bile-duct-cancer/treatment",
+"hp": "",
+"related": true
+}
+],
+"bladder-cancer": [
+{
+"t": "Bladder Cancer Treatment",
+"patient": "https://www.cancer.gov/types/bladder/treatment",
+"hp": "https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq",
+"related": false
+}
+],
+"bone-cancer-osteosarcoma": [
+{
+"t": "Osteosarcoma and UPS of Bone Treatment",
+"patient": "https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq",
+"hp": "https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq",
+"related": false
+}
+],
+"brain-tumors": [
+{
+"t": "Adult Central Nervous System Tumors Treatment",
+"patient": "https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq",
+"hp": "https://www.cancer.gov/types/brain/hp/adult-brain-treatment-pdq",
+"related": false
+}
+],
+"breast-cancer": [
+{
+"t": "Breast Cancer",
+"patient": "https://www.cancer.gov/types/breast",
+"hp": "https://www.cancer.gov/types/breast/hp/breast-treatment-pdq",
+"related": false
+}
+],
+"cervical-cancer": [
+{
+"t": "Cervical Cancer Treatment",
+"patient": "https://www.cancer.gov/types/cervical/treatment",
+"hp": "https://www.cancer.gov/types/cervical/hp/cervical-treatment-pdq",
+"related": false
 }
 ],
 "childhood-acute-lymphoblastic-leukemia-all": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Childhood Acute Lymphoblastic Leukemia",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
+"related": false
 }
 ],
 "childhood-acute-myeloid-leukemia-aml": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Childhood Acute Myeloid Leukemia Treatment",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
+"related": false
+}
+],
+"childhood-adrenocortical-carcinoma": [
+{
+"t": "Adrenocortical Carcinoma in Children",
+"patient": "https://www.cancer.gov/types/adrenocortical/childhood",
+"hp": "https://www.cancer.gov/types/adrenocortical/hp/child-adrenocortical-treatment-pdq",
+"related": false
 }
 ],
 "childhood-alveolar-soft-part-sarcoma-asps": [
 {
-"t": "Childhood Soft Tissue Sarcoma Treatment",
+"t": "Childhood Soft Tissue Sarcoma",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
+}
+],
+"childhood-anaplastic-astrocytoma": [
 {
-"t": "Soft Tissue Sarcoma Treatment",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
 }
 ],
 "childhood-anaplastic-large-cell-lymphoma": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
+}
+],
+"childhood-angiosarcoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"t": "Childhood Soft Tissue Sarcoma",
+"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
+}
+],
+"childhood-astrocytoma": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": false
+}
+],
+"childhood-atypical-teratoid-rhabdoid-tumor-atrt": [
+{
+"t": "Childhood Atypical Teratoid/Rhabdoid Tumor Treatment",
+"patient": "https://www.cancer.gov/types/brain/patient/child-cns-atrt-treatment-pdq",
+"hp": "https://www.cancer.gov/types/brain/hp/child-cns-atrt-treatment-pdq",
+"related": false
 }
 ],
 "childhood-burkitt-lymphoma": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
-{
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
-}
-],
-"childhood-chronic-myeloid-leukemia-cml": [
-{
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
 }
 ],
 "childhood-craniopharyngioma": [
 {
-"t": "Childhood Craniopharyngioma Treatment",
+"t": "Childhood Craniopharyngioma",
 "patient": "https://www.cancer.gov/types/brain/patient/child-cranio-treatment-pdq",
-"hp": "https://www.cancer.gov/types/brain/hp/child-cranio-treatment-pdq"
+"hp": "https://www.cancer.gov/types/brain/hp/child-cranio-treatment-pdq",
+"related": false
+}
+],
+"childhood-diffuse-intrinsic-pontine-glioma": [
+{
+"t": "Childhood diffuse intrinsic pontine glioma (DIPG)",
+"patient": "https://www.cancer.gov/types/brain/patient/diffuse-intrinsic-pontine-glioma",
+"hp": "",
+"related": false
 }
 ],
 "childhood-diffuse-large-b-cell-lymphoma": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
+}
+],
+"childhood-ependymoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"t": "Childhood Ependymoma",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-ependymoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-ependymoma-treatment-pdq",
+"related": false
 }
 ],
 "childhood-ewing-sarcoma": [
 {
 "t": "Ewing Sarcoma Treatment",
 "patient": "https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq",
-"hp": "https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq"
+"hp": "https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq",
+"related": false
+}
+],
+"childhood-fibrosarcoma": [
+{
+"t": "Childhood Soft Tissue Sarcoma",
+"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
 }
 ],
 "childhood-germ-cell-tumor-of-the-brain": [
 {
-"t": "Childhood CNS Germ Cell Tumors Treatment",
+"t": "Childhood Central Nervous System Germ Cell Tumors Treatment",
 "patient": "https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq"
+"hp": "https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq",
+"related": false
 }
 ],
 "childhood-germ-cell-tumors": [
 {
 "t": "Childhood Extracranial Germ Cell Tumors Treatment",
 "patient": "https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/extracranial-germ-cell/hp/germ-cell-treatment-pdq"
+"hp": "https://www.cancer.gov/types/extracranial-germ-cell/hp/germ-cell-treatment-pdq",
+"related": true
+}
+],
+"childhood-germinoma": [
+{
+"t": "Childhood Central Nervous System Germ Cell Tumors Treatment",
+"patient": "https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq",
+"hp": "https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq",
+"related": true
+}
+],
+"childhood-glioblastoma-multiforme": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
+}
+],
+"childhood-hepatoblastoma": [
+{
+"t": "Childhood Liver Cancer",
+"patient": "https://www.cancer.gov/types/liver/childhood-liver-cancer",
+"hp": "https://www.cancer.gov/types/liver/hp/child-liver-treatment-pdq",
+"related": true
+}
+],
+"childhood-hepatocellular-carcinoma": [
+{
+"t": "Childhood Liver Cancer",
+"patient": "https://www.cancer.gov/types/liver/childhood-liver-cancer",
+"hp": "https://www.cancer.gov/types/liver/hp/child-liver-treatment-pdq",
+"related": true
 }
 ],
 "childhood-hodgkin-lymphoma": [
 {
 "t": "Childhood Hodgkin Lymphoma Treatment",
 "patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
-{
-"t": "Adult Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq"
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq",
+"related": false
 }
 ],
 "childhood-langerhans-cell-histiocytosis-lch": [
 {
 "t": "Langerhans Cell Histiocytosis Treatment",
 "patient": "https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq",
-"hp": "https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq"
+"hp": "https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq",
+"related": false
+}
+],
+"childhood-leiomyosarcoma": [
+{
+"t": "Childhood Soft Tissue Sarcoma",
+"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
+}
+],
+"childhood-liposarcoma": [
+{
+"t": "Childhood Soft Tissue Sarcoma",
+"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
+}
+],
+"childhood-low-grade-gliomas": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
 }
 ],
 "childhood-lymphoblastic-lymphoma": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
+}
+],
+"childhood-medulloblastoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"t": "Childhood Medulloblastoma & Other CNS Embryonal Tumors Treatment",
+"patient": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq",
+"hp": "https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq",
+"related": false
 }
 ],
 "childhood-melanoma": [
 {
 "t": "Childhood Melanoma Treatment",
 "patient": "https://www.cancer.gov/types/skin/patient/child-melanoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/child-melanoma-treatment-pdq"
-},
-{
-"t": "Melanoma Treatment",
-"patient": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/skin/hp/child-melanoma-treatment-pdq",
+"related": false
 }
 ],
-"childhood-myelodysplastic-syndrome-mds": [
+"childhood-multiple-endocrine-neoplasia-men": [
 {
-"t": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment Learn about childhood acute myeloid leukemia (AML) and myelodysplastic/myeloproliferative diseases in this expert-reviewed summary.",
-"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq"
-},
-{
-"t": "Myelodysplastic Syndromes Treatment",
-"patient": "https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq",
-"hp": "https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq"
+"t": "Multiple Endocrine Neoplasia (MEN) Syndromes",
+"patient": "https://www.cancer.gov/types/multiple-endocrine-neoplasia",
+"hp": "https://www.cancer.gov/types/multiple-endocrine-neoplasia/hp-child-men-syndromes-treatment-pdq",
+"related": false
 }
 ],
 "childhood-nasopharyngeal-carcinoma": [
 {
-"t": "Childhood Nasopharyngeal Cancer Learn about the symptoms of childhood nasopharyngeal cancer and how it is diagnosed and treated.",
+"t": "Childhood Nasopharyngeal Cancer",
 "patient": "https://www.cancer.gov/types/head-and-neck/patient/child/nasopharyngeal-treatment-pdq",
-"hp": "https://www.cancer.gov/types/head-and-neck/hp/child/nasopharyngeal-treatment-pdq"
-},
-{
-"t": "Oral Cavity and Nasopharyngeal Cancers Screening",
-"patient": "https://www.cancer.gov/types/head-and-neck/patient/oral-screening-pdq",
-"hp": "https://www.cancer.gov/types/head-and-neck/hp/oral-screening-pdq"
+"hp": "https://www.cancer.gov/types/head-and-neck/hp/child/nasopharyngeal-treatment-pdq",
+"related": false
 }
 ],
-"childhood-neuroendocrine-tumors-nets": [
+"childhood-neuroblastoma": [
 {
-"t": "Gastrointestinal Neuroendocrine Tumors Treatment",
-"patient": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq",
-"hp": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq"
+"t": "Treatment for Neuroblastoma",
+"patient": "https://www.cancer.gov/types/neuroblastoma/treatment",
+"hp": "https://www.cancer.gov/types/neuroblastoma/hp/neuroblastoma-treatment-pdq",
+"related": false
 }
 ],
 "childhood-non-hodgkin-lymphoma-nhl": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": false
+}
+],
+"childhood-oligodendroglioma": [
 {
-"t": "Adult Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq"
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
+}
+],
+"childhood-optic-nerve-glioma": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
 }
 ],
 "childhood-osteosarcoma": [
 {
-"t": "Osteosarcoma Treatment",
+"t": "Osteosarcoma and UPS of Bone Treatment",
 "patient": "https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq",
+"related": false
+}
+],
+"childhood-ovarian-tumors": [
+{
+"t": "Childhood Ovarian Cancer",
+"patient": "https://www.cancer.gov/types/ovarian/childhood",
+"hp": "https://www.cancer.gov/types/ovarian/hp/child-ovarian-treatment-pdq",
+"related": true
+}
+],
+"childhood-pancreatic-tumors": [
+{
+"t": "Pancreatic Cancer in Children",
+"patient": "https://www.cancer.gov/types/pancreatic/childhood",
+"hp": "https://www.cancer.gov/types/pancreatic/hp/child-pancreatic-treatment-pdq",
+"related": true
+}
+],
+"childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma": [
+{
+"t": "Childhood Soft Tissue Sarcoma",
+"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
 }
 ],
 "childhood-pheochromocytoma-and-paraganglioma-tumors": [
 {
 "t": "Childhood Pheochromocytoma & Paraganglioma Treatment",
 "patient": "https://www.cancer.gov/types/pheochromocytoma/patient/child-pheochromocytoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/child-pheochromocytoma-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/child-pheochromocytoma-treatment-pdq",
+"related": false
+}
+],
+"childhood-pilocytic-astrocytoma": [
 {
-"t": "Pheochromocytoma & Paraganglioma Treatment",
-"patient": "https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq"
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
+}
+],
+"childhood-pleomorphic-xanthoastrocytoma": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
 }
 ],
 "childhood-primary-mediastinal-b-cell-lymphoma-pmbl": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
+}
+],
+"childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"t": "Childhood Medulloblastoma & Other CNS Embryonal Tumors Treatment",
+"patient": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq",
+"hp": "https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq",
+"related": true
 }
 ],
 "childhood-retinoblastoma": [
 {
 "t": "Retinoblastoma Treatment",
 "patient": "https://www.cancer.gov/types/retinoblastoma/patient/retinoblastoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/retinoblastoma/hp/retinoblastoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/retinoblastoma/hp/retinoblastoma-treatment-pdq",
+"related": false
 }
 ],
 "childhood-rhabdomyosarcoma": [
 {
 "t": "Childhood Rhabdomyosarcoma Treatment",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/rhabdomyosarcoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/rhabdomyosarcoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/rhabdomyosarcoma-treatment-pdq",
+"related": false
 }
 ],
 "childhood-soft-tissue-sarcomas": [
 {
-"t": "Childhood Soft Tissue Sarcoma Treatment",
+"t": "Childhood Soft Tissue Sarcoma",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq"
-},
-{
-"t": "Soft Tissue Sarcoma Treatment",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": false
 }
 ],
 "childhood-synovial-sarcoma": [
 {
-"t": "Childhood Soft Tissue Sarcoma Treatment",
+"t": "Childhood Soft Tissue Sarcoma",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
+"related": true
+}
+],
+"childhood-tectal-glioma": [
 {
-"t": "Kaposi Sarcoma Treatment",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/kaposi-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq"
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
+}
+],
+"childhood-testicular-tumors": [
+{
+"t": "Testicular Cancer in Children",
+"patient": "https://www.cancer.gov/types/testicular/childhood",
+"hp": "https://www.cancer.gov/types/testicular/hp/child-testicular-treatment-pdq",
+"related": true
+}
+],
+"childhood-thalamic-and-hypothalamic-astrocytoma": [
+{
+"t": "Childhood Glioma (Including Astrocytoma)",
+"patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
+"hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+"related": true
+}
+],
+"childhood-thyroid-carcinoma": [
+{
+"t": "Thyroid Cancer in Children",
+"patient": "https://www.cancer.gov/types/thyroid/childhood",
+"hp": "https://www.cancer.gov/types/thyroid/hp/child-thyroid-treatment-pdq",
+"related": false
 }
 ],
 "childhood-wilms-tumor": [
 {
 "t": "Wilms Tumor",
 "patient": "https://www.cancer.gov/types/kidney/patient/wilms-treatment-pdq",
-"hp": "https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq"
+"hp": "https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq",
+"related": false
 }
 ],
 "chronic-lymphocytic-leukemia-cll": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Chronic Lymphocytic Leukemia Treatment",
+"patient": "https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq",
+"related": false
 }
 ],
 "chronic-myelogenous-leukemia-cml": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Chronic Myeloid Leukemia Treatment",
+"patient": "https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq",
+"related": false
 }
 ],
 "colon-cancer": [
 {
 "t": "Colon Cancer Treatment",
 "patient": "https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq",
-"hp": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq"
+"hp": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
+"related": false
 }
 ],
-"egfr-mutant-lung-cancer": [
+"endometrial-cancer": [
 {
-"t": "Small Cell Lung Cancer Treatment",
-"patient": "https://www.cancer.gov/types/lung/patient/small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
-},
+"t": "Uterine Cancer",
+"patient": "https://www.cancer.gov/types/uterine",
+"hp": "https://www.cancer.gov/types/uterine/hp/endometrial-treatment-pdq",
+"related": true
+}
+],
+"esophageal-cancer": [
 {
-"t": "Non-Small Cell Lung Cancer Treatment",
-"patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+"t": "Esophageal Cancer",
+"patient": "https://www.cancer.gov/types/esophageal",
+"hp": "https://www.cancer.gov/types/esophageal/hp/esophageal-treatment-pdq",
+"related": false
 }
 ],
 "ewing-sarcoma": [
 {
 "t": "Ewing Sarcoma Treatment",
 "patient": "https://www.cancer.gov/types/bone/patient/ewing-treatment-pdq",
-"hp": "https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq"
+"hp": "https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq",
+"related": false
 }
 ],
 "follicular-lymphoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
-},
-{
-"t": "AIDS-Related Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/aids-related-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/aids-related-treatment-pdq"
+"t": "Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+"hp": "",
+"related": true
 }
 ],
 "gastrointestinal-carcinoid-tumors": [
 {
 "t": "Gastrointestinal Neuroendocrine Tumors Treatment",
 "patient": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq",
-"hp": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq"
+"hp": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
+"related": false
 }
 ],
 "gastrointestinal-stromal-tumor-gist": [
 {
-"t": "GI Stromal Tumors Treatment",
+"t": "Gastrointestinal Stromal Tumors Treatment",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/gist-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/gist-treatment-pdq"
-},
-{
-"t": "Childhood Gastrointestinal Stromal Tumors",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-gist-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-gist-treatment-pdq"
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/gist-treatment-pdq",
+"related": false
 }
 ],
 "gestational-trophoblastic-disease-gtd": [
 {
 "t": "Gestational Trophoblastic Disease Treatment",
 "patient": "https://www.cancer.gov/types/gestational-trophoblastic/patient/gtd-treatment-pdq",
-"hp": "https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq"
+"hp": "https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq",
+"related": false
 }
 ],
-"histiocytosis": [
+"hepatocellular-carcinoma-hcc": [
 {
-"t": "Langerhans Cell Histiocytosis Treatment",
-"patient": "https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq",
-"hp": "https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq"
+"t": "Liver Cancer Treatment",
+"patient": "https://www.cancer.gov/types/liver/what-is-liver-cancer/treatment",
+"hp": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
+"related": true
 }
 ],
 "hodgkin-lymphoma": [
 {
-"t": "Adult Hodgkin Lymphoma Treatment",
+"t": "Hodgkin Lymphoma Treatment",
 "patient": "https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq"
-},
-{
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq",
+"related": false
 }
 ],
-"juvenile-myelomonocytic-leukemia-jmml": [
+"intrahepatic-cholangiocarcinoma-icc": [
 {
-"t": "Childhood Acute Myeloid Leukemia/Other Myeloid Malignancies Treatment Learn about childhood acute myeloid leukemia (AML) and myelodysplastic/myeloproliferative diseases in this expert-reviewed summary.",
-"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq"
+"t": "Bile Duct Cancer Treatment",
+"patient": "https://www.cancer.gov/types/liver/bile-duct-cancer/treatment",
+"hp": "",
+"related": true
 }
 ],
 "kaposi-sarcoma": [
 {
 "t": "Kaposi Sarcoma Treatment",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/kaposi-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq"
-},
-{
-"t": "Soft Tissue Sarcoma Treatment",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq",
+"related": false
 }
 ],
 "kidney-cancer": [
 {
-"t": "Transitional Cell Kidney/Ureter Cancer Treatment",
-"patient": "https://www.cancer.gov/types/kidney/patient/transitional-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/kidney/hp/transitional-cell-treatment-pdq"
-},
+"t": "Renal Cell Cancer Treatment",
+"patient": "https://www.cancer.gov/types/kidney/patient/kidney-treatment-pdq",
+"hp": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq",
+"related": true
+}
+],
+"liver-cancer": [
 {
-"t": "Hereditary Kidney Cancer Syndromes",
-"patient": "https://www.cancer.gov/types/kidney/patient/kidney-genetics-pdq",
-"hp": "https://www.cancer.gov/types/kidney/hp/kidney-genetics-pdq"
+"t": "Liver Cancer Treatment",
+"patient": "https://www.cancer.gov/types/liver/what-is-liver-cancer/treatment",
+"hp": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
+"related": false
 }
 ],
 "mantle-cell-lymphoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
-},
-{
-"t": "AIDS-Related Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/aids-related-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/aids-related-treatment-pdq"
+"t": "Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+"hp": "",
+"related": true
 }
 ],
 "marginal-zone-lymphoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
-},
-{
-"t": "AIDS-Related Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/aids-related-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/aids-related-treatment-pdq"
+"t": "Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+"hp": "",
+"related": true
 }
 ],
 "melanoma": [
 {
 "t": "Melanoma Treatment",
 "patient": "https://www.cancer.gov/types/skin/patient/melanoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq"
-},
-{
-"t": "Childhood Melanoma Treatment",
-"patient": "https://www.cancer.gov/types/skin/patient/child-melanoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/child-melanoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq",
+"related": false
 }
 ],
 "merkel-cell-carcinoma": [
 {
 "t": "Merkel Cell Carcinoma Treatment",
 "patient": "https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq",
+"related": false
+}
+],
+"mesothelioma": [
 {
-"t": "Childhood Basal & Squamous Cell Carcinoma of the Skin Treatment",
-"patient": "https://www.cancer.gov/types/skin/patient/child-skin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/child-skin-treatment-pdq"
+"t": "Treatment for Mesothelioma",
+"patient": "https://www.cancer.gov/types/mesothelioma/treatment",
+"hp": "https://www.cancer.gov/types/mesothelioma/hp/mesothelioma-treatment-pdq",
+"related": false
+}
+],
+"mouth-oral-cavity-cancer": [
+{
+"t": "Lip and Oral Cavity Cancer Treatment",
+"patient": "https://www.cancer.gov/types/head-and-neck/patient/adult/lip-mouth-treatment-pdq",
+"hp": "https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq",
+"related": false
+}
+],
+"multiple-myeloma": [
+{
+"t": "Plasma Cell Neoplasms (Including Multiple Myeloma) Treatment",
+"patient": "https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq",
+"hp": "https://www.cancer.gov/types/myeloma/hp/myeloma-treatment-pdq",
+"related": false
 }
 ],
 "myelodysplastic-syndromes-mds": [
 {
 "t": "Myelodysplastic Syndromes Treatment",
 "patient": "https://www.cancer.gov/types/myeloproliferative/patient/myelodysplastic-treatment-pdq",
-"hp": "https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq"
-},
-{
-"t": "Myelodysplastic/ Myeloproliferative Neoplasms Treatment",
-"patient": "https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq",
-"hp": "https://www.cancer.gov/types/myeloproliferative/hp/mds-mpd-treatment-pdq"
+"hp": "https://www.cancer.gov/types/myeloproliferative/hp/myelodysplastic-treatment-pdq",
+"related": false
 }
 ],
 "myeloproliferative-neoplasms-mpns": [
 {
-"t": "Myelodysplastic/ Myeloproliferative Neoplasms Treatment",
-"patient": "https://www.cancer.gov/types/myeloproliferative/patient/mds-mpd-treatment-pdq",
-"hp": "https://www.cancer.gov/types/myeloproliferative/hp/mds-mpd-treatment-pdq"
-},
-{
 "t": "Myeloproliferative Neoplasms Treatment",
 "patient": "https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq",
-"hp": ""
+"hp": "https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment",
+"related": false
 }
 ],
 "non-hodgkin-lymphoma": [
 {
-"t": "Adult Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq"
-},
-{
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
+"t": "Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+"hp": "",
+"related": false
 }
 ],
 "non-small-cell-lung-cancer": [
 {
 "t": "Non-Small Cell Lung Cancer Treatment",
 "patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+"related": false
+}
+],
+"nut-carcinoma": [
 {
-"t": "Small Cell Lung Cancer Treatment",
-"patient": "https://www.cancer.gov/types/lung/patient/small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
+"t": "NUT Carcinoma",
+"patient": "https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-soft-tissue-tumors/nut-carcinoma",
+"hp": "",
+"related": false
+}
+],
+"ovarian-cancer": [
+{
+"t": "Treatment for Ovarian Cancer",
+"patient": "https://www.cancer.gov/types/ovarian/treatment",
+"hp": "https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq",
+"related": false
+}
+],
+"penile-cancer": [
+{
+"t": "Treatment for Penile Cancer",
+"patient": "https://www.cancer.gov/types/penile/treatment",
+"hp": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
+"related": false
 }
 ],
 "pheochromocytoma-and-paraganglioma-syndromes": [
 {
-"t": "Pheochromocytoma & Paraganglioma Treatment",
+"t": "Pheochromocytoma and Paraganglioma Treatment",
 "patient": "https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq"
-},
-{
-"t": "Childhood Pheochromocytoma & Paraganglioma Treatment",
-"patient": "https://www.cancer.gov/types/pheochromocytoma/patient/child-pheochromocytoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/child-pheochromocytoma-treatment-pdq"
+"hp": "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq",
+"related": false
 }
 ],
 "prostate-cancer": [
 {
 "t": "Prostate Cancer Treatment",
 "patient": "https://www.cancer.gov/types/prostate/patient/prostate-treatment-pdq",
-"hp": "https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq"
-},
-{
-"t": "Prostate Cancer Screening",
-"patient": "https://www.cancer.gov/types/prostate/patient/prostate-screening-pdq",
-"hp": "https://www.cancer.gov/types/prostate/hp/prostate-screening-pdq"
+"hp": "https://www.cancer.gov/types/prostate/hp/prostate-treatment-pdq",
+"related": false
 }
 ],
 "rare-childhood-non-hodgkin-lymphomas": [
 {
-"t": "Childhood Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq"
-},
-{
-"t": "Adult Hodgkin Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-hodgkin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq"
+"t": "Childhood Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
 }
 ],
 "rectal-cancer": [
 {
 "t": "Rectal Cancer Treatment",
 "patient": "https://www.cancer.gov/types/colorectal/patient/rectal-treatment-pdq",
-"hp": "https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq"
+"hp": "https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq",
+"related": false
 }
 ],
 "relapsed-childhood-acute-lymphoblastic-leukemia-all": [
 {
-"t": "Hairy Cell Leukemia Treatment",
-"patient": "https://www.cancer.gov/types/leukemia/patient/hairy-cell-treatment-pdq",
-"hp": "https://www.cancer.gov/types/leukemia/hp/hairy-cell-treatment-pdq"
+"t": "Childhood Acute Lymphoblastic Leukemia",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
+"related": true
 }
 ],
 "salivary-gland-cancer": [
 {
-"t": "Salivary Gland Cancer Treatment Learn about the treatment for newly diagnosed and recurrent salivary gland cancer in this expert-reviewed summary.",
+"t": "Salivary Gland Cancer Treatment",
 "patient": "https://www.cancer.gov/types/head-and-neck/patient/adult/salivary-gland-treatment-pdq",
-"hp": "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq"
-},
-{
-"t": "Childhood Salivary Gland Tumors Learn about the symptoms and risk factors of childhood salivary gland tumors and how they are diagnosed and treated.",
-"patient": "https://www.cancer.gov/types/head-and-neck/patient/child/salivary-gland-treatment-pdq",
-"hp": "https://www.cancer.gov/types/head-and-neck/hp/child/salivary-gland-treatment-pdq"
+"hp": "https://www.cancer.gov/types/head-and-neck/hp/adult/salivary-gland-treatment-pdq",
+"related": false
 }
 ],
 "skin-cancer": [
 {
 "t": "Skin Cancer Treatment",
 "patient": "https://www.cancer.gov/types/skin/patient/skin-treatment-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq"
-},
-{
-"t": "Skin Cancer Screening",
-"patient": "https://www.cancer.gov/types/skin/patient/skin-screening-pdq",
-"hp": "https://www.cancer.gov/types/skin/hp/skin-screening-pdq"
+"hp": "https://www.cancer.gov/types/skin/hp/skin-treatment-pdq",
+"related": false
 }
 ],
 "small-cell-lung-cancer": [
 {
 "t": "Small Cell Lung Cancer Treatment",
 "patient": "https://www.cancer.gov/types/lung/patient/small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq"
-},
-{
-"t": "Non-Small Cell Lung Cancer Treatment",
-"patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+"hp": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq",
+"related": false
 }
 ],
 "soft-tissue-sarcoma": [
 {
 "t": "Soft Tissue Sarcoma Treatment",
 "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq"
-},
+"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/adult-soft-tissue-treatment-pdq",
+"related": false
+}
+],
+"stomach-gastric-cancer": [
 {
-"t": "Kaposi Sarcoma Treatment",
-"patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/kaposi-treatment-pdq",
-"hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/kaposi-treatment-pdq"
+"t": "Treatment of Stomach Cancer",
+"patient": "https://www.cancer.gov/types/stomach/treatment",
+"hp": "https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq",
+"related": false
 }
 ],
 "t-cell-lymphoma": [
 {
-"t": "Primary CNS Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/primary-cns-lymphoma-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/primary-cns-lymphoma-treatment-pdq"
-},
+"t": "Non-Hodgkin Lymphoma Treatment",
+"patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+"hp": "",
+"related": true
+}
+],
+"testicular-cancer": [
 {
-"t": "AIDS-Related Lymphoma Treatment",
-"patient": "https://www.cancer.gov/types/lymphoma/patient/aids-related-treatment-pdq",
-"hp": "https://www.cancer.gov/types/lymphoma/hp/aids-related-treatment-pdq"
+"t": "Testicular Cancer",
+"patient": "https://www.cancer.gov/types/testicular",
+"hp": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq",
+"related": false
+}
+],
+"throat-laryngeal-cancer": [
+{
+"t": "Laryngeal Cancer Treatment",
+"patient": "https://www.cancer.gov/types/head-and-neck/patient/adult/laryngeal-treatment-pdq",
+"hp": "",
+"related": false
+}
+],
+"thymoma-thymic-malignancies": [
+{
+"t": "Thymoma and Thymic Carcinoma",
+"patient": "https://www.cancer.gov/types/thymus-cancer/thymoma-thymic-carcinoma",
+"hp": "https://www.cancer.gov/types/thymus-cancer/hp/thymoma-treatment-pdq",
+"related": false
+}
+],
+"thyroid-cancer": [
+{
+"t": "Treatment | Thyroid Cancer",
+"patient": "https://www.cancer.gov/types/thyroid/treatment",
+"hp": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
+"related": false
+}
+],
+"vaginal-cancer": [
+{
+"t": "Vaginal Cancer Treatment",
+"patient": "https://www.cancer.gov/types/vaginal/treatment",
+"hp": "https://www.cancer.gov/types/vaginal/hp/vaginal-treatment-pdq",
+"related": false
+}
+],
+"vulvar-cancer": [
+{
+"t": "Treatment for Vulvar Cancer",
+"patient": "https://www.cancer.gov/types/vulvar/treatment",
+"hp": "https://www.cancer.gov/types/vulvar/hp/vulvar-treatment-pdq",
+"related": false
 }
 ]
 }

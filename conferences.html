@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f3a68">
@@ -9,6 +10,16 @@
 <link rel="icon" type="image/png" href="img/app-icon-192.png">
 <meta name="apple-mobile-web-app-title" content="Enclave">
 <title>Conference Calendar | Enclave</title>
+<meta name="description" content="Check oncology meeting dates, locations, abstract deadlines and official organizer links. Save events to your calendar.">
+<meta property="og:title" content="Conference Calendar | Enclave">
+<meta property="og:description" content="Check oncology meeting dates, locations, abstract deadlines and official organizer links. Save events to your calendar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Enclave Cancer Resources">
+<meta property="og:image" content="https://enclavecancer.com/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://enclavecancer.com/conferences.html">
+<meta property="og:url" content="https://enclavecancer.com/conferences.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Conference Calendar | Enclave", "url": "https://enclavecancer.com/conferences.html", "description": "Check oncology meeting dates, locations, abstract deadlines and official organizer links. Save events to your calendar.", "inLanguage": "en"}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/600.css">
 <style>
@@ -24,6 +35,7 @@ ul{list-style:none;margin:0;padding:0}
 </style>
 </head>
 <body>
+<div id="enclaveStatus" role="status" hidden style="padding:14px 5%;background:#fff1c9;color:#14213d;line-height:1.5"></div>
 <a class="skip" href="#main">Skip to main content</a>
 <style>
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--navy);padding:8px 14px;font-weight:700;border:3px solid var(--blue)}
@@ -143,7 +155,7 @@ html.dark .newtag{background:#5b6b7f!important;color:#111!important}
 <nav class="quick" aria-label="Quick links">
 <a href="index.html?age=adult"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 10c4.4 0 8 2.2 8 5v3H4v-3c0-2.8 3.6-5 8-5z"/></svg>Adult Cancers</a>
 <a href="index.html?age=pediatric"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm0 7.5c3.3 0 6 1.7 6 3.8V19H6v-2.7c0-2.1 2.7-3.8 6-3.8z"/></svg>Pediatric Cancers</a>
-<a href="https://www.cancer.gov/research/participate/clinical-trials-search"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l5.6 9.4A2.2 2.2 0 0 1 17.7 22H6.3a2.2 2.2 0 0 1-1.9-3.4L10 9.2V4H9V2zm3 9.3-2.6 4.4h5.2L12 11.3z"/></svg>Find a Clinical Trial</a>
+<a href="https://www.cancer.gov/research/participate/clinical-trials-search"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l5.6 9.4A2.2 2.2 0 0 1 17.7 22H6.3a2.2 2.2 0 0 1-1.9-3.4L10 9.2V4H9V2zm3 9.3-2.6 4.4h5.2L12 11.3z"/></svg>NCI Trial Search</a>
 <a href="mailto:publisher@islandnewsmedia.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Contact the Publisher</a>
 </nav>
 </div></header>
@@ -322,6 +334,31 @@ html.hc .ptag{background:#fff!important;color:#000!important;border-color:#000!i
 body.printq .qsheet{position:absolute;left:0;top:0;width:100%;border:0}body.printq .qsheet .acts,body.printq .qsheet .qown,body.printq .qsheet .tnote,body.printq .qsheet .qx,body.printq .qsheet textarea{display:none!important}
 body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:72px;white-space:pre-wrap}}
 </style>
+<style>
+@media screen and (max-width: 820px){
+.util ul>li:nth-child(-n+4){display:none}
+.util ul{justify-content:center;gap:6px 14px;padding:8px 0}
+.util li a,.util li button.ub{margin:0;display:inline-flex;align-items:center;min-height:32px}
+.mid .wrap{align-items:center;gap:12px;padding:16px 0;justify-content:center}
+.mid .quick{margin:0 auto;gap:4px 14px;justify-content:center}
+.mid .quick a{max-width:none;min-height:34px}
+.mid .quick a[href^="mailto:"]{display:none}
+.menu li{min-height:44px;padding:0 6px}
+.menu a{font-size:16px;line-height:21px}
+.crumb{min-height:0;flex-wrap:wrap}
+.crumb .share{display:flex;flex-wrap:wrap}
+.crumb .share>*{max-width:100%}
+.alert .wrap{padding-top:10px;padding-bottom:10px}
+.alert p{font-size:15px;line-height:20px;margin-right:8px}
+}
+@media screen and (max-width:600px){
+.mid .quick{gap:4px 8px}
+.mid .quick a{font-size:14px;gap:5px}
+.mid .quick a[href^="https://www.cancer.gov/"]{display:none}
+.mid .hsearch input{height:44px}
+}
+:where(.menu,.util) :focus-visible{outline:3px solid #ffd267;outline-offset:1px}
+</style>
 <main class="wrap" id="main" tabindex="-1">
 <div class="crumb"><a href="clinicians.html">For Doctors and Clinicians</a><div class="share"><div class="pwrap"><button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.6 15.6 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4.1c.8 1.2 1.5 2.5 1.9 3.9h-3.8c.4-1.4 1.1-2.7 1.9-3.9zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.4 6.7 8 8zm4 11.9c-.8-1.2-1.5-2.5-1.9-3.9h3.8c-.4 1.4-1.1 2.7-1.9 3.9zM14.3 14H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>Language</span></button><div class="pmenu lmenu" id="langMenu" translate="no" hidden><p>Pages are translated automatically by Google Translate. Translations are not checked by a medical professional.</p><div id="langLinks"></div></div></div><button type="button" id="listenBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3V9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span id="listenLabel">Listen</span></button><button type="button" id="sizeBtn" title="Press once to enlarge the text, twice to enlarge it more, three times for normal size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4h2l6 16h-2.2l-1.5-4H6.7l-1.5 4H3L9 4zm-1.6 10h5.2L10 7.1 7.4 14zM19 3h2v2h2v2h-2v2h-2V7h-2V5h2V3z"/></svg><span id="sizeLabel">Enlarge text</span></button><button type="button" id="hcBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg><span id="hcLabel">High contrast</span></button><button type="button" id="dkBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.5 2.5A9.5 9.5 0 1 0 21.5 15a7.5 7.5 0 0 1-7-12.5z"/></svg><span id="dkLabel">Night mode</span></button><div class="pwrap"><button type="button" id="printBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h12v6H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 8v3h8v-3H8zm10-5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>Print</button>
 <div class="pmenu" id="printMenu" hidden><button type="button" id="printNow">Print this page</button><button type="button" id="savePdf">Save as PDF</button><p id="printNote">The PDF lists the cancer types shown on this page. Print it from your PDF viewer.</p><p id="pdfStatus" aria-live="polite"></p></div></div><a href="mailto:?subject=Enclave%3A%20Conference%20Calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Email</a></div></div>
@@ -400,7 +437,7 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <li><a href="https://www.cancer.gov/types">NCI Cancer Types A to Z</a></li>
 <li><a href="https://www.cancer.gov/types/by-body-location">Cancers by Body Location</a></li>
 <li><a href="https://www.cancer.gov/publications/dictionaries/cancer-terms">Dictionary of Cancer Terms</a></li>
-<li><a href="https://www.cancer.gov/research/participate/clinical-trials-search">Find a Clinical Trial</a></li>
+<li><a href="https://www.cancer.gov/research/participate/clinical-trials-search">NCI Trial Search</a></li>
 <li><a href="https://medlineplus.gov/">MedlinePlus</a></li>
 </ul></div>
 <div><h2>Enclave</h2><ul>
@@ -417,9 +454,9 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <p>Island News Media</p>
 <p style="margin-top:0">Contact the Publisher:<br><a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a></p></div>
 <div id="disclaimer">
-<p class="disc"><strong>Medical Disclaimer.</strong> The information on Enclave is provided for general information and education only. It is not medical advice and is not a substitute for professional medical advice, diagnosis or treatment. Always seek the advice of a physician or other qualified health provider with any questions about a medical condition, and never disregard professional medical advice or delay seeking it because of something you read on this site. Enclave does not recommend or endorse any specific tests, physicians, treatments, products or procedures. If you think you may have a medical emergency, call your doctor or 911 immediately.</p>
+<p class="disc"><strong>Medical Disclaimer.</strong> The information on Enclave is provided for general information and education only. It is not medical advice and is not a substitute for professional medical advice, diagnosis or treatment. Always seek the advice of a physician or other qualified health provider with any questions about a medical condition, and never disregard professional medical advice or delay seeking it because of something you read on this site. Enclave does not recommend or endorse any specific tests, physicians, treatments, products or procedures. If you think you may have a medical emergency, call your local emergency number immediately.</p>
 <p class="disc">Enclave is an independent publication. It is not affiliated with or endorsed by the National Cancer Institute, the National Library of Medicine, or any hospital or cancer center. Links to outside websites are provided for convenience; Enclave is not responsible for their content or availability. Use of this site does not create a doctor-patient relationship.</p>
-<ul class="legal"><li><a href="#disclaimer">Medical Disclaimer</a></li><li><a href="#about">About Enclave</a></li><li><a href="#sources">Information Sources</a></li><li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li></ul>
+<ul class="legal"><li><a href="feedback.html">Feedback</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="#disclaimer">Medical Disclaimer</a></li><li><a href="#about">About Enclave</a></li><li><a href="#sources">Information Sources</a></li><li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li></ul>
 <small>Copyright © 2026 Enclave. All rights reserved.</small></div>
 </div></div>
 </footer>
@@ -448,7 +485,7 @@ if(lgb){
   const h=location.hostname, onTr=/translate\.goog$/.test(h), onSite=/(^|\.)enclavecancer\.com$|^douggarceau\.github\.io$/.test(h);
   const path=(onTr||onSite)?location.pathname.replace(/^\/enclave-cancer-types\//,"/"):"/";
   const qs=new URLSearchParams((onTr||onSite)?location.search:""), cur=qs.get("_x_tr_tl")||"en";
-  [...qs.keys()].filter(k=>k.startsWith("_x_tr_")).forEach(k=>qs.delete(k));
+  [...qs.keys()].filter(k=>!["t","age"].includes(k)||!/^[a-z0-9_-]{1,120}$/i.test(qs.get(k))||qs.getAll(k).length!==1).forEach(k=>qs.delete(k));
   const q=qs.toString();
   const url=c=>c==="en"?"https://enclavecancer.com"+path+(q?"?"+q:""):"https://enclavecancer-com.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
   const link=([c,n])=>'<a href="'+url(c)+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';
@@ -494,29 +531,48 @@ if(ab)ab.addEventListener("click",()=>{
   const ib=document.getElementById("appInstall");if(ib)ib.addEventListener("click",async()=>{dp.prompt();await dp.userChoice;dp=null;box.remove();});
 });
 {
-const TK="enclaveTester",FK="enclaveFeedback",SK="enclaveFbSkip";
-const td=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
-const st={get:k=>{try{return localStorage.getItem(k);}catch(_){return null;}},set:(k,v)=>{try{localStorage.setItem(k,v);}catch(_){}},del:k=>{try{localStorage.removeItem(k);}catch(_){}}};
-const qp=new URLSearchParams(location.search).get("tester");
-if(qp==="on"||/feedback\.html$/.test(location.pathname))st.set(TK,"1");if(qp==="off")st.del(TK);
-if(st.get(TK)==="1"){
-  const li=document.getElementById("fbLi");if(li)li.hidden=false;
-  const doneToday=()=>{try{return JSON.parse(st.get(FK)||"[]").some(x=>x.date===td());}catch(_){return false;}};
-  const need=()=>!doneToday()&&st.get(SK)!==td()&&!/feedback\.html$/.test(location.pathname);
-  let internal=false,asked=false;const t0=Date.now();
-  document.addEventListener("click",e=>{const a=e.target.closest("a[href]");if(a&&a.origin===location.origin&&a.target!=="_blank")internal=true;},true);
-  document.addEventListener("submit",()=>{internal=true;},true);
-  window.addEventListener("beforeunload",e=>{if(internal||!need()||Date.now()-t0<20000)return;e.preventDefault();e.returnValue="";});
-  const ask=()=>{if(asked||!need())return;asked=true;
-    const d=document.createElement("div");d.className="fbm";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-labelledby","fbmq");
-    d.innerHTML='<div class="fbb"><p id="fbmq">Do you want to leave the site without filling out the daily feedback?</p><div class="fbacts"><button type="button" data-a="yes">Yes</button><button type="button" data-a="no">No</button></div></div>';
-    document.body.appendChild(d);d.querySelector('[data-a="no"]').focus();
-    d.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;if(b.dataset.a==="yes"){st.set(SK,td());d.remove();}else location.href="feedback.html";});
-    d.addEventListener("keydown",e=>{if(e.key==="Escape")d.remove();});};
-  document.addEventListener("mouseout",e=>{if(!e.relatedTarget&&e.clientY<=0&&Date.now()-t0>20000)ask();});
+const T="enclaveTesterOptIn",F="enclaveFeedback",D="enclaveFbSkip";
+const opt=document.getElementById("testerOpt"),li=document.getElementById("fbLi");
+const enabled=()=>{try{return localStorage.getItem(T)==="1";}catch(_){return false;}};
+function syncTester(){const on=enabled();if(li)li.hidden=!on;if(opt)opt.checked=on;}
+syncTester();
+if(opt)opt.addEventListener("change",()=>{
+  try{
+    if(opt.checked)localStorage.setItem(T,"1");
+    else{localStorage.removeItem(T);localStorage.removeItem(D);}
+    document.getElementById("testerResult").textContent=opt.checked?"Reminders are on in this browser.":"Reminders are off.";
+  }catch(_){document.getElementById("testerResult").textContent="This browser could not save the setting.";}
+  syncTester();
+});
+const date=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
+function remind(){
+  const bar=document.getElementById("fbReminder");if(bar)bar.remove();syncTester();
+  if(opt||!enabled())return;
+  try{
+    if(localStorage.getItem(D)===date()||JSON.parse(localStorage.getItem(F)||"[]").some(f=>f.date===date()))return;
+    const box=document.createElement("div");box.id="fbReminder";box.className="wrap";
+    box.innerHTML='<p><a href="feedback.html">Give daily feedback</a> &nbsp; <button type="button">Skip today</button> &nbsp; <a href="feedback.html#testerOpt">Reminder settings</a></p>';
+    box.querySelector("button").onclick=()=>{box.remove();try{localStorage.setItem(D,date());}catch(_){}};
+    document.getElementById("enclaveStatus").after(box);
+  }catch(_){}
 }
+addEventListener("pageshow",remind);addEventListener("storage",remind);
 }
-if("serviceWorker" in navigator&&/enclavecancer\.com$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator&&/^(?:www\.)?enclavecancer\.com$/.test(location.hostname)){
+  const info=document.getElementById("enclaveStatus");
+  let earliest=Number(info.dataset.download)||Infinity;
+  const offline=()=>{
+    const date=Number.isFinite(earliest)?" Oldest saved copy used on this page was downloaded "+new Date(earliest).toLocaleString()+".":"";
+    info.hidden=false;info.textContent="Offline or interrupted connection."+date+" Some information may be outdated or missing. Reconnect and reload before relying on trial status or deadlines.";
+  };
+  navigator.serviceWorker.addEventListener("message",e=>{
+    if(e.data?.kind!=="enclave-offline")return;
+    if(e.data.at>0)earliest=Math.min(earliest,e.data.at);
+    offline();
+  });
+  if(!navigator.onLine||Number.isFinite(earliest))offline();addEventListener("offline",offline);
+  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
+}
 }
 </script>
 <script>
@@ -613,10 +669,23 @@ async function copyText(t){try{await navigator.clipboard.writeText(t);return tru
 const ie=s=>String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n");
 const fold=l=>{const o=[];while(l.length>73){o.push(l.slice(0,73));l=" "+l.slice(73);}o.push(l);return o.join("\r\n");};
 const ALARMS=[["-P7D","In one week"],["-P1D","Tomorrow"],["-PT20M","In 20 minutes"]];
+// An Eastern deadline is a single instant, independent of the reader's time zone.
+function easternDeadline(day,time){
+  const wall=Date.parse(day+"T"+time+":00Z");
+  const parts=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hourCycle:"h23",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit"});
+  let when=wall;
+  for(let i=0;i<2;i++){
+    const t=Object.fromEntries(parts.formatToParts(when).map(x=>[x.type,x.value]));
+    when+=wall-Date.UTC(+t.year,+t.month-1,+t.day,+t.hour,+t.minute);
+  }
+  return when;
+}
 function addToCalendar(ev){
+  const utc=ms=>new Date(ms).toISOString().replace(/[-:]/g,"").slice(0,15)+"Z";
+
   const d=x=>x.replace(/-/g,""),now=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+Z$/,"Z");
   const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Enclave//Cancer Resources//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",
-    "UID:"+ev.uid+"@enclave-cancer-types","DTSTAMP:"+now,"DTSTART:"+d(ev.start)+"T"+ev.t1+"00","DTEND:"+d(ev.end)+"T"+ev.t2+"00",
+    "UID:"+ev.uid+"@enclave-cancer-types","DTSTAMP:"+now,"DTSTART:"+(ev.deadline?utc(ev.deadline):d(ev.start)+"T"+ev.t1+"00"),"DTEND:"+(ev.deadline?utc(ev.deadline+60000):d(ev.end)+"T"+ev.t2+"00"),
     "SUMMARY:"+ie(ev.title),"DESCRIPTION:"+ie(ev.desc),"URL:"+ev.url];
   if(ev.where)L.push("LOCATION:"+ie(ev.where));
   if(ev.rrule)L.push("RRULE:"+ev.rrule);
@@ -697,10 +766,10 @@ function ptags(i){if(i.kind!=="paper"||!i.x)return "";const pt=i.x.pt||[],t=[];
   if(pt.includes("Retracted Publication"))t.push('<em class="ptag warn">Retracted</em>');
   else if(pt.includes("Retraction of Publication"))t.push('<em class="ptag warn">Retraction notice</em>');
   else if(pt.includes("Expression of Concern"))t.push('<em class="ptag warn">Expression of concern</em>');
-  if(pt.includes("Preprint"))t.push('<em class="ptag">Preprint, not peer reviewed</em>');
+  if(pt.includes("Preprint"))t.push('<em class="ptag">Preprint · peer review unconfirmed</em>');
   else if(pt.some(p=>["Editorial","Comment","Letter","News"].includes(p)))t.push('<em class="ptag">Editorial or commentary</em>');
   else if(pt.includes("Published Erratum"))t.push('<em class="ptag">Correction notice</em>');
-  else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">Peer-reviewed journal</em>');
+  else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">PubMed record</em>');
   const st=STUDY.find(([a])=>pt.includes(a));if(st)t.push('<em class="ptag">'+st[1]+'</em>');
   if(isTop(i))t.push('<em class="ptag top">Top journal</em>');
   return '<p class="ptags">'+t.join("")+'</p>';}
@@ -755,7 +824,7 @@ function rng(a,b){if(a===b)return fmtL(a);const A=pd(a),B=pd(b);
 function cRow(c,i){
   const dated=!!c.start,past=dated&&c.end<TODAY;
   const head=dated?rng(c.start,c.end)+(c.start>TODAY?" · Starts in "+daysTo(c.start)+" days":c.end>=TODAY?" · Happening now":""):(c.month||"")+" · Dates not yet announced";
-  const dls=(c.dl||[]).filter(d=>d.d>=TODAY).map((d,j)=>'<p class="dl"><b>'+esc(d.t)+':</b> '+fmtL(d.d)+(d.time?", "+(d.time==="23:59"?"11:59 p.m.":d.time)+" "+esc(d.tz||""):"")+' · '+daysTo(d.d)+' days left</p>').join("");
+  const dls=(c.dl||[]).filter(d=>d.d>=TODAY).map((d,j)=>'<p class="dl"><b>'+esc(d.t)+':</b> '+fmtL(d.d)+(d.time?", "+(d.time==="23:59"?"11:59 p.m.":d.time==="12:00"?"noon":d.time)+" "+esc(d.tz||""):"")+' · '+daysTo(d.d)+' days left</p>').join("");
   return '<div class="it" data-pt="'+esc(c.n)+'" data-pm="'+esc(head+" | "+c.where+" | "+c.org)+'" data-pu="'+esc(c.url)+'"><a href="'+esc(c.url)+'" target="_blank" rel="noopener"><i>'+head+'</i><b>'+esc(c.n)+'</b><span>'+esc(c.where)+' · '+esc(c.org)+'</span></a>'+dls+
     (c.note?'<p class="dl">'+esc(c.note)+'</p>':"")+
     '<div class="acts">'+(dated&&!past?'<button type="button" data-ccal="'+i+'">Add to calendar</button>':"")+
@@ -770,7 +839,7 @@ document.addEventListener("click",e=>{
     addToCalendar({uid:"conf-"+c.start+"-"+c.n.replace(/\W+/g,"").slice(0,30),title:c.n,where:c.where,url:c.url,start:c.start,end:c.end,t1:"0800",t2:"1800",
       desc:c.org+". "+c.where+". Opening time is a placeholder; check the program for session times. Meeting website, including the virtual platform for registered attendees: "+c.url,file:c.n});return;}
   const d=e.target.closest("[data-dcal]");if(d){const [i,j]=d.dataset.dcal.split("-").map(Number),c=C[i],x=c.dl[j];const t=(x.time||"17:00").replace(":","");
-    addToCalendar({uid:"dl-"+x.d+"-"+c.n.replace(/\W+/g,"").slice(0,24)+j,title:x.t+": "+c.n,url:c.url,start:x.d,end:x.d,t1:t==="2359"?"2330":t,t2:t==="2359"?"2359":t,
+    addToCalendar({uid:"dl-"+x.d+"-"+c.n.replace(/\W+/g,"").slice(0,24)+j,title:x.t+": "+c.n,url:c.url,start:x.d,end:x.d,deadline:x.tz==="ET"&&x.time?easternDeadline(x.d,x.time):null,t1:t==="2359"?"2330":t,t2:t==="2359"?"2359":t,
       desc:x.t+" for "+c.n+(x.time?" ("+x.time+" "+(x.tz||"")+")":"")+". Confirm on the meeting website: "+c.url,file:x.t+" "+c.n});}
 });
 $("cshow").addEventListener("change",draw);
