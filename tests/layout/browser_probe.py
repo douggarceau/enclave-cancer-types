@@ -2,8 +2,8 @@
 
 Loads each locked page in headless Chromium with all outside requests blocked,
 then records what a visitor sees of the page chrome: computed fonts and colors,
-the horizontal position and width of the masthead, navigation bars, buttons,
-homepage photograph and footer, and the order and text of navigation links.
+the horizontal position and width of the masthead, navigation bar, ticker,
+three research columns and footer, and the order and text of navigation links.
 Heights are not compared because text wrapping depends on installed fonts.
 
   python tests/layout/browser_probe.py            compare with browser_baseline.json
@@ -15,22 +15,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BASELINE = Path(__file__).with_name("browser_baseline.json")
 VIEWPORTS = {"desktop": (1440, 900), "mobile": (390, 844)}
-PAGES = ["index.html", "type.html?t=small-cell-lung-cancer", "diagnosis-childhood-medulloblastoma.html",
-         "news.html", "grants.html", "finder.html", "patients.html", "original/index.html"]
-SELECTORS = [".alert", ".util", ".util ul", ".mid", ".mid .logo", ".mid .hsearch", ".mid .quick", "nav.menu",
-             "nav.menu ul", ".crumb", ".crumb .share", ".hero", ".hero img", ".hero h1", "main.wrap", ".cta",
-             ".qbar", ".foot", ".base",
-             ".enclave-box", ".enclave-box h1", ".fbseal", ".fbbar", ".ticker", "#oHome", "#cancerMenu",
-             "#oNews", "#facilityMenu", ".fband"]
+PAGES = ["index.html", "index.html?topic=small-cell-lung-cancer&view=trials", "corrections.html", "privacy.html"]
+SELECTORS = [".alert2", ".enclave-box", ".enclave-box h1", ".fbseal", ".fbbar", ".fbtabs", ".ticker", "main.wrap", "#oHome",
+             "#cancerMenu", "#oNews", "#facilityMenu", ".o-page", ".fband"]
 STYLE_KEYS = ["fontFamily", "fontSize", "fontWeight", "color", "backgroundColor", "borderTopColor",
               "borderTopWidth", "paddingLeft", "paddingRight", "textTransform", "display"]
-LINK_GROUPS = [".util a, .util button", "nav.menu a", ".mid .quick a", ".crumb .share > *",
-               ".fbbar nav a, .fbbar button", ".foot a"]
+LINK_GROUPS = [".fbbar nav a, .fbbar nav button", ".fbright > *", ".fband nav a", "#oModes button"]
 TOLERANCE = 2
 # Elements sized by their text (which depends on installed fonts) are checked for
 # presence and styling only. Everything else is checked for position and width too.
-TEXT_SIZED = {".util ul", ".mid .logo", ".mid .hsearch", ".mid .quick", ".crumb .share", ".hero h1",
-              ".enclave-box h1", ".fbseal"}
+TEXT_SIZED = {".enclave-box h1", ".fbseal", ".fbtabs"}
 
 SCRIPT = """([sels, keys, groups]) => {
   const out = {boxes: {}, styles: {}, links: {}};
@@ -45,9 +39,7 @@ SCRIPT = """([sels, keys, groups]) => {
     out.links[g] = [...document.querySelectorAll(g)].filter(e => e.getClientRects().length)
       .map(e => (e.innerText || e.getAttribute('aria-label') || '').replace(/\\s+/g, ' ').trim()).filter(Boolean);
   }
-  const hero = document.querySelector('.hero img');
-  if (hero) out.heroImage = hero.getAttribute('src');
-  const logo = document.querySelector('.mid .logo img, .mid .logo svg, .fbseal');
+  const logo = document.querySelector('.fbseal');
   if (logo) out.logo = logo.outerHTML.length;
   return out;
 }"""
@@ -114,7 +106,7 @@ def compare(baseline, current):
         for group, links in exp["links"].items():
             if got["links"].get(group) != links:
                 problems.append(f"{key}: links in {group} changed {links} -> {got['links'].get(group)}")
-        for item in ("heroImage", "logo"):
+        for item in ("logo",):
             if exp.get(item) != got.get(item):
                 problems.append(f"{key}: {item} changed")
     return problems

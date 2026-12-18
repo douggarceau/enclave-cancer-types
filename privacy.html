@@ -1,581 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-
 <meta charset="utf-8">
-<meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1f3a68">
-<link rel="apple-touch-icon" href="img/app-icon-192.png">
-<link rel="icon" type="image/png" href="img/app-icon-192.png">
-<meta name="apple-mobile-web-app-title" content="Enclave">
-<title>Privacy and Saved Data | Enclave</title>
-<meta name="description" content="Learn how Enclave handles searches, location, saved items, optional feedback and offline copies of public information.">
-<meta property="og:title" content="Privacy and Saved Data | Enclave">
-<meta property="og:description" content="Learn how Enclave handles searches, location, saved items, optional feedback and offline copies of public information.">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Enclave Cancer Resources">
-<meta property="og:image" content="https://enclavecancer.com/hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://enclavecancer.com/privacy.html">
+<title>Privacy | Enclave</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Enclave has no accounts, forms or visitor tracking and collects no personal information.">
+<meta property="og:title" content="Privacy | Enclave">
+<meta property="og:description" content="Enclave has no accounts, forms or visitor tracking and collects no personal information.">
 <meta property="og:url" content="https://enclavecancer.com/privacy.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Privacy and Saved Data | Enclave", "url": "https://enclavecancer.com/privacy.html", "description": "Learn how Enclave handles searches, location, saved items, optional feedback and offline copies of public information.", "inLanguage": "en"}</script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/600.css">
-<style>
-:root{color-scheme:light;--blue:#1f3a68;--navy:#14213d;--ink:#4d4d4f;--gray:#eeefef;--line:rgba(145,148,150,.7);--logo:#63676b}
-*{box-sizing:border-box;min-width:0}
-html,body{margin:0;background:#fff;color:var(--ink);font:16px/24px Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
-a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
-button,input,select{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-.wrap{max-width:1264px;margin:0 auto;padding:0 20px}
-ul{list-style:none;margin:0;padding:0}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-<style>.menu .nav-short{display:none}</style>
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://enclavecancer.com/privacy.html">
+<link rel="icon" type="image/png" href="img/app-icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="original/original.css?v=2">
+<link rel="stylesheet" href="original/oncology.css?v=2">
+<link rel="stylesheet" href="original/white.css?v=2">
 </head>
-<body>
-<div id="enclaveStatus" role="status" hidden style="padding:14px 5%;background:#fff1c9;color:#14213d;line-height:1.5"></div>
+<body class="public-view">
 <a class="skip" href="#main">Skip to main content</a>
-<style>
-.skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--navy);padding:8px 14px;font-weight:700;border:3px solid var(--blue)}
-.skip:focus{left:8px}
-:focus-visible{outline:3px solid #5b6b7f;outline-offset:2px}
-.gpanel{background:var(--navy);color:#fff;margin:0 0 50px;position:relative}
-.gpanel .gin{padding:32px 40px 36px}
-.gpanel h2{font-size:38px;line-height:44px;font-weight:400;letter-spacing:.57px;margin:0 0 12px;color:#fff}
-.gpanel h2::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#5b6b7f}
-.gpanel p{margin:0 0 16px;max-width:900px}
-.gpanel ul{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid rgba(255,255,255,.35)}
-.gpanel li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.35)}
-.gpanel li a{color:#fff;font-size:18px;line-height:26px;text-decoration:underline}
-.gpanel li span{display:block;font-size:14px;line-height:20px;color:#e9e4d8;margin-top:2px}
-.gpanel li em{font-style:normal;font-weight:700;color:#efe6d2}
-.gpanel .pbtn{background:#fff;color:var(--navy);border-color:#fff}.gpanel .pbtn:hover{background:var(--navy);color:#fff}
-.gpanel .gcount{font-weight:700;color:#fff}
-.toEn{position:fixed;top:12px;right:12px;z-index:9998;background:#14213d;color:#efe6d2!important;font:700 17px/22px "Source Sans 3",Arial,sans-serif;padding:10px 18px;border-radius:6px;box-shadow:0 0 0 3px #efe6d2,0 4px 18px rgba(0,0,0,.35);text-decoration:none!important}
-.toEn:hover,.toEn:focus{background:#efe6d2;color:#14213d!important;outline:3px solid #14213d}
-.fbm{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
-.fbb{background:#fff;color:#1a1a1a;max-width:460px;width:100%;padding:28px 28px 24px;border-top:6px solid #1f3a68;box-shadow:0 10px 40px rgba(0,0,0,.35)}
-.fbb p{font-size:20px;line-height:28px;margin:0 0 20px}.fbacts{display:flex;gap:12px}
-.fbacts button{font:700 16px/20px inherit;padding:12px 28px;border:2px solid #1f3a68;background:#fff;color:#1f3a68;cursor:pointer;border-radius:4px}
-.fbacts button[data-a="no"]{background:#1f3a68;color:#fff}
-.top5{margin:0 0 50px}.top5 ol{list-style:none;margin:0;padding:0;counter-reset:t5;border-top:1px solid var(--line)}
-.top5 li{counter-increment:t5;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
-.top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#1f3a68;font-weight:300}
-.top5 li i{display:block;font-style:normal;font-size:13px;line-height:18px;text-transform:uppercase;letter-spacing:.5px;color:#555;font-weight:700}
-.top5 li a{font-size:19px;line-height:27px}.top5 li span{display:block;font-size:14px;line-height:20px;margin-top:2px}
-html.dark .top5 li i{color:#c9d6df}
-@media(max-width:600px){.gpanel .gin{padding:24px 18px}.gpanel h2{font-size:30px;line-height:36px}}
-html.hc body,html.hc main,html.hc .mid,html.hc .alert,html.hc .cta,html.hc .half,html.hc .foot,html.hc .base,html.hc .qbar,html.hc .gray,html.hc .box{background:#fff!important}
-html.hc *:not(svg):not(path):not(rect){color:#000!important;border-color:#000!important;box-shadow:none!important;text-shadow:none!important}
-html.hc a{text-decoration:underline!important;font-weight:700}
-html.hc .util,html.hc .menu,html.hc .gpanel,html.hc .pbtn,html.hc .letters button.on{background:#000!important}
-html.hc .util *,html.hc .menu *,html.hc .gpanel *,html.hc .pbtn,html.hc .letters button.on{color:#fff!important;border-color:#fff!important}
-html.hc .util a.pill{background:#fff!important;color:#000!important}
-html.hc .hero h1{background:#fff!important}
-html.hc .share svg,html.hc .quick svg{fill:#000!important}
-html.hc .term{border-bottom:2px solid #000!important}
-html.hc input,html.hc select,html.hc textarea{background:#fff!important;border:2px solid #000!important}
-html.hc .menu li{border-color:#fff!important}
-html.dark body,html.dark main,html.dark .mid,html.dark .alert,html.dark .cta,html.dark .half,html.dark .foot,html.dark .base,html.dark .qbar,html.dark .cite,html.dark .sigbox,html.dark .pmenu,html.dark .gpop,html.dark .appbox,html.dark .shr{background:#15181b!important}
-html.dark *:not(svg):not(path):not(rect){color:#e3e6e8!important;border-color:#3b4046!important;box-shadow:none!important}
-html.dark a,html.dark .acts button,html.dark .acts a.ab,html.dark .readin button,html.dark .pmenu button,html.dark .sigbox summary,html.dark .lmore,html.dark .more button{color:#a9bfdc!important;background:transparent!important}
-html.dark .util,html.dark .menu,html.dark .gpanel,html.dark .qlinks a.main{background:#0e1729!important}
-html.dark .util *,html.dark .menu *,html.dark .gpanel *{color:#fff!important}
-html.dark .util a.pill{background:#e3e6e8!important;color:#0e1729!important}
-html.dark .hero h1{background:rgba(21,24,27,.92)!important}
-html.dark input,html.dark select,html.dark textarea{background:#1f2328!important}
-html.dark .pbtn{background:#2a4a7f!important;color:#fff!important;border-color:#2a4a7f!important}
-html.dark img{filter:brightness(.85)}
-html.dark .share svg,html.dark .quick svg{fill:#a9bfdc!important}
-html.dark .letters button.on{background:#2a4a7f!important}
-html.dark .newtag{background:#5b6b7f!important;color:#111!important}
-.newtag{display:inline-block;font-style:normal;font-weight:700;background:#5b6b7f;color:#1a1a1a;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px;vertical-align:1px}
-.util button.ub{background:none;border:0;color:#fff;font-size:14px;line-height:22px;margin-left:41px;cursor:pointer;padding:0;font-family:inherit}
-@media(max-width:600px){.util button.ub{margin-left:20px}}
-.appbox{position:fixed;z-index:60;right:16px;top:60px;max-width:min(420px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.22);padding:20px 22px;font-size:16px;line-height:24px}
-.appbox h2{font-size:22px;line-height:28px;margin:0 30px 10px 0;color:var(--navy);font-weight:700}
-.appbox p{margin:0 0 12px}
-.appbox .x{position:absolute;right:10px;top:8px;background:none;border:0;font-size:26px;cursor:pointer;color:#333}
-.appbox .pbtn{border:0;cursor:pointer}
+<div class="alert2" role="note">Information only. Enclave does not give medical advice, diagnosis or treatment.</div>
+<header class="enclave-box">
+  <svg class="strands" viewBox="0 0 720 120" preserveAspectRatio="none" fill="none" aria-hidden="true">
+    <g stroke="#83b7e4" stroke-width=".8" opacity=".44"><path d="M-20 53 C135 -136 242 214 418 55 S610 6 740 65"/><path d="M-20 56 C135 -129 242 208 418 52 S610 15 740 68"/><path d="M-20 59 C135 -122 242 202 418 49 S610 24 740 71"/><path d="M-20 62 C135 -115 242 196 418 46 S610 33 740 74"/><path d="M-20 65 C135 -108 242 190 418 43 S610 42 740 77"/><path d="M-20 68 C135 -101 242 184 418 40 S610 51 740 80"/><path d="M-20 71 C135 -94 242 178 418 37 S610 60 740 83"/><path d="M-20 74 C135 -87 242 172 418 34 S610 69 740 86"/><path d="M-20 77 C135 -80 242 166 418 31 S610 78 740 89"/><path d="M-20 80 C135 -73 242 160 418 28 S610 87 740 92"/><path d="M-20 83 C135 -66 242 154 418 25 S610 96 740 95"/><path d="M-20 86 C135 -59 242 148 418 22 S610 105 740 98"/><path d="M-20 89 C135 -52 242 142 418 19 S610 114 740 101"/><path d="M-20 92 C135 -45 242 136 418 16 S610 123 740 104"/><path d="M-20 95 C135 -38 242 130 418 13 S610 132 740 107"/><path d="M-20 98 C135 -31 242 124 418 10 S610 141 740 110"/><path d="M-20 101 C135 -24 242 118 418 7 S610 150 740 113"/><path d="M-20 104 C135 -17 242 112 418 4 S610 159 740 116"/><path d="M-20 107 C135 -10 242 106 418 1 S610 168 740 119"/><path d="M-20 110 C135 -3 242 100 418 -2 S610 177 740 122"/></g>
+    <path d="M-30 63 C170 -78 252 198 438 51 S611 65 740 92" stroke="#efd299" stroke-width="1.25" opacity=".85"/>
+    <circle cx="438" cy="51" r="3.2" fill="#f5dfad"/><circle cx="438" cy="51" r="8" stroke="#f5dfad" opacity=".55"/>
+    <circle cx="418" cy="13" r="2.4" fill="#c6e4fa"/><circle cx="418" cy="55" r="2.4" fill="#c6e4fa"/>
+  </svg>
+  <div class="enclave-title">
+    <a class="fblogo" id="homeBtn" href="./" aria-label="Enclave home"><svg class="fbseal" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="none" stroke="#F3E9D2" stroke-opacity=".9" stroke-width="2"/><circle cx="40" cy="40" r="31" fill="none" stroke="#F3E9D2" stroke-opacity=".45" stroke-width="1"/><text x="40" y="47" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="19" font-weight="700" fill="#F3E9D2" letter-spacing="1">IRTC</text><path d="M18 57 Q40 66 62 57" fill="none" stroke="#C8102E" stroke-width="2"/><circle cx="40" cy="20" r="2.4" fill="#C8102E"/></svg></a>
+    <h1>Enclave</h1>
+  </div>
+</header>
+<div class="fbbar">
+  <div class="fbin">
+    <div class="fbleft"></div>
+    <nav class="fbtabs" aria-label="Main">
+      <a class="fbtab" href="./" data-view="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><em>Home</em></a>
+      <a class="fbtab" href="./?view=papers" data-view="research"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 4 4-2 4 8-4 2zm2-1L9 1m5 10 1 2M5 16h7m3-10a7 7 0 0 1 0 14H7M3 21h18M8 16l-2 5"/></svg><em>Research</em></a>
+      <a class="fbtab" href="./?view=trials" data-view="trials"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M8 14h8"/></svg><em>Trials</em></a>
+      <a class="fbtab" href="./#groups" data-view="groups"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-17a4 4 0 0 1 0 8m2 3q4 1 4 6"/></svg><em>Groups</em></a>
+      <a class="fbtab" href="./#meetings" data-view="meetings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h1m4 0h1m-6 3h1"/></svg><em>Meetings</em></a>
+    </nav>
+    <div class="fbright">
+    </div>
+  </div>
+</div>
 
-</style>
-<script>try{if(localStorage.getItem("enclaveContrast")==="1")document.documentElement.classList.add("hc");else if(localStorage.getItem("enclaveDark")==="1")document.documentElement.classList.add("dark");}catch(_){}</script>
 
-<style>
-.alert{background:var(--gray)}
-.alert .wrap{display:flex;gap:20px;align-items:flex-start;padding-top:16px;padding-bottom:16px}
-.alert p{margin:0 20px 0 5px;line-height:24px;flex:1}
-.alert button{background:none;border:0;font-size:22px;line-height:20px;cursor:pointer;color:#222;padding:4px 8px}
-.util{background:var(--navy)}
-.util ul{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;min-height:51px}
-.util a{color:#fff;font-size:14px;line-height:22px;margin-left:41px}
-@media(max-width:700px){.hsearch{margin-left:0;width:100%}}
-@media(max-width:600px){.util ul{gap:6px 0;padding:8px 0}.util a{margin-left:20px}}
-.util a.pill{background:#fff;color:var(--navy);border-radius:20px;padding:4.5px 17px}
-</style>
-<div class="alert" id="alert"><div class="wrap"><p><strong>Information Only:</strong> Enclave provides cancer information. It does not give medical advice, diagnosis or treatment. <a href="#about">Read about Enclave.</a></p><button type="button" id="alertClose" aria-label="Close notice">×</button></div></div>
-<div class="util"><div class="wrap"><ul>
-<li><a href="grants.html"><b>Research Grants</b></a></li>
-<li><a href="conferences.html">Conference Calendar</a></li>
-<li><a href="patients.html">For Patients</a></li>
-<li><a href="clinicians.html">For Doctors and Clinicians</a></li>
-<li><a href="mylist.html" id="myListLink">My List</a></li>
-<li id="fbLi" hidden><a href="feedback.html"><b>Daily Feedback</b></a></li>
-<li><button type="button" class="ub" id="appBtn" aria-haspopup="dialog">Download the App</button></li>
-<li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li>
-<li><a class="pill" href="https://douggarceau.com/independent-media/">Help cover the costs</a></li>
-</ul></div></div>
-
-<style>
-.mid .wrap{display:flex;align-items:flex-start;flex-wrap:wrap;gap:20px 0;padding-top:23px;padding-bottom:29.5px}
-.mid .logo{width:245px;flex:none}
-.logo{display:flex;align-items:center;gap:15px;color:var(--logo)}
-.logo:hover{text-decoration:none}
-.logo svg{width:60px;height:60px;flex:none}
-.logo b,.logo i{display:block;font-family:"Source Sans 3",Arial,sans-serif;font-style:normal;white-space:nowrap}
-.logo b{font-weight:600;font-size:33px;line-height:31px;letter-spacing:.2px}
-.logo i{font-weight:400;font-size:21px;line-height:24px;margin-top:3px}
-.hsearch{position:relative;width:231.5px;margin-left:68px;flex:none}
-.hsearch input{width:100%;height:52px;border:1px solid #666;border-radius:50px;padding:13px 39px 13px 24px;font-size:16px;background:#fff;color:#63666a}
-.hsearch button,.msearch button{position:absolute;top:50%;transform:translateY(-50%);background:none;border:0;cursor:pointer;padding:6px;display:flex}
-.hsearch button{right:24px;padding:0}
-.hsearch input::placeholder,.msearch input::placeholder{color:#757575;opacity:1}
-.quick{display:flex;flex-wrap:wrap;gap:12px 40px;margin-left:auto}
-.quick a{display:flex;align-items:center;gap:10px;font-size:14px;line-height:16px;padding:7px 0;max-width:128px}
-.quick svg{width:22px;height:22px;flex:none;fill:var(--blue)}
-</style>
-<header class="mid"><div class="wrap">
-<a class="logo" href="index.html" id="top" aria-label="Enclave home">
-<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#1f3a68"/><rect x="24" y="6" width="28" height="12" fill="#8a9bb0"/><rect x="24" y="24" width="22" height="12" fill="#5b6b7f"/><rect x="24" y="42" width="28" height="12" fill="#1f3a68"/></svg>
-<span><b>Enclave</b><i>Cancer Resources</i></span>
-</a>
-<form class="hsearch" id="hform" role="search" action="index.html" method="get"><input id="hq" name="q" type="search" placeholder="Search" aria-label="Search cancer types"><button type="submit" aria-label="Search"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24"><path fill="#333" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></button></form>
-<nav class="quick" aria-label="Quick links">
-<a href="index.html?age=adult"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 10c4.4 0 8 2.2 8 5v3H4v-3c0-2.8 3.6-5 8-5z"/></svg>Adult Cancers</a>
-<a href="index.html?age=pediatric"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm0 7.5c3.3 0 6 1.7 6 3.8V19H6v-2.7c0-2.1 2.7-3.8 6-3.8z"/></svg>Pediatric Cancers</a>
-<a href="https://www.cancer.gov/research/participate/clinical-trials-search"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 2h6v2h-1v5.2l5.6 9.4A2.2 2.2 0 0 1 17.7 22H6.3a2.2 2.2 0 0 1-1.9-3.4L10 9.2V4H9V2zm3 9.3-2.6 4.4h5.2L12 11.3z"/></svg>NCI Trial Search</a>
-<a href="mailto:publisher@islandnewsmedia.com"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Contact the Publisher</a>
-</nav>
-</div></header>
-
-<style>
-.menu{background:var(--blue);padding:10px 0}
-.menu ul{display:flex}
-.menu li{flex:1;border-left:1px solid #dfdfdf;padding:0 16px;min-height:84px;display:flex}
-.menu li:last-child{border-right:1px solid #dfdfdf}
-.menu a{color:#fff;font-size:17px;line-height:24px;padding:6px 0;display:flex;align-items:center;justify-content:center;text-align:center;width:100%}
-@media(max-width:820px){.menu ul{flex-wrap:wrap}.menu li{flex:1 1 50%;min-height:56px;border-right:0}.menu li:last-child{border-right:0}}
-</style>
-<nav class="menu" aria-label="Main"><div class="wrap"><div class="nav-short"><button type="button" aria-expanded="false" aria-controls="mainLinks">Menu</button><a href="finder.html">Find a Clinical Trial</a></div><ul id="mainLinks">
-<li><a href="grants.html">Research Grants</a></li>
-<li><a href="conferences.html">Conference Calendar</a></li>
-<li><a href="patients.html">For Patients</a></li>
-<li><a href="clinicians.html">For Doctors and Clinicians</a></li>
-<li><a href="index.html#types">Cancer Types A to Z</a></li>
-<li class="trial-shortcut"><a href="finder.html">Find a Clinical Trial</a></li>
-<li><a href="news.html">Pediatric Oncology News</a></li>
-</ul></div></nav>
-<script defer src="navigation.js"></script>
-
-<style>
-.crumb{display:flex;justify-content:space-between;align-items:flex-start;min-height:87px}
-.crumb>a{font-weight:700;margin-top:31px}
-.share{display:flex}
-.share a,.share button{display:flex;flex-direction:column;align-items:center;font-size:14px;line-height:22px;color:var(--blue);background:none;border:0;cursor:pointer;margin:22px 0 23px;padding:0 0 0 15px}
-.share svg{width:15px;height:15px;fill:var(--blue);margin-bottom:2px}
-.pwrap{position:relative}
-.pmenu{position:absolute;right:-60px;top:62px;z-index:5;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);width:250px;padding:8px 0}
-.pmenu button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 16px;font-size:16px;line-height:24px;color:var(--blue);cursor:pointer}
-.pmenu button:hover{background:var(--gray)}
-.term{display:inline!important;font:inherit!important;color:inherit!important;margin:0!important;padding:0!important;border-bottom:1.5px dotted currentColor;cursor:help}
-.term:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
-.gpop{position:absolute;z-index:20;max-width:min(420px,calc(100vw - 32px));background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.18);padding:16px 18px;font-size:16px;line-height:24px;text-align:left}
-.gpop b{display:block;font-size:20px;line-height:26px;color:var(--navy);font-weight:700;margin:0 28px 2px 0}
-.gpop .pr{display:block;font-size:14px;color:#63666a;margin-bottom:8px}
-.gpop p{margin:0 0 10px}
-.gpop .gsrc{font-size:14px;line-height:20px}
-.gpop .gx{position:absolute;right:8px;top:6px;background:none;border:0;font-size:24px;line-height:24px;cursor:pointer;color:#333;padding:4px 8px}
-.gpop .gl{background:none;border:1px solid var(--blue);color:var(--blue);border-radius:6px;padding:4px 12px;font-size:14px;cursor:pointer;margin-right:12px}
-.tnote{font-size:14px;line-height:20px;margin:0 0 16px}
-
-.pmenu a{display:block;padding:8px 16px;font-size:16px;line-height:24px;color:var(--blue)}.pmenu a:hover{background:var(--gray);text-decoration:none}.pmenu a[aria-current]{font-weight:700}.lmenu{right:auto;left:-40px;width:290px;max-height:min(70vh,560px);overflow-y:auto}.lall{font-weight:700;border-top:1px solid var(--line);padding-top:10px!important;margin-top:8px!important}
-.readin{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;line-height:20px;margin-top:31px}.readin span{font-weight:700}.readin a{color:var(--blue)}.readin button{background:none;border:0;padding:0;color:var(--blue);font-size:14px;text-decoration:underline;cursor:pointer}
-.pmenu p{font-size:14px;line-height:20px;margin:4px 16px 6px;color:var(--ink)}.pmenu p:empty{display:none}
-@media print{.alert,.util,.menu,.share,.cta2,.cards,.msearch,aside,.bar,.more,.cta,.qbar,.foot,.hsearch,.quick{display:none!important}.grid{display:block}}
-h1{font-size:44px;line-height:52px;font-weight:400;margin:0 0 50px;color:var(--ink)}
-.intro p{margin:0 0 24px}
-@media(max-width:600px){h1{font-size:34px;line-height:40px;margin-bottom:30px}}
-</style>
-<style>
-.share{justify-content:flex-end}
-.share svg{width:15px;height:15px;fill:var(--blue);margin-bottom:2px}
-.pwrap{position:relative}
-.pmenu{position:absolute;right:-60px;top:62px;z-index:5;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);width:250px;padding:8px 0}
-.pmenu button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 16px;font-size:16px;line-height:24px;color:var(--blue);cursor:pointer}
-.pmenu button:hover{background:var(--gray)}
-.pmenu p{font-size:14px;line-height:20px;margin:4px 16px 6px;color:var(--ink)}.pmenu p:empty{display:none}
-.crumb>a{font-weight:700;margin-top:31px}
-.hero{position:relative;margin:0 0 32px;padding-bottom:16px}
-.hero img{display:block;width:100%;height:auto;aspect-ratio:2.543;object-fit:cover}
-.hero .tbox{position:absolute;left:0;bottom:0;max-width:calc(100% - 24px)}
-.hero h1{background:rgba(255,255,255,.9);color:var(--navy);font-size:44px;line-height:52px;font-weight:400;margin:0;padding:12px 29px 12px 40px}
-.stripe{position:relative;height:16px;background:#8a9bb0}
-.stripe i{position:absolute;top:0;bottom:0}
-.stripe .o{left:20.9%;width:19.5%;background:#5b6b7f;clip-path:polygon(10px 0,100% 0,100% 100%,0 100%)}
-.stripe .b{left:40.4%;width:38.2%;background:var(--blue)}
-.stripe{height:6px!important;background:var(--navy)!important}.stripe i{display:none!important}
-.tages{margin:0 0 24px;font-size:16px}
-.pbtn{display:inline-flex;align-items:center;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:6px;padding:12px 20px;font-size:16px;line-height:24px;font-weight:700;text-transform:uppercase}
-.pbtn:hover{background:#fff;color:var(--blue);text-decoration:none}
-h2.sec{font-size:38px;line-height:44px;font-weight:400;letter-spacing:.57px;margin:50px 0 24px;color:var(--ink)}
-h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#5b6b7f}
-.fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-bottom:.5px solid #666;padding-bottom:12px}
-.fbar p{margin:0;font-size:14px}
-.fbar label{font-weight:700;display:flex;align-items:center;gap:12px}
-.fbar select{height:34px;border:1px solid #666;border-radius:6px;padding:6px 12px;background:#fff;color:var(--ink);font-size:16px;font-weight:400}
-.feed a{display:block;padding:20px 0;border-bottom:1px solid var(--line);color:var(--blue)}
-.feed a:hover{text-decoration:none}.feed a:hover b{text-decoration:underline}
-.feed i{display:block;font-style:normal;font-size:14px;line-height:20px;color:var(--ink);font-weight:700;margin-bottom:6px}
-.feed b{display:block;font-size:22px;line-height:28px;font-weight:400;margin-bottom:8px}
-.feed span{display:block;font-size:14px;line-height:20px;color:#505357}
-.feed .empty{padding:32px 0;color:var(--ink)}
-.more{text-align:center;margin-top:24px}
-.more button{font-size:16px;font-weight:700;text-transform:uppercase;color:var(--blue);background:#fff;border:1px solid var(--blue);border-radius:6px;padding:10px 20px;cursor:pointer}
-.more button:hover{background:var(--blue);color:#fff}
-.src{font-size:14px;line-height:20px;margin:32px 0 0}
-@media print{.alert,.util,.menu,.share,.mid,.cta,.qbar,.foot,.more,.fbar label,.pbtn{display:none!important}}
-@media(max-width:700px){.hero h1{font-size:26px;line-height:32px;padding:8px 16px 8px 20px}}
-@media(max-width:600px){h2.sec{font-size:30px;line-height:36px}}
-
-.feed .dl b,.feed p b{display:inline;font-size:inherit;line-height:inherit;font-weight:700;margin:0}
-.psub{font-size:22px;line-height:30px;font-weight:400;margin:26px 0 8px}.psub2{font-size:18px;line-height:26px;font-weight:700;margin:16px 0 4px}
-#plearn li{margin:0 0 8px}
-.ptags{margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.ptag{display:inline-block;font-style:normal;font-size:12px;line-height:18px;padding:0 7px;border:1px solid #8a8a8a;border-radius:4px;color:#333;background:#fff}
-.ptag.top{border-color:#1f3a68;color:#1f3a68;font-weight:700}
-.ptag.warn{background:#1a1a1a;border-color:#1a1a1a;color:#fff;font-weight:700}
-.ptag.warn::before{content:"\26A0\FE0E  "}
-.pfil{display:flex;flex-wrap:wrap;gap:8px 24px;margin:8px 0 0}
-.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 6px;font-size:16px;line-height:24px}.jump span{font-weight:700}
-.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:8px 0 4px}
-.kn div{border:.5px solid var(--line);border-top:4px solid #1f3a68;padding:12px 14px}
-.kn b{display:block;font-size:26px;line-height:32px;font-weight:400;color:#1f3a68}.kn span{display:block;font-size:14px;line-height:20px}
-.exl{list-style:none;margin:8px 0 0;padding:0;counter-reset:ex}
-.exl li{border-bottom:1px solid var(--line);padding:14px 0 14px 44px;position:relative;counter-increment:ex}
-.exl li::before{content:counter(ex);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#1f3a68;color:#fff;text-align:center;font:700 15px/30px inherit}
-.exl b{font-size:19px;line-height:26px;font-weight:400;color:#1a1a1a}.exl span{display:block;font-size:15px;line-height:22px}
-.exl .acts{padding:6px 0 0}
-html.dark .ptag{background:#0e1729;color:#fff;border-color:#9fb3c2}html.dark .kn b{color:#a9bfdc}
-html.hc .ptag{background:#fff!important;color:#000!important;border-color:#000!important}html.hc .ptag.warn{background:#000!important;color:#fff!important}
-.newtag{display:inline-block;font-style:normal;font-weight:700;background:#14213d;color:#fff;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px}
-
-.feed .it{border-bottom:1px solid var(--line)}
-.feed .it>a{border-bottom:0;padding-bottom:10px}
-.feed .it>p{margin:0 0 10px;font-size:16px;line-height:24px}
-.feed i em.soon{display:inline-block;font-style:normal;background:#5b6b7f;color:#1a1a1a;border-radius:4px;padding:0 8px;margin-right:8px}
-.feed i em.fc{display:inline-block;font-style:normal;border:1px solid var(--blue);color:var(--blue);border-radius:4px;padding:0 8px;margin-right:8px}
-.acts{display:flex;flex-wrap:wrap;gap:8px 10px;padding:0 0 18px}
-.acts button,.acts a.ab{font-size:14px;line-height:20px;border:1px solid var(--blue);color:var(--blue);background:#fff;border-radius:6px;padding:5px 12px;cursor:pointer;text-decoration:none}
-.acts button:hover,.acts a.ab:hover{background:var(--blue);color:#fff}
-.acts .ok{font-size:14px;line-height:30px;color:#2e6b30;font-weight:700}
-.cite{background:var(--gray);padding:12px 16px;margin:0 0 18px;font-size:15px;line-height:22px}
-.cite p{margin:0 0 10px;user-select:all}
-.box{margin:48px 0 0}
-.box h2.sec{margin-bottom:20px}
-.box p{margin:0 0 14px}
-.lmore{font-size:16px;font-weight:700;text-transform:uppercase;color:var(--blue);background:#fff;border:1px solid var(--blue);border-radius:6px;padding:10px 20px;cursor:pointer;margin:6px 0 10px}
-.lmore:hover{background:var(--blue);color:#fff}
-.plinks{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.plinks li{padding:14px 0;border-bottom:1px solid var(--line)}
-.plinks li b{display:block;font-weight:700;margin-bottom:2px}
-.plinks code{font-size:14px;background:var(--gray);padding:2px 6px;word-break:break-all}
-.tfil{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding:12px 0;border-bottom:.5px solid #666}
-.tfil label,.chk{display:flex;align-items:center;gap:8px;font-weight:700}
-.tfil select{height:34px;border:1px solid #666;border-radius:6px;padding:6px 12px;background:#fff;color:var(--ink);font-size:16px;font-weight:400;max-width:240px}
-.tfil[hidden]{display:none}
-.sigbox{border:1px solid var(--line);padding:12px 16px;margin:0 0 24px}
-.sigbox summary{cursor:pointer;font-weight:700;color:var(--blue)}
-.sigbox .sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 16px;margin:14px 0 10px}
-.sigbox label{display:flex;flex-direction:column;font-size:14px;font-weight:700;gap:4px}
-.sigbox input{height:38px;border:1px solid #666;border-radius:6px;padding:6px 10px;font-size:16px}
-.sigbox p{font-size:14px;line-height:20px;margin:0 0 10px}
-.sigbox button{font-size:14px;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:6px;padding:6px 16px;cursor:pointer}
-.qlinks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:0 0 8px}
-.qlinks a{display:block;border:.5px solid var(--line);padding:18px 20px;color:var(--blue);font-size:20px;line-height:26px}
-.qlinks a span{display:block;font-size:14px;line-height:20px;color:var(--ink);margin-top:6px}
-.qlinks a:hover{text-decoration:none;background:var(--gray)}
-.qlinks a.main{background:var(--navy);color:#fff}.qlinks a.main span{color:#e9e4d8}.qlinks a.main:hover{background:#002640}
-.blist{margin:0 0 20px;padding-left:22px}.blist li{margin:0 0 10px}
-.feed .it .sub{display:block;font-size:14px;line-height:20px;color:#505357;margin-top:2px}
-.dl{font-size:14px;line-height:20px;color:var(--ink);margin:-4px 0 10px}
-.dl b{font-weight:700}
-.live{position:absolute;left:-9999px}
-
-.qgrp{border:1px solid var(--line);margin:0 0 12px}
-.qgrp summary{cursor:pointer;padding:12px 16px;font-size:20px;line-height:26px;color:var(--ink)}
-.qgrp ul{list-style:none;margin:0;padding:0 16px 12px}
-.qgrp li{padding:6px 0}
-.qgrp label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
-.qgrp input{width:18px;height:18px;margin-top:3px;flex:none}
-.qsheet{border:2px solid var(--blue);padding:16px 20px;margin:20px 0 10px}
-.qsheet h3{font-size:22px;line-height:28px;margin:0 0 12px;color:var(--navy)}
-.qsheet ol{margin:0 0 12px;padding-left:24px}
-.qsheet li{margin:0 0 14px}
-.qsheet li .qt{font-weight:700;display:block;margin-bottom:6px}
-.qsheet textarea{width:100%;min-height:64px;border:1px solid #666;border-radius:6px;padding:8px 10px;font:inherit}
-.qsheet .qx{font-size:13px;border:0;background:none;color:var(--blue);text-decoration:underline;cursor:pointer;padding:0;margin-top:4px}
-.qsheet .qans{display:none}
-.qown{margin:6px 0 14px}.qown label{display:block;font-weight:700;margin-bottom:6px}
-.qown div{display:flex;gap:8px}.qown input{flex:1;height:40px;border:1px solid #666;border-radius:6px;padding:6px 10px;font-size:16px}
-.qown button{border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:6px;padding:6px 16px;cursor:pointer}
-.qempty{font-size:14px}
-@media print{body.printq *{visibility:hidden!important}body.printq .qsheet,body.printq .qsheet *{visibility:visible!important}
-body.printq .qsheet{position:absolute;left:0;top:0;width:100%;border:0}body.printq .qsheet .acts,body.printq .qsheet .qown,body.printq .qsheet .tnote,body.printq .qsheet .qx,body.printq .qsheet textarea{display:none!important}
-body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:72px;white-space:pre-wrap}}
-</style>
-<link rel="stylesheet" href="navigation.css">
-<main class="wrap" id="main" tabindex="-1">
-<div class="crumb"><a href="index.html">Cancer Information</a><div class="share"><div class="pwrap"><button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.6 15.6 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4.1c.8 1.2 1.5 2.5 1.9 3.9h-3.8c.4-1.4 1.1-2.7 1.9-3.9zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.4 6.7 8 8zm4 11.9c-.8-1.2-1.5-2.5-1.9-3.9h3.8c-.4 1.4-1.1 2.7-1.9 3.9zM14.3 14H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>Language</span></button><div class="pmenu lmenu" id="langMenu" translate="no" hidden><p>Pages are translated automatically by Google Translate. Translations are not checked by a medical professional.</p><div id="langLinks"></div></div></div><button type="button" id="listenBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3V9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span id="listenLabel">Listen</span></button><button type="button" id="sizeBtn" title="Press once to enlarge the text, twice to enlarge it more, three times for normal size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4h2l6 16h-2.2l-1.5-4H6.7l-1.5 4H3L9 4zm-1.6 10h5.2L10 7.1 7.4 14zM19 3h2v2h2v2h-2v2h-2V7h-2V5h2V3z"/></svg><span id="sizeLabel">Enlarge text</span></button><button type="button" id="hcBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg><span id="hcLabel">High contrast</span></button><button type="button" id="dkBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.5 2.5A9.5 9.5 0 1 0 21.5 15a7.5 7.5 0 0 1-7-12.5z"/></svg><span id="dkLabel">Night mode</span></button><div class="pwrap"><button type="button" id="printBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h12v6H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 8v3h8v-3H8zm10-5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>Print</button>
-<div class="pmenu" id="printMenu" hidden><button type="button" id="printNow">Print this page</button><button type="button" id="savePdf">Save as PDF</button><p id="printNote">Choose a PDF destination in the print dialog to save a copy.</p><p id="pdfStatus" aria-live="polite"></p></div></div><a href="mailto:?subject=Enclave%3A%20Privacy"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Email</a><a href="original/" class="vlink" title="Open the original Enclave layout. Both versions use the same research database."><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h12v12H3V4zm2 2v8h8V6H5zm12 4h4v10H9v-4h2v2h8v-6h-2v-2z"/></svg>Original Enclave</a></div></div>
-<div class="hero"><img src="img/card-research.jpg" alt="Researchers reviewing tissue sample images together in a laboratory" width="1536" height="604"><div class="tbox"><h1 id="pageh1">Privacy and Saved Data</h1><div class="stripe"><i class="o"></i><i class="b"></i></div></div></div>
-<style>.nctl{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin:0 0 12px}
-.nctl .msearch{flex:1 1 320px;margin:0;max-width:581px;position:relative}
-.nctl .msearch input{width:100%;height:52px;border:1px solid #666;border-radius:50px;padding:13px 60px 13px 24px;font-size:16px;color:#63666a;background:#fff}
-.nctl .msearch input::placeholder{color:#757575;opacity:1}
-.nctl .msearch svg{position:absolute;right:22px;top:50%;transform:translateY(-50%)}
-.nctl label{font-weight:700;display:flex;align-items:center;gap:12px}
-.nctl select{height:34px;border:1px solid #666;border-radius:6px;padding:6px 12px;background:#fff;color:var(--ink);font-size:16px;font-weight:400;max-width:280px}
-.ncount{font-size:16px;line-height:24px;font-weight:700;margin:0;color:var(--ink)}</style>
-<p><strong>Enter only public research terms.</strong> Keep patient names, dates of birth, medical record numbers, reports and other personal details out of searches, notes, signatures and feedback. Enclave is a public information site.</p>
-<section class="box"><h2 class="sec">What stays on this device</h2>
-<p>Enclave stores saved items, folders, followed cancer types, questions, feedback, optional letter signatures, reading history markers and display settings in this browser. These can remain until you or your browser clear them. Anyone using the same browser profile may see them, including on a shared computer.</p>
-<p>The app can keep offline copies of public pages, images and recent research in this browser. The list of downloaded files can reveal the topics you viewed. An offline copy may be out of date. Reconnect and check the source before relying on availability or deadlines.</p></section>
-<section class="box"><h2 class="sec">Requests and searches</h2>
-<p>Visiting a page sends a request to the hosting service. Web requests include network details such as your IP address. The page address may contain a search or cancer type and may appear in your browser history. Enclave requests updates for the topics you open or follow.</p>
-<p>Drug searches go to openFDA. Place searches go to Open-Meteo. If you choose a nearby trial search, ClinicalTrials.gov can receive the search condition, age range, radius and coordinates. Location sharing is optional. You can revoke location access in your browser settings.</p>
-<p>Google Translate receives the page address and selected language when you choose a translation. A device’s speech service may process text when you use Listen. Opening maps or outside links takes you to the provider’s site.</p>
-<p>Fonts may load from jsDelivr. PDF tools may load from cdnjs. The homepage requests a <a href="https://hits.sh/privacy/" rel="noreferrer">Hits counter image</a> with a fixed address and no referring page. It counts page loads, including repeat visits.</p></section>
-<section class="box"><h2 class="sec">Before sharing</h2>
-<p>A <a href="mylist.html">My List</a> transfer link contains the items, folders and followed topics themselves. Anyone with the link can read the copy. Share it only with yourself. Review recipients, saved signatures, drafts and attachments before sending email or texts. Copies can remain in apps, browser history, calendars or backups.</p>
-<p><a href="feedback.html">Daily feedback</a> is optional. You can turn reminders on and off on the feedback page.</p></section>
-<section class="box" id="clear"><h2 class="sec">Clear data in this browser</h2>
-<p>Close other Enclave tabs first. This removes Enclave’s saved lists, questions, preferences, signature, feedback, reading markers and offline copies from this browser. It cannot remove shared links, sent messages, downloads or browser history. To remove history or browser-managed files, use your browser’s history and site data controls.</p>
-<div class="acts"><button id="eraseData" type="button">Clear saved Enclave data</button></div>
-<p id="eraseStatus" role="status"></p></section>
-<p>Contact the publisher at <a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a> for site questions. Leave out personal health information.</p>
+<main class="wrap" id="main">
+<section class="o-page" aria-labelledby="pageh1">
+<h1 id="pageh1">Privacy</h1>
+<h2>What Enclave collects</h2>
+<p>Enclave has no accounts, sign-in, forms, advertising or visitor tracking. It does not collect names, email addresses, medical information or any other personal information.</p>
+<h2>What your browser loads</h2>
+<p>Pages are served by GitHub Pages, which keeps standard server logs. The fonts load from Google Fonts. Your chosen cancer type and section are kept only in the page address, so you can bookmark them. Nothing is stored on your device.</p>
+<h2>Links to other sites</h2>
+<p>Headlines open the original records at PubMed, ClinicalTrials.gov and other official sources. Those sites have their own privacy policies.</p>
+<h2>Questions</h2>
+<p>Contact the Publisher at <a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a>. Leave out personal health information.</p>
+</section>
 </main>
 
-
-<style>
-.cta{background:var(--gray);margin-top:50px}
-.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;padding-top:24px;padding-bottom:24px}
-.cta h2{font-size:28px;line-height:36px;font-weight:500;letter-spacing:.42px;margin:0;flex:1 1 300px;color:var(--ink)}
-.cta a{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:15.29px 30px;border:1px solid var(--blue);border-radius:6px;background:#fff;font-weight:700;text-transform:uppercase;line-height:24px}
-.cta a:hover{background:var(--blue);color:#fff;text-decoration:none}
-.qbar{background:var(--blue);padding:10px 0}
-.qbar ul{display:flex;flex-wrap:wrap}
-.qbar li{flex:1 1 150px;padding:6px 7.8px;min-height:60px;display:flex;align-items:center;justify-content:center;border-left:1px solid #dfdfdf}
-.qbar li:last-child{border-right:1px solid #dfdfdf}
-.qbar a{color:#fff;font-size:17px;line-height:24px;text-align:center}
-.foot .wrap{display:grid;grid-template-columns:minmax(0,306fr) minmax(0,56fr) repeat(3,minmax(0,255fr));column-gap:24px;row-gap:32px;padding-top:38px;padding-bottom:64px}
-.foot .wrap>div:nth-child(2){grid-column-start:3}
-.foot h2{font-size:17px;line-height:24px;font-weight:400;letter-spacing:.255px;color:var(--navy);border-bottom:1px solid var(--line);padding:0 0 10px;margin:2px 0 16px}
-.foot h2.big{font-size:20px;line-height:26px;letter-spacing:.3px;color:var(--ink);margin:0 0 17px}
-.foot p{font-size:14px;line-height:20px;margin:0 0 24px}
-.foot li{line-height:24px}
-.foot li a{font-size:14px;line-height:22px;color:var(--navy)}
-.foot .btn{display:inline-block;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:6px;padding:11px 10px;font-size:14px;line-height:16.1px;font-weight:700;text-transform:uppercase;min-width:147px;text-align:center}
-.foot .btn:hover{background:#fff;color:var(--blue);text-decoration:none}
-.base{background:var(--gray)}
-.base .wrap{display:grid;grid-template-columns:288px minmax(0,1fr);column-gap:24px;row-gap:24px;padding-top:40px;padding-bottom:47px}
-.base .logo b{font-size:28px;line-height:28px}.base .logo i{font-size:18px;line-height:20px}.base .logo svg{width:50px;height:50px}
-.base p{font-size:14px;line-height:20px;margin:20px 0 6px}
-.base .disc{margin:0 0 20px}
-.base .disc strong{color:var(--ink)}
-.legal{display:flex;flex-wrap:wrap;gap:0 24px;margin:0 0 20px}
-.legal a{color:var(--navy);font-size:16px;line-height:24px}
-.base small{font-size:14px;line-height:21px;display:block}
-@media(max-width:1000px){.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.foot .wrap>div:nth-child(2){grid-column-start:auto}.base .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="cta"><div class="wrap"><h2>Looking for a clinical trial?</h2><a href="https://www.cancer.gov/research/participate/clinical-trials-search">Search clinical trials</a><a href="mailto:publisher@islandnewsmedia.com">Contact the publisher</a></div></section>
-<nav class="qbar" aria-label="Cancer topics"><div class="wrap"><ul>
-<li><a href="https://www.cancer.gov/types/metastatic-cancer">Metastatic Cancer</a></li>
-<li><a href="https://www.cancer.gov/types/recurrent-cancer">Recurrent Cancer</a></li>
-<li><a href="https://www.cancer.gov/about-cancer/advanced-cancer">Advanced Cancer</a></li>
-<li><a href="https://www.cancer.gov/types/childhood-cancers">Childhood Cancers</a></li>
-<li><a href="https://www.cancer.gov/types/aya">Adolescents and Young Adults</a></li>
-</ul></div></nav>
-
-
-<footer>
-<div class="foot"><div class="wrap">
-<div id="about"><h2 class="big">About Enclave</h2><p>Enclave is an independent cancer information resource. It gives information only and does not provide medical advice, diagnosis or treatment. Cancer type entries link to the National Cancer Institute and to MedlinePlus at the National Library of Medicine.</p><a class="btn" href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></div>
-<div><h2>Cancer Types</h2><ul>
-<li><a href="index.html#types">All Cancer Types A to Z</a></li>
-<li><a href="index.html?age=adult">Adult Cancers</a></li>
-<li><a href="index.html?age=pediatric">Pediatric Cancers</a></li>
-<li><a href="index.html?age=young_adult">Young Adult</a></li>
-<li><a href="index.html?age=older_adult">Older Adult</a></li>
-</ul></div>
-<div id="sources"><h2>Information Sources</h2><ul>
-<li><a href="https://www.cancer.gov/types">NCI Cancer Types A to Z</a></li>
-<li><a href="https://www.cancer.gov/types/by-body-location">Cancers by Body Location</a></li>
-<li><a href="https://www.cancer.gov/publications/dictionaries/cancer-terms">Dictionary of Cancer Terms</a></li>
-<li><a href="https://www.cancer.gov/research/participate/clinical-trials-search">NCI Trial Search</a></li>
-<li><a href="https://medlineplus.gov/">MedlinePlus</a></li>
-</ul></div>
-<div><h2>Enclave</h2><ul>
-<li><a href="news.html">Pediatric Oncology News</a></li>
-<li><a href="index.html#types">Cancer Types A to Z</a></li>
-<li><a href="#disclaimer">Medical Disclaimer</a></li>
-<li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li>
-</ul></div>
-</div></div>
-<div class="base"><div class="wrap">
-<div><a class="logo" href="index.html" aria-label="Enclave home">
-<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#1f3a68"/><rect x="24" y="6" width="28" height="12" fill="#8a9bb0"/><rect x="24" y="24" width="22" height="12" fill="#5b6b7f"/><rect x="24" y="42" width="28" height="12" fill="#1f3a68"/></svg>
-<span><b>Enclave</b><i>Cancer Resources</i></span></a>
-<p>Island News Media</p>
-<p style="margin-top:0">Contact the Publisher:<br><a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a></p></div>
-<div id="disclaimer">
-<p class="disc"><strong>Medical Disclaimer.</strong> The information on Enclave is provided for general information and education only. It is not medical advice and is not a substitute for professional medical advice, diagnosis or treatment. Always seek the advice of a physician or other qualified health provider with any questions about a medical condition, and never disregard professional medical advice or delay seeking it because of something you read on this site. Enclave does not recommend or endorse any specific tests, physicians, treatments, products or procedures. If you think you may have a medical emergency, call your local emergency number immediately.</p>
-<p class="disc">Enclave is an independent publication. It is not affiliated with or endorsed by the National Cancer Institute, the National Library of Medicine, or any hospital or cancer center. Links to outside websites are provided for convenience; Enclave is not responsible for their content or availability. Use of this site does not create a doctor-patient relationship.</p>
-<ul class="legal"><li><a href="feedback.html">Feedback</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="corrections.html">Corrections</a></li><li><a href="#disclaimer">Medical Disclaimer</a></li><li><a href="#about">About Enclave</a></li><li><a href="#sources">Information Sources</a></li><li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li></ul>
-<small>Copyright © 2026 Enclave. All rights reserved.</small></div>
-</div></div>
+<footer class="fband">
+  <div class="wrap fgrid">
+    <div class="fbrand"><svg width="44" height="44" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="2.5"/><circle cx="40" cy="40" r="31" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1"/><path d="M18 57 Q40 66 62 57" fill="none" stroke="#C8102E" stroke-width="2"/><circle cx="40" cy="20" r="2.4" fill="#C8102E"/></svg><div><b>Enclave</b><span>Cancer research and clinical trial updates</span></div></div>
+    <nav aria-label="Footer"><h4>Enclave</h4><a href="./">All updates</a><a href="./?view=papers">Journal articles</a><a href="./?view=trials">Trial news</a><a href="./#meetings">Scientific meetings</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav>
+    <nav aria-label="Data sources"><h4>Data sources</h4><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed (NCBI) ↗</a><a href="https://clinicaltrials.gov/" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a><a href="https://ncithesaurus.nci.nih.gov/" target="_blank" rel="noopener">NCI Thesaurus ↗</a><a href="https://www.nlm.nih.gov/mesh/" target="_blank" rel="noopener">MeSH (NLM) ↗</a></nav>
+  </div>
+  <div class="wrap fnote">
+    <p>Enclave checks PubMed and ClinicalTrials.gov once a day for 151 adult and pediatric cancers and blood disorders. Dates and study types come from the source records. Review the source before relying on a listing.</p>
+    <p>Clinical trial listings show the registry’s recruitment status and age limits. Check the registry for full eligibility and local recruitment status.</p>
+    <p>Enclave provides research information only. It does not provide medical advice, diagnosis or treatment. Always ask a physician or other qualified health provider about a medical condition.</p>
+    <p>Enclave is an independent publication. It is not affiliated with or endorsed by the National Cancer Institute, the National Library of Medicine, or any hospital, cancer center or research consortium.</p>
+    <p class="copy">Island News Media · <a class="lit" href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></p>
+  </div>
 </footer>
-<script>
-{
-const say=window.speechSynthesis, lb=document.getElementById("listenBtn"), ll=document.getElementById("listenLabel");
-if(!say||!lb){if(lb)lb.hidden=true;}else{
-  const stop=()=>{say.cancel();ll.textContent="Listen";lb.setAttribute("aria-pressed","false");};
-  const text=()=>{const sel=String(getSelection()||"").trim();if(sel)return sel;
-    const m=document.querySelector("main").cloneNode(true);
-    m.querySelectorAll("button,select,form,.share,.pmenu,script,style,.more,[hidden]").forEach(e=>e.remove());
-    return m.innerText.replace(/\s+\n/g,"\n").trim();};
-  lb.addEventListener("click",()=>{
-    if(say.speaking){stop();return;}
-    const parts=text().split(/(?<=[.!?])\s+|\n+/).map(s=>s.trim()).filter(Boolean);
-    if(!parts.length)return;
-    const v=say.getVoices().find(v=>/en(-|_)US/i.test(v.lang)&&/natural|enhanced|premium|google/i.test(v.name))||say.getVoices().find(v=>/^en/i.test(v.lang));
-    parts.forEach((s,i)=>{const u=new SpeechSynthesisUtterance(s);if(v)u.voice=v;u.rate=0.95;if(i===parts.length-1)u.onend=stop;say.speak(u);});
-    ll.textContent="Stop";lb.setAttribute("aria-pressed","true");
-  });
-  addEventListener("pagehide",()=>say.cancel());
-}
-const LANGS=[["en","English"],["es","Español (Spanish)"],["zh-CN","中文 (Chinese)"],["ko","한국어 (Korean)"],["vi","Tiếng Việt (Vietnamese)"],["tl","Tagalog"],["ar","العربية (Arabic)"],["ru","Русский (Russian)"],["pt","Português (Portuguese)"],["ht","Kreyòl ayisyen (Haitian Creole)"]],ALL=[["af", "Afrikaans"], ["sq", "Albanian"], ["am", "Amharic"], ["ar", "Arabic"], ["hy", "Armenian"], ["az", "Azerbaijani"], ["eu", "Basque"], ["be", "Belarusian"], ["bn", "Bengali"], ["bs", "Bosnian"], ["bg", "Bulgarian"], ["my", "Burmese"], ["ca", "Catalan"], ["ceb", "Cebuano"], ["ny", "Chichewa"], ["zh-CN", "Chinese (Simplified)"], ["zh-TW", "Chinese (Traditional)"], ["co", "Corsican"], ["hr", "Croatian"], ["cs", "Czech"], ["da", "Danish"], ["nl", "Dutch"], ["eo", "Esperanto"], ["et", "Estonian"], ["fi", "Finnish"], ["fr", "French"], ["fy", "Frisian"], ["gl", "Galician"], ["ka", "Georgian"], ["de", "German"], ["el", "Greek"], ["gu", "Gujarati"], ["ht", "Haitian Creole"], ["ha", "Hausa"], ["haw", "Hawaiian"], ["iw", "Hebrew"], ["hi", "Hindi"], ["hmn", "Hmong"], ["hu", "Hungarian"], ["is", "Icelandic"], ["ig", "Igbo"], ["id", "Indonesian"], ["ga", "Irish"], ["it", "Italian"], ["ja", "Japanese"], ["jw", "Javanese"], ["kn", "Kannada"], ["kk", "Kazakh"], ["km", "Khmer"], ["rw", "Kinyarwanda"], ["ko", "Korean"], ["ku", "Kurdish"], ["ky", "Kyrgyz"], ["lo", "Lao"], ["la", "Latin"], ["lv", "Latvian"], ["lt", "Lithuanian"], ["lb", "Luxembourgish"], ["mk", "Macedonian"], ["mg", "Malagasy"], ["ms", "Malay"], ["ml", "Malayalam"], ["mt", "Maltese"], ["mi", "Maori"], ["mr", "Marathi"], ["mn", "Mongolian"], ["ne", "Nepali"], ["no", "Norwegian"], ["or", "Odia"], ["ps", "Pashto"], ["fa", "Persian"], ["pl", "Polish"], ["pt", "Portuguese"], ["pa", "Punjabi"], ["ro", "Romanian"], ["ru", "Russian"], ["sm", "Samoan"], ["gd", "Scottish Gaelic"], ["sr", "Serbian"], ["st", "Sesotho"], ["sn", "Shona"], ["sd", "Sindhi"], ["si", "Sinhala"], ["sk", "Slovak"], ["sl", "Slovenian"], ["so", "Somali"], ["es", "Spanish"], ["su", "Sundanese"], ["sw", "Swahili"], ["sv", "Swedish"], ["tl", "Tagalog (Filipino)"], ["tg", "Tajik"], ["ta", "Tamil"], ["tt", "Tatar"], ["te", "Telugu"], ["th", "Thai"], ["tr", "Turkish"], ["tk", "Turkmen"], ["uk", "Ukrainian"], ["ur", "Urdu"], ["ug", "Uyghur"], ["uz", "Uzbek"], ["vi", "Vietnamese"], ["cy", "Welsh"], ["xh", "Xhosa"], ["yi", "Yiddish"], ["yo", "Yoruba"], ["zu", "Zulu"]];
-const lgb=document.getElementById("langBtn"),lgm=document.getElementById("langMenu"),lgl=document.getElementById("langLinks");
-if(lgb){
-  const h=location.hostname, onTr=/translate\.goog$/.test(h), onSite=/(^|\.)enclavecancer\.com$|^douggarceau\.github\.io$/.test(h);
-  const path=(onTr||onSite)?location.pathname.replace(/^\/enclave-cancer-types\//,"/"):"/";
-  const qs=new URLSearchParams((onTr||onSite)?location.search:""), cur=qs.get("_x_tr_tl")||"en";
-  [...qs.keys()].filter(k=>!["t","age"].includes(k)||!/^[a-z0-9_-]{1,120}$/i.test(qs.get(k))||qs.getAll(k).length!==1).forEach(k=>qs.delete(k));
-  const q=qs.toString();
-  const url=c=>c==="en"?"https://enclavecancer.com"+path+(q?"?"+q:""):"https://enclavecancer-com.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
-  const link=([c,n])=>'<a href="'+url(c)+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';
-  lgl.innerHTML=LANGS.map(link).join("")+'<p class="lall">All languages</p>'+ALL.map(link).join("");
-  const EN=()=>["https:/","/enclave","cancer.com"].join("")+path+(q?"?"+q:"");
-  document.addEventListener("click",e=>{const a=e.target.closest('a.toEn,#langLinks a[lang="en"]');if(!a||!onTr)return;e.preventDefault();e.stopPropagation();window.location.href=EN();},true);
-  if(onTr&&cur!=="en"){const eb=document.createElement("a");eb.href=url("en");eb.className="toEn notranslate";eb.setAttribute("translate","no");eb.setAttribute("lang","en");eb.textContent="Return to English";
-    document.body.insertBefore(eb,document.body.firstChild);}
-  const rq=document.getElementById("readIn");
-  if(rq)rq.innerHTML='<span>Read this site in:</span> '+LANGS.slice(1,6).map(([c,n])=>'<a href="'+url(c)+'" lang="'+c+'">'+n.split(" (")[0]+'</a>').join(" ")+' <button type="button" id="moreLangs">More languages</button>';
-  document.getElementById("moreLangs")?.addEventListener("click",e=>{e.stopPropagation();lgm.hidden=false;lgb.setAttribute("aria-expanded","true");lgb.scrollIntoView({block:"nearest"});});
-  lgb.addEventListener("click",()=>{lgm.hidden=!lgm.hidden;lgb.setAttribute("aria-expanded",!lgm.hidden);});
-  document.addEventListener("click",e=>{if(!e.target.closest("#langBtn")&&!e.target.closest("#langMenu")){lgm.hidden=true;lgb.setAttribute("aria-expanded","false");}});
-}
-const sb=document.getElementById("sizeBtn"),sl=document.getElementById("sizeLabel"),Z=[1,1.15,1.3];
-let z=0;try{z=Math.max(0,Z.indexOf(+localStorage.getItem("enclaveZoom")));}catch(_){}
-const apply=()=>{document.body.style.zoom=Z[z];sl.textContent=["Enlarge text","Enlarge more","Normal size"][z];};
-if(sb){apply();sb.addEventListener("click",()=>{z=(z+1)%Z.length;apply();try{localStorage.setItem("enclaveZoom",Z[z]);}catch(_){}});}
-const hb=document.getElementById("hcBtn"),hl=document.getElementById("hcLabel");
-const hset=()=>{const on=document.documentElement.classList.contains("hc");hl.textContent=on?"Normal contrast":"High contrast";hb.setAttribute("aria-pressed",on);};
-const db=document.getElementById("dkBtn"),dl=document.getElementById("dkLabel"),de=document.documentElement;
-const dset=()=>{const on=de.classList.contains("dark");dl.textContent=on?"Day mode":"Night mode";db.setAttribute("aria-pressed",on);};
-if(hb){hset();hb.addEventListener("click",()=>{const on=de.classList.toggle("hc");if(on)de.classList.remove("dark");try{localStorage.setItem("enclaveContrast",on?"1":"0");if(on)localStorage.setItem("enclaveDark","0");}catch(_){}hset();if(db)dset();});}
-if(db){dset();db.addEventListener("click",()=>{const on=de.classList.toggle("dark");if(on)de.classList.remove("hc");try{localStorage.setItem("enclaveDark",on?"1":"0");if(on)localStorage.setItem("enclaveContrast","0");}catch(_){}dset();if(hb)hset();});}
-try{const n=(JSON.parse(localStorage.getItem("enclaveList")||"{}").items||[]).length,ml=document.getElementById("myListLink");if(ml&&n)ml.textContent="My List ("+n+")";}catch(_){}
-const ab=document.getElementById("appBtn");let dp=null;
-addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;});
-const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
-if(ab&&standalone)ab.parentElement.hidden=true;
-if(ab)ab.addEventListener("click",()=>{
-  let box=document.getElementById("appBox");if(box){box.remove();return;}
-  const ua=navigator.userAgent,ios=/iPad|iPhone|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1),android=/Android/i.test(ua),mac=/Macintosh/.test(ua)&&!ios,safari=/Safari/.test(ua)&&!/Chrome|Chromium|Edg|CriOS|FxiOS/.test(ua),firefox=/Firefox|FxiOS/.test(ua);
-  let how;
-  if(ios)how="<p>On iPhone or iPad, open Enclave in Safari, tap the Share button (the square with an arrow pointing up), then tap <b>Add to Home Screen</b> and <b>Add</b>.</p><p>The Enclave app then has its own icon on your Home Screen and opens full screen.</p>";
-  else if(dp)how="<p>Install Enclave as an app on this "+(android?"phone":"computer")+". It gets its own icon and opens in its own window.</p><button type=\"button\" class=\"pbtn\" id=\"appInstall\">Install the Enclave app</button>";
-  else if(android)how="<p>On Android, open Enclave in Chrome, tap the menu (three dots at the top right), then tap <b>Install app</b> or <b>Add to Home screen</b>.</p>";
-  else if(mac&&safari)how="<p>On a Mac in Safari, choose <b>File</b>, then <b>Add to Dock</b>. Enclave then opens from the Dock like any other app.</p>";
-  else if(firefox)how="<p>Firefox does not install apps. Open Enclave in Chrome, Edge or Safari to install it.</p>";
-  else how="<p>On a computer in Chrome or Edge, click the install icon at the right end of the address bar, or open the browser menu and choose <b>Install Enclave</b>. Enclave then opens in its own window and can sit in your dock or taskbar.</p>";
-  box=document.createElement("div");box.id="appBox";box.className="appbox";box.setAttribute("role","dialog");box.setAttribute("aria-label","Get the Enclave app");
-  box.innerHTML='<button type="button" class="x" aria-label="Close">×</button><h2>Get the Enclave App</h2>'+how;
-  document.body.appendChild(box);box.querySelector(".x").addEventListener("click",()=>box.remove());
-  const ib=document.getElementById("appInstall");if(ib)ib.addEventListener("click",async()=>{dp.prompt();await dp.userChoice;dp=null;box.remove();});
-});
-{
-const T="enclaveTesterOptIn",F="enclaveFeedback",D="enclaveFbSkip";
-const opt=document.getElementById("testerOpt"),li=document.getElementById("fbLi");
-const enabled=()=>{try{return localStorage.getItem(T)==="1";}catch(_){return false;}};
-function syncTester(){const on=enabled();if(li)li.hidden=!on;if(opt)opt.checked=on;}
-syncTester();
-if(opt)opt.addEventListener("change",()=>{
-  try{
-    if(opt.checked)localStorage.setItem(T,"1");
-    else{localStorage.removeItem(T);localStorage.removeItem(D);}
-    document.getElementById("testerResult").textContent=opt.checked?"Reminders are on in this browser.":"Reminders are off.";
-  }catch(_){document.getElementById("testerResult").textContent="This browser could not save the setting.";}
-  syncTester();
-});
-const date=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");};
-function remind(){
-  const bar=document.getElementById("fbReminder");if(bar)bar.remove();syncTester();
-  if(opt||!enabled())return;
-  try{
-    if(localStorage.getItem(D)===date()||JSON.parse(localStorage.getItem(F)||"[]").some(f=>f.date===date()))return;
-    const box=document.createElement("div");box.id="fbReminder";box.className="wrap";
-    box.innerHTML='<p><a href="feedback.html">Give daily feedback</a> &nbsp; <button type="button">Skip today</button> &nbsp; <a href="feedback.html#testerOpt">Reminder settings</a></p>';
-    box.querySelector("button").onclick=()=>{box.remove();try{localStorage.setItem(D,date());}catch(_){}};
-    document.getElementById("enclaveStatus").after(box);
-  }catch(_){}
-}
-addEventListener("pageshow",remind);addEventListener("storage",remind);
-}
-if("serviceWorker" in navigator&&/^(?:www\.)?enclavecancer\.com$/.test(location.hostname)){
-  const info=document.getElementById("enclaveStatus");
-  let earliest=Number(info.dataset.download)||Infinity;
-  const offline=()=>{
-    const date=Number.isFinite(earliest)?" Oldest saved copy used on this page was downloaded "+new Date(earliest).toLocaleString()+".":"";
-    info.hidden=false;info.textContent="Offline or interrupted connection."+date+" Some information may be outdated or missing. Reconnect and reload before relying on trial status or deadlines.";
-  };
-  navigator.serviceWorker.addEventListener("message",e=>{
-    if(e.data?.kind!=="enclave-offline")return;
-    if(e.data.at>0)earliest=Math.min(earliest,e.data.at);
-    offline();
-  });
-  if(!navigator.onLine||Number.isFinite(earliest))offline();addEventListener("offline",offline);
-  navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).catch(()=>{});
-}
-}
-</script>
-<script>
-document.getElementById("printBtn").onclick=()=>window.print();
-document.getElementById("eraseData").onclick=async()=>{
-  if(!confirm("Permanently clear saved Enclave data and offline copies from this browser? This cannot be undone."))return;
-  const out=document.getElementById("eraseStatus");
-  try{
-    const names=["enclaveContrast","enclaveDark","enclaveFbSkip","enclaveFeedback","enclaveFollow","enclaveList","enclaveQuestions","enclaveSignature","enclaveTester","enclaveTesterOptIn","enclaveTypes","enclaveZoom"];
-    for(const key of Object.keys(localStorage))if(names.includes(key)||key.startsWith("enclaveSeen:"))localStorage.removeItem(key);
-    if("caches" in window)for(const name of await caches.keys())if(name.startsWith("enclave-"))await caches.delete(name);
-    document.getElementById("myListLink").textContent="My List";
-    document.getElementById("fbReminder")?.remove();document.getElementById("fbLi").hidden=true;
-    out.textContent="Saved Enclave data cleared. Reload to reset display settings. New visits can save new copies.";
-  }catch(_){out.textContent="Some data could not be cleared. Use your browser’s site data controls for enclavecancer.com.";}
-};
-</script></body></html>
+</body>
+</html>

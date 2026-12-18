@@ -40,12 +40,12 @@ def validate():
     home=(ROOT/'index.html').read_text(encoding='utf8')
     check('class="home-views"' not in home and 'alt="Homepage views"' not in home,'Homepage counter exposed')
     sm={x.text for x in ET.parse(ROOT/'sitemap.xml').iter() if x.tag.endswith('}loc')}
+    check(sm=={u.SITE,u.SITE+'corrections.html',u.SITE+'privacy.html'},'Sitemap must list exactly the public research pages')
+    check(not list(ROOT.glob('diagnosis-*.html')) and not (ROOT/'type.html').exists(),'Archived patient pages are back on the live site')
     for t in types:
         k=t['k']
         ped='pediatric' in t['a'] and 'adult' not in t['a']
         check(not ped or t['ped'], 'Missing pediatric query for '+k)
-        path='diagnosis-'+k+'.html'
-        check('href="'+path+'"' in home and u.SITE+path in sm, 'Missing directory link '+k)
         for f in ('funded','experts'):
             check(read(f'feeds/{f}/{k}.json')['type']==t['n'],f+' wrong topic '+k)
         data=read(f'feeds/{k}.json')

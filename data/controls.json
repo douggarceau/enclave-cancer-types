@@ -5,7 +5,8 @@
   "partial": "Covers part of the objective; the gap is stated.",
   "built and tested; nothing to verify yet": "Built and passing tests; there is no content of this kind to act on yet.",
   "not operational: no reviewer assigned": "The objective is not met; the gap is stated.",
-  "not operational": "The objective is not met; the gap is stated."
+  "not operational": "The objective is not met; the gap is stated.",
+  "not applicable": "The site has no feature of this kind."
  },
  "controls": [
   {
@@ -93,7 +94,7 @@
    "name": "Retraction and correction detection",
    "area": "Scientific reliability",
    "status": "operational",
-   "implementation": "Publication types (Retracted Publication, Expression of Concern, Published Erratum) plus PubMed CommentsCorrections links (retraction, correction, expression of concern, update). Retracted papers are labeled and excluded from Top 5 and Expert Finder counts.",
+   "implementation": "Publication types (Retracted Publication, Expression of Concern, Published Erratum) plus PubMed CommentsCorrections links (retraction, correction, expression of concern, update). Retracted papers are flagged on the listing and kept out of the ticker and Expert Finder counts.",
    "tests": "test_controls.Signals",
    "limits": "",
    "verified": "production run 2026-12-18 11:33 UTC"
@@ -103,7 +104,7 @@
    "name": "Evidence grading",
    "area": "Scientific reliability",
    "status": "operational",
-   "implementation": "pubmed_signals.grade: study type from PubMed publication types and MeSH (systematic review, randomized/phase 3, early-phase, observational, case report, laboratory or animal, review, commentary, preprint) with its main limitation, shown as a tag.",
+   "implementation": "pubmed_signals.grade: study type from PubMed publication types and MeSH (systematic review, randomized/phase 3, early-phase, observational, case report, laboratory or animal, review, commentary, preprint) with its main limitation, shown as the listing's label.",
    "tests": "test_controls.Signals.test_grades",
    "limits": "Grades describe study design only, not individual study quality. Most papers added in the last few days are not yet indexed for study type by PubMed and show no grade.",
    "verified": "production run 2026-12-18 11:33 UTC"
@@ -172,9 +173,9 @@
    "name": "Privacy by design",
    "area": "Clinical, privacy and operational",
    "status": "operational",
-   "implementation": "No accounts, no patient records; preferences stay in the browser; the validator rejects any form field asking for diagnosis, birth date, insurance or record numbers.",
-   "tests": "test_privacy.cjs, safety_checks",
-   "limits": "The homepage view counter (hits.sh) is disclosed on the privacy page.",
+   "implementation": "No accounts, forms, advertising or visitor tracking; nothing is stored on the visitor's device; the validator rejects any form field asking for diagnosis, birth date, insurance or record numbers.",
+   "tests": "safety_checks",
+   "limits": "Fonts load from Google Fonts. GitHub Pages keeps standard server logs. Both are stated on the privacy page.",
    "verified": "production run 2026-12-18 11:33 UTC"
   },
   {
@@ -221,7 +222,7 @@
    "name": "Separation of research information and personal medical advice",
    "area": "Clinical, privacy and operational",
    "status": "operational",
-   "implementation": "Every page must show the information-only notice; Enclave's own text is scanned for personal-advice wording.",
+   "implementation": "Every page shows the information-only notice; Enclave's own text is scanned for personal-advice wording; no patient pages are on the site.",
    "tests": "safety_checks.run",
    "limits": "",
    "verified": "production run 2026-12-18 11:33 UTC"
@@ -230,17 +231,17 @@
    "id": 23,
    "name": "Translation accuracy validation",
    "area": "Clinical, privacy and operational",
-   "status": "not operational",
-   "implementation": "Machine translation is labeled on every page as not checked by a medical professional, with a one-tap return to English; identifiers are marked not to translate in Version 2.",
+   "status": "not applicable",
+   "implementation": "The research site offers no machine translation. The archived version's translation menu was labeled as not checked by a medical professional.",
    "tests": "safety_checks.run",
-   "limits": "Translated text is not checked for accuracy."
+   "limits": "Translated text was never checked for accuracy. If translation returns, this control must be met first."
   },
   {
    "id": 24,
    "name": "Public correction reporting and accountability",
    "area": "Clinical, privacy and operational",
    "status": "operational",
-   "implementation": "corrections.html: how listings are checked and withdrawn, the corrections log (data/corrections.json), the latest daily check counts, and Contact the Publisher for errors.",
+   "implementation": "corrections.html: how listings are checked and withdrawn, the corrections log (data/corrections.json), the latest daily check counts, and Contact the Publisher for errors. Linked from every page's footer.",
    "tests": "Layout lock and page checks",
    "limits": "",
    "verified": "production run 2026-12-18 11:33 UTC"

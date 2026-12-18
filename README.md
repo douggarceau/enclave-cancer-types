@@ -4,19 +4,16 @@ An A to Z directory of 151 adult and pediatric cancers and blood disorders. Each
 
 Read `CLAUDE.md` before changing anything: the layout is locked.
 
-## Two versions
+## The site
 
-- `/` — current Enclave (Version 1, default).
-- `/original/` — Original Enclave (Version 2), recovered from douggarceau/irtc-site commit 7982661 on a white page.
-
-Both read the same verified feeds. Each links to the other.
+`/` is the research site: daily research papers and clinical trial updates for each cancer type, from PubMed and ClinicalTrials.gov, in the Original Enclave layout. The earlier patient-facing version is archived on the branch `archive/current-enclave`.
 
 ## Files
 
-- `index.html` front page and A to Z directory; `type.html` template for the 151 `diagnosis-*.html` pages
+- `index.html` the research site; `corrections.html`, `privacy.html`, `404.html`; `original/` its styles and script
 - `data/types.json` cancer types and search terms; `data/registry/seeds.json` curated registry inputs
 - `data/registry/diseases.json` versioned disease registry with verified NCIt, ICD-O-3, ICD-10-CM and MeSH identifiers (built by `scripts/registry.py`)
-- `feeds/` one file per cancer type, plus `_quarantine.json` (withheld records), `_classification.json` (every decision by rule), `_freshness.json` and `original/` (Version 2 data)
+- `feeds/` one file per cancer type, plus `_quarantine.json` (withheld records), `_classification.json` (every decision by rule), `_freshness.json` and `original/` (the research page's data)
 - `scripts/update_feeds.py` the daily update; `scripts/classify.py` registry classification; `scripts/controls.py`, `scripts/safety_checks.py`, `scripts/validate_site.py` checks run before anything publishes
 - `docs/CONTROLS.md` and `data/controls.json` the 24 safety controls and their tested status
 - `tests/layout/` the layout lock (static and rendered, desktop and mobile)

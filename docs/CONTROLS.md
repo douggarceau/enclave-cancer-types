@@ -2,7 +2,7 @@
 
 Status as of 2026-12-18. Source of truth: `data/controls.json`. A control is called operational only after it has passed its tests and run in production.
 
-Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 2 not operational.
+Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 1 not operational, 1 not applicable.
 
 ## Classification controls
 
@@ -56,12 +56,12 @@ Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 2
 
 ### 9. Retraction and correction detection
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
-- **How:** Publication types (Retracted Publication, Expression of Concern, Published Erratum) plus PubMed CommentsCorrections links (retraction, correction, expression of concern, update). Retracted papers are labeled and excluded from Top 5 and Expert Finder counts.
+- **How:** Publication types (Retracted Publication, Expression of Concern, Published Erratum) plus PubMed CommentsCorrections links (retraction, correction, expression of concern, update). Retracted papers are flagged on the listing and kept out of the ticker and Expert Finder counts.
 - **Tests:** test_controls.Signals
 
 ### 10. Evidence grading
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
-- **How:** pubmed_signals.grade: study type from PubMed publication types and MeSH (systematic review, randomized/phase 3, early-phase, observational, case report, laboratory or animal, review, commentary, preprint) with its main limitation, shown as a tag.
+- **How:** pubmed_signals.grade: study type from PubMed publication types and MeSH (systematic review, randomized/phase 3, early-phase, observational, case report, laboratory or animal, review, commentary, preprint) with its main limitation, shown as the listing's label.
 - **Tests:** test_controls.Signals.test_grades
 - **Limits:** Grades describe study design only, not individual study quality. Most papers added in the last few days are not yet indexed for study type by PubMed and show no grade.
 
@@ -102,9 +102,9 @@ Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 2
 
 ### 17. Privacy by design
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
-- **How:** No accounts, no patient records; preferences stay in the browser; the validator rejects any form field asking for diagnosis, birth date, insurance or record numbers.
-- **Tests:** test_privacy.cjs, safety_checks
-- **Limits:** The homepage view counter (hits.sh) is disclosed on the privacy page.
+- **How:** No accounts, forms, advertising or visitor tracking; nothing is stored on the visitor's device; the validator rejects any form field asking for diagnosis, birth date, insurance or record numbers.
+- **Tests:** safety_checks
+- **Limits:** Fonts load from Google Fonts. GitHub Pages keeps standard server logs. Both are stated on the privacy page.
 
 ### 18. Protection against prompt injection from external material
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
@@ -131,16 +131,16 @@ Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 2
 
 ### 22. Separation of research information and personal medical advice
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
-- **How:** Every page must show the information-only notice; Enclave's own text is scanned for personal-advice wording.
+- **How:** Every page shows the information-only notice; Enclave's own text is scanned for personal-advice wording; no patient pages are on the site.
 - **Tests:** safety_checks.run
 
 ### 23. Translation accuracy validation
-- **Status:** not operational
-- **How:** Machine translation is labeled on every page as not checked by a medical professional, with a one-tap return to English; identifiers are marked not to translate in Version 2.
+- **Status:** not applicable
+- **How:** The research site offers no machine translation. The archived version's translation menu was labeled as not checked by a medical professional.
 - **Tests:** safety_checks.run
-- **Limits:** Translated text is not checked for accuracy.
+- **Limits:** Translated text was never checked for accuracy. If translation returns, this control must be met first.
 
 ### 24. Public correction reporting and accountability
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
-- **How:** corrections.html: how listings are checked and withdrawn, the corrections log (data/corrections.json), the latest daily check counts, and Contact the Publisher for errors.
+- **How:** corrections.html: how listings are checked and withdrawn, the corrections log (data/corrections.json), the latest daily check counts, and Contact the Publisher for errors. Linked from every page's footer.
 - **Tests:** Layout lock and page checks

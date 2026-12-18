@@ -23,6 +23,6 @@ jobs:
       - name: Classification, controls, registry and page tests (offline)
         run: python -B -m unittest discover -s scripts -p "test_*.py" -v
       - name: Browser-side tests
-        run: for t in scripts/test_*.js scripts/test_*.cjs; do node "$t"; done
+        run: shopt -s nullglob; for t in scripts/test_*.js scripts/test_*.cjs; do node "$t"; done
       - name: Registry integrity
         run: python scripts/registry.py --check | tee check.json && python -c "import json,sys; sys.exit(1 if json.load(open('check.json')) not in ([], ['no registry built yet']) else 0)"

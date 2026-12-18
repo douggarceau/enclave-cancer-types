@@ -96,7 +96,7 @@ def run(types, root=ROOT):
         _walk(json.loads(path.read_text(encoding="utf8")), None, claim)
     for k, line in read("feeds/_patient_index.json")["items"].items():
         check(not c.high_risk(line) and not c.advice_phrases(line), "High-risk or advice wording in summary " + k)
-    pages = [p for p in root.glob("*.html") if p.name != "404.html"] + [root / "original" / "index.html"]
+    pages = [p for p in root.glob("*.html") if p.name != "404.html"]
     for page in pages:
         html = page.read_text(encoding="utf8")
         visible = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", html, flags=re.S)
@@ -107,8 +107,8 @@ def run(types, root=ROOT):
             check("Translations are not checked by a medical professional" in html, "Machine translation notice missing on " + page.name)
         counts["pagesChecked"] += 1
     original = read("feeds/original/latest.json")
-    check({i["url"] for i in original["items"]} == urls, "Original version out of step with the verified feeds")
-    check(original.get("registry") == version, "Original version built with another registry version")
+    check({i["url"] for i in original["items"]} == urls, "Research page data out of step with the verified feeds")
+    check(original.get("registry") == version, "Research page data built with another registry version")
     return counts
 
 

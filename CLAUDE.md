@@ -7,8 +7,8 @@ Owner: Doug Garceau. These rules are permanent. Read this file before any change
 The Enclave layout is locked. Do not change it unless Doug Garceau gives explicit
 instructions that authorize that specific change. Preserve, on desktop and mobile:
 
-- the masthead and logo, fonts and colors, navigation bars, homepage photograph,
-  button placement, page widths and spacing, section order, and existing functionality.
+- the masthead and seal, fonts and colors, navigation bar, button placement, page widths
+  and spacing, section order, and existing functionality.
 
 This is a layout lock, not an operational freeze. Keep doing daily research updates,
 security maintenance, testing, auditing, broken-link repairs and scientific accuracy
@@ -16,10 +16,10 @@ improvements — as long as they do not change the layout.
 
 The lock is enforced by `tests/layout/` (workflow **Layout lock**, on every push and daily):
 
-- `fingerprint.py` — static fingerprint of each locked page's chrome (alert bar, utility
-  bar, masthead, menu, tool row, homepage photo, footer), all styling, and section order.
+- `fingerprint.py` — static fingerprint of each page's chrome (masthead, navigation bar,
+  ticker, footer), all styling, and section order.
 - `browser_probe.py` — headless Chromium at 1440 px and 390 px: computed fonts and colors,
-  positions and widths of the masthead, bars, photo and footer, and navigation link order.
+  positions and widths of the masthead, bar, research columns and footer, and link order.
 
 If the layout test fails, undo the change. Re-record the baseline only after Doug Garceau
 authorizes the change, and log it:
@@ -28,19 +28,23 @@ authorizes the change, and log it:
 
 Never re-record a baseline to make a failing test pass. Never edit `baseline.json` by hand.
 
-## 2. Exactly two versions
+## 2. One live site: research
 
-- **Version 1 — current Enclave** (`/`, all root pages). The default. Do not redesign it.
-- **Version 2 — Original Enclave** (`/original/`). Recovered from GitHub history:
-  douggarceau/irtc-site commit 7982661 (2026-12-14), the last nautical-blue edition before
-  the news-network restyle. `original.css` and `oncology.css` are verbatim copies; the only
-  adjustments are in `white.css` (white page) and the text that no longer described the old
-  demonstration. Do not reinterpret the design.
+Doug Garceau decided on 2026-12-18 that Enclave focuses on research and that patient
+content does not belong on the same site.
 
-There is no third version. Both versions read the same verified research database
-(`feeds/`); `feeds/original/*.json` is rebuilt from it by the daily update (`build_original`).
-The switch is the small **Original Enclave** link in Version 1's tool row and the
-**Current version** link in Version 2's bar. Both addresses can be bookmarked.
+- **Live site** (`/`): the Original Enclave research layout, recovered from
+  douggarceau/irtc-site commit 7982661 (2026-12-14) on a white page. Files: `index.html`,
+  `corrections.html`, `privacy.html`, `404.html`, and `original/` (verbatim `original.css`
+  and `oncology.css`, the white-page adjustments in `white.css`, and `original.js`).
+  `/original/` redirects to `/`. Old cancer type addresses open that type in the feed.
+- **Archived** (not served): the hospital-style version with patient pages, cancer type
+  pages, trial finder, grants and the rest, kept intact on the GitHub branch
+  `archive/current-enclave` (commit f38af3b). Restore it only on Doug Garceau's instruction.
+
+Do not add patient-facing content to the live site. The research database (`feeds/`) and
+the daily update still build the data the archived version needs, so it can be restored
+with current data.
 
 ## 3. Disease registry (code-backed classification)
 

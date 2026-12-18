@@ -456,25 +456,25 @@ def build_rss():
             continue
         items = json.load(open(path, encoding="utf-8")).get("items", [])[:30]
         open(os.path.join(d, t["k"] + ".xml"), "w", encoding="utf-8").write(
-            _rss("Enclave: " + t["n"], SITE + "diagnosis-" + t["k"] + ".html", "New research papers and clinical trial updates for " + t["n"] + ", checked daily.", items))
+            _rss("Enclave: " + t["n"], SITE + "?topic=" + t["k"], "New research papers and clinical trial updates for " + t["n"] + ", checked daily.", items))
         n += 1
     pp = os.path.join(FEEDS, "_pediatric.json")
     if os.path.exists(pp):
         open(os.path.join(d, "_pediatric.xml"), "w", encoding="utf-8").write(
-            _rss("Enclave: Pediatric Oncology News", SITE + "news.html", "New pediatric cancer research papers and clinical trial updates, checked daily.",
+            _rss("Enclave: Pediatric Oncology News", SITE, "New pediatric cancer research papers and clinical trial updates, checked daily.",
                  json.load(open(pp, encoding="utf-8")).get("items", [])[:50]))
     gp = os.path.join(FEEDS, "_grants.json")
     if os.path.exists(gp):
         g = json.load(open(gp, encoding="utf-8")).get("items", [])
         g = sorted(g, key=lambda x: x.get("posted", ""), reverse=True)[:50]
         open(os.path.join(d, "_grants.xml"), "w", encoding="utf-8").write(
-            _rss("Enclave: Research Grants", SITE + "grants.html", "Open and forecast cancer research funding opportunities from Grants.gov.",
+            _rss("Enclave: Research Grants", SITE, "Open and forecast cancer research funding opportunities from Grants.gov.",
                  [{"id": "grant:" + x["id"], "title": x["title"], "url": x["url"], "date": x.get("posted", ""),
                    "meta": x.get("agency", "") + (" · Closes " + x["close"] if x.get("close") else "")} for x in g]))
     fp = os.path.join(FEEDS, "_fda.json")
     if os.path.exists(fp):
         open(os.path.join(d, "_fda.xml"), "w", encoding="utf-8").write(
-            _rss("Enclave: FDA cancer drug notices", SITE + "fda.html", "FDA oncology and hematologic malignancy approvals and safety updates.",
+            _rss("Enclave: FDA cancer drug notices", SITE, "FDA oncology and hematologic malignancy approvals and safety updates.",
                  json.load(open(fp, encoding="utf-8")).get("items", [])[:50]))
     return n
 
@@ -1488,10 +1488,12 @@ def build_original():
                     c = i.get("c") or {}
                     au = c.get("au") or []
                     who = (au[0] + (" … " + au[-1] if len(au) > 1 else "")) if au else ""
+                    ev = x.get("ev") or {}
+                    graded = ev.get("g") and ev.get("g") != "Research article"  # "not yet indexed" is not shown
                     n = {"date": i["date"], "kind": "paper", "trial": False, "title": i["title"], "url": i["url"],
-                         "label": (x.get("ev") or {}).get("g") or "Journal article", "source": c.get("j") or "PubMed",
+                         "label": ev["g"] if graded else "Journal article", "source": c.get("j") or "PubMed",
                          "summary": " · ".join(v for v in (who, "PMID " + i["id"][5:]) if v),
-                         "limits": " ".join((x.get("ev") or {}).get("l") or []), "channels": ["papers"], "topics": []}
+                         "limits": " ".join(ev.get("l") or []) if graded else "", "channels": ["papers"], "topics": []}
                     if retracted:
                         n["flag"] = "Retracted"
                     elif concern:
@@ -1703,7 +1705,7 @@ def main():
         from validate_site import run_checks
         import static_pages
     results["original"] = {"result": build_original(), "completed": _now()}
-    results["diagnosis_pages"] = {"result": static_pages.build(), "completed": _now()}
+    results["sitemap"] = {"result": static_pages.build(), "completed": _now()}
     checks = run_checks()
     # Missing individual lookups retain their prior files and original dates.
     # Publish an explicit failure count only after the combined tree validates.

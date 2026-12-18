@@ -15,16 +15,10 @@ import re
 ROOT = Path(__file__).resolve().parents[2]
 BASELINE = Path(__file__).with_name("baseline.json")
 
-# Version 1 (current Enclave). Diagnosis pages are generated from type.html, so two
-# representative ones are enough to catch template drift.
-LOCKED_V1 = ["index.html", "type.html", "centers.html", "clinicians.html", "conferences.html",
-             "drugs.html", "experts.html", "fda.html", "feedback.html", "finder.html",
-             "funded.html", "grants.html", "mylist.html", "news.html", "patients.html",
-             "privacy.html", "corrections.html",
-             "diagnosis-small-cell-lung-cancer.html", "diagnosis-childhood-medulloblastoma.html"]
-# Version 2 (Original Enclave).
-LOCKED_V2 = ["original/index.html"]
-LOCKED = LOCKED_V1 + LOCKED_V2
+# The live research site. The earlier patient-facing layout is archived on the GitHub
+# branch archive/current-enclave and is not served.
+LOCKED_PAGES = ["index.html", "corrections.html", "privacy.html", "404.html"]
+LOCKED = LOCKED_PAGES
 
 # Chrome regions, matched on the first element carrying the class or id.
 REGIONS = [("alert", "class", "alert"), ("util", "class", "util"), ("masthead", "class", "mid"),

@@ -1,7 +1,7 @@
-/* Original Enclave (Version 2). Adapted from oncology.js in douggarceau/irtc-site
-   commit 7982661. It reads the same verified research database as the current
-   version: feeds/original/*.json is rebuilt from feeds/<diagnosis>.json by the daily
-   update (scripts/update_feeds.py, build_original). */
+/* Enclave research site (the Original Enclave layout). Adapted from oncology.js in
+   douggarceau/irtc-site commit 7982661. Reads the verified research database:
+   feeds/original/*.json is rebuilt from feeds/<diagnosis>.json by the daily update
+   (scripts/update_feeds.py, build_original). */
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id);
@@ -9,13 +9,13 @@ const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textCo
 function link(text,href,cls=''){
   const a=make('a',text,cls);
   if(/^https:\/\//.test(href)){a.href=href;a.target='_blank';a.rel='noopener noreferrer'}
-  else if(/^\.\.\/feeds\/rss\/[\w-]+\.xml$/.test(href)||/^\.\.\/[\w-]+\.html(?:\?[\w=&-]*)?$/.test(href))a.href=href;
+  else if(/^feeds\/rss\/[\w-]+\.xml$/.test(href)||/^[\w-]+\.html(?:\?[\w=&-]*)?$/.test(href))a.href=href;
   return a;
 }
 const button=(name,act,cls)=>{const b=make('button',name,cls);b.type='button';b.onclick=act;return b};
 const asDate=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'});
 const fold=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/['’]/g,'').replace(/[^a-z0-9\u0080-\uffff]+/g,' ').trim();
-const load=async name=>{const r=await fetch('../feeds/original/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error(name);return r.json()};
+const load=async name=>{const r=await fetch('feeds/original/'+name+'.json',{cache:'no-cache'});if(!r.ok)throw Error(name);return r.json()};
 const channelNames={all:'All updates',trials:'Trial news',papers:'Journal articles',recruiting:'Recruiting'};
 const getState=()=>new URLSearchParams(location.search);
 let topic='all',view='all',limit=18,kind='',q='',period=365,topics=[],labels={},news=[],sites=[],directorySize=12,diagnoses=new Set();
@@ -110,7 +110,7 @@ function render(){
   for(const b of $('oModes').children)b.setAttribute('aria-pressed',String(b.dataset.mode===view));
   const rss=diagnoses.has(topic);
   $('oRSS').hidden=!rss;
-  if(rss){$('oRSS').href='../feeds/rss/'+topic+'.xml';$('oRSS').title=labels[topic]+' RSS'}
+  if(rss){$('oRSS').href='feeds/rss/'+topic+'.xml';$('oRSS').title=labels[topic]+' RSS'}
   tabs(view==='papers'?'research':view==='trials'?'trials':'home');
   draw()
 }
@@ -160,7 +160,7 @@ function ticker(){
 }
 /* ---------- meetings ---------- */
 async function meetings(){
-  const r=await fetch('../data/conferences.json',{cache:'no-cache'});if(!r.ok)throw Error('meetings');
+  const r=await fetch('data/conferences.json',{cache:'no-cache'});if(!r.ok)throw Error('meetings');
   const today=new Date().toISOString().slice(0,10);
   const list=(await r.json()).filter(c=>(c.end||c.start||'')>=today).sort((a,b)=>(a.start||'').localeCompare(b.start||''));
   $('mEntries').replaceChildren(...list.map(c=>{
@@ -222,6 +222,7 @@ async function start(){
   addEventListener('popstate',()=>{restore();menu();render()});
   render();ticker();searchBar();
   if(location.hash==='#meetings')document.querySelector('.fbtab[data-view="meetings"]').click();
+  else if(location.hash==='#groups')document.querySelector('.fbtab[data-view="groups"]').click();
   setupDirectory().catch(()=>{$('dNote').hidden=false})
 }
 start().catch(()=>{$('oTotal').textContent='The feed could not load. Refresh the page.';$('dNote').hidden=false});
