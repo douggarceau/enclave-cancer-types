@@ -1469,7 +1469,9 @@ def build_original():
     groups = []
     for g in reg.doc["groups"]:
         kids = sorted((d["key"] for d in reg.doc["diagnoses"] if d["group"] == g["id"]), key=lambda k: names[k].lower())
-        groups.append({"id": g["id"], "label": g["label"], "children": [{"id": k, "label": names[k]} for k in kids]})
+        groups.append({"id": g["id"], "label": g["label"],
+                       "children": [{"id": k, "label": names[k], "population": reg.by_key[k]["population"]} for k in kids]})
+    groups.sort(key=lambda g: g["label"].lower())
     merged, stamps = {}, []
     for t in TYPES:
         path = os.path.join(FEEDS, t["k"] + ".json")

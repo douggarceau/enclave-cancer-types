@@ -2,256 +2,98 @@
 "registry": "0.11.0",
 "groups": [
 {
-"id": "brain",
-"label": "Brain and spinal cord tumors",
+"id": "sarcoma",
+"label": "Bone and soft tissue sarcomas",
 "children": [
 {
-"id": "brain-tumors",
-"label": "Brain Tumors"
+"id": "bone-cancer-osteosarcoma",
+"label": "Bone Cancer (Osteosarcoma)",
+"population": "adult"
 },
 {
-"id": "childhood-anaplastic-astrocytoma",
-"label": "Childhood Anaplastic Astrocytoma"
+"id": "childhood-adamantinoma",
+"label": "Childhood Adamantinoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-astrocytoma",
-"label": "Childhood Astrocytoma"
+"id": "childhood-alveolar-soft-part-sarcoma-asps",
+"label": "Childhood Alveolar Soft Part Sarcoma (ASPS)",
+"population": "pediatric"
 },
 {
-"id": "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
-"label": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)"
+"id": "childhood-angiosarcoma",
+"label": "Childhood Angiosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-choroid-plexus-tumor",
-"label": "Childhood Choroid Plexus Tumor"
+"id": "childhood-chondrosarcoma",
+"label": "Childhood Chondrosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-craniopharyngioma",
-"label": "Childhood Craniopharyngioma"
+"id": "childhood-desmoid-tumors",
+"label": "Childhood Desmoid Tumors",
+"population": "pediatric"
 },
 {
-"id": "childhood-diffuse-intrinsic-pontine-glioma",
-"label": "Childhood Diffuse Intrinsic Pontine Glioma"
+"id": "childhood-ewing-sarcoma",
+"label": "Childhood Ewing Sarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-dysembryoplastic-neuroepithelial-tumor",
-"label": "Childhood Dysembryoplastic Neuroepithelial Tumor"
+"id": "childhood-fibrosarcoma",
+"label": "Childhood Fibrosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-ependymoma",
-"label": "Childhood Ependymoma"
+"id": "childhood-leiomyosarcoma",
+"label": "Childhood Leiomyosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-ganglioglioma",
-"label": "Childhood Ganglioglioma"
+"id": "childhood-liposarcoma",
+"label": "Childhood Liposarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-germ-cell-tumor-of-the-brain",
-"label": "Childhood Germ Cell Tumor of the Brain"
+"id": "childhood-malignant-fibrous-histiocytoma-mfh",
+"label": "Childhood Malignant Fibrous Histiocytoma (MFH)",
+"population": "pediatric"
 },
 {
-"id": "childhood-germinoma",
-"label": "Childhood Germinoma"
+"id": "childhood-osteosarcoma",
+"label": "Childhood Osteosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-glioblastoma-multiforme",
-"label": "Childhood Glioblastoma Multiforme"
+"id": "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
+"label": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)",
+"population": "pediatric"
 },
 {
-"id": "childhood-gliomatosis-cerebri",
-"label": "Childhood Gliomatosis Cerebri"
+"id": "childhood-rhabdomyosarcoma",
+"label": "Childhood Rhabdomyosarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-low-grade-gliomas",
-"label": "Childhood Low-Grade Gliomas"
+"id": "childhood-soft-tissue-sarcomas",
+"label": "Childhood Soft Tissue Sarcomas",
+"population": "pediatric"
 },
 {
-"id": "childhood-medulloblastoma",
-"label": "Childhood Medulloblastoma"
+"id": "childhood-synovial-sarcoma",
+"label": "Childhood Synovial Sarcoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-meningioma",
-"label": "Childhood Meningioma"
+"id": "ewing-sarcoma",
+"label": "Ewing Sarcoma",
+"population": "adult"
 },
 {
-"id": "childhood-oligodendroglioma",
-"label": "Childhood Oligodendroglioma"
-},
-{
-"id": "childhood-optic-nerve-glioma",
-"label": "Childhood Optic Nerve Glioma"
-},
-{
-"id": "childhood-pilocytic-astrocytoma",
-"label": "Childhood Pilocytic Astrocytoma"
-},
-{
-"id": "childhood-pleomorphic-xanthoastrocytoma",
-"label": "Childhood Pleomorphic Xanthoastrocytoma"
-},
-{
-"id": "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
-"label": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma"
-},
-{
-"id": "childhood-schwannoma",
-"label": "Childhood Schwannoma"
-},
-{
-"id": "childhood-spinal-cord-tumor",
-"label": "Childhood Spinal Cord Tumor"
-},
-{
-"id": "childhood-tectal-glioma",
-"label": "Childhood Tectal Glioma"
-},
-{
-"id": "childhood-thalamic-and-hypothalamic-astrocytoma",
-"label": "Childhood Thalamic and Hypothalamic Astrocytoma"
-}
-]
-},
-{
-"id": "leukemia",
-"label": "Leukemias",
-"children": [
-{
-"id": "acute-lymphoblastic-leukemia-all",
-"label": "Acute Lymphoblastic Leukemia (ALL)"
-},
-{
-"id": "acute-myeloid-leukemia-aml",
-"label": "Acute Myeloid Leukemia (AML)"
-},
-{
-"id": "childhood-acute-lymphoblastic-leukemia-all",
-"label": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-},
-{
-"id": "childhood-acute-myeloid-leukemia-aml",
-"label": "Childhood Acute Myeloid Leukemia (AML)"
-},
-{
-"id": "childhood-chronic-myeloid-leukemia-cml",
-"label": "Childhood Chronic Myeloid Leukemia (CML)"
-},
-{
-"id": "chronic-lymphocytic-leukemia-cll",
-"label": "Chronic Lymphocytic Leukemia (CLL)"
-},
-{
-"id": "chronic-myelogenous-leukemia-cml",
-"label": "Chronic Myelogenous Leukemia (CML)"
-},
-{
-"id": "juvenile-myelomonocytic-leukemia-jmml",
-"label": "Juvenile Myelomonocytic Leukemia (JMML)"
-},
-{
-"id": "relapsed-childhood-acute-lymphoblastic-leukemia-all",
-"label": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)"
-}
-]
-},
-{
-"id": "lymphoma",
-"label": "Lymphomas",
-"children": [
-{
-"id": "childhood-anaplastic-large-cell-lymphoma",
-"label": "Childhood Anaplastic Large Cell Lymphoma"
-},
-{
-"id": "childhood-burkitt-lymphoma",
-"label": "Childhood Burkitt Lymphoma"
-},
-{
-"id": "childhood-diffuse-large-b-cell-lymphoma",
-"label": "Childhood Diffuse Large B-cell Lymphoma"
-},
-{
-"id": "childhood-hodgkin-lymphoma",
-"label": "Childhood Hodgkin Lymphoma"
-},
-{
-"id": "childhood-lymphoblastic-lymphoma",
-"label": "Childhood Lymphoblastic Lymphoma"
-},
-{
-"id": "childhood-non-hodgkin-lymphoma-nhl",
-"label": "Childhood Non-Hodgkin Lymphoma (NHL)"
-},
-{
-"id": "childhood-primary-mediastinal-b-cell-lymphoma-pmbl",
-"label": "Childhood Primary Mediastinal B-cell Lymphoma (PMBL)"
-},
-{
-"id": "follicular-lymphoma",
-"label": "Follicular Lymphoma"
-},
-{
-"id": "hodgkin-lymphoma",
-"label": "Hodgkin Lymphoma"
-},
-{
-"id": "mantle-cell-lymphoma",
-"label": "Mantle Cell Lymphoma"
-},
-{
-"id": "marginal-zone-lymphoma",
-"label": "Marginal Zone Lymphoma"
-},
-{
-"id": "non-hodgkin-lymphoma",
-"label": "Non-Hodgkin Lymphoma"
-},
-{
-"id": "rare-childhood-non-hodgkin-lymphomas",
-"label": "Rare Childhood Non-Hodgkin Lymphomas"
-},
-{
-"id": "t-cell-lymphoma",
-"label": "T-Cell Lymphoma"
-}
-]
-},
-{
-"id": "myeloma",
-"label": "Myeloma and related plasma cell disorders",
-"children": [
-{
-"id": "multiple-myeloma",
-"label": "Multiple Myeloma"
-},
-{
-"id": "waldenstrom-s-macroglobulinemia",
-"label": "Waldenström's Macroglobulinemia"
-}
-]
-},
-{
-"id": "myeloid",
-"label": "Myelodysplastic and myeloproliferative neoplasms",
-"children": [
-{
-"id": "childhood-myelodysplastic-syndrome-mds",
-"label": "Childhood Myelodysplastic Syndrome (MDS)"
-},
-{
-"id": "childhood-polycythemia",
-"label": "Childhood Polycythemia"
-},
-{
-"id": "myelodysplastic-syndromes-mds",
-"label": "Myelodysplastic Syndromes (MDS)"
-},
-{
-"id": "myeloproliferative-neoplasms-mpns",
-"label": "Myeloproliferative Neoplasms (MPNs)"
-},
-{
-"id": "systemic-mastocytosis",
-"label": "Systemic Mastocytosis"
+"id": "soft-tissue-sarcoma",
+"label": "Soft Tissue Sarcoma",
+"population": "adult"
 }
 ]
 },
@@ -261,103 +103,204 @@
 "children": [
 {
 "id": "adult-bone-marrow-failure-syndromes",
-"label": "Adult Bone Marrow Failure Syndromes"
+"label": "Adult Bone Marrow Failure Syndromes",
+"population": "adult"
 },
 {
 "id": "bone-marrow-failure-in-children",
-"label": "Bone Marrow Failure in Children"
+"label": "Bone Marrow Failure in Children",
+"population": "pediatric"
 },
 {
 "id": "childhood-aplastic-anemia",
-"label": "Childhood Aplastic Anemia"
+"label": "Childhood Aplastic Anemia",
+"population": "pediatric"
 },
 {
 "id": "childhood-immune-thrombocytopenia-itp",
-"label": "Childhood Immune Thrombocytopenia (ITP)"
+"label": "Childhood Immune Thrombocytopenia (ITP)",
+"population": "pediatric"
 },
 {
 "id": "childhood-white-blood-cell-disorders",
-"label": "Childhood White Blood Cell Disorders"
+"label": "Childhood White Blood Cell Disorders",
+"population": "pediatric"
 },
 {
 "id": "chronic-granulomatous-disease-cgd",
-"label": "Chronic Granulomatous Disease (CGD)"
+"label": "Chronic Granulomatous Disease (CGD)",
+"population": "pediatric"
 },
 {
 "id": "diamond-blackfan-anemia-dba",
-"label": "Diamond-Blackfan Anemia (DBA)"
+"label": "Diamond-Blackfan Anemia (DBA)",
+"population": "pediatric"
 },
 {
 "id": "dyskeratosis-congenita-dc",
-"label": "Dyskeratosis Congenita (DC)"
+"label": "Dyskeratosis Congenita (DC)",
+"population": "pediatric"
 },
 {
 "id": "fanconi-anemia",
-"label": "Fanconi Anemia"
+"label": "Fanconi Anemia",
+"population": "pediatric"
 },
 {
 "id": "hemolytic-disease-of-the-newborn",
-"label": "Hemolytic Disease of the Newborn"
+"label": "Hemolytic Disease of the Newborn",
+"population": "pediatric"
 },
 {
 "id": "shwachman-diamond-syndrome-sds",
-"label": "Shwachman-Diamond Syndrome (SDS)"
+"label": "Shwachman-Diamond Syndrome (SDS)",
+"population": "pediatric"
 },
 {
 "id": "sickle-cell-disease",
-"label": "Sickle Cell Disease"
+"label": "Sickle Cell Disease",
+"population": "all-ages"
 },
 {
 "id": "thalassemia",
-"label": "Thalassemia"
+"label": "Thalassemia",
+"population": "all-ages"
 }
 ]
 },
 {
-"id": "histiocytic",
-"label": "Histiocytic disorders",
+"id": "brain",
+"label": "Brain and spinal cord tumors",
 "children": [
 {
-"id": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
-"label": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)"
+"id": "brain-tumors",
+"label": "Brain Tumors",
+"population": "adult"
 },
 {
-"id": "childhood-langerhans-cell-histiocytosis-lch",
-"label": "Childhood Langerhans Cell Histiocytosis (LCH)"
+"id": "childhood-anaplastic-astrocytoma",
+"label": "Childhood Anaplastic Astrocytoma",
+"population": "pediatric"
 },
 {
-"id": "histiocytosis",
-"label": "Histiocytosis"
-}
-]
+"id": "childhood-astrocytoma",
+"label": "Childhood Astrocytoma",
+"population": "pediatric"
 },
 {
-"id": "thoracic",
-"label": "Lung and chest cancers",
-"children": [
-{
-"id": "egfr-mutant-lung-cancer",
-"label": "EGFR Mutant Lung Cancer"
+"id": "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
+"label": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)",
+"population": "pediatric"
 },
 {
-"id": "mesothelioma",
-"label": "Mesothelioma"
+"id": "childhood-choroid-plexus-tumor",
+"label": "Childhood Choroid Plexus Tumor",
+"population": "pediatric"
 },
 {
-"id": "non-small-cell-lung-cancer",
-"label": "Non-Small Cell Lung Cancer"
+"id": "childhood-craniopharyngioma",
+"label": "Childhood Craniopharyngioma",
+"population": "pediatric"
 },
 {
-"id": "nut-carcinoma",
-"label": "NUT Carcinoma"
+"id": "childhood-diffuse-intrinsic-pontine-glioma",
+"label": "Childhood Diffuse Intrinsic Pontine Glioma",
+"population": "pediatric"
 },
 {
-"id": "small-cell-lung-cancer",
-"label": "Small Cell Lung Cancer"
+"id": "childhood-dysembryoplastic-neuroepithelial-tumor",
+"label": "Childhood Dysembryoplastic Neuroepithelial Tumor",
+"population": "pediatric"
 },
 {
-"id": "thymoma-thymic-malignancies",
-"label": "Thymoma/Thymic Malignancies"
+"id": "childhood-ependymoma",
+"label": "Childhood Ependymoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-ganglioglioma",
+"label": "Childhood Ganglioglioma",
+"population": "pediatric"
+},
+{
+"id": "childhood-germ-cell-tumor-of-the-brain",
+"label": "Childhood Germ Cell Tumor of the Brain",
+"population": "pediatric"
+},
+{
+"id": "childhood-germinoma",
+"label": "Childhood Germinoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-glioblastoma-multiforme",
+"label": "Childhood Glioblastoma Multiforme",
+"population": "pediatric"
+},
+{
+"id": "childhood-gliomatosis-cerebri",
+"label": "Childhood Gliomatosis Cerebri",
+"population": "pediatric"
+},
+{
+"id": "childhood-low-grade-gliomas",
+"label": "Childhood Low-Grade Gliomas",
+"population": "pediatric"
+},
+{
+"id": "childhood-medulloblastoma",
+"label": "Childhood Medulloblastoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-meningioma",
+"label": "Childhood Meningioma",
+"population": "pediatric"
+},
+{
+"id": "childhood-oligodendroglioma",
+"label": "Childhood Oligodendroglioma",
+"population": "pediatric"
+},
+{
+"id": "childhood-optic-nerve-glioma",
+"label": "Childhood Optic Nerve Glioma",
+"population": "pediatric"
+},
+{
+"id": "childhood-pilocytic-astrocytoma",
+"label": "Childhood Pilocytic Astrocytoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-pleomorphic-xanthoastrocytoma",
+"label": "Childhood Pleomorphic Xanthoastrocytoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
+"label": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-schwannoma",
+"label": "Childhood Schwannoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-spinal-cord-tumor",
+"label": "Childhood Spinal Cord Tumor",
+"population": "pediatric"
+},
+{
+"id": "childhood-tectal-glioma",
+"label": "Childhood Tectal Glioma",
+"population": "pediatric"
+},
+{
+"id": "childhood-thalamic-and-hypothalamic-astrocytoma",
+"label": "Childhood Thalamic and Hypothalamic Astrocytoma",
+"population": "pediatric"
 }
 ]
 },
@@ -367,7 +310,8 @@
 "children": [
 {
 "id": "breast-cancer",
-"label": "Breast Cancer"
+"label": "Breast Cancer",
+"population": "adult"
 }
 ]
 },
@@ -377,241 +321,63 @@
 "children": [
 {
 "id": "anal-cancer",
-"label": "Anal Cancer"
+"label": "Anal Cancer",
+"population": "adult"
 },
 {
 "id": "biliary-cancer",
-"label": "Biliary Cancer"
+"label": "Biliary Cancer",
+"population": "adult"
 },
 {
 "id": "colon-cancer",
-"label": "Colon Cancer"
+"label": "Colon Cancer",
+"population": "adult"
 },
 {
 "id": "esophageal-cancer",
-"label": "Esophageal Cancer"
+"label": "Esophageal Cancer",
+"population": "adult"
 },
 {
 "id": "gastrointestinal-carcinoid-tumors",
-"label": "Gastrointestinal Carcinoid Tumors"
+"label": "Gastrointestinal Carcinoid Tumors",
+"population": "adult"
 },
 {
 "id": "gastrointestinal-stromal-tumor-gist",
-"label": "Gastrointestinal Stromal Tumor (GIST)"
+"label": "Gastrointestinal Stromal Tumor (GIST)",
+"population": "adult"
 },
 {
 "id": "hepatocellular-carcinoma-hcc",
-"label": "Hepatocellular Carcinoma (HCC)"
+"label": "Hepatocellular Carcinoma (HCC)",
+"population": "adult"
 },
 {
 "id": "intrahepatic-cholangiocarcinoma-icc",
-"label": "Intrahepatic Cholangiocarcinoma (ICC)"
+"label": "Intrahepatic Cholangiocarcinoma (ICC)",
+"population": "adult"
 },
 {
 "id": "liver-cancer",
-"label": "Liver Cancer"
+"label": "Liver Cancer",
+"population": "adult"
 },
 {
 "id": "pancreatic-cancer",
-"label": "Pancreatic Cancer"
+"label": "Pancreatic Cancer",
+"population": "adult"
 },
 {
 "id": "rectal-cancer",
-"label": "Rectal Cancer"
+"label": "Rectal Cancer",
+"population": "adult"
 },
 {
 "id": "stomach-gastric-cancer",
-"label": "Stomach (Gastric) Cancer"
-}
-]
-},
-{
-"id": "gu",
-"label": "Kidney, bladder, prostate and testicular cancers",
-"children": [
-{
-"id": "bladder-cancer",
-"label": "Bladder Cancer"
-},
-{
-"id": "kidney-cancer",
-"label": "Kidney Cancer"
-},
-{
-"id": "penile-cancer",
-"label": "Penile Cancer"
-},
-{
-"id": "prostate-cancer",
-"label": "Prostate Cancer"
-},
-{
-"id": "testicular-cancer",
-"label": "Testicular Cancer"
-}
-]
-},
-{
-"id": "gyn",
-"label": "Gynecologic cancers",
-"children": [
-{
-"id": "cervical-cancer",
-"label": "Cervical Cancer"
-},
-{
-"id": "endometrial-cancer",
-"label": "Endometrial Cancer"
-},
-{
-"id": "gestational-trophoblastic-disease-gtd",
-"label": "Gestational Trophoblastic Disease (GTD)"
-},
-{
-"id": "ovarian-cancer",
-"label": "Ovarian Cancer"
-},
-{
-"id": "vaginal-cancer",
-"label": "Vaginal Cancer"
-},
-{
-"id": "vulvar-cancer",
-"label": "Vulvar Cancer"
-}
-]
-},
-{
-"id": "headneck",
-"label": "Head, neck and thyroid cancers",
-"children": [
-{
-"id": "childhood-nasopharyngeal-carcinoma",
-"label": "Childhood Nasopharyngeal Carcinoma"
-},
-{
-"id": "childhood-thyroid-carcinoma",
-"label": "Childhood Thyroid Carcinoma"
-},
-{
-"id": "mouth-oral-cavity-cancer",
-"label": "Mouth (Oral Cavity) Cancer"
-},
-{
-"id": "salivary-gland-cancer",
-"label": "Salivary Gland Cancer"
-},
-{
-"id": "throat-laryngeal-cancer",
-"label": "Throat (Laryngeal) Cancer"
-},
-{
-"id": "thyroid-cancer",
-"label": "Thyroid Cancer"
-}
-]
-},
-{
-"id": "skin",
-"label": "Skin cancers",
-"children": [
-{
-"id": "childhood-melanoma",
-"label": "Childhood Melanoma"
-},
-{
-"id": "kaposi-sarcoma",
-"label": "Kaposi Sarcoma"
-},
-{
-"id": "melanoma",
-"label": "Melanoma"
-},
-{
-"id": "merkel-cell-carcinoma",
-"label": "Merkel Cell Carcinoma"
-},
-{
-"id": "skin-cancer",
-"label": "Skin Cancer"
-}
-]
-},
-{
-"id": "sarcoma",
-"label": "Bone and soft tissue sarcomas",
-"children": [
-{
-"id": "bone-cancer-osteosarcoma",
-"label": "Bone Cancer (Osteosarcoma)"
-},
-{
-"id": "childhood-adamantinoma",
-"label": "Childhood Adamantinoma"
-},
-{
-"id": "childhood-alveolar-soft-part-sarcoma-asps",
-"label": "Childhood Alveolar Soft Part Sarcoma (ASPS)"
-},
-{
-"id": "childhood-angiosarcoma",
-"label": "Childhood Angiosarcoma"
-},
-{
-"id": "childhood-chondrosarcoma",
-"label": "Childhood Chondrosarcoma"
-},
-{
-"id": "childhood-desmoid-tumors",
-"label": "Childhood Desmoid Tumors"
-},
-{
-"id": "childhood-ewing-sarcoma",
-"label": "Childhood Ewing Sarcoma"
-},
-{
-"id": "childhood-fibrosarcoma",
-"label": "Childhood Fibrosarcoma"
-},
-{
-"id": "childhood-leiomyosarcoma",
-"label": "Childhood Leiomyosarcoma"
-},
-{
-"id": "childhood-liposarcoma",
-"label": "Childhood Liposarcoma"
-},
-{
-"id": "childhood-malignant-fibrous-histiocytoma-mfh",
-"label": "Childhood Malignant Fibrous Histiocytoma (MFH)"
-},
-{
-"id": "childhood-osteosarcoma",
-"label": "Childhood Osteosarcoma"
-},
-{
-"id": "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
-"label": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)"
-},
-{
-"id": "childhood-rhabdomyosarcoma",
-"label": "Childhood Rhabdomyosarcoma"
-},
-{
-"id": "childhood-soft-tissue-sarcomas",
-"label": "Childhood Soft Tissue Sarcomas"
-},
-{
-"id": "childhood-synovial-sarcoma",
-"label": "Childhood Synovial Sarcoma"
-},
-{
-"id": "ewing-sarcoma",
-"label": "Ewing Sarcoma"
-},
-{
-"id": "soft-tissue-sarcoma",
-"label": "Soft Tissue Sarcoma"
+"label": "Stomach (Gastric) Cancer",
+"population": "adult"
 }
 ]
 },
@@ -621,85 +387,115 @@
 "children": [
 {
 "id": "adrenocortical-carcinoma",
-"label": "Adrenocortical Carcinoma"
+"label": "Adrenocortical Carcinoma",
+"population": "adult"
 },
 {
 "id": "childhood-adrenal-tumors",
-"label": "Childhood Adrenal Tumors"
+"label": "Childhood Adrenal Tumors",
+"population": "pediatric"
 },
 {
 "id": "childhood-adrenocortical-carcinoma",
-"label": "Childhood Adrenocortical Carcinoma"
+"label": "Childhood Adrenocortical Carcinoma",
+"population": "pediatric"
 },
 {
 "id": "childhood-carcinoid-tumors",
-"label": "Childhood Carcinoid Tumors"
+"label": "Childhood Carcinoid Tumors",
+"population": "pediatric"
 },
 {
 "id": "childhood-multiple-endocrine-neoplasia-men",
-"label": "Childhood Multiple Endocrine Neoplasia (MEN)"
+"label": "Childhood Multiple Endocrine Neoplasia (MEN)",
+"population": "pediatric"
 },
 {
 "id": "childhood-neuroendocrine-tumors-nets",
-"label": "Childhood Neuroendocrine Tumors (NETs)"
+"label": "Childhood Neuroendocrine Tumors (NETs)",
+"population": "pediatric"
 },
 {
 "id": "childhood-pheochromocytoma-and-paraganglioma-tumors",
-"label": "Childhood Pheochromocytoma and Paraganglioma Tumors"
+"label": "Childhood Pheochromocytoma and Paraganglioma Tumors",
+"population": "pediatric"
 },
 {
 "id": "pheochromocytoma-and-paraganglioma-syndromes",
-"label": "Pheochromocytoma and Paraganglioma Syndromes"
+"label": "Pheochromocytoma and Paraganglioma Syndromes",
+"population": "adult"
 }
 ]
 },
 {
-"id": "childsolid",
-"label": "Other childhood solid tumors",
+"id": "gyn",
+"label": "Gynecologic cancers",
 "children": [
 {
-"id": "childhood-carney-triad",
-"label": "Childhood Carney Triad"
+"id": "cervical-cancer",
+"label": "Cervical Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-germ-cell-tumors",
-"label": "Childhood Germ Cell Tumors"
+"id": "endometrial-cancer",
+"label": "Endometrial Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-hepatoblastoma",
-"label": "Childhood Hepatoblastoma"
+"id": "gestational-trophoblastic-disease-gtd",
+"label": "Gestational Trophoblastic Disease (GTD)",
+"population": "adult"
 },
 {
-"id": "childhood-hepatocellular-carcinoma",
-"label": "Childhood Hepatocellular Carcinoma"
+"id": "ovarian-cancer",
+"label": "Ovarian Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-malignant-rhabdoid-tumor-mrt",
-"label": "Childhood Malignant Rhabdoid Tumor (MRT)"
+"id": "vaginal-cancer",
+"label": "Vaginal Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-neuroblastoma",
-"label": "Childhood Neuroblastoma"
+"id": "vulvar-cancer",
+"label": "Vulvar Cancer",
+"population": "adult"
+}
+]
 },
 {
-"id": "childhood-ovarian-tumors",
-"label": "Childhood Ovarian Tumors"
+"id": "headneck",
+"label": "Head, neck and thyroid cancers",
+"children": [
+{
+"id": "childhood-nasopharyngeal-carcinoma",
+"label": "Childhood Nasopharyngeal Carcinoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-pancreatic-tumors",
-"label": "Childhood Pancreatic Tumors"
+"id": "childhood-thyroid-carcinoma",
+"label": "Childhood Thyroid Carcinoma",
+"population": "pediatric"
 },
 {
-"id": "childhood-retinoblastoma",
-"label": "Childhood Retinoblastoma"
+"id": "mouth-oral-cavity-cancer",
+"label": "Mouth (Oral Cavity) Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-testicular-tumors",
-"label": "Childhood Testicular Tumors"
+"id": "salivary-gland-cancer",
+"label": "Salivary Gland Cancer",
+"population": "adult"
 },
 {
-"id": "childhood-wilms-tumor",
-"label": "Childhood Wilms Tumor"
+"id": "throat-laryngeal-cancer",
+"label": "Throat (Laryngeal) Cancer",
+"population": "adult"
+},
+{
+"id": "thyroid-cancer",
+"label": "Thyroid Cancer",
+"population": "adult"
 }
 ]
 },
@@ -709,7 +505,362 @@
 "children": [
 {
 "id": "lynch-syndrome",
-"label": "Lynch Syndrome"
+"label": "Lynch Syndrome",
+"population": "adult"
+}
+]
+},
+{
+"id": "histiocytic",
+"label": "Histiocytic disorders",
+"children": [
+{
+"id": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
+"label": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)",
+"population": "pediatric"
+},
+{
+"id": "childhood-langerhans-cell-histiocytosis-lch",
+"label": "Childhood Langerhans Cell Histiocytosis (LCH)",
+"population": "pediatric"
+},
+{
+"id": "histiocytosis",
+"label": "Histiocytosis",
+"population": "adult"
+}
+]
+},
+{
+"id": "gu",
+"label": "Kidney, bladder, prostate and testicular cancers",
+"children": [
+{
+"id": "bladder-cancer",
+"label": "Bladder Cancer",
+"population": "adult"
+},
+{
+"id": "kidney-cancer",
+"label": "Kidney Cancer",
+"population": "adult"
+},
+{
+"id": "penile-cancer",
+"label": "Penile Cancer",
+"population": "adult"
+},
+{
+"id": "prostate-cancer",
+"label": "Prostate Cancer",
+"population": "adult"
+},
+{
+"id": "testicular-cancer",
+"label": "Testicular Cancer",
+"population": "adult"
+}
+]
+},
+{
+"id": "leukemia",
+"label": "Leukemias",
+"children": [
+{
+"id": "acute-lymphoblastic-leukemia-all",
+"label": "Acute Lymphoblastic Leukemia (ALL)",
+"population": "adult"
+},
+{
+"id": "acute-myeloid-leukemia-aml",
+"label": "Acute Myeloid Leukemia (AML)",
+"population": "adult"
+},
+{
+"id": "childhood-acute-lymphoblastic-leukemia-all",
+"label": "Childhood Acute Lymphoblastic Leukemia (ALL)",
+"population": "pediatric"
+},
+{
+"id": "childhood-acute-myeloid-leukemia-aml",
+"label": "Childhood Acute Myeloid Leukemia (AML)",
+"population": "pediatric"
+},
+{
+"id": "childhood-chronic-myeloid-leukemia-cml",
+"label": "Childhood Chronic Myeloid Leukemia (CML)",
+"population": "pediatric"
+},
+{
+"id": "chronic-lymphocytic-leukemia-cll",
+"label": "Chronic Lymphocytic Leukemia (CLL)",
+"population": "adult"
+},
+{
+"id": "chronic-myelogenous-leukemia-cml",
+"label": "Chronic Myelogenous Leukemia (CML)",
+"population": "adult"
+},
+{
+"id": "juvenile-myelomonocytic-leukemia-jmml",
+"label": "Juvenile Myelomonocytic Leukemia (JMML)",
+"population": "pediatric"
+},
+{
+"id": "relapsed-childhood-acute-lymphoblastic-leukemia-all",
+"label": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
+"population": "pediatric"
+}
+]
+},
+{
+"id": "thoracic",
+"label": "Lung and chest cancers",
+"children": [
+{
+"id": "egfr-mutant-lung-cancer",
+"label": "EGFR Mutant Lung Cancer",
+"population": "adult"
+},
+{
+"id": "mesothelioma",
+"label": "Mesothelioma",
+"population": "adult"
+},
+{
+"id": "non-small-cell-lung-cancer",
+"label": "Non-Small Cell Lung Cancer",
+"population": "adult"
+},
+{
+"id": "nut-carcinoma",
+"label": "NUT Carcinoma",
+"population": "adult"
+},
+{
+"id": "small-cell-lung-cancer",
+"label": "Small Cell Lung Cancer",
+"population": "adult"
+},
+{
+"id": "thymoma-thymic-malignancies",
+"label": "Thymoma/Thymic Malignancies",
+"population": "adult"
+}
+]
+},
+{
+"id": "lymphoma",
+"label": "Lymphomas",
+"children": [
+{
+"id": "childhood-anaplastic-large-cell-lymphoma",
+"label": "Childhood Anaplastic Large Cell Lymphoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-burkitt-lymphoma",
+"label": "Childhood Burkitt Lymphoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-diffuse-large-b-cell-lymphoma",
+"label": "Childhood Diffuse Large B-cell Lymphoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-hodgkin-lymphoma",
+"label": "Childhood Hodgkin Lymphoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-lymphoblastic-lymphoma",
+"label": "Childhood Lymphoblastic Lymphoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-non-hodgkin-lymphoma-nhl",
+"label": "Childhood Non-Hodgkin Lymphoma (NHL)",
+"population": "pediatric"
+},
+{
+"id": "childhood-primary-mediastinal-b-cell-lymphoma-pmbl",
+"label": "Childhood Primary Mediastinal B-cell Lymphoma (PMBL)",
+"population": "pediatric"
+},
+{
+"id": "follicular-lymphoma",
+"label": "Follicular Lymphoma",
+"population": "adult"
+},
+{
+"id": "hodgkin-lymphoma",
+"label": "Hodgkin Lymphoma",
+"population": "adult"
+},
+{
+"id": "mantle-cell-lymphoma",
+"label": "Mantle Cell Lymphoma",
+"population": "adult"
+},
+{
+"id": "marginal-zone-lymphoma",
+"label": "Marginal Zone Lymphoma",
+"population": "adult"
+},
+{
+"id": "non-hodgkin-lymphoma",
+"label": "Non-Hodgkin Lymphoma",
+"population": "adult"
+},
+{
+"id": "rare-childhood-non-hodgkin-lymphomas",
+"label": "Rare Childhood Non-Hodgkin Lymphomas",
+"population": "pediatric"
+},
+{
+"id": "t-cell-lymphoma",
+"label": "T-Cell Lymphoma",
+"population": "adult"
+}
+]
+},
+{
+"id": "myeloid",
+"label": "Myelodysplastic and myeloproliferative neoplasms",
+"children": [
+{
+"id": "childhood-myelodysplastic-syndrome-mds",
+"label": "Childhood Myelodysplastic Syndrome (MDS)",
+"population": "pediatric"
+},
+{
+"id": "childhood-polycythemia",
+"label": "Childhood Polycythemia",
+"population": "pediatric"
+},
+{
+"id": "myelodysplastic-syndromes-mds",
+"label": "Myelodysplastic Syndromes (MDS)",
+"population": "adult"
+},
+{
+"id": "myeloproliferative-neoplasms-mpns",
+"label": "Myeloproliferative Neoplasms (MPNs)",
+"population": "adult"
+},
+{
+"id": "systemic-mastocytosis",
+"label": "Systemic Mastocytosis",
+"population": "adult"
+}
+]
+},
+{
+"id": "myeloma",
+"label": "Myeloma and related plasma cell disorders",
+"children": [
+{
+"id": "multiple-myeloma",
+"label": "Multiple Myeloma",
+"population": "adult"
+},
+{
+"id": "waldenstrom-s-macroglobulinemia",
+"label": "Waldenström's Macroglobulinemia",
+"population": "adult"
+}
+]
+},
+{
+"id": "childsolid",
+"label": "Other childhood solid tumors",
+"children": [
+{
+"id": "childhood-carney-triad",
+"label": "Childhood Carney Triad",
+"population": "pediatric"
+},
+{
+"id": "childhood-germ-cell-tumors",
+"label": "Childhood Germ Cell Tumors",
+"population": "pediatric"
+},
+{
+"id": "childhood-hepatoblastoma",
+"label": "Childhood Hepatoblastoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-hepatocellular-carcinoma",
+"label": "Childhood Hepatocellular Carcinoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-malignant-rhabdoid-tumor-mrt",
+"label": "Childhood Malignant Rhabdoid Tumor (MRT)",
+"population": "pediatric"
+},
+{
+"id": "childhood-neuroblastoma",
+"label": "Childhood Neuroblastoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-ovarian-tumors",
+"label": "Childhood Ovarian Tumors",
+"population": "pediatric"
+},
+{
+"id": "childhood-pancreatic-tumors",
+"label": "Childhood Pancreatic Tumors",
+"population": "pediatric"
+},
+{
+"id": "childhood-retinoblastoma",
+"label": "Childhood Retinoblastoma",
+"population": "pediatric"
+},
+{
+"id": "childhood-testicular-tumors",
+"label": "Childhood Testicular Tumors",
+"population": "pediatric"
+},
+{
+"id": "childhood-wilms-tumor",
+"label": "Childhood Wilms Tumor",
+"population": "pediatric"
+}
+]
+},
+{
+"id": "skin",
+"label": "Skin cancers",
+"children": [
+{
+"id": "childhood-melanoma",
+"label": "Childhood Melanoma",
+"population": "pediatric"
+},
+{
+"id": "kaposi-sarcoma",
+"label": "Kaposi Sarcoma",
+"population": "adult"
+},
+{
+"id": "melanoma",
+"label": "Melanoma",
+"population": "adult"
+},
+{
+"id": "merkel-cell-carcinoma",
+"label": "Merkel Cell Carcinoma",
+"population": "adult"
+},
+{
+"id": "skin-cancer",
+"label": "Skin Cancer",
+"population": "adult"
 }
 ]
 }

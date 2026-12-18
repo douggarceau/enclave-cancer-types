@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="original/original.css?v=2">
 <link rel="stylesheet" href="original/oncology.css?v=2">
-<link rel="stylesheet" href="original/white.css?v=3">
+<link rel="stylesheet" href="original/white.css?v=4">
 </head>
 <body class="public-view">
 <a class="skip" href="#oNews">Skip to the updates</a>
@@ -65,9 +65,10 @@
   <section id="oHome" data-v="home" aria-label="Cancer research and clinical trial updates">
     <details id="cancerMenu" class="o-side" open>
       <summary>Cancer types</summary>
+      <input id="oFind" type="search" placeholder="Find a cancer type" aria-label="Find a cancer type" autocomplete="off">
       <div id="oTree"></div>
       <div class="o-sidebar-foot">
-        <button type="button" id="oBrainTrials">Neuro-oncology trials</button>
+        <button type="button" id="oBrainTrials">Recruiting trials</button>
         <details class="o-info">
           <summary>Sources and dates</summary>
           <p>Counts cover the past year. A record may appear under more than one cancer type. Each record is matched to a cancer type by the Enclave disease registry, using NCI Thesaurus and MeSH terms, and checked for the right age group. Automated matching can still miss relevant studies.</p>
@@ -78,6 +79,8 @@
       </div>
     </details>
     <div id="oNews">
+      <label class="o-pick" for="oType">Cancer type</label>
+      <select id="oType" class="o-pickbox"><option value="all">All cancer types</option></select>
       <div class="o-title"><h2 id="oHeading">All cancer types</h2><a id="oRSS" href="feeds/rss/_pediatric.xml" hidden>Topic RSS</a></div>
       <div id="oStamp"></div>
       <div id="oModes" role="group" aria-label="News sections"></div>
@@ -147,6 +150,6 @@
   </ul>
   <form method="dialog"><button type="submit">Close</button></form>
 </dialog>
-<script src="original/original.js?v=2"></script>
+<script src="original/original.js?v=3"></script>
 </body>
 </html>

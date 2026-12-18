@@ -70,3 +70,11 @@ a.fbtab{text-decoration:none}
 .clog{list-style:none;margin:0;padding:0;border-top:1px solid #d5dde8}
 .clog li{padding:12px 0;border-bottom:1px solid #d5dde8}
 .clog time{display:block;font:700 .85rem/1.4 var(--f-label);color:#13294A}
+/* Cancer type dropdown above the feed, and the sidebar's search (owner's instruction, 2026-12-18) */
+#oHome .o-pick{display:block;font:800 .75rem/1.2 var(--f-label);letter-spacing:.1em;text-transform:uppercase;color:#13294A;margin:0 0 6px}
+#oHome select.o-pickbox{font-size:1rem;min-height:46px;margin:0 0 18px;border-color:#13294A;border-width:2px}
+#oHome #oFind{margin:10px 10px 6px;width:calc(100% - 20px)}
+#oTree .o-none{margin:6px 4px;color:#4a5a70;font:600 .85rem/1.4 var(--f-label)}
+/* Adult cancers and Childhood cancers are separate sections of the menu (owner's instruction, 2026-12-18) */
+#oTree .o-section{margin-top:8px;padding-top:8px;border-top:1px solid #d5dde8}
+#oTree .o-section>.o-line>.o-choice{font-weight:800;color:#13294A}

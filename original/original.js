@@ -38,7 +38,10 @@ function change(t,v){
   show('home');render();
   if($('oNews').getBoundingClientRect().top<52||narrow.matches)$('oHome').scrollIntoView({block:'start'});
 }
-const topicMatch=(n,key)=>key==='all'||n.topics.includes(key);
+/* Adult and childhood collections: id -> set of diagnosis ids (built in start()). */
+let sets={},sections=[];
+const topicMatch=(n,key)=>key==='all'||(sets[key]?n.topics.some(k=>sets[key].has(k)):n.topics.includes(key));
+const isChild=c=>c.population==='pediatric';
 function topicButton(t,child=false){
   const n=news.filter(r=>topicMatch(r,t.id)).length.toLocaleString('en-US');
   const b=button(t.label,()=>change(t.id,view),child?'o-sub':'o-choice');
@@ -47,19 +50,29 @@ function topicButton(t,child=false){
 }
 function menu(){
   const m=$('oTree');m.replaceChildren(topicButton({id:'all',label:labels.all}));
-  for(const t of topics){
-    if(!t.children.length){m.append(topicButton(t));continue}
-    const row=make('div',null,'o-group'),line=make('div',null,'o-line'),kids=make('div',null,'o-subs');
-    const btn=topicButton(t),toggle=button('',()=>expand(kids.hidden),'o-toggle');
-    toggle.setAttribute('aria-label',t.label+' subcategories');
-    toggle.setAttribute('aria-controls','children-'+t.id);
-    kids.id='children-'+t.id;
-    function expand(open){kids.hidden=!open;toggle.setAttribute('aria-expanded',String(open))}
-    btn.onclick=()=>{expand(true);change(t.id,view)};
-    line.append(btn,toggle);kids.append(...t.children.map(c=>topicButton(c,true)));
-    expand(t.id===topic||t.children.some(c=>c.id===topic));
-    row.append(line,kids);m.append(row)
+  for(const side of sections){
+    const holder=collapsible({id:side.id,label:side.label},'o-section');
+    const shown=g=>g.children.length===1?g.children[0].label:g.label;
+    for(const g of side.groups.slice().sort((a,b)=>shown(a).localeCompare(shown(b),'en',{sensitivity:'base'}))){
+      if(g.children.length===1){holder.kids.append(topicButton(g.children[0]));continue}
+      const row=collapsible(g,'');row.kids.append(...g.children.map(c=>topicButton(c,true)));
+      row.expand(g.id===topic||g.children.some(c=>c.id===topic));holder.kids.append(row.row)
+    }
+    holder.expand(side.id==='adult-cancers'?!childActive():childActive());
+    m.append(holder.row)
   }
+}
+const childActive=()=>topic==='childhood-cancers'||sets['childhood-cancers'].has(topic)||topic.startsWith('childhood-');
+function collapsible(t,cls){
+  const row=make('div',null,('o-group '+cls).trim()),line=make('div',null,'o-line'),kids=make('div',null,'o-subs');
+  const btn=topicButton(t),toggle=button('',()=>expand(kids.hidden),'o-toggle');
+  toggle.setAttribute('aria-label',t.label+' subcategories');
+  toggle.setAttribute('aria-controls','children-'+t.id);
+  kids.id='children-'+t.id;
+  function expand(open){kids.hidden=!open;toggle.setAttribute('aria-expanded',String(open))}
+  btn.onclick=()=>{expand(true);change(t.id,view)};
+  line.append(btn,toggle);row.append(line,kids);
+  return {row,kids,expand}
 }
 function card(n){
   const a=make('article',null,'o-entry '+(n.trial?'o-registry':n.kind));
@@ -97,14 +110,43 @@ function draw(){
     $('oEntries').append(empty)
   }
 }
+/* Cancer type dropdown: adult cancers A to Z first, then childhood cancers A to Z. */
+function picker(){
+  const box=$('oType');
+  const kids=topics.flatMap(t=>t.children);
+  const byName=(a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'});
+  const group=(label,list)=>{const g=document.createElement('optgroup');g.label=label;g.append(...list.sort(byName).map(c=>new Option(c.label,c.id)));return g};
+  box.replaceChildren(new Option('All cancer types','all'),new Option('All adult cancers','adult-cancers'),new Option('All childhood cancers','childhood-cancers'),
+    group('Adult cancers A to Z',kids.filter(c=>!isChild(c))),group('Childhood cancers A to Z',kids.filter(isChild)));
+  box.onchange=()=>change(box.value,view);
+}
+function pick(){
+  const box=$('oType');
+  box.querySelector('option[data-extra]')?.remove();
+  if(![...box.options].some(o=>o.value===topic)){const o=new Option(labels[topic],topic);o.dataset.extra='1';box.options[0].after(o)}
+  box.value=topic;
+}
+/* Sidebar search: typing lists every matching cancer type; clearing restores the groups. */
+function finder(){
+  const input=$('oFind');
+  input.addEventListener('input',()=>{
+    const tokens=fold(input.value).split(' ').filter(Boolean);
+    if(!tokens.length){menu();render();return}
+    const hits=topics.flatMap(t=>t.children).filter(c=>tokens.every(x=>fold(c.label).includes(x))).sort((a,b)=>isChild(a)-isChild(b)||a.label.localeCompare(b.label));
+    $('oTree').replaceChildren(...(hits.length?hits.map(c=>topicButton(c,true)):[make('p','No cancer type matches. Try another spelling.','o-none')]));
+    for(const b of $('oTree').querySelectorAll('button[data-subject]'))b.setAttribute('aria-pressed',String(b.dataset.subject===topic));
+  });
+  input.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('oTree').querySelector('button[data-subject]');if(b)b.click()}});
+}
 function render(){
   $('oHeading').textContent=labels[topic];
+  pick();
   $('oFilter').value=view;
   for(const b of $('oTree').querySelectorAll('button[data-subject]')){
     const active=b.dataset.subject===topic;
     b.setAttribute('aria-pressed',String(active));
     if(active&&b.classList.contains('o-sub')){
-      const group=b.closest('.o-group');group.querySelector('.o-subs').hidden=false;group.querySelector('.o-toggle').setAttribute('aria-expanded','true')
+      const group=b.closest('.o-group');if(group){group.querySelector('.o-subs').hidden=false;group.querySelector('.o-toggle').setAttribute('aria-expanded','true')}
     }
   }
   for(const b of $('oModes').children)b.setAttribute('aria-pressed',String(b.dataset.mode===view));
@@ -205,18 +247,26 @@ function searchBar(){
 }
 async function start(){
   const [tree,data]=await Promise.all([load('topics'),load('latest')]);
-  topics=tree.groups;labels={all:'All cancer types'};
+  topics=tree.groups.slice().sort((a,b)=>a.label.localeCompare(b.label));
+  for(const t of topics)t.children.sort((a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'}));
+  labels={all:'All cancer types'};
   for(const t of topics)for(const x of [t,...t.children])labels[x.id]=x.label;
   for(const t of topics)for(const x of t.children)diagnoses.add(x.id);
+  sections=[['adult-cancers','Adult cancers',c=>!isChild(c)],['childhood-cancers','Childhood cancers',isChild]].map(([id,label,keep])=>{
+    const groups=topics.map(t=>({id:id.split('-')[0]+'-'+t.id,base:t.label,children:t.children.filter(keep)})).filter(g=>g.children.length);
+    for(const g of groups){g.label=g.base;labels[g.id]=label+': '+g.base;sets[g.id]=new Set(g.children.map(c=>c.id))}
+    labels[id]=label;sets[id]=new Set(groups.flatMap(g=>g.children.map(c=>c.id)));
+    return {id,label,groups}
+  });
   news=data.items.filter(n=>n.date>=new Date(Date.now()-364*864e5).toISOString().slice(0,10)).map(n=>({...n,search:fold([n.title,n.summary,n.source,n.label,...n.topics.map(t=>labels[t])].join(' '))}));
-  restore();menu();
+  restore();menu();picker();finder();
   $('oFilter').append(...Object.entries(channelNames).map(([k,v])=>new Option(v,k)));
   $('oFilter').onchange=e=>change(topic,e.target.value);
   for(const [k,v] of Object.entries(channelNames)){const b=button(v,()=>change(topic,k));b.dataset.mode=k;$('oModes').append(b)}
   $('oQuery').oninput=e=>{q=e.target.value;limit=18;draw()};
   $('oDays').onchange=e=>{period=Number(e.target.value);limit=18;draw()};
   $('oMore').onclick=()=>{limit+=24;draw()};
-  $('oBrainTrials').onclick=()=>change('brain','trials');
+  $('oBrainTrials').onclick=()=>change('all','recruiting');
   $('oStamp').textContent='Feed updated '+new Date(data.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
   $('oSources').textContent=Object.entries(data.sources).map(([k,t])=>k+' · '+(t?new Date(t).toLocaleString():'unavailable')).join('\n');
   addEventListener('popstate',()=>{restore();menu();render()});
