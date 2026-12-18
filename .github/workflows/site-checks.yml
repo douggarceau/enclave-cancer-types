@@ -1,0 +1,28 @@
+name: Site checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Classification, controls, registry and page tests (offline)
+        run: python -B -m unittest discover -s scripts -p "test_*.py" -v
+      - name: Browser-side tests
+        run: for t in scripts/test_*.js scripts/test_*.cjs; do node "$t"; done
+      - name: Registry integrity
+        run: python scripts/registry.py --check | tee check.json && python -c "import json,sys; sys.exit(1 if json.load(open('check.json')) not in ([], ['no registry built yet']) else 0)"

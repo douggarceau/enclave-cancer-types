@@ -21,7 +21,7 @@ class StaticPages(unittest.TestCase):
         collected = {el.findtext("{*}loc"):el.findtext("{*}lastmod") for el in sitemap.getroot()}
         self.assertEqual(len(collected), len(types) + len(pages.FIXED))
         self.assertEqual(len(collected), len(sitemap.getroot()))
-        self.assertEqual(set(collected), {pages.BASE + ("" if name=="index.html" else name) for name in state})
+        self.assertEqual(set(collected), {pages.BASE + ("" if name=="index.html" else name[:-len("index.html")] if name.endswith("/index.html") else name) for name in state})
         home = pages.read(base/"index.html")
         self.assertNotIn("type.html?t=", home)
         titles = set()

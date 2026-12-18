@@ -83,14 +83,26 @@ def validate():
             check(not re.search(r'non[\s-]*small|nsclc',it['title'],re.I),'Small cell subtype mismatch')
         counts['fdaNotices']+=1
     check(not any('Peer-reviewed journal' in f.read_text(encoding='utf8') for f in ROOT.glob('*.html')), 'Unsupported peer review label')
+    if __package__:
+        from . import safety_checks
+    else:
+        import safety_checks
+    counts.update(safety_checks.run(types))
     return dict(counts)
 
 def run_checks():
     stats=validate()
+    if __package__:
+        from . import safety_checks
+    else:
+        import safety_checks
+    stale=safety_checks.freshness()
+    if stale:
+        print('::warning title=Stale sources::'+', '.join(stale[:20]))
     subprocess.run([sys.executable,'-B','-m','unittest','discover','-s','scripts','-p','test_*.py'],cwd=ROOT,check=True)
     for test in sorted((ROOT/'scripts').glob('test_*.*js')):
         subprocess.run(['node',str(test)],cwd=ROOT,check=True)
-    return {'checked':datetime.now(timezone.utc).isoformat(timespec="seconds"),'checks':'passed','counts':stats}
+    return {'checked':datetime.now(timezone.utc).isoformat(timespec="seconds"),'checks':'passed','counts':stats,'stale':stale}
 
 if __name__=='__main__':
     print(json.dumps(run_checks(),indent=2))

@@ -1,0 +1,4237 @@
+{
+ "version": "1.0.0",
+ "note": "Curated inputs for scripts/registry.py. Names here are search inputs and cross-checks only. Identifiers are taken solely from the official terminology services and stored in data/registry/diseases.json after verification.",
+ "groups": [
+  {
+   "id": "brain",
+   "label": "Brain and spinal cord tumors"
+  },
+  {
+   "id": "leukemia",
+   "label": "Leukemias"
+  },
+  {
+   "id": "lymphoma",
+   "label": "Lymphomas"
+  },
+  {
+   "id": "myeloma",
+   "label": "Myeloma and related plasma cell disorders"
+  },
+  {
+   "id": "myeloid",
+   "label": "Myelodysplastic and myeloproliferative neoplasms"
+  },
+  {
+   "id": "blood",
+   "label": "Bone marrow failure and other blood disorders"
+  },
+  {
+   "id": "histiocytic",
+   "label": "Histiocytic disorders"
+  },
+  {
+   "id": "thoracic",
+   "label": "Lung and chest cancers"
+  },
+  {
+   "id": "breast",
+   "label": "Breast cancer"
+  },
+  {
+   "id": "digestive",
+   "label": "Digestive system cancers"
+  },
+  {
+   "id": "gu",
+   "label": "Kidney, bladder, prostate and testicular cancers"
+  },
+  {
+   "id": "gyn",
+   "label": "Gynecologic cancers"
+  },
+  {
+   "id": "headneck",
+   "label": "Head, neck and thyroid cancers"
+  },
+  {
+   "id": "skin",
+   "label": "Skin cancers"
+  },
+  {
+   "id": "sarcoma",
+   "label": "Bone and soft tissue sarcomas"
+  },
+  {
+   "id": "endocrine",
+   "label": "Endocrine and neuroendocrine tumors"
+  },
+  {
+   "id": "childsolid",
+   "label": "Other childhood solid tumors"
+  },
+  {
+   "id": "hereditary",
+   "label": "Hereditary cancer syndromes"
+  }
+ ],
+ "diagnoses": [
+  {
+   "key": "acute-lymphoblastic-leukemia-all",
+   "label": "Acute Lymphoblastic Leukemia (ALL)",
+   "group": "leukemia",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Acute Lymphoblastic Leukemia",
+    "acute lymphocytic leukemia",
+    "acute lymphoblastic leukaemia"
+   ],
+   "abbreviations": [
+    "ALL"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "acute-myeloid-leukemia-aml"
+   ],
+   "populationVariantOf": [
+    "childhood-acute-lymphoblastic-leukemia-all"
+   ],
+   "ncitNames": [
+    "Adult Acute Lymphoblastic Leukemia",
+    "Acute Lymphoblastic Leukemia"
+   ],
+   "meshNames": [
+    "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "acute-myeloid-leukemia-aml",
+   "label": "Acute Myeloid Leukemia (AML)",
+   "group": "leukemia",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Acute Myeloid Leukemia",
+    "acute myelogenous leukemia",
+    "acute myeloid leukaemia"
+   ],
+   "abbreviations": [
+    "AML"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "acute-lymphoblastic-leukemia-all"
+   ],
+   "populationVariantOf": [
+    "childhood-acute-myeloid-leukemia-aml"
+   ],
+   "ncitNames": [
+    "Adult Acute Myeloid Leukemia",
+    "Acute Myeloid Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Myeloid, Acute"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "adrenocortical-carcinoma",
+   "label": "Adrenocortical Carcinoma",
+   "group": "endocrine",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Adrenocortical Carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-adrenocortical-carcinoma"
+   ],
+   "ncitNames": [
+    "Adrenocortical Carcinoma"
+   ],
+   "meshNames": [
+    "Adrenocortical Carcinoma"
+   ],
+   "morphologyCheck": [
+    [
+     8370,
+     8370
+    ]
+   ]
+  },
+  {
+   "key": "adult-bone-marrow-failure-syndromes",
+   "label": "Adult Bone Marrow Failure Syndromes",
+   "group": "blood",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Adult Bone Marrow Failure Syndromes",
+    "bone marrow failure"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "bone-marrow-failure-in-children"
+   ],
+   "ncitNames": [
+    "Bone Marrow Failure Syndrome",
+    "Bone Marrow Failure"
+   ],
+   "meshNames": [
+    "Bone Marrow Failure Disorders"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "anal-cancer",
+   "label": "Anal Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Anal Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Anal Carcinoma",
+    "Anal Cancer"
+   ],
+   "meshNames": [
+    "Anus Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "biliary-cancer",
+   "label": "Biliary Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Biliary Cancer",
+    "biliary tract cancer",
+    "cholangiocarcinoma",
+    "gallbladder cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Biliary Tract Carcinoma",
+    "Malignant Biliary Tract Neoplasm"
+   ],
+   "meshNames": [
+    "Biliary Tract Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "bladder-cancer",
+   "label": "Bladder Cancer",
+   "group": "gu",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Bladder Cancer",
+    "bladder carcinoma",
+    "urothelial carcinoma of the bladder"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Bladder Carcinoma",
+    "Bladder Cancer"
+   ],
+   "meshNames": [
+    "Urinary Bladder Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "bone-cancer-osteosarcoma",
+   "label": "Bone Cancer (Osteosarcoma)",
+   "group": "sarcoma",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Bone Cancer",
+    "osteosarcoma",
+    "bone cancer",
+    "osteogenic sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-osteosarcoma"
+   ],
+   "ncitNames": [
+    "Osteosarcoma"
+   ],
+   "meshNames": [
+    "Osteosarcoma",
+    "Bone Neoplasms"
+   ],
+   "morphologyCheck": [
+    [
+     9180,
+     9195
+    ]
+   ]
+  },
+  {
+   "key": "bone-marrow-failure-in-children",
+   "label": "Bone Marrow Failure in Children",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Bone Marrow Failure in Children",
+    "bone marrow failure"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "adult-bone-marrow-failure-syndromes"
+   ],
+   "ncitNames": [
+    "Inherited Bone Marrow Failure Syndrome",
+    "Bone Marrow Failure Syndrome"
+   ],
+   "meshNames": [
+    "Bone Marrow Failure Disorders"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "brain-tumors",
+   "label": "Brain Tumors",
+   "group": "brain",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Brain Tumors",
+    "brain tumor",
+    "brain tumour",
+    "glioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Brain Neoplasm"
+   ],
+   "meshNames": [
+    "Brain Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "breast-cancer",
+   "label": "Breast Cancer",
+   "group": "breast",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Breast Cancer",
+    "breast carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Breast Carcinoma",
+    "Breast Cancer"
+   ],
+   "meshNames": [
+    "Breast Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "cervical-cancer",
+   "label": "Cervical Cancer",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Cervical Cancer",
+    "cervical carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Cervical Carcinoma",
+    "Cervical Cancer"
+   ],
+   "meshNames": [
+    "Uterine Cervical Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-acute-lymphoblastic-leukemia-all",
+   "label": "Childhood Acute Lymphoblastic Leukemia (ALL)",
+   "group": "leukemia",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Acute Lymphoblastic Leukemia",
+    "Acute Lymphoblastic Leukemia",
+    "acute lymphocytic leukemia",
+    "acute lymphoblastic leukaemia"
+   ],
+   "abbreviations": [
+    "ALL"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-acute-myeloid-leukemia-aml"
+   ],
+   "populationVariantOf": [
+    "acute-lymphoblastic-leukemia-all"
+   ],
+   "ncitNames": [
+    "Childhood Acute Lymphoblastic Leukemia",
+    "Pediatric Acute Lymphoblastic Leukemia",
+    "Acute Lymphoblastic Leukemia"
+   ],
+   "meshNames": [
+    "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-acute-myeloid-leukemia-aml",
+   "label": "Childhood Acute Myeloid Leukemia (AML)",
+   "group": "leukemia",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Acute Myeloid Leukemia",
+    "Acute Myeloid Leukemia",
+    "acute myelogenous leukemia",
+    "acute myeloid leukaemia"
+   ],
+   "abbreviations": [
+    "AML"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-acute-lymphoblastic-leukemia-all"
+   ],
+   "populationVariantOf": [
+    "acute-myeloid-leukemia-aml"
+   ],
+   "ncitNames": [
+    "Childhood Acute Myeloid Leukemia",
+    "Pediatric Acute Myeloid Leukemia",
+    "Acute Myeloid Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Myeloid, Acute"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-adamantinoma",
+   "label": "Childhood Adamantinoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Adamantinoma",
+    "Adamantinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Adamantinoma",
+    "Pediatric Adamantinoma",
+    "Adamantinoma"
+   ],
+   "meshNames": [
+    "Adamantinoma"
+   ],
+   "morphologyCheck": [
+    [
+     9261,
+     9261
+    ]
+   ]
+  },
+  {
+   "key": "childhood-adrenal-tumors",
+   "label": "Childhood Adrenal Tumors",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Adrenal Tumors",
+    "adrenal tumor",
+    "adrenal tumour",
+    "adrenal gland neoplasm",
+    "adrenocortical tumor",
+    "adrenocortical carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Adrenal Tumors",
+    "Pediatric Adrenal Tumors",
+    "Adrenal Tumors"
+   ],
+   "meshNames": [
+    "Adrenal Gland Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-adrenocortical-carcinoma",
+   "label": "Childhood Adrenocortical Carcinoma",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Adrenocortical Carcinoma",
+    "Adrenocortical Carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-adrenal-tumors"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "adrenocortical-carcinoma"
+   ],
+   "ncitNames": [
+    "Childhood Adrenocortical Carcinoma",
+    "Pediatric Adrenocortical Carcinoma",
+    "Adrenocortical Carcinoma"
+   ],
+   "meshNames": [
+    "Adrenocortical Carcinoma"
+   ],
+   "morphologyCheck": [
+    [
+     8370,
+     8370
+    ]
+   ]
+  },
+  {
+   "key": "childhood-alveolar-soft-part-sarcoma-asps",
+   "label": "Childhood Alveolar Soft Part Sarcoma (ASPS)",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Alveolar Soft Part Sarcoma",
+    "Alveolar Soft Part Sarcoma"
+   ],
+   "abbreviations": [
+    "ASPS"
+   ],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Alveolar Soft Part Sarcoma",
+    "Pediatric Alveolar Soft Part Sarcoma",
+    "Alveolar Soft Part Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma, Alveolar Soft Part"
+   ],
+   "morphologyCheck": [
+    [
+     9581,
+     9581
+    ]
+   ]
+  },
+  {
+   "key": "childhood-anaplastic-astrocytoma",
+   "label": "Childhood Anaplastic Astrocytoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Anaplastic Astrocytoma",
+    "Anaplastic Astrocytoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-astrocytoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Anaplastic Astrocytoma",
+    "Pediatric Anaplastic Astrocytoma",
+    "Anaplastic Astrocytoma"
+   ],
+   "meshNames": [
+    "Astrocytoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-anaplastic-large-cell-lymphoma",
+   "label": "Childhood Anaplastic Large Cell Lymphoma",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Anaplastic Large Cell Lymphoma",
+    "Anaplastic Large Cell Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Anaplastic Large Cell Lymphoma",
+    "Pediatric Anaplastic Large Cell Lymphoma",
+    "Anaplastic Large Cell Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Large-Cell, Anaplastic"
+   ],
+   "morphologyCheck": [
+    [
+     9714,
+     9715
+    ]
+   ]
+  },
+  {
+   "key": "childhood-angiosarcoma",
+   "label": "Childhood Angiosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Angiosarcoma",
+    "Angiosarcoma",
+    "hemangiosarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Angiosarcoma",
+    "Pediatric Angiosarcoma",
+    "Angiosarcoma"
+   ],
+   "meshNames": [
+    "Hemangiosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     9120,
+     9120
+    ]
+   ]
+  },
+  {
+   "key": "childhood-aplastic-anemia",
+   "label": "Childhood Aplastic Anemia",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Aplastic Anemia",
+    "Aplastic Anemia"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "bone-marrow-failure-in-children"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Aplastic Anemia",
+    "Pediatric Aplastic Anemia",
+    "Aplastic Anemia"
+   ],
+   "meshNames": [
+    "Anemia, Aplastic"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-astrocytoma",
+   "label": "Childhood Astrocytoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Astrocytoma",
+    "Astrocytoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-oligodendroglioma"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Astrocytoma",
+    "Pediatric Astrocytoma",
+    "Astrocytoma"
+   ],
+   "meshNames": [
+    "Astrocytoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
+   "label": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Atypical Teratoid Rhabdoid Tumor",
+    "Atypical Teratoid Rhabdoid Tumor",
+    "atypical teratoid/rhabdoid tumor",
+    "AT/RT"
+   ],
+   "abbreviations": [
+    "ATRT"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-malignant-rhabdoid-tumor-mrt"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Atypical Teratoid Rhabdoid Tumor",
+    "Pediatric Atypical Teratoid Rhabdoid Tumor",
+    "Atypical Teratoid Rhabdoid Tumor"
+   ],
+   "meshNames": [
+    "Rhabdoid Tumor"
+   ],
+   "morphologyCheck": [
+    [
+     9508,
+     9508
+    ]
+   ]
+  },
+  {
+   "key": "childhood-burkitt-lymphoma",
+   "label": "Childhood Burkitt Lymphoma",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Burkitt Lymphoma",
+    "Burkitt Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Burkitt Lymphoma",
+    "Pediatric Burkitt Lymphoma",
+    "Burkitt Lymphoma"
+   ],
+   "meshNames": [
+    "Burkitt Lymphoma"
+   ],
+   "morphologyCheck": [
+    [
+     9687,
+     9687
+    ],
+    [
+     9826,
+     9826
+    ]
+   ]
+  },
+  {
+   "key": "childhood-carcinoid-tumors",
+   "label": "Childhood Carcinoid Tumors",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Carcinoid Tumors",
+    "carcinoid tumor",
+    "neuroendocrine tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-neuroendocrine-tumors-nets"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "gastrointestinal-carcinoid-tumors"
+   ],
+   "ncitNames": [
+    "Childhood Carcinoid Tumors",
+    "Pediatric Carcinoid Tumors",
+    "Carcinoid Tumors"
+   ],
+   "meshNames": [
+    "Carcinoid Tumor"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-carney-triad",
+   "label": "Childhood Carney Triad",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Carney Triad",
+    "Carney Triad",
+    "Carney's triad"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Carney Triad",
+    "Pediatric Carney Triad",
+    "Carney Triad"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-chondrosarcoma",
+   "label": "Childhood Chondrosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Chondrosarcoma",
+    "Chondrosarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Chondrosarcoma",
+    "Pediatric Chondrosarcoma",
+    "Chondrosarcoma"
+   ],
+   "meshNames": [
+    "Chondrosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     9220,
+     9243
+    ]
+   ]
+  },
+  {
+   "key": "childhood-choroid-plexus-tumor",
+   "label": "Childhood Choroid Plexus Tumor",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Choroid Plexus Tumor",
+    "Choroid Plexus Tumor",
+    "choroid plexus carcinoma",
+    "choroid plexus papilloma",
+    "choroid plexus tumour",
+    "choroid plexus tumors",
+    "choroid plexus neoplasm"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Choroid Plexus Tumor",
+    "Pediatric Choroid Plexus Tumor",
+    "Choroid Plexus Tumor"
+   ],
+   "meshNames": [
+    "Choroid Plexus Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-chronic-myeloid-leukemia-cml",
+   "label": "Childhood Chronic Myeloid Leukemia (CML)",
+   "group": "leukemia",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Chronic Myeloid Leukemia",
+    "Chronic Myeloid Leukemia",
+    "chronic myelogenous leukemia"
+   ],
+   "abbreviations": [
+    "CML"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "chronic-myelogenous-leukemia-cml"
+   ],
+   "ncitNames": [
+    "Childhood Chronic Myeloid Leukemia",
+    "Pediatric Chronic Myeloid Leukemia",
+    "Chronic Myeloid Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-craniopharyngioma",
+   "label": "Childhood Craniopharyngioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Craniopharyngioma",
+    "Craniopharyngioma",
+    "craniopharyngiomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Craniopharyngioma",
+    "Pediatric Craniopharyngioma",
+    "Craniopharyngioma"
+   ],
+   "meshNames": [
+    "Craniopharyngioma"
+   ],
+   "morphologyCheck": [
+    [
+     9350,
+     9352
+    ]
+   ]
+  },
+  {
+   "key": "childhood-desmoid-tumors",
+   "label": "Childhood Desmoid Tumors",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Desmoid Tumors",
+    "desmoid tumor",
+    "desmoid-type fibromatosis",
+    "aggressive fibromatosis"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Desmoid Tumors",
+    "Pediatric Desmoid Tumors",
+    "Desmoid Tumors"
+   ],
+   "meshNames": [
+    "Fibromatosis, Aggressive"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-diffuse-intrinsic-pontine-glioma",
+   "label": "Childhood Diffuse Intrinsic Pontine Glioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Diffuse Intrinsic Pontine Glioma",
+    "Diffuse Intrinsic Pontine Glioma",
+    "DIPG",
+    "diffuse midline glioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Diffuse Intrinsic Pontine Glioma"
+   ],
+   "meshNames": [
+    "Diffuse Intrinsic Pontine Glioma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-diffuse-large-b-cell-lymphoma",
+   "label": "Childhood Diffuse Large B-cell Lymphoma",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Diffuse Large B-cell Lymphoma",
+    "Diffuse Large B-cell Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Diffuse Large B-cell Lymphoma",
+    "Pediatric Diffuse Large B-cell Lymphoma",
+    "Diffuse Large B-cell Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Large B-Cell, Diffuse"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-dysembryoplastic-neuroepithelial-tumor",
+   "label": "Childhood Dysembryoplastic Neuroepithelial Tumor",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Dysembryoplastic Neuroepithelial Tumor",
+    "dysembryoplastic neuroepithelial tumor",
+    "dysembryoplastic neuroepithelial tumour",
+    "dysembryoplastic neuroepithelial tumors",
+    "dysembryoplastic neuroepithelial tumours",
+    "DNET"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Dysembryoplastic Neuroepithelial Tumor",
+    "Pediatric Dysembryoplastic Neuroepithelial Tumor",
+    "Dysembryoplastic Neuroepithelial Tumor"
+   ],
+   "meshNames": [],
+   "morphologyCheck": [
+    [
+     9413,
+     9413
+    ]
+   ]
+  },
+  {
+   "key": "childhood-ependymoma",
+   "label": "Childhood Ependymoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Ependymoma",
+    "Ependymoma",
+    "ependymomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Ependymoma",
+    "Pediatric Ependymoma",
+    "Ependymoma"
+   ],
+   "meshNames": [
+    "Ependymoma"
+   ],
+   "morphologyCheck": [
+    [
+     9383,
+     9396
+    ]
+   ]
+  },
+  {
+   "key": "childhood-ewing-sarcoma",
+   "label": "Childhood Ewing Sarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Ewing Sarcoma",
+    "Ewing Sarcoma",
+    "Ewing's sarcoma",
+    "Ewing tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "ewing-sarcoma"
+   ],
+   "ncitNames": [
+    "Childhood Ewing Sarcoma",
+    "Pediatric Ewing Sarcoma",
+    "Ewing Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma, Ewing"
+   ],
+   "morphologyCheck": [
+    [
+     9260,
+     9260
+    ],
+    [
+     9364,
+     9365
+    ]
+   ]
+  },
+  {
+   "key": "childhood-fibrosarcoma",
+   "label": "Childhood Fibrosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Fibrosarcoma",
+    "Fibrosarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Fibrosarcoma",
+    "Pediatric Fibrosarcoma",
+    "Fibrosarcoma"
+   ],
+   "meshNames": [
+    "Fibrosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     8810,
+     8815
+    ]
+   ]
+  },
+  {
+   "key": "childhood-ganglioglioma",
+   "label": "Childhood Ganglioglioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Ganglioglioma",
+    "Ganglioglioma",
+    "gangliogliomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Ganglioglioma",
+    "Pediatric Ganglioglioma",
+    "Ganglioglioma"
+   ],
+   "meshNames": [
+    "Ganglioglioma"
+   ],
+   "morphologyCheck": [
+    [
+     9505,
+     9505
+    ]
+   ]
+  },
+  {
+   "key": "childhood-germ-cell-tumor-of-the-brain",
+   "label": "Childhood Germ Cell Tumor of the Brain",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Germ Cell Tumor of the Brain",
+    "intracranial germ cell tumor",
+    "CNS germ cell tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-germ-cell-tumors"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Central Nervous System Germ Cell Tumor",
+    "Central Nervous System Germ Cell Tumor"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-germ-cell-tumors",
+   "label": "Childhood Germ Cell Tumors",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Germ Cell Tumors",
+    "Germ Cell Tumors"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Germ Cell Tumors",
+    "Pediatric Germ Cell Tumors",
+    "Germ Cell Tumors"
+   ],
+   "meshNames": [
+    "Neoplasms, Germ Cell and Embryonal"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-germinoma",
+   "label": "Childhood Germinoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Germinoma",
+    "Germinoma",
+    "dysgerminoma",
+    "seminoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-germ-cell-tumor-of-the-brain"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Germinoma",
+    "Pediatric Germinoma",
+    "Germinoma"
+   ],
+   "meshNames": [
+    "Germinoma"
+   ],
+   "morphologyCheck": [
+    [
+     9060,
+     9064
+    ]
+   ]
+  },
+  {
+   "key": "childhood-glioblastoma-multiforme",
+   "label": "Childhood Glioblastoma Multiforme",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Glioblastoma Multiforme",
+    "Glioblastoma Multiforme",
+    "glioblastoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Glioblastoma Multiforme",
+    "Pediatric Glioblastoma Multiforme",
+    "Glioblastoma Multiforme"
+   ],
+   "meshNames": [
+    "Glioblastoma"
+   ],
+   "morphologyCheck": [
+    [
+     9440,
+     9445
+    ]
+   ]
+  },
+  {
+   "key": "childhood-gliomatosis-cerebri",
+   "label": "Childhood Gliomatosis Cerebri",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Gliomatosis Cerebri",
+    "Gliomatosis Cerebri"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Gliomatosis Cerebri",
+    "Pediatric Gliomatosis Cerebri",
+    "Gliomatosis Cerebri"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
+   "label": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)",
+   "group": "histiocytic",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Hemophagocytic Lymphohistiocytosis",
+    "Hemophagocytic Lymphohistiocytosis",
+    "HLH",
+    "hemophagocytic syndrome"
+   ],
+   "abbreviations": [
+    "HLH"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Hemophagocytic Lymphohistiocytosis"
+   ],
+   "meshNames": [
+    "Lymphohistiocytosis, Hemophagocytic"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-hepatoblastoma",
+   "label": "Childhood Hepatoblastoma",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Hepatoblastoma",
+    "Hepatoblastoma",
+    "hepatoblastomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-hepatocellular-carcinoma"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Hepatoblastoma",
+    "Pediatric Hepatoblastoma",
+    "Hepatoblastoma"
+   ],
+   "meshNames": [
+    "Hepatoblastoma"
+   ],
+   "morphologyCheck": [
+    [
+     8970,
+     8970
+    ]
+   ]
+  },
+  {
+   "key": "childhood-hepatocellular-carcinoma",
+   "label": "Childhood Hepatocellular Carcinoma",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Hepatocellular Carcinoma",
+    "Hepatocellular Carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-hepatoblastoma"
+   ],
+   "populationVariantOf": [
+    "hepatocellular-carcinoma-hcc"
+   ],
+   "ncitNames": [
+    "Childhood Hepatocellular Carcinoma",
+    "Pediatric Hepatocellular Carcinoma",
+    "Hepatocellular Carcinoma"
+   ],
+   "meshNames": [
+    "Carcinoma, Hepatocellular"
+   ],
+   "morphologyCheck": [
+    [
+     8170,
+     8175
+    ]
+   ]
+  },
+  {
+   "key": "childhood-hodgkin-lymphoma",
+   "label": "Childhood Hodgkin Lymphoma",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Hodgkin Lymphoma",
+    "Hodgkin Lymphoma",
+    "Hodgkin disease",
+    "Hodgkin's lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-non-hodgkin-lymphoma-nhl",
+    "rare-childhood-non-hodgkin-lymphomas"
+   ],
+   "populationVariantOf": [
+    "hodgkin-lymphoma"
+   ],
+   "ncitNames": [
+    "Childhood Hodgkin Lymphoma",
+    "Pediatric Hodgkin Lymphoma",
+    "Hodgkin Lymphoma"
+   ],
+   "meshNames": [
+    "Hodgkin Disease"
+   ],
+   "morphologyCheck": [
+    [
+     9650,
+     9667
+    ]
+   ]
+  },
+  {
+   "key": "childhood-immune-thrombocytopenia-itp",
+   "label": "Childhood Immune Thrombocytopenia (ITP)",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Immune Thrombocytopenia",
+    "Immune Thrombocytopenia",
+    "immune thrombocytopenic purpura",
+    "idiopathic thrombocytopenic purpura"
+   ],
+   "abbreviations": [
+    "ITP"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Immune Thrombocytopenia",
+    "Immune Thrombocytopenia"
+   ],
+   "meshNames": [
+    "Purpura, Thrombocytopenic, Idiopathic"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-langerhans-cell-histiocytosis-lch",
+   "label": "Childhood Langerhans Cell Histiocytosis (LCH)",
+   "group": "histiocytic",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Langerhans Cell Histiocytosis",
+    "Langerhans Cell Histiocytosis",
+    "LCH"
+   ],
+   "abbreviations": [
+    "LCH"
+   ],
+   "narrowerThan": [
+    "histiocytosis"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Langerhans Cell Histiocytosis",
+    "Langerhans Cell Histiocytosis"
+   ],
+   "meshNames": [
+    "Histiocytosis, Langerhans-Cell"
+   ],
+   "morphologyCheck": [
+    [
+     9751,
+     9754
+    ]
+   ]
+  },
+  {
+   "key": "childhood-leiomyosarcoma",
+   "label": "Childhood Leiomyosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Leiomyosarcoma",
+    "Leiomyosarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Leiomyosarcoma",
+    "Pediatric Leiomyosarcoma",
+    "Leiomyosarcoma"
+   ],
+   "meshNames": [
+    "Leiomyosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     8890,
+     8896
+    ]
+   ]
+  },
+  {
+   "key": "childhood-liposarcoma",
+   "label": "Childhood Liposarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Liposarcoma",
+    "Liposarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Liposarcoma",
+    "Pediatric Liposarcoma",
+    "Liposarcoma"
+   ],
+   "meshNames": [
+    "Liposarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     8850,
+     8858
+    ]
+   ]
+  },
+  {
+   "key": "childhood-low-grade-gliomas",
+   "label": "Childhood Low-Grade Gliomas",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Low-Grade Gliomas",
+    "low-grade glioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Low-Grade Gliomas",
+    "Pediatric Low-Grade Gliomas",
+    "Low-Grade Gliomas"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-lymphoblastic-lymphoma",
+   "label": "Childhood Lymphoblastic Lymphoma",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Lymphoblastic Lymphoma",
+    "Lymphoblastic Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Lymphoblastic Lymphoma",
+    "Pediatric Lymphoblastic Lymphoma",
+    "Lymphoblastic Lymphoma"
+   ],
+   "meshNames": [
+    "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-malignant-fibrous-histiocytoma-mfh",
+   "label": "Childhood Malignant Fibrous Histiocytoma (MFH)",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Malignant Fibrous Histiocytoma",
+    "malignant fibrous histiocytoma",
+    "undifferentiated pleomorphic sarcoma"
+   ],
+   "abbreviations": [
+    "MFH"
+   ],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Undifferentiated Pleomorphic Sarcoma",
+    "Undifferentiated Pleomorphic Sarcoma"
+   ],
+   "meshNames": [
+    "Histiocytoma, Malignant Fibrous"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-malignant-rhabdoid-tumor-mrt",
+   "label": "Childhood Malignant Rhabdoid Tumor (MRT)",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Malignant Rhabdoid Tumor",
+    "Malignant Rhabdoid Tumor",
+    "extracranial rhabdoid tumor",
+    "rhabdoid tumor of the kidney"
+   ],
+   "abbreviations": [
+    "MRT"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-atypical-teratoid-rhabdoid-tumor-atrt"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Malignant Rhabdoid Tumor",
+    "Pediatric Malignant Rhabdoid Tumor",
+    "Malignant Rhabdoid Tumor"
+   ],
+   "meshNames": [
+    "Rhabdoid Tumor"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-medulloblastoma",
+   "label": "Childhood Medulloblastoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Medulloblastoma",
+    "Medulloblastoma",
+    "medulloblastomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Medulloblastoma",
+    "Pediatric Medulloblastoma",
+    "Medulloblastoma"
+   ],
+   "meshNames": [
+    "Medulloblastoma"
+   ],
+   "morphologyCheck": [
+    [
+     9470,
+     9478
+    ]
+   ]
+  },
+  {
+   "key": "childhood-melanoma",
+   "label": "Childhood Melanoma",
+   "group": "skin",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Melanoma",
+    "Melanoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "melanoma"
+   ],
+   "ncitNames": [
+    "Childhood Melanoma",
+    "Pediatric Melanoma",
+    "Melanoma"
+   ],
+   "meshNames": [
+    "Melanoma"
+   ],
+   "morphologyCheck": [
+    [
+     8720,
+     8790
+    ]
+   ]
+  },
+  {
+   "key": "childhood-meningioma",
+   "label": "Childhood Meningioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Meningioma",
+    "Meningioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Meningioma",
+    "Pediatric Meningioma",
+    "Meningioma"
+   ],
+   "meshNames": [
+    "Meningioma"
+   ],
+   "morphologyCheck": [
+    [
+     9530,
+     9539
+    ]
+   ]
+  },
+  {
+   "key": "childhood-multiple-endocrine-neoplasia-men",
+   "label": "Childhood Multiple Endocrine Neoplasia (MEN)",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Multiple Endocrine Neoplasia",
+    "Multiple Endocrine Neoplasia"
+   ],
+   "abbreviations": [
+    "MEN"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Multiple Endocrine Neoplasia",
+    "Pediatric Multiple Endocrine Neoplasia",
+    "Multiple Endocrine Neoplasia"
+   ],
+   "meshNames": [
+    "Multiple Endocrine Neoplasia"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-myelodysplastic-syndrome-mds",
+   "label": "Childhood Myelodysplastic Syndrome (MDS)",
+   "group": "myeloid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Myelodysplastic Syndrome",
+    "Myelodysplastic Syndrome"
+   ],
+   "abbreviations": [
+    "MDS"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "myelodysplastic-syndromes-mds"
+   ],
+   "ncitNames": [
+    "Childhood Myelodysplastic Syndrome",
+    "Pediatric Myelodysplastic Syndrome",
+    "Myelodysplastic Syndrome"
+   ],
+   "meshNames": [
+    "Myelodysplastic Syndromes"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-nasopharyngeal-carcinoma",
+   "label": "Childhood Nasopharyngeal Carcinoma",
+   "group": "headneck",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Nasopharyngeal Carcinoma",
+    "Nasopharyngeal Carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Nasopharyngeal Carcinoma",
+    "Pediatric Nasopharyngeal Carcinoma",
+    "Nasopharyngeal Carcinoma"
+   ],
+   "meshNames": [
+    "Nasopharyngeal Carcinoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-neuroblastoma",
+   "label": "Childhood Neuroblastoma",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Neuroblastoma",
+    "Neuroblastoma",
+    "neuroblastomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Neuroblastoma",
+    "Pediatric Neuroblastoma",
+    "Neuroblastoma"
+   ],
+   "meshNames": [
+    "Neuroblastoma"
+   ],
+   "morphologyCheck": [
+    [
+     9490,
+     9500
+    ]
+   ]
+  },
+  {
+   "key": "childhood-neuroendocrine-tumors-nets",
+   "label": "Childhood Neuroendocrine Tumors (NETs)",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Neuroendocrine Tumors",
+    "neuroendocrine tumor",
+    "neuroendocrine neoplasm"
+   ],
+   "abbreviations": [
+    "NETs"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Neuroendocrine Tumors",
+    "Pediatric Neuroendocrine Tumors",
+    "Neuroendocrine Tumors"
+   ],
+   "meshNames": [
+    "Neuroendocrine Tumors"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-non-hodgkin-lymphoma-nhl",
+   "label": "Childhood Non-Hodgkin Lymphoma (NHL)",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Non-Hodgkin Lymphoma",
+    "Non-Hodgkin Lymphoma"
+   ],
+   "abbreviations": [
+    "NHL"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-hodgkin-lymphoma"
+   ],
+   "populationVariantOf": [
+    "non-hodgkin-lymphoma"
+   ],
+   "ncitNames": [
+    "Childhood Non-Hodgkin Lymphoma",
+    "Pediatric Non-Hodgkin Lymphoma",
+    "Non-Hodgkin Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Non-Hodgkin"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-oligodendroglioma",
+   "label": "Childhood Oligodendroglioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Oligodendroglioma",
+    "Oligodendroglioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "childhood-astrocytoma"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Oligodendroglioma",
+    "Pediatric Oligodendroglioma",
+    "Oligodendroglioma"
+   ],
+   "meshNames": [
+    "Oligodendroglioma"
+   ],
+   "morphologyCheck": [
+    [
+     9450,
+     9460
+    ]
+   ]
+  },
+  {
+   "key": "childhood-optic-nerve-glioma",
+   "label": "Childhood Optic Nerve Glioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Optic Nerve Glioma",
+    "Optic Nerve Glioma",
+    "optic pathway glioma",
+    "optic pathway gliomas",
+    "optic nerve gliomas",
+    "optic glioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-low-grade-gliomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Optic Nerve Glioma",
+    "Pediatric Optic Nerve Glioma",
+    "Optic Nerve Glioma"
+   ],
+   "meshNames": [
+    "Optic Nerve Glioma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-osteosarcoma",
+   "label": "Childhood Osteosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Osteosarcoma",
+    "Osteosarcoma",
+    "osteosarcomas",
+    "osteogenic sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "bone-cancer-osteosarcoma"
+   ],
+   "ncitNames": [
+    "Childhood Osteosarcoma",
+    "Pediatric Osteosarcoma",
+    "Osteosarcoma"
+   ],
+   "meshNames": [
+    "Osteosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     9180,
+     9195
+    ]
+   ]
+  },
+  {
+   "key": "childhood-ovarian-tumors",
+   "label": "Childhood Ovarian Tumors",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Ovarian Tumors",
+    "ovarian tumor",
+    "ovarian germ cell tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Ovarian Tumors",
+    "Pediatric Ovarian Tumors",
+    "Ovarian Tumors"
+   ],
+   "meshNames": [
+    "Ovarian Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-pancreatic-tumors",
+   "label": "Childhood Pancreatic Tumors",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Pancreatic Tumors",
+    "pancreatic tumor",
+    "pancreatoblastoma",
+    "solid pseudopapillary neoplasm"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Pancreatic Tumors",
+    "Pediatric Pancreatic Tumors",
+    "Pancreatic Tumors"
+   ],
+   "meshNames": [
+    "Pancreatic Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
+   "label": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Peripheral Nerve Sheath Tumor",
+    "malignant peripheral nerve sheath tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Malignant Peripheral Nerve Sheath Tumor",
+    "Malignant Peripheral Nerve Sheath Tumor"
+   ],
+   "meshNames": [
+    "Neurofibrosarcoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-pheochromocytoma-and-paraganglioma-tumors",
+   "label": "Childhood Pheochromocytoma and Paraganglioma Tumors",
+   "group": "endocrine",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Pheochromocytoma and Paraganglioma Tumors",
+    "pheochromocytoma",
+    "paraganglioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "pheochromocytoma-and-paraganglioma-syndromes"
+   ],
+   "ncitNames": [
+    "Childhood Pheochromocytoma and Paraganglioma Tumors",
+    "Pediatric Pheochromocytoma and Paraganglioma Tumors",
+    "Pheochromocytoma and Paraganglioma Tumors"
+   ],
+   "meshNames": [
+    "Pheochromocytoma",
+    "Paraganglioma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-pilocytic-astrocytoma",
+   "label": "Childhood Pilocytic Astrocytoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Pilocytic Astrocytoma",
+    "Pilocytic Astrocytoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-astrocytoma",
+    "childhood-low-grade-gliomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Pilocytic Astrocytoma",
+    "Pediatric Pilocytic Astrocytoma",
+    "Pilocytic Astrocytoma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": [
+    [
+     9421,
+     9425
+    ]
+   ]
+  },
+  {
+   "key": "childhood-pleomorphic-xanthoastrocytoma",
+   "label": "Childhood Pleomorphic Xanthoastrocytoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Pleomorphic Xanthoastrocytoma",
+    "Pleomorphic Xanthoastrocytoma",
+    "pleomorphic xanthoastrocytomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-astrocytoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Pleomorphic Xanthoastrocytoma",
+    "Pediatric Pleomorphic Xanthoastrocytoma",
+    "Pleomorphic Xanthoastrocytoma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": [
+    [
+     9424,
+     9424
+    ]
+   ]
+  },
+  {
+   "key": "childhood-polycythemia",
+   "label": "Childhood Polycythemia",
+   "group": "myeloid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Polycythemia",
+    "Polycythemia"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Polycythemia",
+    "Pediatric Polycythemia",
+    "Polycythemia"
+   ],
+   "meshNames": [
+    "Polycythemia"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-primary-mediastinal-b-cell-lymphoma-pmbl",
+   "label": "Childhood Primary Mediastinal B-cell Lymphoma (PMBL)",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Primary Mediastinal B-cell Lymphoma",
+    "Primary Mediastinal B-cell Lymphoma"
+   ],
+   "abbreviations": [
+    "PMBL"
+   ],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Primary Mediastinal B-cell Lymphoma",
+    "Pediatric Primary Mediastinal B-cell Lymphoma",
+    "Primary Mediastinal B-cell Lymphoma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
+   "label": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Primitive Neuroectodermal Tumors and Pineoblastoma",
+    "pineoblastoma",
+    "primitive neuroectodermal tumor",
+    "CNS embryonal tumor"
+   ],
+   "abbreviations": [
+    "PNETs"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Central Nervous System Embryonal Tumor",
+    "Pineoblastoma"
+   ],
+   "meshNames": [
+    "Neuroectodermal Tumors, Primitive"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-retinoblastoma",
+   "label": "Childhood Retinoblastoma",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Retinoblastoma",
+    "Retinoblastoma",
+    "retinoblastomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Retinoblastoma",
+    "Pediatric Retinoblastoma",
+    "Retinoblastoma"
+   ],
+   "meshNames": [
+    "Retinoblastoma"
+   ],
+   "morphologyCheck": [
+    [
+     9510,
+     9514
+    ]
+   ]
+  },
+  {
+   "key": "childhood-rhabdomyosarcoma",
+   "label": "Childhood Rhabdomyosarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Rhabdomyosarcoma",
+    "Rhabdomyosarcoma",
+    "rhabdomyosarcomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Rhabdomyosarcoma",
+    "Pediatric Rhabdomyosarcoma",
+    "Rhabdomyosarcoma"
+   ],
+   "meshNames": [
+    "Rhabdomyosarcoma"
+   ],
+   "morphologyCheck": [
+    [
+     8900,
+     8921
+    ]
+   ]
+  },
+  {
+   "key": "childhood-schwannoma",
+   "label": "Childhood Schwannoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Schwannoma",
+    "Schwannoma",
+    "neurilemmoma",
+    "neurinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Schwannoma",
+    "Pediatric Schwannoma",
+    "Schwannoma"
+   ],
+   "meshNames": [
+    "Neurilemmoma"
+   ],
+   "morphologyCheck": [
+    [
+     9560,
+     9560
+    ]
+   ]
+  },
+  {
+   "key": "childhood-soft-tissue-sarcomas",
+   "label": "Childhood Soft Tissue Sarcomas",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Soft Tissue Sarcomas",
+    "soft tissue sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "soft-tissue-sarcoma"
+   ],
+   "ncitNames": [
+    "Childhood Soft Tissue Sarcomas",
+    "Pediatric Soft Tissue Sarcomas",
+    "Soft Tissue Sarcomas"
+   ],
+   "meshNames": [
+    "Sarcoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-spinal-cord-tumor",
+   "label": "Childhood Spinal Cord Tumor",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Spinal Cord Tumor",
+    "spinal cord tumor",
+    "spinal cord glioma",
+    "intramedullary tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Spinal Cord Tumor",
+    "Pediatric Spinal Cord Tumor",
+    "Spinal Cord Tumor"
+   ],
+   "meshNames": [
+    "Spinal Cord Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-synovial-sarcoma",
+   "label": "Childhood Synovial Sarcoma",
+   "group": "sarcoma",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Synovial Sarcoma",
+    "Synovial Sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Synovial Sarcoma",
+    "Pediatric Synovial Sarcoma",
+    "Synovial Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma, Synovial"
+   ],
+   "morphologyCheck": [
+    [
+     9040,
+     9043
+    ]
+   ]
+  },
+  {
+   "key": "childhood-tectal-glioma",
+   "label": "Childhood Tectal Glioma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Tectal Glioma",
+    "Tectal Glioma",
+    "tectal plate glioma",
+    "tectal plate tumor",
+    "tectal tumor",
+    "tectal gliomas",
+    "tectal astrocytoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-low-grade-gliomas"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Tectal Glioma",
+    "Pediatric Tectal Glioma",
+    "Tectal Glioma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-testicular-tumors",
+   "label": "Childhood Testicular Tumors",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood Testicular Tumors",
+    "testicular tumor",
+    "testicular germ cell tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Testicular Tumors",
+    "Pediatric Testicular Tumors",
+    "Testicular Tumors"
+   ],
+   "meshNames": [
+    "Testicular Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-thalamic-and-hypothalamic-astrocytoma",
+   "label": "Childhood Thalamic and Hypothalamic Astrocytoma",
+   "group": "brain",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Thalamic and Hypothalamic Astrocytoma",
+    "thalamic glioma",
+    "hypothalamic glioma",
+    "thalamic astrocytoma",
+    "hypothalamic astrocytoma",
+    "thalamic gliomas",
+    "hypothalamic gliomas",
+    "thalamic astrocytomas"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-astrocytoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Thalamic and Hypothalamic Astrocytoma",
+    "Pediatric Thalamic and Hypothalamic Astrocytoma",
+    "Thalamic and Hypothalamic Astrocytoma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-thyroid-carcinoma",
+   "label": "Childhood Thyroid Carcinoma",
+   "group": "headneck",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Thyroid Carcinoma",
+    "thyroid cancer",
+    "thyroid carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "thyroid-cancer"
+   ],
+   "ncitNames": [
+    "Childhood Thyroid Carcinoma",
+    "Pediatric Thyroid Carcinoma",
+    "Thyroid Carcinoma"
+   ],
+   "meshNames": [
+    "Thyroid Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-white-blood-cell-disorders",
+   "label": "Childhood White Blood Cell Disorders",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Childhood White Blood Cell Disorders",
+    "congenital neutropenia",
+    "white blood cell disorder"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Leukocyte Disorder"
+   ],
+   "meshNames": [],
+   "morphologyCheck": []
+  },
+  {
+   "key": "childhood-wilms-tumor",
+   "label": "Childhood Wilms Tumor",
+   "group": "childsolid",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Childhood Wilms Tumor",
+    "Wilms Tumor",
+    "nephroblastoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Wilms Tumor",
+    "Pediatric Wilms Tumor",
+    "Wilms Tumor"
+   ],
+   "meshNames": [
+    "Wilms Tumor"
+   ],
+   "morphologyCheck": [
+    [
+     8959,
+     8960
+    ]
+   ]
+  },
+  {
+   "key": "chronic-granulomatous-disease-cgd",
+   "label": "Chronic Granulomatous Disease (CGD)",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Chronic Granulomatous Disease"
+   ],
+   "abbreviations": [
+    "CGD"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Chronic Granulomatous Disease"
+   ],
+   "meshNames": [
+    "Granulomatous Disease, Chronic"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "chronic-lymphocytic-leukemia-cll",
+   "label": "Chronic Lymphocytic Leukemia (CLL)",
+   "group": "leukemia",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Chronic Lymphocytic Leukemia",
+    "chronic lymphocytic leukaemia",
+    "small lymphocytic lymphoma"
+   ],
+   "abbreviations": [
+    "CLL"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "chronic-myelogenous-leukemia-cml"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Chronic Lymphocytic Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Lymphocytic, Chronic, B-Cell"
+   ],
+   "morphologyCheck": [
+    [
+     9670,
+     9670
+    ],
+    [
+     9823,
+     9823
+    ]
+   ]
+  },
+  {
+   "key": "chronic-myelogenous-leukemia-cml",
+   "label": "Chronic Myelogenous Leukemia (CML)",
+   "group": "leukemia",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Chronic Myelogenous Leukemia",
+    "chronic myeloid leukemia",
+    "chronic myeloid leukaemia"
+   ],
+   "abbreviations": [
+    "CML"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "chronic-lymphocytic-leukemia-cll"
+   ],
+   "populationVariantOf": [
+    "childhood-chronic-myeloid-leukemia-cml"
+   ],
+   "ncitNames": [
+    "Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+    "Chronic Myelogenous Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "colon-cancer",
+   "label": "Colon Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Colon Cancer",
+    "colon carcinoma",
+    "colon adenocarcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Colon Carcinoma",
+    "Colon Cancer"
+   ],
+   "meshNames": [
+    "Colonic Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "diamond-blackfan-anemia-dba",
+   "label": "Diamond-Blackfan Anemia (DBA)",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Diamond-Blackfan Anemia"
+   ],
+   "abbreviations": [
+    "DBA"
+   ],
+   "narrowerThan": [
+    "bone-marrow-failure-in-children"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Diamond-Blackfan Anemia"
+   ],
+   "meshNames": [
+    "Anemia, Diamond-Blackfan"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "dyskeratosis-congenita-dc",
+   "label": "Dyskeratosis Congenita (DC)",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Dyskeratosis Congenita"
+   ],
+   "abbreviations": [
+    "DC"
+   ],
+   "narrowerThan": [
+    "bone-marrow-failure-in-children"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Dyskeratosis Congenita"
+   ],
+   "meshNames": [
+    "Dyskeratosis Congenita"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "egfr-mutant-lung-cancer",
+   "label": "EGFR Mutant Lung Cancer",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "state",
+   "synonyms": [
+    "EGFR Mutant Lung Cancer",
+    "EGFR-mutant lung cancer",
+    "EGFR-mutant non-small cell lung cancer",
+    "EGFR-mutant NSCLC"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "non-small-cell-lung-cancer"
+   ],
+   "exclusiveWith": [
+    "small-cell-lung-cancer"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "EGFR-Mutant Lung Non-Small Cell Carcinoma",
+    "Lung Non-Small Cell Carcinoma with EGFR Mutation"
+   ],
+   "meshNames": [
+    "Carcinoma, Non-Small-Cell Lung"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "endometrial-cancer",
+   "label": "Endometrial Cancer",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Endometrial Cancer",
+    "endometrial carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Endometrial Carcinoma",
+    "Endometrial Cancer"
+   ],
+   "meshNames": [
+    "Endometrial Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "esophageal-cancer",
+   "label": "Esophageal Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Esophageal Cancer",
+    "oesophageal cancer",
+    "esophageal carcinoma",
+    "esophageal squamous cell carcinoma",
+    "esophageal adenocarcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Esophageal Carcinoma",
+    "Esophageal Cancer"
+   ],
+   "meshNames": [
+    "Esophageal Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "ewing-sarcoma",
+   "label": "Ewing Sarcoma",
+   "group": "sarcoma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Ewing Sarcoma",
+    "Ewing's sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-ewing-sarcoma"
+   ],
+   "ncitNames": [
+    "Ewing Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma, Ewing"
+   ],
+   "morphologyCheck": [
+    [
+     9260,
+     9260
+    ],
+    [
+     9364,
+     9365
+    ]
+   ]
+  },
+  {
+   "key": "fanconi-anemia",
+   "label": "Fanconi Anemia",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Fanconi Anemia"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "bone-marrow-failure-in-children"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Fanconi Anemia"
+   ],
+   "meshNames": [
+    "Fanconi Anemia"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "follicular-lymphoma",
+   "label": "Follicular Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Follicular Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "non-hodgkin-lymphoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Follicular Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Follicular"
+   ],
+   "morphologyCheck": [
+    [
+     9690,
+     9698
+    ]
+   ]
+  },
+  {
+   "key": "gastrointestinal-carcinoid-tumors",
+   "label": "Gastrointestinal Carcinoid Tumors",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Gastrointestinal Carcinoid Tumors",
+    "gastrointestinal neuroendocrine tumor",
+    "gastrointestinal neuroendocrine tumour",
+    "gastrointestinal neuroendocrine neoplasm",
+    "small intestinal neuroendocrine tumor",
+    "midgut neuroendocrine tumor",
+    "rectal neuroendocrine tumor",
+    "appendiceal neuroendocrine tumor",
+    "gastric neuroendocrine tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-carcinoid-tumors"
+   ],
+   "ncitNames": [
+    "Digestive System Neuroendocrine Tumor, Grade 1",
+    "Gastrointestinal Carcinoid Tumor"
+   ],
+   "meshNames": [
+    "Carcinoid Tumor",
+    "Neuroendocrine Tumors"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "gastrointestinal-stromal-tumor-gist",
+   "label": "Gastrointestinal Stromal Tumor (GIST)",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Gastrointestinal Stromal Tumor",
+    "GIST"
+   ],
+   "abbreviations": [
+    "GIST"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Gastrointestinal Stromal Tumor"
+   ],
+   "meshNames": [
+    "Gastrointestinal Stromal Tumors"
+   ],
+   "morphologyCheck": [
+    [
+     8935,
+     8936
+    ]
+   ]
+  },
+  {
+   "key": "gestational-trophoblastic-disease-gtd",
+   "label": "Gestational Trophoblastic Disease (GTD)",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Gestational Trophoblastic Disease"
+   ],
+   "abbreviations": [
+    "GTD"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Gestational Trophoblastic Disease"
+   ],
+   "meshNames": [
+    "Gestational Trophoblastic Disease"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "hemolytic-disease-of-the-newborn",
+   "label": "Hemolytic Disease of the Newborn",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Hemolytic Disease of the Newborn",
+    "hemolytic disease of the newborn",
+    "hemolytic disease of the fetus and newborn",
+    "erythroblastosis fetalis"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Hemolytic Disease of the Newborn",
+    "Erythroblastosis Fetalis"
+   ],
+   "meshNames": [
+    "Erythroblastosis, Fetal"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "hepatocellular-carcinoma-hcc",
+   "label": "Hepatocellular Carcinoma (HCC)",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Hepatocellular Carcinoma",
+    "hepatocellular carcinoma"
+   ],
+   "abbreviations": [
+    "HCC"
+   ],
+   "narrowerThan": [
+    "liver-cancer"
+   ],
+   "exclusiveWith": [
+    "intrahepatic-cholangiocarcinoma-icc"
+   ],
+   "populationVariantOf": [
+    "childhood-hepatocellular-carcinoma"
+   ],
+   "ncitNames": [
+    "Hepatocellular Carcinoma"
+   ],
+   "meshNames": [
+    "Carcinoma, Hepatocellular"
+   ],
+   "morphologyCheck": [
+    [
+     8170,
+     8175
+    ]
+   ]
+  },
+  {
+   "key": "histiocytosis",
+   "label": "Histiocytosis",
+   "group": "histiocytic",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Histiocytosis"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Histiocytosis"
+   ],
+   "meshNames": [
+    "Histiocytosis"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "hodgkin-lymphoma",
+   "label": "Hodgkin Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Hodgkin Lymphoma",
+    "Hodgkin disease",
+    "Hodgkin's lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "non-hodgkin-lymphoma"
+   ],
+   "populationVariantOf": [
+    "childhood-hodgkin-lymphoma"
+   ],
+   "ncitNames": [
+    "Adult Hodgkin Lymphoma",
+    "Hodgkin Lymphoma"
+   ],
+   "meshNames": [
+    "Hodgkin Disease"
+   ],
+   "morphologyCheck": [
+    [
+     9650,
+     9667
+    ]
+   ]
+  },
+  {
+   "key": "intrahepatic-cholangiocarcinoma-icc",
+   "label": "Intrahepatic Cholangiocarcinoma (ICC)",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Intrahepatic Cholangiocarcinoma"
+   ],
+   "abbreviations": [
+    "ICC"
+   ],
+   "narrowerThan": [
+    "liver-cancer",
+    "biliary-cancer"
+   ],
+   "exclusiveWith": [
+    "hepatocellular-carcinoma-hcc"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Intrahepatic Cholangiocarcinoma"
+   ],
+   "meshNames": [
+    "Cholangiocarcinoma"
+   ],
+   "morphologyCheck": [
+    [
+     8160,
+     8160
+    ]
+   ]
+  },
+  {
+   "key": "juvenile-myelomonocytic-leukemia-jmml",
+   "label": "Juvenile Myelomonocytic Leukemia (JMML)",
+   "group": "leukemia",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Juvenile Myelomonocytic Leukemia",
+    "JMML"
+   ],
+   "abbreviations": [
+    "JMML"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Juvenile Myelomonocytic Leukemia"
+   ],
+   "meshNames": [
+    "Leukemia, Myelomonocytic, Juvenile"
+   ],
+   "morphologyCheck": [
+    [
+     9946,
+     9946
+    ]
+   ]
+  },
+  {
+   "key": "kaposi-sarcoma",
+   "label": "Kaposi Sarcoma",
+   "group": "skin",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Kaposi Sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Kaposi Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma, Kaposi"
+   ],
+   "morphologyCheck": [
+    [
+     9140,
+     9140
+    ]
+   ]
+  },
+  {
+   "key": "kidney-cancer",
+   "label": "Kidney Cancer",
+   "group": "gu",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Kidney Cancer",
+    "renal cell carcinoma",
+    "kidney cancer",
+    "renal cancer",
+    "renal carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Renal Cell Carcinoma",
+    "Kidney Cancer"
+   ],
+   "meshNames": [
+    "Carcinoma, Renal Cell",
+    "Kidney Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "liver-cancer",
+   "label": "Liver Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Liver Cancer",
+    "liver cancer",
+    "hepatocellular carcinoma",
+    "hepatic cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Malignant Liver Neoplasm",
+    "Liver Cancer"
+   ],
+   "meshNames": [
+    "Liver Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "lynch-syndrome",
+   "label": "Lynch Syndrome",
+   "group": "hereditary",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Lynch Syndrome"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Lynch Syndrome"
+   ],
+   "meshNames": [
+    "Colorectal Neoplasms, Hereditary Nonpolyposis"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "mantle-cell-lymphoma",
+   "label": "Mantle Cell Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Mantle Cell Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "non-hodgkin-lymphoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Mantle Cell Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Mantle-Cell"
+   ],
+   "morphologyCheck": [
+    [
+     9673,
+     9673
+    ]
+   ]
+  },
+  {
+   "key": "marginal-zone-lymphoma",
+   "label": "Marginal Zone Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Marginal Zone Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "non-hodgkin-lymphoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Marginal Zone Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, B-Cell, Marginal Zone"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "melanoma",
+   "label": "Melanoma",
+   "group": "skin",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Melanoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-melanoma"
+   ],
+   "ncitNames": [
+    "Melanoma"
+   ],
+   "meshNames": [
+    "Melanoma"
+   ],
+   "morphologyCheck": [
+    [
+     8720,
+     8790
+    ]
+   ]
+  },
+  {
+   "key": "merkel-cell-carcinoma",
+   "label": "Merkel Cell Carcinoma",
+   "group": "skin",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Merkel Cell Carcinoma",
+    "Merkel cell"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "skin-cancer"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Merkel Cell Carcinoma"
+   ],
+   "meshNames": [
+    "Carcinoma, Merkel Cell"
+   ],
+   "morphologyCheck": [
+    [
+     8247,
+     8247
+    ]
+   ]
+  },
+  {
+   "key": "mesothelioma",
+   "label": "Mesothelioma",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Mesothelioma",
+    "malignant pleural mesothelioma",
+    "pleural mesothelioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Mesothelioma"
+   ],
+   "meshNames": [
+    "Mesothelioma, Malignant",
+    "Mesothelioma"
+   ],
+   "morphologyCheck": [
+    [
+     9050,
+     9055
+    ]
+   ]
+  },
+  {
+   "key": "mouth-oral-cavity-cancer",
+   "label": "Mouth (Oral Cavity) Cancer",
+   "group": "headneck",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Mouth Cancer",
+    "oral cavity cancer",
+    "oral cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Oral Cavity Carcinoma",
+    "Malignant Oral Cavity Neoplasm"
+   ],
+   "meshNames": [
+    "Mouth Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "multiple-myeloma",
+   "label": "Multiple Myeloma",
+   "group": "myeloma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Multiple Myeloma",
+    "plasma cell myeloma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Multiple Myeloma"
+   ],
+   "meshNames": [
+    "Multiple Myeloma"
+   ],
+   "morphologyCheck": [
+    [
+     9731,
+     9732
+    ]
+   ]
+  },
+  {
+   "key": "myelodysplastic-syndromes-mds",
+   "label": "Myelodysplastic Syndromes (MDS)",
+   "group": "myeloid",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Myelodysplastic Syndromes"
+   ],
+   "abbreviations": [
+    "MDS"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "myeloproliferative-neoplasms-mpns"
+   ],
+   "populationVariantOf": [
+    "childhood-myelodysplastic-syndrome-mds"
+   ],
+   "ncitNames": [
+    "Myelodysplastic Syndrome",
+    "Myelodysplastic Syndromes"
+   ],
+   "meshNames": [
+    "Myelodysplastic Syndromes"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "myeloproliferative-neoplasms-mpns",
+   "label": "Myeloproliferative Neoplasms (MPNs)",
+   "group": "myeloid",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Myeloproliferative Neoplasms"
+   ],
+   "abbreviations": [
+    "MPNs"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "myelodysplastic-syndromes-mds"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Myeloproliferative Neoplasm"
+   ],
+   "meshNames": [
+    "Myeloproliferative Disorders"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "non-hodgkin-lymphoma",
+   "label": "Non-Hodgkin Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Non-Hodgkin Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "hodgkin-lymphoma"
+   ],
+   "populationVariantOf": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "ncitNames": [
+    "Adult Non-Hodgkin Lymphoma",
+    "Non-Hodgkin Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Non-Hodgkin"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "non-small-cell-lung-cancer",
+   "label": "Non-Small Cell Lung Cancer",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Non-Small Cell Lung Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "small-cell-lung-cancer"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Lung Non-Small Cell Carcinoma",
+    "Non-Small Cell Lung Cancer"
+   ],
+   "meshNames": [
+    "Carcinoma, Non-Small-Cell Lung"
+   ],
+   "morphologyCheck": [
+    [
+     8010,
+     8040
+    ],
+    [
+     8046,
+     8046
+    ],
+    [
+     8050,
+     8576
+    ]
+   ]
+  },
+  {
+   "key": "nut-carcinoma",
+   "label": "NUT Carcinoma",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "NUT Carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "NUT Carcinoma"
+   ],
+   "meshNames": [],
+   "morphologyCheck": [
+    [
+     8023,
+     8023
+    ]
+   ]
+  },
+  {
+   "key": "ovarian-cancer",
+   "label": "Ovarian Cancer",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Ovarian Cancer",
+    "ovarian carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Ovarian Carcinoma",
+    "Ovarian Cancer"
+   ],
+   "meshNames": [
+    "Ovarian Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "pancreatic-cancer",
+   "label": "Pancreatic Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Pancreatic Cancer",
+    "pancreatic ductal adenocarcinoma",
+    "pancreatic carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Pancreatic Carcinoma",
+    "Pancreatic Cancer"
+   ],
+   "meshNames": [
+    "Pancreatic Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "penile-cancer",
+   "label": "Penile Cancer",
+   "group": "gu",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Penile Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Penile Carcinoma",
+    "Penile Cancer"
+   ],
+   "meshNames": [
+    "Penile Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "pheochromocytoma-and-paraganglioma-syndromes",
+   "label": "Pheochromocytoma and Paraganglioma Syndromes",
+   "group": "endocrine",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Pheochromocytoma and Paraganglioma Syndromes",
+    "pheochromocytoma",
+    "paraganglioma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-pheochromocytoma-and-paraganglioma-tumors"
+   ],
+   "ncitNames": [
+    "Pheochromocytoma",
+    "Paraganglioma"
+   ],
+   "meshNames": [
+    "Pheochromocytoma",
+    "Paraganglioma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "prostate-cancer",
+   "label": "Prostate Cancer",
+   "group": "gu",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Prostate Cancer",
+    "prostate carcinoma",
+    "prostate adenocarcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Prostate Carcinoma",
+    "Prostate Cancer"
+   ],
+   "meshNames": [
+    "Prostatic Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "rare-childhood-non-hodgkin-lymphomas",
+   "label": "Rare Childhood Non-Hodgkin Lymphomas",
+   "group": "lymphoma",
+   "population": "pediatric",
+   "specificity": "category",
+   "synonyms": [
+    "Rare Childhood Non-Hodgkin Lymphomas",
+    "non-Hodgkin lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "childhood-non-hodgkin-lymphoma-nhl"
+   ],
+   "exclusiveWith": [
+    "childhood-hodgkin-lymphoma"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Childhood Non-Hodgkin Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, Non-Hodgkin"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "rectal-cancer",
+   "label": "Rectal Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Rectal Cancer",
+    "rectal carcinoma",
+    "rectal adenocarcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Rectal Carcinoma",
+    "Rectal Cancer"
+   ],
+   "meshNames": [
+    "Rectal Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "relapsed-childhood-acute-lymphoblastic-leukemia-all",
+   "label": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
+   "group": "leukemia",
+   "population": "pediatric",
+   "specificity": "state",
+   "synonyms": [
+    "Relapsed Childhood Acute Lymphoblastic Leukemia",
+    "relapsed acute lymphoblastic leukemia",
+    "refractory acute lymphoblastic leukemia"
+   ],
+   "abbreviations": [
+    "ALL"
+   ],
+   "narrowerThan": [
+    "childhood-acute-lymphoblastic-leukemia-all"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Recurrent Childhood Acute Lymphoblastic Leukemia",
+    "Recurrent Acute Lymphoblastic Leukemia"
+   ],
+   "meshNames": [
+    "Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "salivary-gland-cancer",
+   "label": "Salivary Gland Cancer",
+   "group": "headneck",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Salivary Gland Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Salivary Gland Carcinoma",
+    "Malignant Salivary Gland Neoplasm"
+   ],
+   "meshNames": [
+    "Salivary Gland Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "shwachman-diamond-syndrome-sds",
+   "label": "Shwachman-Diamond Syndrome (SDS)",
+   "group": "blood",
+   "population": "pediatric",
+   "specificity": "disease",
+   "synonyms": [
+    "Shwachman-Diamond Syndrome"
+   ],
+   "abbreviations": [
+    "SDS"
+   ],
+   "narrowerThan": [
+    "bone-marrow-failure-in-children"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Shwachman-Diamond Syndrome"
+   ],
+   "meshNames": [
+    "Shwachman-Diamond Syndrome"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "sickle-cell-disease",
+   "label": "Sickle Cell Disease",
+   "group": "blood",
+   "population": "all-ages",
+   "specificity": "disease",
+   "synonyms": [
+    "Sickle Cell Disease",
+    "sickle cell anemia",
+    "sickle cell anaemia"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Sickle Cell Disease"
+   ],
+   "meshNames": [
+    "Anemia, Sickle Cell"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "skin-cancer",
+   "label": "Skin Cancer",
+   "group": "skin",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Skin Cancer",
+    "skin cancer",
+    "basal cell carcinoma",
+    "cutaneous squamous cell carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Malignant Skin Neoplasm",
+    "Skin Cancer"
+   ],
+   "meshNames": [
+    "Skin Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "small-cell-lung-cancer",
+   "label": "Small Cell Lung Cancer",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Small Cell Lung Cancer",
+    "small cell lung carcinoma",
+    "SCLC"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [
+    "egfr-mutant-lung-cancer",
+    "non-small-cell-lung-cancer"
+   ],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Lung Small Cell Carcinoma",
+    "Small Cell Lung Cancer"
+   ],
+   "meshNames": [
+    "Small Cell Lung Carcinoma"
+   ],
+   "morphologyCheck": [
+    [
+     8041,
+     8045
+    ]
+   ]
+  },
+  {
+   "key": "soft-tissue-sarcoma",
+   "label": "Soft Tissue Sarcoma",
+   "group": "sarcoma",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Soft Tissue Sarcoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-soft-tissue-sarcomas"
+   ],
+   "ncitNames": [
+    "Soft Tissue Sarcoma"
+   ],
+   "meshNames": [
+    "Sarcoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "stomach-gastric-cancer",
+   "label": "Stomach (Gastric) Cancer",
+   "group": "digestive",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Stomach Cancer",
+    "gastric cancer",
+    "stomach cancer",
+    "gastric carcinoma",
+    "gastric adenocarcinoma"
+   ],
+   "abbreviations": [
+    "Gastric"
+   ],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Gastric Carcinoma",
+    "Gastric Cancer"
+   ],
+   "meshNames": [
+    "Stomach Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "systemic-mastocytosis",
+   "label": "Systemic Mastocytosis",
+   "group": "myeloid",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Systemic Mastocytosis"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Systemic Mastocytosis"
+   ],
+   "meshNames": [
+    "Mastocytosis, Systemic"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "t-cell-lymphoma",
+   "label": "T-Cell Lymphoma",
+   "group": "lymphoma",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "T-Cell Lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [
+    "non-hodgkin-lymphoma"
+   ],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "T-Cell Non-Hodgkin Lymphoma",
+    "T-Cell Lymphoma"
+   ],
+   "meshNames": [
+    "Lymphoma, T-Cell"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "testicular-cancer",
+   "label": "Testicular Cancer",
+   "group": "gu",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Testicular Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Malignant Testicular Neoplasm",
+    "Testicular Cancer"
+   ],
+   "meshNames": [
+    "Testicular Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "thalassemia",
+   "label": "Thalassemia",
+   "group": "blood",
+   "population": "all-ages",
+   "specificity": "disease",
+   "synonyms": [
+    "Thalassemia"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Thalassemia"
+   ],
+   "meshNames": [
+    "Thalassemia"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "throat-laryngeal-cancer",
+   "label": "Throat (Laryngeal) Cancer",
+   "group": "headneck",
+   "population": "adult",
+   "specificity": "category",
+   "synonyms": [
+    "Throat Cancer",
+    "laryngeal cancer",
+    "throat cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Laryngeal Carcinoma",
+    "Malignant Laryngeal Neoplasm"
+   ],
+   "meshNames": [
+    "Laryngeal Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "thymoma-thymic-malignancies",
+   "label": "Thymoma/Thymic Malignancies",
+   "group": "thoracic",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Thymoma/Thymic Malignancies",
+    "thymoma",
+    "thymic carcinoma",
+    "thymic epithelial tumor"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Thymoma",
+    "Thymic Carcinoma"
+   ],
+   "meshNames": [
+    "Thymoma"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "thyroid-cancer",
+   "label": "Thyroid Cancer",
+   "group": "headneck",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Thyroid Cancer",
+    "thyroid carcinoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [
+    "childhood-thyroid-carcinoma"
+   ],
+   "ncitNames": [
+    "Thyroid Gland Carcinoma",
+    "Thyroid Cancer"
+   ],
+   "meshNames": [
+    "Thyroid Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "vaginal-cancer",
+   "label": "Vaginal Cancer",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Vaginal Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Vaginal Carcinoma",
+    "Vaginal Cancer"
+   ],
+   "meshNames": [
+    "Vaginal Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "vulvar-cancer",
+   "label": "Vulvar Cancer",
+   "group": "gyn",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Vulvar Cancer"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Vulvar Carcinoma",
+    "Vulvar Cancer"
+   ],
+   "meshNames": [
+    "Vulvar Neoplasms"
+   ],
+   "morphologyCheck": []
+  },
+  {
+   "key": "waldenstrom-s-macroglobulinemia",
+   "label": "Waldenström's Macroglobulinemia",
+   "group": "myeloma",
+   "population": "adult",
+   "specificity": "disease",
+   "synonyms": [
+    "Waldenström's Macroglobulinemia",
+    "Waldenstrom macroglobulinemia",
+    "Waldenström macroglobulinemia",
+    "lymphoplasmacytic lymphoma"
+   ],
+   "abbreviations": [],
+   "narrowerThan": [],
+   "exclusiveWith": [],
+   "populationVariantOf": [],
+   "ncitNames": [
+    "Waldenstrom Macroglobulinemia"
+   ],
+   "meshNames": [
+    "Waldenstrom Macroglobulinemia"
+   ],
+   "morphologyCheck": [
+    [
+     9671,
+     9671
+    ],
+    [
+     9761,
+     9761
+    ]
+   ]
+  }
+ ]
+}

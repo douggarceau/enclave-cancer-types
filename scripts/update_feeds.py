@@ -7,8 +7,13 @@ and merges them into feeds/<slug>.json, newest first, keeping the latest 80 item
 Every item is a real record with its own title, date and source link.
 Uses only the Python standard library.
 """
-import json, os, sys, time, urllib.parse, urllib.request
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
+
+if __package__:
+    from . import classify as dx, controls, pubmed_signals as pms, registry
+else:
+    import classify as dx, controls, pubmed_signals as pms, registry
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TYPES = json.load(open(os.path.join(ROOT, "data", "types.json"), encoding="utf-8"))
@@ -166,6 +171,7 @@ def papers(t):
     ids = s.get("esearchresult", {}).get("idlist")
     if not isinstance(ids, list):
         raise ValueError("Invalid PubMed search result for " + t.get("k", "unknown"))
+    RAW["papers"] = RAW.get("papers", 0) + len(ids)
     if not ids:
         return []
     r = get(EUTILS + "esummary.fcgi", {"db": "pubmed", "id": ",".join(ids), "retmode": "json", **NCBI}, pubmed=True).get("result", {})
@@ -193,27 +199,43 @@ def papers(t):
 
 OPEN = {"RECRUITING"}
 _adult_filter_supported = True
+_mesh_fields_supported = True
+RAW = {}  # records each source returned this run, for the circuit breaker
 
 
 def _trial_query(t, extra, size, with_loc):
-    global _adult_filter_supported
+    global _adult_filter_supported, _mesh_fields_supported
     fields = "NCTId,BriefTitle,OverallStatus,LastUpdatePostDate,StudyFirstPostDate,StdAge,MinimumAge,MaximumAge" + (",LocationCountry,LocationState,LocationStatus" if with_loc else "")
-    if t.get("direct"):
-        fields += ",Condition"
+    fields += ",Condition" + (",ConditionMeshTerm" if _mesh_fields_supported else "")
     params = {"query.cond": _query_terms(t, registry=True), "sort": "LastUpdatePostDate:desc", "pageSize": size, "fields": fields, **extra}
     if pediatric_topic(t):
         params["aggFilters"] = "ages:child"
     elif adult_only(t) and _adult_filter_supported:
         params["aggFilters"] = "ages:adult older"
     endpoint = "https://clinicaltrials.gov/api/v2/studies"
-    try:
-        reply = get(endpoint, params)
-    except urllib.error.HTTPError as exc:
-        # Explicit adult-eligibility checks below still apply if coarse filtering fails.
-        if exc.code != 400 or not adult_only(t) or "aggFilters" not in params:
-            raise
-        reply = get(endpoint, {k: v for k, v in params.items() if k != "aggFilters"})
-        _adult_filter_supported = False
+    # Fallbacks for a refused request: drop the coarse adult filter (explicit age checks
+    # below still apply), then the optional condition MeSH field, then both.
+    variants = [params]
+    if "aggFilters" in params and adult_only(t):
+        variants.append({k: v for k, v in params.items() if k != "aggFilters"})
+    if ",ConditionMeshTerm" in params["fields"]:
+        plain = dict(params, fields=params["fields"].replace(",ConditionMeshTerm", ""))
+        variants.append(plain)
+        if "aggFilters" in plain and adult_only(t):
+            variants.append({k: v for k, v in plain.items() if k != "aggFilters"})
+    reply = None
+    for n, variant in enumerate(variants):
+        try:
+            reply = get(endpoint, variant)
+        except urllib.error.HTTPError as exc:
+            if exc.code != 400 or n == len(variants) - 1:
+                raise
+            continue
+        if "aggFilters" in params and "aggFilters" not in variant:
+            _adult_filter_supported = False
+        if ",ConditionMeshTerm" in params["fields"] and ",ConditionMeshTerm" not in variant["fields"]:
+            _mesh_fields_supported = False
+        break
     if not isinstance(reply.get("studies"), list):
         raise ValueError("Invalid trial response for " + t.get("k", "unknown"))
     return reply["studies"]
@@ -240,6 +262,8 @@ def trials(t):
             continue
         age = p.get("eligibilityModule") or {}
         conditions = (p.get("conditionsModule") or {}).get("conditions") or []
+        cmesh = [m.get("term") for m in ((s.get("derivedSection") or {}).get("conditionBrowseModule") or {}).get("meshes") or []
+                 if isinstance(m, dict) and m.get("term")]
         if any(_topic_pattern(t, "reject", c) for c in conditions):
             continue
         condition = next((c for c in conditions if _topic_pattern(t, "direct", c)), "")
@@ -267,7 +291,9 @@ def trials(t):
             item["matchedCondition"] = condition
             item["meta"] += " · Registered condition: " + condition
         if feed_item_allowed(t, item):
+            item["_signals"] = {"title": title, "conditions": conditions[:12], "mesh": cmesh, "signals": bool(conditions)}
             out.append(item)
+    RAW["trials"] = RAW.get("trials", 0) + len(studies)
     return out
 
 
@@ -847,6 +873,11 @@ def assign_fda(item):
         def contains(s):
             return any(" " + term + " " in s for term in terms)
         if contains(title) and contains(indication):
+            # Registry subtype protection: drop the topic if the notice names an exclusive
+            # sibling (e.g. non-small cell for small cell) or mentions it only in an exclusion.
+            verdict = dx.classify(dx.registry(), key, {"title": item["title"], "abstract": item.get("meta", ""), "signals": True})
+            if verdict["rule"] in ("subtype-protection", "subtype-conflict", "context"):
+                continue
             item["topics"].append(key)
     return item
 
@@ -1094,8 +1125,14 @@ def build_paperinfo(budget=900):
         for i in f.get("items", []):
             if i.get("kind") != "paper":
                 continue
-            x = dict(info.get(i["id"][5:]) or i.get("x") or {"pt": []})
+            prior = i.get("x") or {}
+            x = dict(info.get(i["id"][5:]) or prior or {"pt": []})
             x.pop("oa", None)
+            for keep in ("ev", "cn"):  # evidence grade and linked notices from the classification step
+                if keep in prior:
+                    x[keep] = prior[keep]
+            if any(n.get("t") in ("Retraction", "Partial retraction") for n in x.get("cn", [])) and "Retracted Publication" not in x.get("pt", []):
+                x["pt"] = list(x.get("pt", [])) + ["Retracted Publication"]
             doi = (i.get("c") or {}).get("doi", "").strip().lower()
             if not x.get("pmc") and doi and (cache.get(doi) or {}).get("u"):
                 x["oa"] = cache[doi]["u"]
@@ -1231,7 +1268,7 @@ def build_experts(budget=1500):
         if os.path.exists(path):
             with open(path, encoding="utf-8") as stream:
                 old = json.load(stream)
-            if _age_days(old.get("fetched", "")) < 30 and old.get("v", 0) >= 3:
+            if _age_days(old.get("fetched", "")) < 30 and old.get("v", 0) >= 4:
                 continue
         if time.time() - t0 > budget:
             break
@@ -1251,6 +1288,19 @@ def build_experts(budget=1500):
             total = int(s.get("esearchresult", {}).get("count", 0) or 0)
             people = {}
             records = _expert_pubmed_records(ids) if ids else []
+            fetched = len(records)
+            reg = dx.registry()
+            screened = []
+            for art in records:
+                pmid = art.findtext("MedlineCitation/PMID") or ""
+                sig = pms.one(art)
+                if not sig:
+                    continue
+                verdict = dx.classify(reg, t["k"], {"title": sig["title"], "abstract": sig["abstract"], "keywords": sig["keywords"],
+                                                    "mesh": sig["mesh"], "checkTags": sig["checkTags"], "signals": True})
+                if verdict["decision"] == "accept" and not any(n["t"] in ("Retraction", "Partial retraction") for n in sig["notices"]):
+                    screened.append(art)
+            records = screened
             if records:
                 for art in records:
                     pmid = art.findtext(".//PMID") or ""
@@ -1290,7 +1340,8 @@ def build_experts(budget=1500):
                 out.append({"name": p["fore"] + " " + p["last"], "n": p["n"], "senior": p["senior"], "aff": p["aff"], "orcid": p["orcid"] or "",
                             "url": "https://pubmed.ncbi.nlm.nih.gov/?term=" + urllib.parse.quote(f'{p["last"]} {p["init"] or p["fore"][:1]}[au] AND {term}')})
             with open(path, "w", encoding="utf-8") as stream:
-                json.dump({"fetched": _now(), "v": 3, "type": t["n"], "papers": len(records), "requested": len(ids), "total": total, "years": 3, "items": out},
+                json.dump({"fetched": _now(), "v": 4, "type": t["n"], "papers": len(records), "screenedOut": fetched - len(records),
+                           "registry": reg.version, "requested": len(ids), "total": total, "years": 3, "items": out},
                           stream, ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:
@@ -1351,6 +1402,10 @@ def build_top5():
             x = i.get("x") or {}
             if set(x.get("pt", [])) & {"Retracted Publication", "Retraction of Publication", "Expression of Concern", "Preprint", "Editorial", "Comment", "Letter", "News", "Published Erratum"}:
                 continue
+            if any(n.get("t") in ("Retraction", "Partial retraction", "Expression of concern") for n in x.get("cn", [])):
+                continue
+            if (x.get("ev") or {}).get("g") in ("Laboratory or animal study", "Case report", "Commentary or letter"):
+                continue
             age = (today - datetime.strptime(i["date"], "%Y-%m-%d").date()).days
             if age > 7:
                 continue
@@ -1394,7 +1449,7 @@ def run_steps(only=None):
                 for topic in TYPES:
                     with open(os.path.join(FEEDS, "experts", topic["k"] + ".json"), encoding="utf-8") as f:
                         saved = json.load(f)
-                    if saved.get("v", 0) < 3 or _age_days(saved.get("fetched", "")) >= 30:
+                    if saved.get("v", 0) < 4 or _age_days(saved.get("fetched", "")) >= 30:
                         outdated.append(topic["k"])
                 results[fn]["pending"] = outdated
             print(label + ":", value)
@@ -1405,12 +1460,188 @@ def run_steps(only=None):
     return results
 
 
+def build_original():
+    """Data for Version 2 (Original Enclave, /original/) from the same verified feeds."""
+    reg = dx.registry()
+    out_dir = os.path.join(FEEDS, "original")
+    os.makedirs(out_dir, exist_ok=True)
+    names = {t["k"]: t["n"] for t in TYPES}
+    groups = []
+    for g in reg.doc["groups"]:
+        kids = sorted((d["key"] for d in reg.doc["diagnoses"] if d["group"] == g["id"]), key=lambda k: names[k].lower())
+        groups.append({"id": g["id"], "label": g["label"], "children": [{"id": k, "label": names[k]} for k in kids]})
+    merged, stamps = {}, []
+    for t in TYPES:
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if not os.path.exists(path):
+            continue
+        feed = json.load(open(path, encoding="utf-8"))
+        stamps.append(feed.get("updated", ""))
+        group = reg.by_key[t["k"]]["group"]
+        for i in feed.get("items", []):
+            n = merged.get(i["id"])
+            if n is None:
+                x = i.get("x") or {}
+                retracted = "Retracted Publication" in x.get("pt", []) or any(c.get("t") in ("Retraction", "Partial retraction") for c in x.get("cn", []))
+                concern = any(c.get("t") == "Expression of concern" for c in x.get("cn", []))
+                if i["kind"] == "paper":
+                    c = i.get("c") or {}
+                    au = c.get("au") or []
+                    who = (au[0] + (" … " + au[-1] if len(au) > 1 else "")) if au else ""
+                    n = {"date": i["date"], "kind": "paper", "trial": False, "title": i["title"], "url": i["url"],
+                         "label": (x.get("ev") or {}).get("g") or "Journal article", "source": c.get("j") or "PubMed",
+                         "summary": " · ".join(v for v in (who, "PMID " + i["id"][5:]) if v),
+                         "limits": " ".join((x.get("ev") or {}).get("l") or []), "channels": ["papers"], "topics": []}
+                    if retracted:
+                        n["flag"] = "Retracted"
+                    elif concern:
+                        n["flag"] = "Expression of concern"
+                else:
+                    meta = i.get("meta", "")
+                    n = {"date": i["date"], "kind": "trial", "trial": True, "title": i["title"], "url": i["url"],
+                         "label": i.get("label") or "Trial update", "source": i["id"][4:],
+                         "summary": meta.split(" · ", 1)[1] if " · " in meta else meta,
+                         "channels": ["trials"] + (["recruiting"] if i.get("st") == "RECRUITING" else []), "topics": []}
+                merged[i["id"]] = n
+            for k in (group, t["k"]):
+                if k not in n["topics"]:
+                    n["topics"].append(k)
+    items = sorted(merged.values(), key=lambda n: (n["date"], n["url"]), reverse=True)
+    for n in items:
+        if not n.get("limits"):
+            n.pop("limits", None)
+    directory = json.load(open(os.path.join(ROOT, "data", "directory.json"), encoding="utf-8"))
+    sites = []
+    for c in directory.get("centers", []):
+        sites.append({"name": c["n"], "city": c.get("city", ""), "region": c.get("st", ""), "country": c.get("country", "United States"),
+                      "kind": "Research lab" if c.get("researchOnly") else "Care & research",
+                      "source": "NCI-designated cancer center (" + c.get("type", "") + ")", "url": c["url"]})
+    for c in directory.get("intl", []):
+        sites.append({"name": c["n"], "city": c.get("city", ""), "region": "", "country": c.get("country", ""),
+                      "kind": "Pediatric program" if c.get("ped") else "Care & research", "source": "International cancer center", "url": c["url"]})
+    sites = [x for x in sites if controls.link_allowed(x["url"]) or x["url"].startswith("https://")]
+    updated = max(stamps) if stamps else _now()
+    patient.save(os.path.join(out_dir, "topics.json"), {"registry": reg.version, "groups": groups})
+    with open(os.path.join(out_dir, "latest.json"), "w", encoding="utf-8") as f:
+        json.dump({"updated": updated, "registry": reg.version, "sources": {"PubMed": updated, "ClinicalTrials.gov": updated},
+                   "items": items}, f, ensure_ascii=False, separators=(",", ":"))
+    patient.save(os.path.join(out_dir, "sites.json"), {"updated": updated, "items": sites})
+    return len(items)
+
+
+def pubmed_signals(pmids):
+    """Abstracts, MeSH terms, keywords, publication types and linked notices for each PMID."""
+    found = {}
+    pmids = sorted(set(pmids))
+    for n in range(0, len(pmids), 200):
+        batch = pmids[n:n + 200]
+        for attempt in range(3):
+            try:
+                wait = 0.4 - (time.time() - _last[0])
+                if wait > 0:
+                    time.sleep(wait)
+                body = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(batch), "retmode": "xml", **NCBI}).encode()
+                req = urllib.request.Request(EUTILS + "efetch.fcgi", data=body, headers=UA)
+                _last[0] = time.time()
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    found.update(pms.parse(r.read(), batch))
+                break
+            except Exception as e:
+                print("PubMed signals", n, type(e).__name__, file=sys.stderr)
+                time.sleep(3 * (attempt + 1))
+    return found
+
+
+def _record(item, sig):
+    if item["kind"] == "trial":
+        return item.get("_signals") or {"title": item["title"], "signals": False}
+    if sig:
+        return {"title": sig["title"] or item["title"], "abstract": sig["abstract"], "keywords": sig["keywords"],
+                "mesh": sig["mesh"], "checkTags": sig["checkTags"], "signals": True}
+    return {"title": item["title"], "signals": False}
+
+
+def screen(t, items, signals, log, quarantine):
+    """Registry classification, injection, identifier, number and lifecycle checks for one feed."""
+    reg = dx.registry()
+    kept = []
+    for item in items:
+        pmid = item["id"][5:] if item["kind"] == "paper" else ""
+        sig = signals.get(pmid)
+        rec = _record(item, sig)
+        item.pop("_signals", None)
+        problem = controls.identifier_problems(item) or controls.numeric_problems(item)
+        signs = controls.injection_signs(item.get("title"), rec.get("abstract"), *(rec.get("conditions") or []))
+        if signs:
+            quarantine.append({"dx": t["k"], "id": item["id"], "title": item["title"][:200], "rule": "outside-text-instructions",
+                               "why": "text addressed to an AI or a browser: " + signs[0], "date": item["date"]})
+            log["quarantine"] += 1
+            continue
+        if problem:
+            log["invalid"] += 1
+            log["rules"]["invalid: " + problem] = log["rules"].get("invalid: " + problem, 0) + 1
+            continue
+        if item["kind"] == "trial":
+            lc_problem, note = controls.lifecycle(item)
+            if lc_problem:
+                log["invalid"] += 1
+                log["rules"]["lifecycle: " + lc_problem] = log["rules"].get("lifecycle: " + lc_problem, 0) + 1
+                continue
+            if note and note not in item["meta"]:
+                item["meta"] += " · " + note
+        if t.get("direct") and (_topic_pattern(t, "direct", item.get("title") or "") or
+                                (item.get("matchedCondition") and _topic_pattern(t, "direct", item["matchedCondition"]))):
+            rec = dict(rec, extraEvidence=["title:verified diagnosis pattern"])
+        c = dx.classify(reg, t["k"], rec)
+        log["rules"][c["decision"] + ": " + c["rule"]] = log["rules"].get(c["decision"] + ": " + c["rule"], 0) + 1
+        if c["decision"] == "quarantine":
+            quarantine.append({"dx": t["k"], "id": item["id"], "title": item["title"][:200], "rule": c["rule"],
+                               "why": c.get("why", ""), "evidence": c.get("evidence", []), "date": item["date"]})
+            log["quarantine"] += 1
+            continue
+        if c["decision"] != "accept":
+            log["reject"] += 1
+            continue
+        item["cls"] = {k: v for k, v in c.items() if k in ("v", "rule", "evidence", "ncit")}
+        if item["kind"] == "paper" and sig:
+            x = dict(item.get("x") or {"pt": []})
+            x["ev"] = pms.grade(sig["pubTypes"], sig["mesh"], sig["checkTags"], item["title"])
+            notices = [n for n in sig["notices"] if n["t"] != "Published comment"] + \
+                      [n for n in sig["notices"] if n["t"] == "Published comment"][:3]
+            if notices:
+                x["cn"] = notices
+            else:
+                x.pop("cn", None)
+            if any(n["t"] in ("Retraction", "Partial retraction") for n in notices) and "Retracted Publication" not in x.get("pt", []):
+                x["pt"] = x.get("pt", []) + ["Retracted Publication"]
+            item["x"] = x
+        log["accept"] += 1
+        kept.append(item)
+    return kept
+
+
+def stamp(path):
+    try:
+        return json.load(open(path, encoding="utf-8")).get("updated")
+    except Exception:
+        return None
+
+
 def main():
+    status_path = os.path.join(FEEDS, "_status.json")
+    previous = json.load(open(status_path, encoding="utf-8")) if os.path.exists(status_path) else {}
+    try:
+        reg_result = registry.build(budget=2400)
+    except Exception as e:
+        # The last verified registry stays in force; see data/registry/diseases.json.
+        reg_result = {"rebuilt": False, "error": type(e).__name__ + ": " + str(e)[:300]}
+        print("::warning title=Disease registry::" + reg_result["error"], file=sys.stderr)
+    dx.reset()
     removed = purge_ineligible()
     if removed:
         print("Removed outdated diagnosis/age matches:", removed)
     ok = fail = 0
-    retained = []
+    retained, candidates = [], {}
     for t in TYPES:
         path = os.path.join(FEEDS, t["k"] + ".json")
         try:
@@ -1423,6 +1654,8 @@ def main():
             print(f"FAILED {t['n']}: {e}", file=sys.stderr)
             fail += 1
             retained.append(t["k"])
+            # Keep the last published records, but re-check them against the current registry.
+            candidates[t["k"]] = ([i for i in old if feed_item_allowed(t, i)], stamp(path))
             continue
         # A stale trial can retain an outdated age range or recruitment status forever.
         # Publish only this run's trials. Retain papers screened by the current query.
@@ -1430,27 +1663,53 @@ def main():
         for i in new:
             if feed_item_allowed(t, i):
                 merged[i["id"]] = i  # newer record replaces older copy (e.g. a trial's latest update date)
-        items = sorted(merged.values(), key=lambda i: (i["date"], i["id"]), reverse=True)[:KEEP]
-        json.dump({"name": t["n"], "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "items": items},
-                  open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        candidates[t["k"]] = (list(merged.values()), None)
         ok += 1
-    print(f"Updated {ok} cancer types, {fail} failed")
-    if not ok:
-        raise RuntimeError("No diagnosis refresh succeeded")
+    print(f"Fetched {ok} cancer types, {fail} failed")
+    raw = sum(RAW.values())
+    tripped = controls.breaker(previous.get("raw", 0), raw, fail, len(TYPES))
+    if tripped or not ok:
+        # Circuit breaker: publish nothing new; every feed keeps its last verified version.
+        raise RuntimeError("Circuit breaker: " + "; ".join(tripped or ["no diagnosis refresh succeeded"]))
+    pmids = {i["id"][5:] for items, _ in candidates.values() for i in items if i["kind"] == "paper"}
+    signals = pubmed_signals(pmids)
+    print(f"PubMed indexing fetched for {len(signals)} of {len(pmids)} papers")
+    quarantine, logs = [], {}
+    for t in TYPES:
+        if t["k"] not in candidates:
+            continue
+        log = logs[t["k"]] = {"accept": 0, "reject": 0, "quarantine": 0, "invalid": 0, "rules": {}}
+        items, kept_stamp = candidates[t["k"]]
+        kept = screen(t, items, signals, log, quarantine)
+        items = sorted(kept, key=lambda i: (i["date"], i["id"]), reverse=True)[:KEEP]
+        json.dump({"name": t["n"], "updated": kept_stamp or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                   "registry": dx.registry().version, "items": items},
+                  open(os.path.join(FEEDS, t["k"] + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    quarantine.sort(key=lambda q: (q["date"], q["id"]), reverse=True)
+    patient.save(os.path.join(FEEDS, "_quarantine.json"), {"updated": _now(), "registry": dx.registry().version,
+                                                            "note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
+                                                            "items": quarantine[:2000]})
+    totals = {k: sum(l[k] for l in logs.values()) for k in ("accept", "reject", "quarantine", "invalid")}
+    patient.save(os.path.join(FEEDS, "_classification.json"), {"updated": _now(), "registry": dx.registry().version,
+                                                                "papersWithIndexing": len(signals), "papers": len(pmids),
+                                                                "totals": totals, "types": logs})
+    print("Classification:", totals)
     results = run_steps()
+    results["registry"] = {"completed": _now(), "result": reg_result}
     if __package__:
         from .validate_site import run_checks
         from . import static_pages
     else:
         from validate_site import run_checks
         import static_pages
+    results["original"] = {"result": build_original(), "completed": _now()}
     results["diagnosis_pages"] = {"result": static_pages.build(), "completed": _now()}
     checks = run_checks()
     # Missing individual lookups retain their prior files and original dates.
     # Publish an explicit failure count only after the combined tree validates.
-    status = {"updated": _now(), "types": ok, "failed": fail, "retained": retained,
-              "stages": results, "validation": checks}
-    patient.save(os.path.join(FEEDS, "_status.json"), status)
+    status = {"updated": _now(), "types": ok, "failed": fail, "retained": retained, "raw": raw,
+              "classification": totals, "stages": results, "validation": checks}
+    patient.save(status_path, status)
 
 
 if __name__ == "__main__":

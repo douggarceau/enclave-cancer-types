@@ -297,7 +297,12 @@ function ptags(i){if(i.kind!=="paper"||!i.x)return "";const pt=i.x.pt||[],t=[];
   else if(pt.some(p=>["Editorial","Comment","Letter","News"].includes(p)))t.push('<em class="ptag">Editorial or commentary</em>');
   else if(pt.includes("Published Erratum"))t.push('<em class="ptag">Correction notice</em>');
   else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">PubMed record</em>');
+  const cn=(i.x.cn||[]).map(n=>n.t);
+  if(!pt.includes("Retracted Publication")&&cn.includes("Expression of concern")&&!pt.includes("Expression of Concern"))t.push('<em class="ptag warn">Expression of concern</em>');
+  if(cn.includes("Correction")&&!pt.includes("Published Erratum"))t.push('<em class="ptag">Correction published</em>');
+  if(cn.includes("Updated version"))t.push('<em class="ptag">Updated version published</em>');
   const st=STUDY.find(([a])=>pt.includes(a));if(st)t.push('<em class="ptag">'+st[1]+'</em>');
+  else if(i.x.ev&&i.x.ev.g&&!/^(?:Research article|Retracted publication|Retraction notice|Preprint|Commentary or letter)$/.test(i.x.ev.g))t.push('<em class="ptag" title="'+esc((i.x.ev.l||[]).join(" "))+'">'+esc(i.x.ev.g)+'</em>');
   if(isTop(i))t.push('<em class="ptag top">Top journal</em>');
   return '<p class="ptags">'+t.join("")+'</p>';}
 function ftBtn(i){if(i.kind!=="paper")return "";const u=freeUrl(i),x=i.x||{};

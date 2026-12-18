@@ -34,6 +34,8 @@ FIXED = {
     "news.html": ["feeds/_pediatric.json"],
     "patients.html": ["data/types.json", "feeds/_patient_index.json", "feeds/_questions.json"],
     "privacy.html": [],
+    "corrections.html": ["data/corrections.json"],
+    "original/index.html": ["feeds/original/latest.json"],
 }
 
 def filename(slug):
@@ -198,7 +200,7 @@ def build(root=ROOT, today=None):
         records[page] = entry(old.get(page), fingerprint(content), today)
     urls = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for name, data in records.items():
-        url = BASE if name == "index.html" else BASE + name
+        url = BASE if name == "index.html" else BASE + (name[:-len("index.html")] if name.endswith("/index.html") else name)
         urls.append(f'<url><loc>{url}</loc><lastmod>{data["date"]}</lastmod></url>')
     write(root/"sitemap.xml", "\n".join(urls) + "\n</urlset>\n")
     write(state, json.dumps(records, sort_keys=True, indent=1)+"\n")
