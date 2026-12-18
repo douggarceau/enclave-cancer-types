@@ -83,7 +83,7 @@ function card(n){
   meta.append(make('strong',n.label),time);
   const tag=n.topics.find(k=>k!==topic&&diagnoses.has(k))||n.topics.find(k=>k!==topic&&labels[k]);
   if(tag)meta.append(button(labels[tag],()=>change(tag,'all'),'o-cat'));
-  if(n.flag)meta.append(make('span',n.flag,'o-flag'));
+  if(n.flag&&n.flag!==n.label)meta.append(make('span',n.flag,'o-flag'));
   const h=make('h3');h.append(link(n.title,n.url));
   a.append(meta,h);
   if(n.summary){const p=make('p',n.summary,n.trial?'o-trial':'');p.setAttribute('translate','no');a.append(p)}
