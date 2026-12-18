@@ -1,6 +1,7 @@
 {
 "name": "Childhood Ganglioglioma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT03975829",
@@ -60,7 +61,16 @@
 "minAge": "1 Year",
 "maxAge": "99 Years",
 "meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years · Registered condition: Ganglioglioma",
-"matchedCondition": "Ganglioglioma"
+"matchedCondition": "Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03919071",
@@ -122,7 +132,16 @@
 "minAge": "3 Years",
 "maxAge": "25 Years",
 "meta": "NCT03919071 · Active, not recruiting · Age range: 3 Years to 25 Years · Registered condition: Anaplastic Ganglioglioma",
-"matchedCondition": "Anaplastic Ganglioglioma"
+"matchedCondition": "Anaplastic Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42885129",
@@ -153,6 +172,23 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:gangliogliomas",
+"keyword:gangliogliomas",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -175,7 +211,17 @@
 "minAge": "6 Years",
 "maxAge": "21 Years",
 "meta": "NCT04065776 · Active, not recruiting · Age range: 6 Years to 21 Years · Registered condition: Ganglioglioma",
-"matchedCondition": "Ganglioglioma"
+"matchedCondition": "Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42725262",
@@ -204,7 +250,22 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13561472"
+"pmc": "PMC13561472",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -230,7 +291,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13559027"
+"pmc": "PMC13559027",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"keyword:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -259,7 +336,23 @@
 "pmid": "42664503"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:gangliogliomas",
+"keyword:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -288,7 +381,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13586531"
+"pmc": "PMC13586531",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"keyword:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -309,7 +418,16 @@
 "minAge": "",
 "maxAge": "18 Years",
 "meta": "NCT03115164 · Completed · Age range: up to 18 Years · Registered condition: Ganglioglioma Desmoplastics and Infantile",
-"matchedCondition": "Ganglioglioma Desmoplastics and Infantile"
+"matchedCondition": "Ganglioglioma Desmoplastics and Infantile",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:41674763",
@@ -339,7 +457,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC12888435"
+"pmc": "PMC12888435",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -368,7 +501,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12817074"
+"pmc": "PMC12817074",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"keyword:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -401,7 +550,23 @@
 "Case Reports",
 "Review"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.4103/ijpm.ijpm_742_24"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -429,7 +594,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.seizure.2026.01.002"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -459,7 +640,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12727624"
+"pmc": "PMC12727624",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -492,7 +688,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC12546447"
+"pmc": "PMC12546447",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"title:ganglioglioma",
+"keyword:ganglioglioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -513,7 +725,17 @@
 "minAge": "1 Year",
 "maxAge": "25 Years",
 "meta": "NCT01288235 · Completed · Age range: 1 Year to 25 Years · Registered condition: Ganglioglioma",
-"matchedCondition": "Ganglioglioma"
+"matchedCondition": "Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06915649",
@@ -534,7 +756,17 @@
 "minAge": "",
 "maxAge": "",
 "meta": "NCT06915649 · Study recruiting · Age range: check registry · Registered condition: Ganglioglioma",
-"matchedCondition": "Ganglioglioma"
+"matchedCondition": "Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03434262",
@@ -554,7 +786,16 @@
 "minAge": "1 Year",
 "maxAge": "39 Years",
 "meta": "NCT03434262 · Completed · Age range: 1 Year to 39 Years · Registered condition: Anaplastic Ganglioglioma",
-"matchedCondition": "Anaplastic Ganglioglioma"
+"matchedCondition": "Anaplastic Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"condition:ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02684058",
@@ -611,7 +852,16 @@
 "minAge": "12 Months",
 "maxAge": "17 Years",
 "meta": "NCT02684058 · Completed · Age range: 12 Months to 17 Years · Registered condition: Ganglioglioma",
-"matchedCondition": "Ganglioglioma"
+"matchedCondition": "Ganglioglioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27362",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ganglioglioma",
+"title:verified diagnosis pattern"
+]
+}
 }
 ]
 }

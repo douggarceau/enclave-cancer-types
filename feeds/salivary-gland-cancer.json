@@ -1,6 +1,7 @@
 {
 "name": "Salivary Gland Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07667400",
@@ -19,7 +20,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years"
+"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07964281",
@@ -38,7 +49,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07964281 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07964281 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancer",
+"condition:salivary gland carcinoma",
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43141563",
@@ -70,7 +92,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13835236"
+"pmc": "PMC13835236",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"keyword:salivary gland cancer"
+]
 }
 },
 {
@@ -139,7 +175,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00588770 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT00588770 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04249947",
@@ -164,7 +209,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04249947 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04249947 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancers",
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07815522",
@@ -183,7 +238,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07815522 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07815522 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43066752",
@@ -215,7 +280,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13869952"
+"pmc": "PMC13869952",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancer",
+"keyword:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
 }
 },
 {
@@ -247,7 +328,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43054136",
@@ -277,7 +366,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13777747"
+"pmc": "PMC13777747",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"keyword:salivary gland cancer"
+]
 }
 },
 {
@@ -297,7 +400,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00898638 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00898638 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43051593",
@@ -327,7 +438,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13856612"
+"pmc": "PMC13856612",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancer",
+"keyword:salivary gland carcinoma"
+]
 }
 },
 {
@@ -357,7 +483,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04704661 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04704661 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04576091",
@@ -384,7 +519,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04576091 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04576091 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01220583",
@@ -449,7 +593,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01220583 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT01220583 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06695845",
@@ -480,7 +632,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06695845 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06695845 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03556228",
@@ -508,7 +669,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT03556228 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT03556228 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland carcinomas",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00900419",
@@ -527,7 +697,15 @@
 ],
 "minAge": "21 Years",
 "maxAge": "90 Years",
-"meta": "NCT00900419 · Study recruiting · Age range: 21 Years to 90 Years"
+"meta": "NCT00900419 · Study recruiting · Age range: 21 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06686979",
@@ -546,7 +724,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06686979 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06686979 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland cancers",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05408845",
@@ -594,7 +781,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05408845 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05408845 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancers",
+"condition:salivary gland carcinoma",
+"condition:salivary gland carcinoma",
+"condition:salivary gland cancer"
+]
+}
 },
 {
 "id": "nct:NCT06805617",
@@ -613,7 +811,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06805617 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06805617 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancers",
+"condition:salivary gland cancer",
+"condition:salivary gland carcinoma",
+"condition:salivary gland cancer"
+]
+}
 },
 {
 "id": "nct:NCT00588185",
@@ -634,7 +843,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00588185 · Study recruiting · Age range: check registry"
+"meta": "NCT00588185 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancer"
+]
+}
 },
 {
 "id": "nct:NCT05946577",
@@ -653,7 +870,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05946577 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05946577 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01365169",
@@ -672,7 +897,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01365169 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT01365169 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland cancer"
+]
+}
 },
 {
 "id": "nct:NCT02012699",
@@ -708,7 +941,15 @@
 ],
 "minAge": "19 Years",
 "maxAge": "110 Years",
-"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years"
+"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04620187",
@@ -732,7 +973,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04620187 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04620187 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinomas",
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05483374",
@@ -755,7 +1006,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05483374 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05483374 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07507578",
@@ -774,7 +1034,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07507578 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07507578 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the salivary gland"
+]
+}
 },
 {
 "id": "nct:NCT06145308",
@@ -794,7 +1062,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT06145308 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT06145308 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07464366",
@@ -813,7 +1091,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07464366 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07464366 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland cancer",
+"condition:salivary gland carcinomas"
+]
+}
 },
 {
 "id": "nct:NCT06047236",
@@ -832,7 +1119,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06047236 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06047236 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06464198",
@@ -851,7 +1147,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06464198 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06464198 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinomas",
+"condition:salivary gland carcinoma"
+]
+}
 }
 ]
 }

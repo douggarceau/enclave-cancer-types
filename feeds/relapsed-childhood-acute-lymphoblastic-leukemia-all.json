@@ -1,6 +1,7 @@
 {
 "name": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43193727",
@@ -30,28 +31,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13873962"
+"pmc": "PMC13873962",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
 }
 },
-{
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia",
+"keyword:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06034561",
@@ -70,26 +66,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "60 Years",
-"meta": "NCT06034561 · Study recruiting · Age range: 16 Years to 60 Years"
-},
-{
-"id": "nct:NCT02650414",
-"kind": "trial",
-"title": "CD22 Redirected Autologous T Cells for ALL",
-"url": "https://clinicaltrials.gov/study/NCT02650414",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "29 Years",
-"meta": "NCT02650414 · Study recruiting · Age range: 1 Year to 29 Years"
+"meta": "NCT06034561 · Study recruiting · Age range: 16 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "pmid:43129662",
@@ -121,28 +106,23 @@
 "pt": [
 "Published Erratum"
 ],
-"pmc": "PMC13825995"
+"pmc": "PMC13825995",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT06101381",
-"kind": "trial",
-"title": "CD19-directed CAR-T Cell Therapy for R/R Acute Leukemia and Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06101381",
-"date": "2026-12-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Brazil|São Paulo"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "70 Years",
-"meta": "NCT06101381 · Study recruiting · Age range: 3 Years to 70 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia",
+"keyword:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT02091245",
@@ -169,7 +149,17 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT02091245 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT02091245 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed childhood all",
+"condition:relapsed acute lymphoblastic leukemia",
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "pmid:43074890",
@@ -199,7 +189,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13789710"
+"pmc": "PMC13789710",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia"
+]
 }
 },
 {
@@ -230,7 +234,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026021957"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:refractory acute lymphoblastic leukemia"
+]
 }
 },
 {
@@ -251,30 +269,16 @@
 ],
 "minAge": "",
 "maxAge": "80 Years",
-"meta": "NCT03326921 · Suspended · Age range: up to 80 Years"
-},
-{
-"id": "nct:NCT05292664",
-"kind": "trial",
-"title": "Venetoclax Basket Trial for High Risk Hematologic Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT05292664",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Massachusetts"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "40 Years",
-"meta": "NCT05292664 · Active, not recruiting · Age range: 1 Year to 40 Years"
+"meta": "NCT03326921 · Suspended · Age range: up to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:recurrent childhood acute lymphoblastic leukemia",
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05192889",
@@ -294,7 +298,17 @@
 ],
 "minAge": "4 Years",
 "maxAge": "30 Years",
-"meta": "NCT05192889 · Active, not recruiting · Age range: 4 Years to 30 Years"
+"meta": "NCT05192889 · Active, not recruiting · Age range: 4 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia",
+"condition:refractory acute lymphoblastic leukemia",
+"condition:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT03132454",
@@ -314,7 +328,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT03132454 · Active, not recruiting · Age range: 15 Years or older"
+"meta": "NCT03132454 · Active, not recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05334823",
@@ -343,7 +365,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "21 Years",
-"meta": "NCT05334823 · Study recruiting · Age range: 3 Years to 21 Years"
+"meta": "NCT05334823 · Study recruiting · Age range: 3 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:relapsed pediatric all",
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT03136146",
@@ -363,7 +394,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT03136146 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT03136146 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:refractory acute lymphoblastic leukemia",
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT07371403",
@@ -383,7 +423,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT07371403 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT07371403 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT07695012",
@@ -402,7 +450,15 @@
 ],
 "minAge": "5 Years",
 "maxAge": "50 Years",
-"meta": "NCT07695012 · Study recruiting · Age range: 5 Years to 50 Years"
+"meta": "NCT07695012 · Study recruiting · Age range: 5 Years to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05418088",
@@ -422,7 +478,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT05418088 · Study recruiting · Age range: 2 Years or older"
+"meta": "NCT05418088 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06847269",
@@ -441,7 +505,15 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT06847269 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT06847269 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06316856",
@@ -462,7 +534,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "70 Years",
-"meta": "NCT06316856 · Study recruiting · Age range: 1 Year to 70 Years"
+"meta": "NCT06316856 · Study recruiting · Age range: 1 Year to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06287528",
@@ -483,7 +563,16 @@
 ],
 "minAge": "17 Years",
 "maxAge": "",
-"meta": "NCT06287528 · Study recruiting · Age range: 17 Years or older"
+"meta": "NCT06287528 · Study recruiting · Age range: 17 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia",
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT07070323",
@@ -504,7 +593,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "70 Years",
-"meta": "NCT07070323 · Study recruiting · Age range: 1 Year to 70 Years"
+"meta": "NCT07070323 · Study recruiting · Age range: 1 Year to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06316427",
@@ -525,26 +622,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "70 Years",
-"meta": "NCT06316427 · Study recruiting · Age range: 1 Year to 70 Years"
-},
-{
-"id": "nct:NCT07039877",
-"kind": "trial",
-"title": "Efficacy of Low-dose Venetoclax With Itraconazole + TACL for R/R ALL Patients",
-"url": "https://clinicaltrials.gov/study/NCT07039877",
-"date": "2025-10-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Mexico|Nuevo León"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "45 Years",
-"meta": "NCT07039877 · Study recruiting · Age range: 16 Years to 45 Years"
+"meta": "NCT06316427 · Study recruiting · Age range: 1 Year to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06709469",
@@ -563,7 +649,15 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06709469 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06709469 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT06581081",
@@ -583,7 +677,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "65 Years",
-"meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years"
+"meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia",
+"condition:relapsed pediatric all"
+]
+}
 },
 {
 "id": "nct:NCT05682131",
@@ -601,7 +704,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "14 Years",
-"meta": "NCT05682131 · Study recruiting · Age range: 1 Year to 14 Years"
+"meta": "NCT05682131 · Study recruiting · Age range: 1 Year to 14 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"title:relapsed-acute lymphoblastic leukemia"
+]
+}
 }
 ]
 }

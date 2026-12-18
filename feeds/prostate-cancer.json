@@ -1,7 +1,53 @@
 {
 "name": "Prostate Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208750",
+"kind": "paper",
+"title": "Delayed Diagnosis of Leuprorelin-Associated Pituitary Apoplexy Presenting With Gastrointestinal Symptoms: A Case Report With 5-Year Follow-Up.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208750/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "IJU case reports · 2027 Jan",
+"c": {
+"au": [
+"Yoshida K",
+"Ishimura A",
+"Osada H",
+"Igarashi T",
+"Sano M",
+"Yabuki N"
+],
+"more": false,
+"j": "IJU Case Rep",
+"y": "2027 Jan",
+"v": "10",
+"i": "1",
+"p": "e70329",
+"doi": "10.1002/iju5.70329",
+"pmid": "43208750"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13880807",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:prostate cancer"
+]
+}
+},
 {
 "id": "nct:NCT07990346",
 "kind": "trial",
@@ -17,7 +63,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07990346 · Not yet recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT07990346 · Not yet recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07974525",
@@ -36,7 +91,16 @@
 ],
 "minAge": "40 Years",
 "maxAge": "75 Years",
-"meta": "NCT07974525 · Study recruiting · Age range: 40 Years to 75 Years"
+"meta": "NCT07974525 · Study recruiting · Age range: 40 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07719361",
@@ -61,7 +125,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07719361 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07719361 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"condition:prostate cancer",
+"condition:prostate cancer"
+]
+}
 },
 {
 "id": "nct:NCT07592910",
@@ -85,7 +160,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07592910 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07592910 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07424547",
@@ -110,7 +196,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07302763",
@@ -129,7 +224,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07302763 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07302763 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer"
+]
+}
 },
 {
 "id": "nct:NCT07025369",
@@ -148,7 +252,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07025369 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07025369 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate adenocarcinoma",
+"condition:prostate cancer",
+"condition:prostate cancer"
+]
+}
 },
 {
 "id": "nct:NCT06733337",
@@ -168,7 +283,17 @@
 ],
 "minAge": "0 Years",
 "maxAge": "",
-"meta": "NCT06733337 · Active, not recruiting · Age range: 0 Years or older"
+"meta": "NCT06733337 · Active, not recruiting · Age range: 0 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05850182",
@@ -187,7 +312,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05850182 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05850182 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05348876",
@@ -211,7 +346,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05348876 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05348876 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04543799",
@@ -230,26 +375,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04543799 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT03438552",
-"kind": "trial",
-"title": "Efficacy of Repeat Stereotactic Radiation in Patients With Intraprostatic Tumor Recurrence",
-"url": "https://clinicaltrials.gov/study/NCT03438552",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03438552 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04543799 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03408964",
@@ -268,7 +404,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03408964 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03408964 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07908524",
@@ -289,7 +435,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07908524 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07908524 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer"
+]
+}
 },
 {
 "id": "nct:NCT07802704",
@@ -325,7 +480,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07802704 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07802704 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07689656",
@@ -344,7 +508,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07689656 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07689656 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07569926",
@@ -366,7 +540,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07569926 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07569926 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06690970",
@@ -386,7 +570,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06690970 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06690970 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03866382",
@@ -436,7 +629,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03701581",
@@ -455,7 +656,16 @@
 ],
 "minAge": "45 Years",
 "maxAge": "75 Years",
-"meta": "NCT03701581 · Study recruiting · Age range: 45 Years to 75 Years"
+"meta": "NCT03701581 · Study recruiting · Age range: 45 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07574541",
@@ -474,7 +684,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07574541 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT07574541 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06511141",
@@ -508,7 +728,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06511141 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06511141 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00451022",
@@ -527,7 +756,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43185482",
@@ -551,7 +789,21 @@
 "pmid": "43185482"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer"
+]
 }
 },
 {
@@ -582,7 +834,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863788"
+"pmc": "PMC13863788",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer"
+]
 }
 },
 {
@@ -613,7 +879,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863550"
+"pmc": "PMC13863550",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:prostate cancer"
+]
 }
 },
 {
@@ -643,7 +923,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13865994"
+"pmc": "PMC13865994",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer",
+"keyword:prostate cancer"
+]
 }
 },
 {
@@ -674,7 +970,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13855294"
+"pmc": "PMC13855294",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:prostate cancer"
+]
 }
 },
 {
@@ -705,7 +1015,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852700"
+"pmc": "PMC13852700",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer"
+]
 }
 },
 {
@@ -735,7 +1059,22 @@
 "pmid": "43160989"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -765,7 +1104,21 @@
 "pmid": "43125952"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -795,7 +1148,21 @@
 "pmid": "43113249"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -826,7 +1193,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13814594"
+"pmc": "PMC13814594",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer"
+]
 }
 },
 {
@@ -857,7 +1239,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.36721/pjps/2026.40.15730.1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -885,7 +1283,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.36721/pjps/2026.40.15558.1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -915,7 +1329,22 @@
 "pmid": "43085641"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer"
+]
 }
 },
 {
@@ -946,7 +1375,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.canlet.2026.218991"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -976,7 +1420,21 @@
 "pmid": "43056930"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:prostate cancer"
+]
 }
 },
 {
@@ -1003,7 +1461,21 @@
 "pmid": "43044362"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+]
 }
 },
 {
@@ -1031,6 +1503,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"mesh:Prostatic Neoplasms"
 ]
 }
 },
@@ -1062,7 +1549,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13771463"
+"pmc": "PMC13771463",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer"
+]
 }
 }
 ]

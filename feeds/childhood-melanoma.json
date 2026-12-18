@@ -1,7 +1,55 @@
 {
 "name": "Childhood Melanoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207293",
+"kind": "paper",
+"title": "Mendelian Randomization Studies of Risk Factors for Malignant Melanoma: A Systematic Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207293/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Experimental dermatology · 2026 Dec",
+"c": {
+"au": [
+"Joergensen OS",
+"Roennstad VB",
+"Rohde TD",
+"Horwitz H",
+"Omland SH",
+"Heerfordt IM"
+],
+"more": false,
+"j": "Exp Dermatol",
+"y": "2026 Dec",
+"v": "35",
+"i": "12",
+"p": "",
+"doi": "10.1111/exd.70409",
+"pmid": "43207293"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+]
+}
+},
 {
 "id": "pmid:43194290",
 "kind": "paper",
@@ -31,6 +79,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
 ]
 }
 },
@@ -62,6 +125,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
 ]
 }
 },
@@ -83,7 +160,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "99 Years",
-"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years"
+"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04851119",
@@ -118,7 +204,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43181084",
@@ -146,7 +241,21 @@
 "pmid": "43181084"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+]
 }
 },
 {
@@ -177,7 +286,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863027"
+"pmc": "PMC13863027",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -207,27 +330,23 @@
 "pmid": "43162153"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07796061",
-"kind": "trial",
-"title": "Blood-Brain Barrier Disruption Using Exablate Magnetic Resonance-Guided Low Intensity Focused Ultrasound With Microbubbles in Combination With T-Cell Infusion in Patients With Newly Diagnosed Diffuse Midline Glioma (LIFT)",
-"url": "https://clinicaltrials.gov/study/NCT07796061",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "25 Years",
-"meta": "NCT07796061 · Study recruiting · Age range: 3 Years to 25 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07468357",
@@ -245,7 +364,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07468357 · Not yet recruiting · Age range: check registry"
+"meta": "NCT07468357 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04314401",
@@ -295,7 +423,15 @@
 ],
 "minAge": "13 Years",
 "maxAge": "",
-"meta": "NCT04314401 · Active, not recruiting · Age range: 13 Years or older"
+"meta": "NCT04314401 · Active, not recruiting · Age range: 13 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT02402244",
@@ -379,7 +515,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years"
+"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43150955",
@@ -410,7 +554,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13841312"
+"pmc": "PMC13841312",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma",
+"keyword:melanoma",
+"keyword:melanoma"
+]
 }
 },
 {
@@ -431,7 +592,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05770544 · Study recruiting · Age range: check registry"
+"meta": "NCT05770544 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -491,7 +661,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT03340506",
@@ -512,7 +690,16 @@
 ],
 "minAge": "9 Years",
 "maxAge": "100 Years",
-"meta": "NCT03340506 · Study recruiting · Age range: 9 Years to 100 Years"
+"meta": "NCT03340506 · Study recruiting · Age range: 9 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43139847",
@@ -541,28 +728,22 @@
 "pmid": "43139847"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07440290",
-"kind": "trial",
-"title": "DETERMINE Trial Treatment Arm 07: Dabrafenib in Combination With Trametinib in Adult, Paediatric and Teenage/Young Adult Patients With BRAF V600 Mutation-Positive Cancers.",
-"url": "https://clinicaltrials.gov/study/NCT07440290",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "",
-"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05770102",
@@ -582,7 +763,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05770102 · Study recruiting · Age range: check registry"
+"meta": "NCT05770102 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43108895",
@@ -609,7 +799,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13817522"
+"pmc": "PMC13817522",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -640,7 +844,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13796738"
+"pmc": "PMC13796738",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma",
+"abstract:melanoma",
+"abstract:melanoma"
+]
 }
 },
 {
@@ -671,7 +891,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13797508"
+"pmc": "PMC13797508",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+]
 }
 },
 {
@@ -699,6 +934,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
 ]
 }
 },
@@ -728,7 +977,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13791295"
+"pmc": "PMC13791295",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma",
+"abstract:melanoma"
+]
 }
 },
 {
@@ -756,7 +1020,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13777372"
+"pmc": "PMC13777372",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+]
 }
 },
 {
@@ -789,7 +1067,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13777319"
+"pmc": "PMC13777319",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma",
+"abstract:melanoma"
+]
 }
 },
 {
@@ -822,7 +1115,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13783268"
+"pmc": "PMC13783268",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -850,7 +1157,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13772666"
+"pmc": "PMC13772666",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -884,7 +1205,21 @@
 "Case Reports"
 ],
 "pmc": "PMC13773849",
-"emb": "2027-07-30"
+"emb": "2027-07-30",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -911,6 +1246,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
 ]
 }
 },
@@ -931,7 +1280,16 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT02775643 · Study recruiting · Age range: up to 18 Years"
+"meta": "NCT02775643 · Study recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT02332668",
@@ -963,7 +1321,16 @@
 ],
 "minAge": "6 Months",
 "maxAge": "17 Years",
-"meta": "NCT02332668 · Study recruiting · Age range: 6 Months to 17 Years"
+"meta": "NCT02332668 · Study recruiting · Age range: 6 Months to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT03093909",
@@ -982,7 +1349,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "50 Years",
-"meta": "NCT03093909 · Study recruiting · Age range: 12 Years to 50 Years"
+"meta": "NCT03093909 · Study recruiting · Age range: 12 Years to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT00040352",
@@ -1002,7 +1378,17 @@
 ],
 "minAge": "4 Weeks",
 "maxAge": "99 Years",
-"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years"
+"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05033678",
@@ -1022,7 +1408,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT05033678 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT05033678 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04792463",
@@ -1042,7 +1436,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04792463 · Study recruiting · Age range: check registry"
+"meta": "NCT04792463 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT06508775",
@@ -1062,7 +1466,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06508775 · Study recruiting · Age range: check registry"
+"meta": "NCT06508775 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04474301",
@@ -1082,27 +1496,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04474301 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT04548817",
-"kind": "trial",
-"title": "Neurocutaneous Melanocytosis Registry",
-"url": "https://clinicaltrials.gov/study/NCT04548817",
-"date": "2026-10-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New York"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT04548817 · Study recruiting · Age range: check registry"
+"meta": "NCT04474301 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07621614",
@@ -1128,39 +1532,18 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT07621614 · Study recruiting · Age range: up to 25 Years"
-},
-{
-"id": "nct:NCT06828822",
-"kind": "trial",
-"title": "CongenItal Naevus Cohort for Longitudinal Evaluation",
-"url": "https://clinicaltrials.gov/study/NCT06828822",
-"date": "2026-09-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|Alpes-Maritimes",
-"France|Bouches-du-Rhône",
-"France|Côte-d'Or",
-"France|Département Et Région d'Outre-mer",
-"France|Finistère",
-"France|Gironde",
-"France|Haute-Garonne",
-"France|Ille-et-Vilaine",
-"France|Indre-et-Loire",
-"France|Loire Atlantique",
-"France|Maine et Loire",
-"France|Meurthe-et-Moselle",
-"France|Nord",
-"France|Paris",
-"France|"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "0 Years",
-"maxAge": "24 Months",
-"meta": "NCT06828822 · Study recruiting · Age range: 0 Years to 24 Months"
+"meta": "NCT07621614 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT01772771",
@@ -1180,7 +1563,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01772771 · Study recruiting · Age range: check registry"
+"meta": "NCT01772771 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05269381",
@@ -1200,7 +1592,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 }
 ]
 }

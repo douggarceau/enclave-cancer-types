@@ -1,57 +1,8 @@
 {
 "name": "Childhood Schwannoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT04094610",
-"kind": "trial",
-"title": "A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations",
-"url": "https://clinicaltrials.gov/study/NCT04094610",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maine",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|",
-"Singapore|",
-"South Korea|Seodaemun-gu",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
-},
 {
 "id": "pmid:43184798",
 "kind": "paper",
@@ -80,37 +31,25 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.21203/rs.3.rs-10871843/v1"
-}
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
 },
-{
-"id": "nct:NCT05130866",
-"kind": "trial",
-"title": "Efficacy and Safety of REC-2282 in Patients With Progressive Neurofibromatosis Type 2 (NF2) Mutated Meningiomas",
-"url": "https://clinicaltrials.gov/study/NCT05130866",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Kansas",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|New York",
-"United States|North Carolina",
-"United States|Texas",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT05130866 · Terminated · Age range: 12 Years or older"
+"oa": "https://doi.org/10.21203/rs.3.rs-10871843/v1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannomas",
+"keyword:schwannoma",
+"keyword:schwannoma",
+"mesh:Neurilemmoma"
+]
+}
 },
 {
 "id": "nct:NCT00598351",
@@ -130,7 +69,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years"
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurilemmoma"
+]
+}
 },
 {
 "id": "pmid:43144226",
@@ -162,7 +109,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13839480"
+"pmc": "PMC13839480",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannoma",
+"keyword:schwannoma"
+]
 }
 },
 {
@@ -191,7 +153,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13835947"
+"pmc": "PMC13835947",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannoma",
+"keyword:schwannoma",
+"mesh:Neurilemmoma"
+]
 }
 },
 {
@@ -222,7 +200,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13824075"
+"pmc": "PMC13824075",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:schwannoma"
+]
 }
 },
 {
@@ -247,27 +239,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT01552434",
-"kind": "trial",
-"title": "Bevacizumab and Temsirolimus Alone or in Combination With Valproic Acid or Cetuximab in Treating Patients With Advanced or Metastatic Malignancy or Other Benign Disease",
-"url": "https://clinicaltrials.gov/study/NCT01552434",
-"date": "2026-11-05",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01552434 · Terminated · Age range: check registry"
+"meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"condition:schwannoma",
+"condition:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT07707947",
@@ -287,27 +268,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older"
-},
-{
-"id": "nct:NCT01885767",
-"kind": "trial",
-"title": "The NF Registry Sponsored by the Children's Tumor Foundation",
-"url": "https://clinicaltrials.gov/study/NCT01885767",
-"date": "2026-10-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New York"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01885767 · Study recruiting · Age range: check registry"
+"meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"condition:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT05521048",
@@ -327,7 +296,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "",
-"meta": "NCT05521048 · Active, not recruiting · Age range: 8 Years or older"
+"meta": "NCT05521048 · Active, not recruiting · Age range: 8 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT03079999",
@@ -351,7 +328,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT03079999 · Active, not recruiting · Age range: 12 Years or older"
+"meta": "NCT03079999 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannoma",
+"condition:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT07713745",
@@ -373,45 +359,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07713745 · Not yet recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT03893643",
-"kind": "trial",
-"title": "Cutaneous and Mucosal Manifestations of Neurofribromatosis Type 2 in Children Under 15",
-"url": "https://clinicaltrials.gov/study/NCT03893643",
-"date": "2026-06-29",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "0 Years",
-"maxAge": "15 Years",
-"meta": "NCT03893643 · Study recruiting · Age range: 0 Years to 15 Years"
-},
-{
-"id": "nct:NCT03050268",
-"kind": "trial",
-"title": "Familial Investigations of Childhood Cancer Predisposition",
-"url": "https://clinicaltrials.gov/study/NCT03050268",
-"date": "2026-06-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03050268 · Study recruiting · Age range: check registry"
+"meta": "NCT07713745 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"condition:schwannoma",
+"condition:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT06572475",
@@ -431,7 +388,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "100 Years",
-"meta": "NCT06572475 · Study recruiting · Age range: 16 Years to 100 Years"
+"meta": "NCT06572475 · Study recruiting · Age range: 16 Years to 100 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"condition:schwannoma"
+]
+}
 },
 {
 "id": "nct:NCT06421805",
@@ -451,7 +416,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06421805 · Study recruiting · Age range: check registry"
+"meta": "NCT06421805 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"condition:schwannoma",
+"mesh:Neurilemmoma"
+]
+}
 }
 ]
 }

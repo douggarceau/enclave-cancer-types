@@ -1,6 +1,7 @@
 {
 "name": "NUT Carcinoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT05372640",
@@ -23,7 +24,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05372640 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05372640 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"condition:nut carcinoma",
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "pmid:43156534",
@@ -52,7 +63,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13844320"
+"pmc": "PMC13844320",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"keyword:nut carcinoma"
+]
 }
 },
 {
@@ -79,31 +105,22 @@
 "pmid": "43149888"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT06943521",
-"kind": "trial",
-"title": "A Study of MT-4561 in Patients With Various Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06943521",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Michigan",
-"United States|Ohio",
-"United States|Texas",
-"Japan|Tokyo",
-"Japan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06943521 · Study recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05265429",
@@ -123,7 +140,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT05265429 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT05265429 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "pmid:43099277",
@@ -152,7 +177,22 @@
 "pmid": "43099277"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"keyword:nut carcinoma"
+]
 }
 },
 {
@@ -183,7 +223,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13843484"
+"pmc": "PMC13843484",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"keyword:nut carcinoma"
+]
 }
 },
 {
@@ -216,7 +270,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13789644"
+"pmc": "PMC13789644",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"keyword:nut carcinoma"
+]
 }
 },
 {
@@ -240,7 +309,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05019716 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05019716 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"condition:nut carcinoma",
+"condition:nut carcinoma",
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07863765",
@@ -259,7 +339,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07863765 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07863765 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"condition:nut carcinoma",
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07050186",
@@ -278,7 +368,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07050186 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07050186 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"condition:nut carcinoma",
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07459127",
@@ -298,7 +398,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07459127 · Active, not recruiting · Age range: check registry"
+"meta": "NCT07459127 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"title:nut carcinoma",
+"condition:nut carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05812027",
@@ -332,40 +441,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05812027 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT02711137",
-"kind": "trial",
-"title": "Open-Label Safety and Tolerability Study of INCB057643 in Subjects With Advanced Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT02711137",
-"date": "2025-10-21",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|North Carolina",
-"United States|Texas",
-"United States|Utah",
-"United States|Washington",
-"Belgium|",
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02711137 · Terminated · Age range: 18 Years or older"
+"meta": "NCT05812027 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C45716",
+"rule": "specific-mention",
+"evidence": [
+"condition:nut carcinoma"
+]
+}
 }
 ]
 }

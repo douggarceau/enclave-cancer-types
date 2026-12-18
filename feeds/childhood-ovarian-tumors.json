@@ -1,6 +1,7 @@
 {
 "name": "Childhood Ovarian Tumors",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07814872",
@@ -20,104 +21,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07814872 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT05564377",
-"kind": "trial",
-"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
-"url": "https://clinicaltrials.gov/study/NCT05564377",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05564377 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT04851119",
-"kind": "trial",
-"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04851119",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT07814872 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian neoplasms"
+]
+}
 },
 {
 "id": "pmid:43166430",
@@ -149,120 +61,23 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.003"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian tumor",
+"keyword:ovarian tumor"
+]
 }
-},
-{
-"id": "nct:NCT04585750",
-"kind": "trial",
-"title": "The Evaluation of PC14586 in Patients With Advanced Solid Tumors Harboring a TP53 Y220C Mutation (PYNNACLE)",
-"url": "https://clinicaltrials.gov/study/NCT04585750",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Massachusetts",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"France|Bas-Rhin",
-"France|Gironde",
-"France|Haute-Garonne",
-"France|Loire-Atlantique",
-"France|Puy-de-Dôme",
-"France|Val-de-Marne",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Bavaria",
-"Germany|Free and Hanseatic City of Hamburg",
-"Germany|North Rhine-Westphalia",
-"Italy|Lazio",
-"Italy|Lombardy",
-"Italy|Torino",
-"Italy|",
-"Singapore|",
-"South Korea|",
-"Spain|Madrid",
-"Spain|",
-"United Kingdom|Middlesex",
-"United Kingdom|Tyne and Wear"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT04314401",
-"kind": "trial",
-"title": "National Cancer Institute \"Cancer Moonshot Biobank\"",
-"url": "https://clinicaltrials.gov/study/NCT04314401",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Oklahoma",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "13 Years",
-"maxAge": "",
-"meta": "NCT04314401 · Active, not recruiting · Age range: 13 Years or older"
 },
 {
 "id": "pmid:43153575",
@@ -292,68 +107,22 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1002/uog.70407"
-}
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 },
-{
-"id": "nct:NCT03452774",
-"kind": "trial",
-"title": "SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry",
-"url": "https://clinicaltrials.gov/study/NCT03452774",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"oa": "https://doi.org/10.1002/uog.70407"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07440290",
@@ -373,7 +142,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05786716",
@@ -393,96 +170,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT05503797",
-"kind": "trial",
-"title": "A Study to Assess the Efficacy and Safety of FORE8394 in Participants With Cancer Harboring BRAF Alterations",
-"url": "https://clinicaltrials.gov/study/NCT05503797",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington",
-"United States|West Virginia",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|Aquitaine",
-"France|Bouches-du-Rhône",
-"France|Finistère",
-"France|Pays de la Loire Region",
-"France|Val-de-Marne",
-"France|",
-"France|Île-de-France Region",
-"Germany|Baden-Wurttemberg",
-"Germany|",
-"Italy|Forli-Cesena",
-"Italy|Naples",
-"Italy|",
-"Netherlands|South Holland",
-"Norway|Hordaland",
-"Norway|",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeonggido",
-"South Korea|Gyeongsangnam-do",
-"South Korea|Jeollanam-do",
-"South Korea|Seoul Teugbyeoisi",
-"South Korea|Seoul Teugbyeolsi",
-"Spain|A Coruña",
-"Spain|Valencia",
-"Spain|",
-"Sweden|Stockholm County",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "",
-"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older"
-},
-{
-"id": "nct:NCT04602377",
-"kind": "trial",
-"title": "Addition of Pembrolizumab to the Standard of Care Chemotherapy in Patient With SCCOHT",
-"url": "https://clinicaltrials.gov/study/NCT04602377",
-"date": "2026-12-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04602377 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian neoplasms"
+]
+}
 },
 {
 "id": "pmid:43085155",
@@ -512,108 +208,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejogrb.2026.115564"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:ovarian tumor"
+]
 }
-},
-{
-"id": "nct:NCT01950572",
-"kind": "trial",
-"title": "Tissue Procurement and Natural History Study of Patients With Malignant Mesothelioma",
-"url": "https://clinicaltrials.gov/study/NCT01950572",
-"date": "2026-11-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "100 Years",
-"meta": "NCT01950572 · Study recruiting · Age range: 2 Years to 100 Years"
-},
-{
-"id": "nct:NCT06295965",
-"kind": "trial",
-"title": "Clonal Hematopoiesis and Therapy-Emergent Myeloid Neoplasms in Patients With Cancers, CHANCES Study",
-"url": "https://clinicaltrials.gov/study/NCT06295965",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT06295965 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT03393962",
-"kind": "trial",
-"title": "Intervention of Ovarian Cancer With Antigen-specific Engineered Immune Effectors",
-"url": "https://clinicaltrials.gov/study/NCT03393962",
-"date": "2026-11-02",
-"label": "Trial update",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "10 Years",
-"maxAge": "80 Years",
-"meta": "NCT03393962 · Enrolling by invitation · Age range: 10 Years to 80 Years"
-},
-{
-"id": "nct:NCT03382158",
-"kind": "trial",
-"title": "International PPB/DICER1 Registry",
-"url": "https://clinicaltrials.gov/study/NCT03382158",
-"date": "2026-10-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "0 Minutes",
-"maxAge": "100 Years",
-"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years"
-},
-{
-"id": "nct:NCT01441089",
-"kind": "trial",
-"title": "Collection of Blood From Patients With Cancer, Other Tumors, or Tumor Predisposition Syndromes for Genetic Analysis",
-"url": "https://clinicaltrials.gov/study/NCT01441089",
-"date": "2026-10-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "",
-"meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older"
 },
 {
 "id": "nct:NCT06276491",
@@ -651,31 +261,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older"
-},
-{
-"id": "nct:NCT06726642",
-"kind": "trial",
-"title": "CfDNA in Hereditary And High-risk Malignancies 2",
-"url": "https://clinicaltrials.gov/study/NCT06726642",
-"date": "2026-10-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Canada|British Columbia",
-"Canada|Newfoundland and Labrador",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "90 Years",
-"meta": "NCT06726642 · Study recruiting · Age range: up to 90 Years"
+"meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian germ cell tumor"
+]
+}
 },
 {
 "id": "nct:NCT07614620",
@@ -694,7 +288,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "49 Years",
-"meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years"
+"meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian tumor"
+]
+}
 },
 {
 "id": "nct:NCT06674811",
@@ -713,47 +315,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "25 Years",
-"meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years"
-},
-{
-"id": "nct:NCT06468215",
-"kind": "trial",
-"title": "Fertility Sparing Therapy for Patients With Stage IA G2 Endometrial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06468215",
-"date": "2026-08-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "45 Years",
-"meta": "NCT06468215 · Study recruiting · Age range: up to 45 Years"
-},
-{
-"id": "nct:NCT02302742",
-"kind": "trial",
-"title": "Triple Negative Breast Cancer and Germline Hereditary Breast and Ovarian Cancer Mutation Carrier Registry",
-"url": "https://clinicaltrials.gov/study/NCT02302742",
-"date": "2026-08-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Kansas",
-"United States|Missouri"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT02302742 · Study recruiting · Age range: check registry"
+"meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian neoplasm"
+]
+}
 },
 {
 "id": "nct:NCT00488878",
@@ -773,7 +343,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00488878 · Study recruiting · Age range: check registry"
+"meta": "NCT00488878 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian neoplasm"
+]
+}
 }
 ]
 }

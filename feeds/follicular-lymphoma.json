@@ -1,7 +1,52 @@
 {
 "name": "Follicular Lymphoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207569",
+"kind": "paper",
+"title": "Prognostic factors and unmet needs lead to poor outcomes for patients with relapsed/refractory follicular lymphoma: a real-world analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207569/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Future oncology (London, England) · 2026 Dec 18",
+"c": {
+"au": [
+"Sehn LH",
+"Philips T",
+"Wang A",
+"Yu J",
+"Kamalakar R",
+"Sail K"
+],
+"more": true,
+"j": "Future Oncol",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "1-11",
+"doi": "10.1080/14796694.2026.2770418",
+"pmid": "43207569"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma"
+]
+}
+},
 {
 "id": "pmid:43201805",
 "kind": "paper",
@@ -29,7 +74,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13875075"
+"pmc": "PMC13875075",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -89,7 +148,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06337318 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06337318 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"condition:follicular lymphoma",
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05776160",
@@ -139,7 +208,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05776160 · Available · Age range: 18 Years or older"
+"meta": "NCT05776160 · Available · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT03436602",
@@ -160,7 +238,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03436602 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03436602 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT01200134",
@@ -179,7 +267,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01200134 · Completed · Age range: 18 Years or older"
+"meta": "NCT01200134 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "pmid:43194626",
@@ -208,7 +304,22 @@
 "pmid": "43194626"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"keyword:follicular lymphoma"
+]
 }
 },
 {
@@ -236,7 +347,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13873894"
+"pmc": "PMC13873894",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -262,7 +387,21 @@
 "pmid": "43192598"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma"
+]
 }
 },
 {
@@ -293,7 +432,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/s0140-6736(26)02364-0"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma"
+]
 }
 },
 {
@@ -324,7 +477,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/s0140-6736(26)02292-0"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -354,7 +521,21 @@
 "pmid": "43192363"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma"
+]
 }
 },
 {
@@ -386,7 +567,21 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13871841"
+"pmc": "PMC13871841",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -406,7 +601,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06816888 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06816888 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06245031",
@@ -445,7 +648,15 @@
 ],
 "minAge": "50 Years",
 "maxAge": "92 Years",
-"meta": "NCT06245031 · Active, not recruiting · Age range: 50 Years to 92 Years"
+"meta": "NCT06245031 · Active, not recruiting · Age range: 50 Years to 92 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT05602363",
@@ -474,7 +685,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT04659044",
@@ -497,7 +717,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04659044 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04659044 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"condition:follicular lymphoma",
+"condition:follicular lymphoma",
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "pmid:43187318",
@@ -527,7 +758,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.dld.2026.11.024"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -558,7 +803,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13872148"
+"pmc": "PMC13872148",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -588,7 +847,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13866020"
+"pmc": "PMC13866020",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:follicular lymphoma"
+]
 }
 },
 {
@@ -639,7 +912,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07634471 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07634471 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT07519772",
@@ -700,7 +983,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06091254",
@@ -792,7 +1083,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06091254 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06091254 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT05950165",
@@ -815,7 +1116,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05950165 · Completed · Age range: 18 Years or older"
+"meta": "NCT05950165 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "pmid:43172239",
@@ -845,7 +1154,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13869049"
+"pmc": "PMC13869049",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
 }
 },
 {
@@ -874,7 +1197,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852749"
+"pmc": "PMC13852749",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
 }
 },
 {
@@ -904,7 +1242,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852771"
+"pmc": "PMC13852771",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
 }
 },
 {
@@ -934,7 +1287,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852731"
+"pmc": "PMC13852731",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
 }
 },
 {
@@ -954,7 +1322,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT07546760",
@@ -975,7 +1352,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "85 Years",
-"meta": "NCT07546760 · Study recruiting · Age range: 18 Years to 85 Years"
+"meta": "NCT07546760 · Study recruiting · Age range: 18 Years to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06536049",
@@ -996,7 +1381,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06264362",
@@ -1015,7 +1409,15 @@
 ],
 "minAge": "60 Years",
 "maxAge": "",
-"meta": "NCT06264362 · Study recruiting · Age range: 60 Years or older"
+"meta": "NCT06264362 · Study recruiting · Age range: 60 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT07630545",
@@ -1036,7 +1438,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07630545 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07630545 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06651177",
@@ -1061,7 +1471,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06651177 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06651177 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT07752056",
@@ -1080,7 +1498,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07752056 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07752056 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT07735533",
@@ -1101,7 +1527,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07735533 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07735533 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06860594",
@@ -1135,7 +1569,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06860594 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06860594 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06241482",
@@ -1154,7 +1596,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT06241482 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT06241482 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT05006716",
@@ -1213,7 +1663,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT03460977",
@@ -1242,7 +1701,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03460977 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03460977 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"condition:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -1302,51 +1771,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT06806033",
-"kind": "trial",
-"title": "Evaluate Optimization of CRS Profile for Glofit Monotherapy and Glofit+GemOx in R/R Aggressive B-NHL",
-"url": "https://clinicaltrials.gov/study/NCT06806033",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Nebraska",
-"United States|New York",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Australia|Victoria",
-"Canada|Alberta",
-"Canada|Manitoba",
-"France|",
-"Germany|",
-"Italy|Campania",
-"Italy|Emilia-Romagna",
-"Italy|Lombardy"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06806033 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3209",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Follicular"
+]
+}
 }
 ]
 }

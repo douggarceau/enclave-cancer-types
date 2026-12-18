@@ -1,6 +1,7 @@
 {
 "name": "Childhood Choroid Plexus Tumor",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06357377",
@@ -21,7 +22,16 @@
 "minAge": "5 Years",
 "maxAge": "18 Years",
 "meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years · Registered condition: Choroid Plexus Carcinoma, Childhood",
-"matchedCondition": "Choroid Plexus Carcinoma, Childhood"
+"matchedCondition": "Choroid Plexus Carcinoma, Childhood",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43034486",
@@ -48,7 +58,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13768849"
+"pmc": "PMC13768849",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -76,7 +102,23 @@
 "pmid": "42993519"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -107,7 +149,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13737775"
+"pmc": "PMC13737775",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"keyword:choroid plexus tumor",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -130,7 +189,17 @@
 ],
 "minAge": "",
 "maxAge": "5 Years",
-"meta": "NCT00602667 · Active, not recruiting · Age range: up to 5 Years"
+"meta": "NCT00602667 · Active, not recruiting · Age range: up to 5 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus carcinoma",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07703605",
@@ -147,7 +216,17 @@
 "minAge": "0 Years",
 "maxAge": "17 Years",
 "meta": "NCT07703605 · Not yet recruiting · Age range: 0 Years to 17 Years · Registered condition: Choroid Plexus Tumors",
-"matchedCondition": "Choroid Plexus Tumors"
+"matchedCondition": "Choroid Plexus Tumors",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus tumors",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42476950",
@@ -175,7 +254,24 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13385466"
+"pmc": "PMC13385466",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"keyword:choroid plexus carcinoma",
+"keyword:choroid plexus papilloma",
+"mesh:Choroid Plexus Neoplasms"
+]
 }
 },
 {
@@ -204,7 +300,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13317524"
+"pmc": "PMC13317524",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -226,7 +338,16 @@
 "minAge": "",
 "maxAge": "",
 "meta": "NCT03050268 · Study recruiting · Age range: check registry · Registered condition: Choroid Plexus Carcinoma",
-"matchedCondition": "Choroid Plexus Carcinoma"
+"matchedCondition": "Choroid Plexus Carcinoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT04994977",
@@ -246,7 +367,18 @@
 ],
 "minAge": "0 Years",
 "maxAge": "100 Years",
-"meta": "NCT04994977 · Terminated · Age range: 0 Years to 100 Years"
+"meta": "NCT04994977 · Terminated · Age range: 0 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"title:choroid plexus carcinoma",
+"condition:choroid plexus papilloma",
+"condition:choroid plexus carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05934630",
@@ -273,7 +405,16 @@
 "minAge": "",
 "maxAge": "40 Years",
 "meta": "NCT05934630 · Terminated · Age range: up to 40 Years · Registered condition: Choroid Plexus Carcinoma",
-"matchedCondition": "Choroid Plexus Carcinoma"
+"matchedCondition": "Choroid Plexus Carcinoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT04185038",
@@ -293,7 +434,16 @@
 "minAge": "1 Year",
 "maxAge": "26 Years",
 "meta": "NCT04185038 · Study recruiting · Age range: 1 Year to 26 Years · Registered condition: Choroid Plexus Carcinoma",
-"matchedCondition": "Choroid Plexus Carcinoma"
+"matchedCondition": "Choroid Plexus Carcinoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:41942479",
@@ -323,7 +473,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13172529"
+"pmc": "PMC13172529",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -353,7 +518,24 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.47391/jpma.26-06"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus carcinoma",
+"keyword:choroid plexus carcinoma",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -385,7 +567,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC12816076"
+"pmc": "PMC12816076",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -406,7 +604,16 @@
 "minAge": "1 Year",
 "maxAge": "26 Years",
 "meta": "NCT03500991 · Active, not recruiting · Age range: 1 Year to 26 Years · Registered condition: Choroid Plexus Carcinoma",
-"matchedCondition": "Choroid Plexus Carcinoma"
+"matchedCondition": "Choroid Plexus Carcinoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:41143930",
@@ -438,6 +645,23 @@
 "pt": [
 "Case Reports",
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus carcinoma",
+"keyword:choroid plexus tumor",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -469,7 +693,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.21203/rs.3.rs-6048559/v1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -500,7 +740,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12372068"
+"pmc": "PMC12372068",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papillomas",
+"keyword:choroid plexus papilloma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -531,7 +787,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12367813"
+"pmc": "PMC12367813",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"keyword:choroid plexus papilloma",
+"keyword:choroid plexus tumor"
+]
 }
 },
 {
@@ -561,7 +834,24 @@
 "pmid": "40117660"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"keyword:choroid plexus tumor",
+"mesh:Choroid Plexus Neoplasms",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -588,7 +878,24 @@
 "pmid": "39988363"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"keyword:choroid plexus carcinoma",
+"keyword:choroid plexus papilloma",
+"mesh:Choroid Plexus Neoplasms"
+]
 }
 },
 {
@@ -619,7 +926,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11763948"
+"pmc": "PMC11763948",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"title:choroid plexus tumors",
+"keyword:choroid plexus tumor",
+"title:verified diagnosis pattern"
+]
 }
 }
 ]

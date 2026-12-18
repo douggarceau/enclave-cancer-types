@@ -1,7 +1,95 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207595",
+"kind": "paper",
+"title": "Evaluating Surgical Margin Accuracy in Oral Cancer Resections.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207595/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Annals of African medicine · 2026 Dec 18",
+"c": {
+"au": [
+"Alghazal MS",
+"Fattepur S",
+"Jacob TV",
+"Soni T",
+"Sreenivasalu PK",
+"Elhag AK"
+],
+"more": true,
+"j": "Ann Afr Med",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.4103/aam.aam_948_26",
+"pmid": "43207595"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+]
+}
+},
+{
+"id": "pmid:43206898",
+"kind": "paper",
+"title": "Assessment of the effect of tumor thickness on lymph node metastases in squamous cell carcinoma of the tongue.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206898/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "BMC oral health · 2026 Dec 14",
+"c": {
+"au": [
+"Shawky M",
+"Atef M",
+"Elbeialy RR",
+"Zedan MH"
+],
+"more": false,
+"j": "BMC Oral Health",
+"y": "2026 Dec 14",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12903-026-10267-9",
+"pmid": "43206898"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1186/s12903-026-10267-9"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
+}
+},
 {
 "id": "pmid:43206266",
 "kind": "paper",
@@ -30,7 +118,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ijom.2026.12.012"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
 }
 },
 {
@@ -62,6 +164,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"keyword:oral cancer",
+"mesh:Mouth Neoplasms"
 ]
 }
 },
@@ -84,7 +201,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43199775",
@@ -113,7 +239,21 @@
 "pmid": "43199775"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+]
 }
 },
 {
@@ -144,7 +284,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13879423"
+"pmc": "PMC13879423",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"mesh:Mouth Neoplasms"
+]
 }
 },
 {
@@ -170,7 +325,21 @@
 "pmid": "43197269"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"keyword:oral cancer"
+]
 }
 },
 {
@@ -199,27 +368,22 @@
 "pmid": "43190819"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07667400",
-"kind": "trial",
-"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07667400",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cavity cancer"
+]
+}
 },
 {
 "id": "nct:NCT05970471",
@@ -238,7 +402,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05970471 · Completed · Age range: 18 Years or older"
+"meta": "NCT05970471 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+]
+}
 },
 {
 "id": "pmid:43187955",
@@ -267,7 +439,21 @@
 "pmid": "43187955"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+]
 }
 },
 {
@@ -298,7 +484,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13869108"
+"pmc": "PMC13869108",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+]
 }
 },
 {
@@ -328,7 +529,21 @@
 "pmid": "43184047"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
 }
 },
 {
@@ -348,7 +563,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07990983 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07990983 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"condition:oral cancer",
+"condition:oral cavity cancer",
+"condition:oral cancer"
+]
+}
 },
 {
 "id": "nct:NCT07990918",
@@ -365,7 +591,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07990918 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07990918 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity carcinoma",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07195734",
@@ -409,7 +644,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07195734 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07195734 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity cancer",
+"condition:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43170133",
@@ -439,7 +684,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.3892/ijo.2026.5971"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
 }
 },
 {
@@ -470,27 +729,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13854071"
+"pmc": "PMC13854071",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 }
 },
-{
-"id": "nct:NCT07984964",
-"kind": "trial",
-"title": "Prevalence of Oral Mucosal and Dental Alterations in Adults Exposed to Tobacco Smoke and Airborne Pollutants",
-"url": "https://clinicaltrials.gov/study/NCT07984964",
-"date": "2026-12-10",
-"label": "New trial",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Italy|RM"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07984964 · Active, not recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer"
+]
+}
 },
 {
 "id": "nct:NCT05837221",
@@ -509,7 +764,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT05837221 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT05837221 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00540774",
@@ -528,7 +792,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT00540774 · Completed · Age range: 18 Years to 75 Years"
+"meta": "NCT00540774 · Completed · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00494182",
@@ -547,7 +819,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the oral cavity"
+]
+}
 },
 {
 "id": "nct:NCT06915454",
@@ -566,7 +846,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06915454 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06915454 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43135196",
@@ -596,7 +884,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832413"
+"pmc": "PMC13832413",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
 }
 },
 {
@@ -623,27 +925,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06980038 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05786716",
-"kind": "trial",
-"title": "DETERMINE Trial Treatment Arm 04: Trastuzumab in Combination With Pertuzumab in Adult, Paediatric and Teenage/Young Adult Patients With Cancers With HER2 Amplification or Activating Mutations",
-"url": "https://clinicaltrials.gov/study/NCT05786716",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06980038 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43124951",
@@ -672,7 +962,21 @@
 "pmid": "43124951"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:oral cancer"
+]
 }
 },
 {
@@ -702,7 +1006,22 @@
 "pmid": "43123693"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer"
+]
 }
 },
 {
@@ -730,7 +1049,23 @@
 "pmid": "43122678"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer",
+"mesh:Mouth Neoplasms"
+]
 }
 },
 {
@@ -758,7 +1093,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04198766 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04198766 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43116030",
@@ -787,7 +1130,21 @@
 "Letter"
 ],
 "pmc": "PMC13819655",
-"emb": "2027-01-01"
+"emb": "2027-01-01",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"keyword:oral cancer"
+]
 }
 },
 {
@@ -807,7 +1164,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07518485 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07518485 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07827872",
@@ -826,7 +1192,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07827872 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07827872 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06736379",
@@ -845,7 +1220,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06736379 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06736379 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06589804",
@@ -894,7 +1277,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05136196",
@@ -941,64 +1332,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06356272",
-"kind": "trial",
-"title": "Oropharynx (OPX) Biomarker Trial",
-"url": "https://clinicaltrials.gov/study/NCT06356272",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06356272 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04214366",
-"kind": "trial",
-"title": "Adenoid Cystic Carcinoma and Carbon Ion Only Irradiation",
-"url": "https://clinicaltrials.gov/study/NCT04214366",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Germany|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT04214366 · Study recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT07815522",
-"kind": "trial",
-"title": "Abiraterone With Dalpiciclib in Salivary Gland Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07815522",
-"date": "2026-11-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07815522 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07124000",
@@ -1029,7 +1371,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:mouth cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07783581",
@@ -1048,7 +1399,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07783581 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07783581 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cavity cancer"
+]
+}
 },
 {
 "id": "nct:NCT06550050",
@@ -1067,26 +1426,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06550050 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT00898638",
-"kind": "trial",
-"title": "Tissue Sample Collection From Patients With Head and Neck Cancer and From Healthy Participants",
-"url": "https://clinicaltrials.gov/study/NCT00898638",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00898638 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06550050 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"condition:oral cancer",
+"mesh:Mouth Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05172245",
@@ -1112,7 +1462,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05172245 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05172245 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
 }
 ]
 }

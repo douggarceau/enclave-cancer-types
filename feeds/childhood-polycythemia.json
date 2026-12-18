@@ -1,6 +1,7 @@
 {
 "name": "Childhood Polycythemia",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43139684",
@@ -30,7 +31,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.anpede.2026.504392"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia",
+"keyword:polycythemia"
+]
 }
 },
 {
@@ -49,7 +65,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07868081 · Not yet recruiting · Age range: check registry"
+"meta": "NCT07868081 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia",
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "pmid:43048968",
@@ -79,7 +104,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13762060"
+"pmc": "PMC13762060",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:polycythemia",
+"abstract:polycythemia",
+"abstract:polycythemia"
+]
 }
 },
 {
@@ -100,7 +141,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07734272 · Study recruiting · Age range: check registry"
+"meta": "NCT07734272 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia",
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT02386800",
@@ -182,7 +232,15 @@
 ],
 "minAge": "1 Month",
 "maxAge": "100 Years",
-"meta": "NCT02386800 · Active, not recruiting · Age range: 1 Month to 100 Years"
+"meta": "NCT02386800 · Active, not recruiting · Age range: 1 Month to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT07863466",
@@ -202,25 +260,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT07863466 · Study recruiting · Age range: 16 Years or older"
-},
-{
-"id": "nct:NCT00544115",
-"kind": "trial",
-"title": "Donor Peripheral Stem Cell Transplant in Treating Patients With Advanced Hematologic Cancer or Other Disorders",
-"url": "https://clinicaltrials.gov/study/NCT00544115",
-"date": "2026-06-02",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "0 Years",
-"maxAge": "120 Years",
-"meta": "NCT00544115 · Active, not recruiting · Age range: 0 Years to 120 Years"
+"meta": "NCT07863466 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT00722527",
@@ -240,7 +288,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00722527 · Study recruiting · Age range: check registry"
+"meta": "NCT00722527 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia",
+"condition:polycythemia",
+"mesh:Polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT07282132",
@@ -258,7 +316,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07282132 · Not yet recruiting · Age range: check registry"
+"meta": "NCT07282132 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT04745637",
@@ -276,7 +342,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT04745637 · Available · Age range: 2 Years or older"
+"meta": "NCT04745637 · Available · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"condition:polycythemia",
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT05269771",
@@ -304,27 +379,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "99 Years",
-"meta": "NCT05269771 · No Longer Available · Age range: 12 Years to 99 Years"
-},
-{
-"id": "nct:NCT01760655",
-"kind": "trial",
-"title": "Reduced-Intensity Conditioning Before Donor Stem Cell Transplant in With High-Risk Hematologic Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT01760655",
-"date": "2025-10-30",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01760655 · Completed · Age range: check registry"
+"meta": "NCT05269771 · No Longer Available · Age range: 12 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia",
+"condition:polycythemia"
+]
+}
 },
 {
 "id": "nct:NCT02760238",
@@ -344,7 +408,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02760238 · Study recruiting · Age range: check registry"
+"meta": "NCT02760238 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26863",
+"rule": "specific-mention",
+"evidence": [
+"condition:polycythemia"
+]
+}
 }
 ]
 }

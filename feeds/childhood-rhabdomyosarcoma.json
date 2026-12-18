@@ -1,6 +1,7 @@
 {
 "name": "Childhood Rhabdomyosarcoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43197004",
@@ -29,7 +30,21 @@
 "pmid": "43197004"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric rhabdomyosarcoma"
+]
 }
 },
 {
@@ -88,7 +103,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00180947",
@@ -107,7 +130,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcomas",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43191475",
@@ -135,6 +167,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
 ]
 }
 },
@@ -165,7 +211,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13866821"
+"pmc": "PMC13866821",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -195,7 +255,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04388839 · Active, not recruiting · Age range: check registry"
+"meta": "NCT04388839 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43184731",
@@ -221,7 +291,22 @@
 "pmid": "43184731"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcomas",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -259,7 +344,16 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years"
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00186992",
@@ -278,7 +372,16 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years"
+"meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43181872",
@@ -310,7 +413,22 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1002/ajmg.a.70369"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -340,7 +458,21 @@
 "pmid": "43179189"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -368,7 +500,22 @@
 "pmid": "43170675"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -402,7 +549,23 @@
 "Case Reports",
 "Review"
 ],
-"pmc": "PMC13856990"
+"pmc": "PMC13856990",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
 }
 },
 {
@@ -485,7 +648,18 @@
 ],
 "minAge": "",
 "maxAge": "40 Years",
-"meta": "NCT02567435 · Active, not recruiting · Age range: up to 40 Years"
+"meta": "NCT02567435 · Active, not recruiting · Age range: up to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43165252",
@@ -515,7 +689,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1172/jci198345"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -544,7 +732,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "30 Years",
-"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years"
+"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43158936",
@@ -571,7 +768,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852160"
+"pmc": "PMC13852160",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
 }
 },
 {
@@ -601,7 +814,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847172"
+"pmc": "PMC13847172",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -632,6 +860,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
 ]
 }
 },
@@ -663,7 +905,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1200/jco-26-01066"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -694,7 +950,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/jncics/pkag136"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:rhabdomyosarcoma",
+"abstract:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -714,7 +985,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "39 Years",
-"meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years"
+"meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06526897",
@@ -732,7 +1013,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06441331",
@@ -757,7 +1046,16 @@
 ],
 "minAge": "24 Months",
 "maxAge": "18 Years",
-"meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years"
+"meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06796543",
@@ -778,7 +1076,16 @@
 ],
 "minAge": "",
 "maxAge": "39 Years",
-"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years"
+"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06709495",
@@ -799,7 +1106,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "49 Years",
-"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years"
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07355855",
@@ -818,7 +1134,17 @@
 ],
 "minAge": "14 Years",
 "maxAge": "60 Years",
-"meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years"
+"meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43085344",
@@ -851,7 +1177,69 @@
 "Clinical Trial, Phase II",
 "Clinical Trial, Phase I"
 ],
+"ev": {
+"g": "Early-phase or non-randomized trial",
+"l": [
+"Small or without a randomized comparison."
+]
+},
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103188"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
+},
+{
+"id": "pmid:43053543",
+"kind": "paper",
+"title": "International Multicenter Retrospective Study of Spindle Cell/Sclerosing Rhabdomyosarcoma: A PUSH Consortium Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43053543/",
+"date": "2026-11-19",
+"pediatricQuery": true,
+"meta": "The American journal of surgical pathology · 2027 Jan 1",
+"c": {
+"au": [
+"Chen TW",
+"Baldi GG",
+"Ljevar S",
+"Giani C",
+"Reinhorn D",
+"Denu RA"
+],
+"more": true,
+"j": "Am J Surg Pathol",
+"y": "2027 Jan 1",
+"v": "51",
+"i": "1",
+"p": "63-72",
+"doi": "10.1097/PAS.0000000000002639",
+"pmid": "43053543"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
 }
 },
 {
@@ -911,7 +1299,17 @@
 ],
 "minAge": "",
 "maxAge": "50 Years",
-"meta": "NCT07466316 · Study recruiting · Age range: up to 50 Years"
+"meta": "NCT07466316 · Study recruiting · Age range: up to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43045452",
@@ -940,6 +1338,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
 ]
 }
 },
@@ -961,7 +1375,17 @@
 ],
 "minAge": "",
 "maxAge": "22 Years",
-"meta": "NCT06023641 · Study recruiting · Age range: up to 22 Years"
+"meta": "NCT06023641 · Study recruiting · Age range: up to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT01050296",
@@ -980,7 +1404,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years"
+"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02508038",
@@ -999,7 +1431,16 @@
 ],
 "minAge": "7 Months",
 "maxAge": "21 Years",
-"meta": "NCT02508038 · Study recruiting · Age range: 7 Months to 21 Years"
+"meta": "NCT02508038 · Study recruiting · Age range: 7 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06932861",
@@ -1019,27 +1460,17 @@
 ],
 "minAge": "6 Years",
 "maxAge": "",
-"meta": "NCT06932861 · Study recruiting · Age range: 6 Years or older"
-},
-{
-"id": "nct:NCT03382158",
-"kind": "trial",
-"title": "International PPB/DICER1 Registry",
-"url": "https://clinicaltrials.gov/study/NCT03382158",
-"date": "2026-10-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "0 Minutes",
-"maxAge": "100 Years",
-"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years"
+"meta": "NCT06932861 · Study recruiting · Age range: 6 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07888114",
@@ -1058,7 +1489,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT07888114 · Study recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT07888114 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02013336",
@@ -1080,7 +1519,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "20 Years",
-"meta": "NCT02013336 · Study recruiting · Age range: 12 Months to 20 Years"
+"meta": "NCT02013336 · Study recruiting · Age range: 12 Months to 20 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06721689",
@@ -1103,7 +1551,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT06721689 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT06721689 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05857969",
@@ -1122,7 +1580,15 @@
 ],
 "minAge": "1 Day",
 "maxAge": "21 Years",
-"meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years"
+"meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05304585",
@@ -1198,7 +1664,18 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT05304585 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT05304585 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07514819",
@@ -1218,7 +1695,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07514819 · Study recruiting · Age range: check registry"
+"meta": "NCT07514819 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07172958",
@@ -1237,7 +1723,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "23 Years",
-"meta": "NCT07172958 · Study recruiting · Age range: 1 Year to 23 Years"
+"meta": "NCT07172958 · Study recruiting · Age range: 1 Year to 23 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04715191",
@@ -1256,7 +1751,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 }
 ]
 }

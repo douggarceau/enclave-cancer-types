@@ -1,6 +1,7 @@
 {
 "name": "Childhood Craniopharyngioma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43201024",
@@ -30,7 +31,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13873726"
+"pmc": "PMC13873726",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"keyword:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
 }
 },
 {
@@ -61,7 +78,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13869007"
+"pmc": "PMC13869007",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"keyword:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
 }
 },
 {
@@ -90,7 +123,23 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13857275"
+"pmc": "PMC13857275",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"title:pediatric craniopharyngioma",
+"keyword:craniopharyngioma"
+]
 }
 },
 {
@@ -121,7 +170,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13850296"
+"pmc": "PMC13850296",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"keyword:craniopharyngioma"
+]
 }
 },
 {
@@ -151,7 +215,21 @@
 "pmid": "43161055"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:craniopharyngioma"
+]
 }
 },
 {
@@ -171,7 +249,16 @@
 ],
 "minAge": "6 Years",
 "maxAge": "21 Years",
-"meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years"
+"meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "pmid:43121422",
@@ -201,7 +288,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13820036"
+"pmc": "PMC13820036",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:craniopharyngioma"
+]
 }
 },
 {
@@ -229,7 +330,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13809877"
+"pmc": "PMC13809877",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"keyword:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
 }
 },
 {
@@ -258,7 +375,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1515/jpem-2026-0657"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"keyword:craniopharyngioma"
+]
 }
 },
 {
@@ -279,7 +410,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00840047 · Active, not recruiting · Age range: check registry"
+"meta": "NCT00840047 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT07845994",
@@ -297,7 +437,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "17 Years",
-"meta": "NCT07845994 · Not yet recruiting · Age range: 12 Years to 17 Years"
+"meta": "NCT07845994 · Not yet recruiting · Age range: 12 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "pmid:43043997",
@@ -326,7 +476,22 @@
 "pmid": "43043997"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:craniopharyngioma",
+"abstract:craniopharyngioma"
+]
 }
 },
 {
@@ -357,7 +522,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/09297049.2026.2763022"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric craniopharyngioma",
+"keyword:craniopharyngioma"
+]
 }
 },
 {
@@ -389,26 +569,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "39 Years",
-"meta": "NCT05233397 · Active, not recruiting · Age range: 1 Year to 39 Years"
-},
-{
-"id": "nct:NCT00788125",
-"kind": "trial",
-"title": "Dasatinib, Ifosfamide, Carboplatin, and Etoposide in Treating Young Patients With Metastatic or Recurrent Malignant Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00788125",
-"date": "2026-11-04",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
+"meta": "NCT05233397 · Active, not recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT06299891",
@@ -428,7 +600,16 @@
 ],
 "minAge": "6 Years",
 "maxAge": "28 Years",
-"meta": "NCT06299891 · Active, not recruiting · Age range: 6 Years to 28 Years"
+"meta": "NCT06299891 · Active, not recruiting · Age range: 6 Years to 28 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT02792582",
@@ -447,7 +628,18 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT02792582 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT02792582 · Active, not recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT01419067",
@@ -467,7 +659,17 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT01419067 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT01419067 · Active, not recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT07703605",
@@ -483,7 +685,16 @@
 ],
 "minAge": "0 Years",
 "maxAge": "17 Years",
-"meta": "NCT07703605 · Not yet recruiting · Age range: 0 Years to 17 Years"
+"meta": "NCT07703605 · Not yet recruiting · Age range: 0 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT05465174",
@@ -520,7 +731,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "39 Years",
-"meta": "NCT05465174 · Study recruiting · Age range: 1 Year to 39 Years"
+"meta": "NCT05465174 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"condition:craniopharyngioma",
+"condition:craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT05286788",
@@ -547,7 +769,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "39 Years",
-"meta": "NCT05286788 · Study recruiting · Age range: 1 Year to 39 Years"
+"meta": "NCT05286788 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT03610906",
@@ -566,27 +799,16 @@
 ],
 "minAge": "30 Days",
 "maxAge": "21 Years",
-"meta": "NCT03610906 · Enrolling by invitation · Age range: 30 Days to 21 Years"
-},
-{
-"id": "nct:NCT02081768",
-"kind": "trial",
-"title": "90Yttrium Colloid for the Treatment of Cystic Sellar/Parasellar Tumors",
-"url": "https://clinicaltrials.gov/study/NCT02081768",
-"date": "2026-02-20",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Canada|Nova Scotia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "17 Years",
-"maxAge": "",
-"meta": "NCT02081768 · Study recruiting · Age range: 17 Years or older"
+"meta": "NCT03610906 · Enrolling by invitation · Age range: 30 Days to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 },
 {
 "id": "nct:NCT07177482",
@@ -606,7 +828,17 @@
 ],
 "minAge": "14 Years",
 "maxAge": "80 Years",
-"meta": "NCT07177482 · Study recruiting · Age range: 14 Years to 80 Years"
+"meta": "NCT07177482 · Study recruiting · Age range: 14 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"condition:craniopharyngioma",
+"mesh:Craniopharyngioma"
+]
+}
 }
 ]
 }

@@ -1,6 +1,7 @@
 {
 "name": "Adrenocortical Carcinoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43199048",
@@ -30,7 +31,24 @@
 },
 "x": {
 "pt": [
+"Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
 ]
 }
 },
@@ -51,7 +69,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06487481",
@@ -70,7 +97,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06487481 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06487481 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma"
+]
+}
 },
 {
 "id": "pmid:43183085",
@@ -100,7 +138,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1530/ec-26-0507"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -130,7 +183,21 @@
 "pmid": "43155146"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenal cortical carcinoma"
+]
 }
 },
 {
@@ -160,7 +227,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13838073"
+"pmc": "PMC13838073",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
 }
 },
 {
@@ -202,7 +284,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical cancer",
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortical carcinoma"
+]
+}
 },
 {
 "id": "pmid:43128638",
@@ -233,7 +326,21 @@
 "x": {
 "pt": [],
 "pmc": "PMC13823928",
-"emb": "2027-12-01"
+"emb": "2027-12-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -281,7 +388,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03604198 · Active, not recruiting · Age range: check registry"
+"meta": "NCT03604198 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "pmid:43105423",
@@ -313,7 +428,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13812760"
+"pmc": "PMC13812760",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -347,7 +476,21 @@
 "Systematic Review",
 "Case Reports"
 ],
-"pmc": "PMC13811879"
+"pmc": "PMC13811879",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -379,6 +522,21 @@
 "x": {
 "pt": [
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
 ]
 }
 },
@@ -409,7 +567,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13801025"
+"pmc": "PMC13801025",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -437,7 +609,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13801213"
+"pmc": "PMC13801213",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -468,7 +654,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13800390"
+"pmc": "PMC13800390",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -488,7 +688,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07743138 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07743138 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT02867592",
@@ -547,7 +757,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "30 Years",
-"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years"
+"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "pmid:43070188",
@@ -576,7 +796,23 @@
 "pmid": "43070188"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
 }
 },
 {
@@ -604,7 +840,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.20452/pamw.17449"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -634,7 +884,23 @@
 "pmid": "43056941"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
 }
 },
 {
@@ -664,7 +930,21 @@
 "pmid": "43044861"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -694,7 +974,21 @@
 "pmid": "43044373"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -714,7 +1008,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05237934 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT05237934 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07920198",
@@ -733,7 +1035,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07920198 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07920198 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical cancer"
+]
+}
 },
 {
 "id": "nct:NCT06041516",
@@ -752,7 +1062,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06041516 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06041516 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05563467",
@@ -772,26 +1090,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05563467 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07901582",
-"kind": "trial",
-"title": "Implementation of a Pain Management Plan in Major Open Abdominal Surgeries.",
-"url": "https://clinicaltrials.gov/study/NCT07901582",
-"date": "2026-10-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Greece|Athens"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT07901582 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT05563467 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05286814",
@@ -810,7 +1119,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05286814 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT05286814 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"condition:adrenal cortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT00453674",
@@ -830,7 +1150,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00453674 · Study recruiting · Age range: check registry"
+"meta": "NCT00453674 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT03583710",
@@ -853,7 +1183,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03583710 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03583710 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical cancer",
+"condition:adrenal cortex carcinoma",
+"condition:adrenal cortex carcinoma",
+"condition:adrenal cortex carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07189403",
@@ -875,7 +1216,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07189403 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07189403 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT00669266",
@@ -895,7 +1246,16 @@
 ],
 "minAge": "",
 "maxAge": "100 Years",
-"meta": "NCT00669266 · Study recruiting · Age range: up to 100 Years"
+"meta": "NCT00669266 · Study recruiting · Age range: up to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06066333",
@@ -915,7 +1275,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06066333 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06066333 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06141369",
@@ -934,7 +1305,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06141369 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06141369 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenal cortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT04119024",
@@ -953,7 +1333,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT04119024 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT04119024 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06006013",
@@ -972,7 +1361,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06006013 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06006013 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenal cortex carcinoma",
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortex carcinoma",
+"condition:adrenal cortex carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07335679",
@@ -991,7 +1391,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07335679 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07335679 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenal cortex carcinoma",
+"condition:adrenal cortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+]
+}
 }
 ]
 }

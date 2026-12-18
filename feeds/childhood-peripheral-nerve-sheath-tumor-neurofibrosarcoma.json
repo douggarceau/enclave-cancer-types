@@ -1,6 +1,7 @@
 {
 "name": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43190527",
@@ -25,7 +26,21 @@
 "pmid": "43190527"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"keyword:malignant peripheral nerve sheath tumor"
+]
 }
 },
 {
@@ -46,7 +61,16 @@
 ],
 "minAge": "4 Weeks",
 "maxAge": "",
-"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older"
+"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04222413",
@@ -67,7 +91,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "120 Years",
-"meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years"
+"meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02211768",
@@ -87,7 +120,16 @@
 ],
 "minAge": "10 Years",
 "maxAge": "",
-"meta": "NCT02211768 · Completed · Age range: 10 Years or older"
+"meta": "NCT02211768 · Completed · Age range: 10 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumors",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06526897",
@@ -105,7 +147,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "pmid:43109265",
@@ -134,7 +184,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1080/14737140.2026.2753641"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"keyword:malignant peripheral nerve sheath tumor"
+]
 }
 },
 {
@@ -155,7 +219,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "120 Years",
-"meta": "NCT06222203 · Study recruiting · Age range: 3 Years to 120 Years"
+"meta": "NCT06222203 · Study recruiting · Age range: 3 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07743554",
@@ -173,7 +245,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07743554 · Not yet recruiting · Age range: 12 Years or older"
+"meta": "NCT07743554 · Not yet recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumor",
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05985161",
@@ -202,7 +284,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "",
-"meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older"
+"meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumors",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03618381",
@@ -221,7 +312,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT03618381 · Active, not recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT03618381 · Active, not recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07298083",
@@ -241,7 +340,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT07298083 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT07298083 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07549022",
@@ -261,7 +368,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07549022 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07549022 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumor",
+"condition:malignant peripheral nerve sheath tumors",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05642455",
@@ -289,7 +406,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT05642455 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT05642455 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06239272",
@@ -314,7 +440,15 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06693284",
@@ -334,7 +468,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06693284 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06693284 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumor",
+"condition:malignant peripheral nerve sheath tumors"
+]
+}
 },
 {
 "id": "nct:NCT04897321",
@@ -353,7 +496,15 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03141021",
@@ -376,7 +527,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03141021 · Study recruiting · Age range: check registry"
+"meta": "NCT03141021 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumors",
+"condition:malignant peripheral nerve sheath tumors",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04872543",
@@ -397,7 +558,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT04872543 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT04872543 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant peripheral nerve sheath tumors",
+"condition:malignant peripheral nerve sheath tumors",
+"mesh:Neurofibrosarcoma"
+]
+}
 }
 ]
 }

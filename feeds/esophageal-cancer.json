@@ -1,6 +1,7 @@
 {
 "name": "Esophageal Cancer",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43204929",
@@ -29,7 +30,22 @@
 "pmid": "43204929"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"keyword:esophageal cancer"
+]
 }
 },
 {
@@ -59,7 +75,22 @@
 "pmid": "43203418"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal carcinoma",
+"keyword:esophageal carcinoma"
+]
 }
 },
 {
@@ -89,7 +120,22 @@
 "pmid": "43200165"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"keyword:esophageal cancer"
+]
 }
 },
 {
@@ -107,7 +153,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07353541 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07353541 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal squamous cell carcinoma",
+"condition:esophageal squamous cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06293898",
@@ -139,7 +194,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05642195",
@@ -158,7 +222,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years"
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05152147",
@@ -227,7 +300,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05152147 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05152147 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancers",
+"condition:esophageal adenocarcinoma",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43194452",
@@ -252,7 +335,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.4274/tjtcs.2026.2026-4-6"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer"
+]
 }
 },
 {
@@ -272,7 +369,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07682376 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07682376 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal squamous cell carcinoma",
+"condition:esophageal squamous cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07554521",
@@ -295,7 +401,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07554521 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07554521 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal squamous cell carcinoma",
+"condition:esophageal squamous cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07284186",
@@ -322,7 +437,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal squamous cell carcinoma",
+"condition:esophageal adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07227168",
@@ -348,7 +472,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06435286",
@@ -368,7 +501,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06435286 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06435286 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer"
+]
+}
 },
 {
 "id": "nct:NCT02213497",
@@ -387,7 +528,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02213497 · Terminated · Age range: 18 Years or older"
+"meta": "NCT02213497 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43193783",
@@ -417,7 +568,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://hal.sorbonne-universite.fr/hal-05289114"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:esophageal cancer"
+]
 }
 },
 {
@@ -447,7 +612,21 @@
 "pmid": "43191792"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer"
+]
 }
 },
 {
@@ -477,7 +656,21 @@
 "pmid": "43190829"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal cancer"
+]
 }
 },
 {
@@ -501,7 +694,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the esophagus"
+]
+}
 },
 {
 "id": "nct:NCT06926374",
@@ -520,7 +721,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06780111",
@@ -580,7 +790,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06780111 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06780111 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"condition:esophageal squamous cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06349408",
@@ -612,7 +831,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06349408 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06349408 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal squamous cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05055648",
@@ -635,7 +862,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05055648 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05055648 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43181625",
@@ -664,7 +901,22 @@
 "pmid": "43181625"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
 }
 },
 {
@@ -694,7 +946,23 @@
 "pmid": "43181581"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"keyword:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
 }
 },
 {
@@ -714,7 +982,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989917 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07989917 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07625930",
@@ -733,7 +1010,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07625930 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07625930 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07519655",
@@ -762,7 +1047,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07519655 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07519655 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07213791",
@@ -793,7 +1087,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07213791 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07213791 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07090499",
@@ -824,7 +1126,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"condition:esophageal squamous cell carcinoma",
+"condition:esophageal adenocarcinoma",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06995898",
@@ -856,7 +1169,16 @@
 ],
 "minAge": "45 Years",
 "maxAge": "75 Years",
-"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years"
+"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal carcinoma",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04214119",
@@ -875,7 +1197,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04214119 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04214119 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal carcinoma",
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43163918",
@@ -907,7 +1239,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13850503"
+"pmc": "PMC13850503",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal cancer"
+]
 }
 },
 {
@@ -937,7 +1283,22 @@
 "pmid": "43162037"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:esophageal cancer",
+"abstract:esophageal cancer"
+]
 }
 },
 {
@@ -976,7 +1337,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03526835 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03526835 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43161361",
@@ -1005,7 +1375,21 @@
 "pmid": "43161361"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer"
+]
 }
 },
 {
@@ -1058,7 +1442,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06445972 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06445972 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05642819",
@@ -1077,7 +1470,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05642819 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05642819 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43131087",
@@ -1105,7 +1507,21 @@
 "pmid": "43131087"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal carcinoma"
+]
 }
 },
 {
@@ -1133,6 +1549,20 @@
 "x": {
 "pt": [
 "Published Erratum"
+],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer"
 ]
 }
 },
@@ -1165,7 +1595,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13788561"
+"pmc": "PMC13788561",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:esophageal cancer"
+]
 }
 },
 {
@@ -1196,7 +1640,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejso.2026.112375"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"keyword:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+]
 }
 }
 ]

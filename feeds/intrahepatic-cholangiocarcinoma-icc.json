@@ -1,6 +1,7 @@
 {
 "name": "Intrahepatic Cholangiocarcinoma (ICC)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43199065",
@@ -28,7 +29,24 @@
 "pmid": "43199065"
 },
 "x": {
-"pt": []
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
 }
 },
 {
@@ -57,7 +75,23 @@
 "pmid": "43197099"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
 }
 },
 {
@@ -88,7 +122,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13870408"
+"pmc": "PMC13870408",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"keyword:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -108,7 +156,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07996937 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07996937 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43192988",
@@ -136,7 +194,21 @@
 "pmid": "43192988"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -156,7 +228,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07962617 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07962617 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07715903",
@@ -175,7 +256,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06539377",
@@ -194,7 +284,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06539377 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06539377 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43188047",
@@ -226,7 +325,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13866204"
+"pmc": "PMC13866204",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
 }
 },
 {
@@ -254,7 +368,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/00365521.2026.2777544"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -284,7 +413,21 @@
 "pmid": "43180413"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -315,7 +458,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1007/s11604-026-02129-9"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -335,7 +492,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07780838 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07780838 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06282575",
@@ -425,7 +592,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06282575 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06282575 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43161183",
@@ -454,6 +629,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:intrahepatic cholangiocarcinoma"
 ]
 }
 },
@@ -474,7 +663,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07984470 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT07984470 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43154396",
@@ -502,7 +700,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.jhepr.2026.102126"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -533,7 +745,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1152/ajpgi.90063.2026"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:ICC",
+"keyword:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -563,7 +790,23 @@
 "pmid": "43145104"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
 }
 },
 {
@@ -592,7 +835,22 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1080/17474124.2026.2776215"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma"
+]
 }
 },
 {
@@ -612,7 +870,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07938073 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07938073 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT04238637",
@@ -632,7 +899,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT04238637 · Completed · Age range: 18 Years to 99 Years"
+"meta": "NCT04238637 · Completed · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43119380",
@@ -661,6 +937,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
 ]
 }
 },
@@ -681,7 +972,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07793253 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07793253 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07766187",
@@ -700,7 +1000,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07766187 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07766187 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07020221",
@@ -734,7 +1044,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07020221 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07020221 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT03942328",
@@ -753,7 +1071,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03942328 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03942328 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07161869",
@@ -773,7 +1102,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07161869 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07161869 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06858735",
@@ -793,7 +1131,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06858735 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06858735 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43051478",
@@ -823,7 +1170,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.2139/ssrn.7569544"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Cholangiocarcinoma"
+]
 }
 },
 {
@@ -851,6 +1212,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Cholangiocarcinoma"
 ]
 }
 },
@@ -871,7 +1246,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07847710 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07847710 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07223307",
@@ -890,7 +1275,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07223307 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07223307 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06440993",
@@ -909,7 +1303,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06440993 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06440993 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05265208",
@@ -931,7 +1334,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05265208 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05265208 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT04891289",
@@ -952,7 +1363,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04891289 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04891289 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05286814",
@@ -971,7 +1391,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05286814 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT05286814 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05967182",
@@ -990,7 +1420,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05967182 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05967182 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06728410",
@@ -1011,7 +1450,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06728410 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06728410 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT04195503",
@@ -1030,7 +1479,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04195503 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT04195503 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
 }
 ]
 }

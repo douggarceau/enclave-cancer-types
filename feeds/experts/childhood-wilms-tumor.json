@@ -1,14 +1,17 @@
 {
-"fetched": "2026-12-18T03:31Z",
-"v": 3,
+"fetched": "2026-12-18T11:28Z",
+"v": 4,
 "type": "Childhood Wilms Tumor",
-"papers": 500,
-"total": 546,
+"papers": 466,
+"screenedOut": 29,
+"registry": "0.10.0",
+"requested": 500,
+"total": 545,
 "years": 3,
 "items": [
 {
 "name": "Peter F Ehrlich",
-"n": 24,
+"n": 23,
 "senior": 4,
 "aff": "Section of Pediatric Surgery, University of Michigan, Ann Arbor, Michigan, USA",
 "orcid": "0000-0001-6161-1815",
@@ -16,7 +19,7 @@
 },
 {
 "name": "Elizabeth A Mullen",
-"n": 23,
+"n": 22,
 "senior": 7,
 "aff": "Dana-Farber/Boston Children's Cancer and Blood Disorders Center, Harvard Medical School, Boston, MA",
 "orcid": "0000-0002-6704-0002",
@@ -24,7 +27,7 @@
 },
 {
 "name": "Jeffrey S Dome",
-"n": 18,
+"n": 17,
 "senior": 4,
 "aff": "Division of Oncology, Children's National Hospital and the George Washington University School of Medicine and Health Sciences, Washington, District of Columbia, USA",
 "orcid": "0000-0002-9037-369X",
@@ -32,35 +35,11 @@
 },
 {
 "name": "Andrew M Davidoff",
-"n": 18,
+"n": 16,
 "senior": 2,
 "aff": "Department of Surgery, St. Jude Children's Research Hospital, Memphis, Tennessee, USA",
 "orcid": "0000-0001-7900-2794",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Davidoff%20AM%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
-},
-{
-"name": "Andrew J Murphy",
-"n": 16,
-"senior": 4,
-"aff": "Department of Surgery, St. Jude Children's Research Hospital, Memphis, Tennessee, 38105, USA",
-"orcid": "0000-0001-6747-0355",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Murphy%20AJ%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
-},
-{
-"name": "James I Geller",
-"n": 16,
-"senior": 2,
-"aff": "Peckham Center for Cancer and Blood Disorders, Rady Children's Hospital, San Diego, California, USA",
-"orcid": "0000-0001-5181-116X",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Geller%20JI%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
-},
-{
-"name": "Lindsay A Renfro",
-"n": 16,
-"senior": 0,
-"aff": "Division of Biostatistics, University of Southern California, Los Angeles, California, USA",
-"orcid": "0000-0002-4306-1896",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Renfro%20LA%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
 },
 {
 "name": "Nicholas G Cost",
@@ -71,8 +50,32 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Cost%20NG%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
 },
 {
-"name": "Conrad V Fernandez",
+"name": "Andrew J Murphy",
 "n": 15,
+"senior": 4,
+"aff": "Department of Surgery, St. Jude Children's Research Hospital, Memphis, Tennessee, 38105, USA",
+"orcid": "0000-0001-6747-0355",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Murphy%20AJ%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
+},
+{
+"name": "James I Geller",
+"n": 15,
+"senior": 2,
+"aff": "Peckham Center for Cancer and Blood Disorders, Rady Children's Hospital, San Diego, California, USA",
+"orcid": "0000-0001-5181-116X",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Geller%20JI%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
+},
+{
+"name": "Lindsay A Renfro",
+"n": 15,
+"senior": 0,
+"aff": "Division of Biostatistics, University of Southern California, Los Angeles, California, USA",
+"orcid": "0000-0002-4306-1896",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Renfro%20LA%5Bau%5D%20AND%20%28%22Wilms%20Tumor%22%5Btiab%5D%29%20AND%20%28child%2A%5Btiab%5D%20OR%20pediatric%5Btiab%5D%20OR%20paediatric%5Btiab%5D%20OR%20adolescen%2A%5Btiab%5D%20OR%20infant%2A%5Btiab%5D%29"
+},
+{
+"name": "Conrad V Fernandez",
+"n": 14,
 "senior": 0,
 "aff": "Division of Pediatric Hematology/Oncology, IWK Health Centre, Dalhousie University, Halifax, Nova Scotia, Canada",
 "orcid": "0000-0002-0746-8306",

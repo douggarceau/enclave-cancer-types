@@ -1,6 +1,7 @@
 {
 "name": "Throat (Laryngeal) Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07156227",
@@ -21,7 +22,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43199812",
@@ -50,7 +60,21 @@
 "pmid": "43199812"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:laryngeal cancer"
+]
 }
 },
 {
@@ -79,7 +103,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13869600"
+"pmc": "PMC13869600",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"keyword:laryngeal cancer"
+]
 }
 },
 {
@@ -110,6 +148,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal carcinoma",
+"keyword:laryngeal cancer"
 ]
 }
 },
@@ -130,7 +183,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06080503 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06080503 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:laryngeal carcinoma",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05686226",
@@ -150,7 +212,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:throat cancer"
+]
+}
 },
 {
 "id": "pmid:43190022",
@@ -176,7 +246,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13866640"
+"pmc": "PMC13866640",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"keyword:laryngeal cancer"
+]
 }
 },
 {
@@ -196,7 +281,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years"
+"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of larynx",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07195734",
@@ -240,7 +334,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07195734 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07195734 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:laryngeal cancer",
+"condition:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43180425",
@@ -269,7 +373,21 @@
 "pmid": "43180425"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer"
+]
 }
 },
 {
@@ -301,6 +419,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
 ]
 }
 },
@@ -328,7 +461,21 @@
 "pmid": "43168471"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:laryngeal cancer"
+]
 }
 },
 {
@@ -355,6 +502,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"keyword:laryngeal cancer"
 ]
 }
 },
@@ -421,7 +582,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03811015 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03811015 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:throat cancer"
+]
+}
 },
 {
 "id": "pmid:43167427",
@@ -452,6 +621,21 @@
 "x": {
 "pt": [
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
 ]
 }
 },
@@ -483,27 +667,22 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1007/s10354-026-01212-0"
-}
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 },
-{
-"id": "nct:NCT06831149",
-"kind": "trial",
-"title": "Use of SPY Imaging System to Minimize Fistulas After Hypopharyngeal Reconstruction",
-"url": "https://clinicaltrials.gov/study/NCT06831149",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06831149 · Study recruiting · Age range: 18 Years or older"
+"oa": "https://doi.org/10.1007/s10354-026-01212-0"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"keyword:laryngeal cancer"
+]
+}
 },
 {
 "id": "pmid:43158910",
@@ -528,7 +707,23 @@
 "pmid": "43158910"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"keyword:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
+]
 }
 },
 {
@@ -557,6 +752,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer"
 ]
 }
 },
@@ -577,7 +786,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06940505 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06940505 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"condition:laryngeal carcinoma",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00494182",
@@ -596,7 +815,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the larynx"
+]
+}
 },
 {
 "id": "pmid:43151946",
@@ -625,7 +852,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13844271"
+"pmc": "PMC13844271",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"keyword:laryngeal cancer"
+]
 }
 },
 {
@@ -645,7 +887,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07552558 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07552558 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -705,7 +955,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43147416",
@@ -734,7 +992,22 @@
 "pmid": "43147416"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"keyword:laryngeal cancer"
+]
 }
 },
 {
@@ -757,7 +1030,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06563479 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06563479 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:throat cancer"
+]
+}
 },
 {
 "id": "nct:NCT06980038",
@@ -783,7 +1064,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06980038 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06980038 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07290621",
@@ -802,7 +1091,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07290621 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07290621 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:throat cancer"
+]
+}
 },
 {
 "id": "nct:NCT06589804",
@@ -851,7 +1148,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05136196",
@@ -898,38 +1203,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07124000",
-"kind": "trial",
-"title": "DESTINY-PANTUMOUR04",
-"url": "https://clinicaltrials.gov/study/NCT07124000",
-"date": "2026-11-20",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kansas",
-"United States|New Mexico",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07949526",
@@ -948,26 +1230,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07949526 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT00898638",
-"kind": "trial",
-"title": "Tissue Sample Collection From Patients With Head and Neck Cancer and From Healthy Participants",
-"url": "https://clinicaltrials.gov/study/NCT00898638",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00898638 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07949526 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the larynx",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05172245",
@@ -993,7 +1265,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05172245 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05172245 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06997068",
@@ -1012,7 +1292,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06997068 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06997068 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:laryngeal carcinoma",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02734537",
@@ -1067,7 +1356,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02734537 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT02734537 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07784855",
@@ -1086,7 +1384,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07784855 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07784855 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of larynx"
+]
+}
 },
 {
 "id": "nct:NCT06380686",
@@ -1105,7 +1411,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06380686 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06380686 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the larynx"
+]
+}
 }
 ]
 }

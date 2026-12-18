@@ -1,6 +1,7 @@
 {
 "name": "Childhood Soft Tissue Sarcomas",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT04094610",
@@ -50,36 +51,14 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
-},
-{
-"id": "nct:NCT05691478",
-"kind": "trial",
-"title": "A Study to Test the Addition of the Drug Cabozantinib to Chemotherapy in Patients With Newly Diagnosed Osteosarcoma",
-"url": "https://clinicaltrials.gov/study/NCT05691478",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois",
-"United States|Indiana",
-"United States|Missouri",
-"United States|New York",
-"United States|Rhode Island",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"New Zealand|Auckland",
-"New Zealand|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "40 Years",
-"meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years"
+"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03698994",
@@ -137,7 +116,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00180947",
@@ -156,7 +143,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcomas",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04388839",
@@ -185,7 +180,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04388839 · Active, not recruiting · Age range: check registry"
+"meta": "NCT04388839 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00924196",
@@ -205,27 +210,15 @@
 ],
 "minAge": "4 Weeks",
 "maxAge": "",
-"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older"
-},
-{
-"id": "nct:NCT00181025",
-"kind": "trial",
-"title": "Isolated Pelvic and Limb Perfusion in the Treatment of Locally Advanced Sarcoma of Pelvis and Limbs' Girdle",
-"url": "https://clinicaltrials.gov/study/NCT00181025",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT00181025 · Completed · Age range: 16 Years or older"
+"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07801222",
@@ -246,7 +239,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07297667",
@@ -268,7 +270,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:alveolar soft part sarcoma",
+"mesh:Sarcoma, Alveolar Soft Part"
+]
+}
 },
 {
 "id": "nct:NCT06541262",
@@ -305,42 +315,17 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years"
-},
-{
-"id": "nct:NCT04851119",
-"kind": "trial",
-"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04851119",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"condition:liposarcoma",
+"mesh:Liposarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43169428",
@@ -370,7 +355,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852870"
+"pmc": "PMC13852870",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:leiomyosarcoma",
+"keyword:soft-tissue sarcoma"
+]
 }
 },
 {
@@ -391,7 +390,14 @@
 ],
 "minAge": "2 Weeks",
 "maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older"
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "pmid:43165252",
@@ -421,7 +427,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1172/jci198345"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -443,7 +462,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "120 Years",
-"meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years"
+"meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+]
+}
 },
 {
 "id": "pmid:43157740",
@@ -472,55 +499,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847250"
+"pmc": "PMC13847250",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
 }
 },
-{
-"id": "nct:NCT06749366",
-"kind": "trial",
-"title": "Uncovering Genes Behind Cartilage Tumors and Vascular Anomalies Using Genomic Sequencing",
-"url": "https://clinicaltrials.gov/study/NCT06749366",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "100 Years",
-"meta": "NCT06749366 · Study recruiting · Age range: 2 Years to 100 Years"
-},
-{
-"id": "nct:NCT05868629",
-"kind": "trial",
-"title": "Clinical Study To Further Evaluate The Efficacy Of Dabrafenib Plus Trametinib In Patients With Rare BRAF V600E Mutation-Positive Unresectable or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05868629",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "100 Years",
-"meta": "NCT05868629 · Study recruiting · Age range: 1 Year to 100 Years"
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma"
+]
+}
 },
 {
 "id": "pmid:43153594",
@@ -550,28 +543,22 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1200/jco-26-01066"
-}
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 },
-{
-"id": "nct:NCT07969494",
-"kind": "trial",
-"title": "Rewiring Diagnostic Paths Through Multi-omics and Bioinformatic Analysis",
-"url": "https://clinicaltrials.gov/study/NCT07969494",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|Italy"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07969494 · Study recruiting · Age range: check registry"
+"oa": "https://doi.org/10.1200/jco-26-01066"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"title:rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43146281",
@@ -603,7 +590,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13840656"
+"pmc": "PMC13840656",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft-tissue sarcoma",
+"keyword:soft tissue sarcoma"
+]
 }
 },
 {
@@ -623,7 +624,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "39 Years",
-"meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years"
+"meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06083883",
@@ -643,27 +654,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "80 Years",
-"meta": "NCT06083883 · Study recruiting · Age range: 16 Years to 80 Years"
-},
-{
-"id": "nct:NCT04557969",
-"kind": "trial",
-"title": "Surgery in Gastrointestinal Stromal Tumors (GISTs) for Treatment, Tumor Modeling, and Genomic Analysis",
-"url": "https://clinicaltrials.gov/study/NCT04557969",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Years",
-"maxAge": "",
-"meta": "NCT04557969 · Study recruiting · Age range: 6 Years or older"
+"meta": "NCT06083883 · Study recruiting · Age range: 16 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:synovial sarcoma",
+"condition:liposarcoma",
+"mesh:Sarcoma, Synovial"
+]
+}
 },
 {
 "id": "nct:NCT06441331",
@@ -688,7 +688,15 @@
 ],
 "minAge": "24 Months",
 "maxAge": "18 Years",
-"meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years"
+"meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43122563",
@@ -715,7 +723,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832581"
+"pmc": "PMC13832581",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma"
+]
 }
 },
 {
@@ -746,7 +767,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07602777 · Study recruiting · Age range: check registry"
+"meta": "NCT07602777 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07129317",
@@ -766,7 +794,14 @@
 ],
 "minAge": "0 Years",
 "maxAge": "26 Years",
-"meta": "NCT07129317 · Study recruiting · Age range: 0 Years to 26 Years"
+"meta": "NCT07129317 · Study recruiting · Age range: 0 Years to 26 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06796543",
@@ -787,7 +822,16 @@
 ],
 "minAge": "",
 "maxAge": "39 Years",
-"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years"
+"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06709495",
@@ -808,7 +852,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "49 Years",
-"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years"
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43106069",
@@ -837,7 +890,22 @@
 "pmid": "43106069"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -857,7 +925,16 @@
 ],
 "minAge": "14 Years",
 "maxAge": "60 Years",
-"meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years"
+"meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43096134",
@@ -887,7 +964,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70851"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft-tissue sarcoma"
+]
 }
 },
 {
@@ -918,7 +1008,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13796283"
+"pmc": "PMC13796283",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+]
 }
 },
 {
@@ -949,7 +1053,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70807"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"title:soft tissue sarcoma",
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -979,7 +1099,20 @@
 "pmid": "43062118"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma"
+]
 }
 },
 {
@@ -1012,7 +1145,20 @@
 "pt": [
 "Preprint"
 ],
-"pmc": "PMC13780664"
+"pmc": "PMC13780664",
+"ev": {
+"g": "Preprint",
+"l": [
+"Not yet peer reviewed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma"
+]
 }
 },
 {
@@ -1042,6 +1188,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
 ]
 }
 }

@@ -1,6 +1,7 @@
 {
 "name": "Penile Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07110038",
@@ -19,7 +20,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07110038 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT07110038 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05686226",
@@ -39,7 +48,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03866382",
@@ -89,7 +107,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07993102",
@@ -108,7 +134,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07993102 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07993102 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04491942",
@@ -133,7 +168,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43157495",
@@ -162,7 +206,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13846831"
+"pmc": "PMC13846831",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"keyword:penile cancer"
+]
 }
 },
 {
@@ -182,7 +240,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07983885 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07983885 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06161532",
@@ -201,7 +268,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06161532 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06161532 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the penis"
+]
+}
 },
 {
 "id": "pmid:43132566",
@@ -226,7 +301,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.21873/anticanres.18480"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"mesh:Penile Neoplasms"
+]
 }
 },
 {
@@ -256,7 +346,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.urolonc.2026.11.018"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"keyword:penile cancer"
+]
 }
 },
 {
@@ -289,7 +394,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13814051"
+"pmc": "PMC13814051",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"keyword:penile cancer"
+]
 }
 },
 {
@@ -320,7 +440,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.21203/rs.3.rs-9762953/v1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"mesh:Penile Neoplasms"
+]
 }
 },
 {
@@ -351,7 +486,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.4081/aiua.2026.16479"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"keyword:penile cancer"
+]
 }
 },
 {
@@ -379,7 +528,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.53738/revmed.2026.22.985.49321"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"mesh:Penile Neoplasms"
+]
 }
 },
 {
@@ -399,7 +563,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02817958 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT02817958 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the penis",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43073111",
@@ -429,6 +603,18 @@
 "x": {
 "pt": [
 "Practice Guideline"
+],
+"ev": {
+"g": "Guideline or consensus statement",
+"l": []
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer"
 ]
 }
 },
@@ -459,7 +645,23 @@
 "pmid": "43064572"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"keyword:penile cancer",
+"mesh:Penile Neoplasms"
+]
 }
 },
 {
@@ -493,7 +695,21 @@
 "Review",
 "Practice Guideline"
 ],
+"ev": {
+"g": "Guideline or consensus statement",
+"l": []
+},
 "oa": "https://doi.org/10.1016/j.fjurol.2026.103197"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"keyword:penile cancer",
+"mesh:Penile Neoplasms"
+]
 }
 },
 {
@@ -513,7 +729,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07054307 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07054307 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02496208",
@@ -535,27 +760,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02496208 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05969860",
-"kind": "trial",
-"title": "At-Home Cancer Directed Therapy Versus in Clinic for the Treatment of Patients With Advanced Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05969860",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|North Dakota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT02496208 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05639972",
@@ -574,7 +788,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04923178",
@@ -593,7 +815,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04923178 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04923178 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07378670",
@@ -612,7 +842,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07378670 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07378670 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07497919",
@@ -632,7 +872,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07497919 · Study recruiting · Age range: check registry"
+"meta": "NCT07497919 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07518979",
@@ -651,7 +901,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07518979 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07518979 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02012699",
@@ -687,7 +947,15 @@
 ],
 "minAge": "19 Years",
 "maxAge": "110 Years",
-"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years"
+"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06104618",
@@ -708,7 +976,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06104618 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06104618 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the penis",
+"condition:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07384416",
@@ -727,7 +1006,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07384416 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT07384416 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05264337",
@@ -746,7 +1035,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05264337 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05264337 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06353906",
@@ -766,7 +1064,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06353906 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06353906 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile cancer",
+"condition:penile cancer",
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05526989",
@@ -786,7 +1095,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05526989 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05526989 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile carcinoma",
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06683846",
@@ -805,7 +1124,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06683846 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06683846 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05999396",
@@ -824,7 +1152,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05999396 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05999396 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06684327",
@@ -843,7 +1180,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06684327 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06684327 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+]
+}
 }
 ]
 }

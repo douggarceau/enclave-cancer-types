@@ -1,6 +1,7 @@
 {
 "name": "Childhood Glioblastoma Multiforme",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT04094610",
@@ -50,7 +51,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
+"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05835687",
@@ -69,7 +78,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04978727",
@@ -88,7 +106,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -148,7 +174,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06640582",
@@ -168,7 +202,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "90 Years",
-"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years"
+"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04044937",
@@ -188,7 +231,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT04044937 · Completed · Age range: 3 Years or older"
+"meta": "NCT04044937 · Completed · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06161974",
@@ -214,7 +266,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years"
+"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05956821",
@@ -233,7 +293,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma multiforme",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07608003",
@@ -253,7 +322,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07608003 · Study recruiting · Age range: check registry"
+"meta": "NCT07608003 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma multiforme",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03975829",
@@ -312,7 +390,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "99 Years",
-"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years"
+"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03911388",
@@ -333,7 +420,17 @@
 ],
 "minAge": "36 Months",
 "maxAge": "22 Years",
-"meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years"
+"meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma multiforme",
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07627334",
@@ -353,27 +450,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07627334 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT07492316",
-"kind": "trial",
-"title": "RNA-lipid Particle (RNA-LP) Vaccines for Recurrent/Progressive Medulloblastoma (MB)",
-"url": "https://clinicaltrials.gov/study/NCT07492316",
-"date": "2026-11-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Florida"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "39 Years",
-"meta": "NCT07492316 · Study recruiting · Age range: 4 Years to 39 Years"
+"meta": "NCT07627334 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"title:glioblastoma",
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05106296",
@@ -392,7 +479,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "25 Years",
-"meta": "NCT05106296 · Study recruiting · Age range: 3 Years to 25 Years"
+"meta": "NCT05106296 · Study recruiting · Age range: 3 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04573140",
@@ -413,7 +509,17 @@
 ],
 "minAge": "4 Years",
 "maxAge": "",
-"meta": "NCT04573140 · Study recruiting · Age range: 4 Years or older"
+"meta": "NCT04573140 · Study recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"title:glioblastoma",
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06896110",
@@ -433,7 +539,16 @@
 ],
 "minAge": "13 Years",
 "maxAge": "",
-"meta": "NCT06896110 · Enrolling by invitation · Age range: 13 Years or older"
+"meta": "NCT06896110 · Enrolling by invitation · Age range: 13 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07865195",
@@ -453,7 +568,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07865195 · Study recruiting · Age range: check registry"
+"meta": "NCT07865195 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05839379",
@@ -483,7 +607,17 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years"
+"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"condition:glioblastoma multiforme",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04991870",
@@ -503,7 +637,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04991870 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04991870 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04427384",
@@ -545,7 +687,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04427384 · Study recruiting · Age range: check registry"
+"meta": "NCT04427384 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06333899",
@@ -564,7 +714,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"condition:glioblastoma multiforme",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04732065",
@@ -589,7 +749,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06607692",
@@ -609,7 +778,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older"
+"meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05843253",
@@ -638,7 +817,17 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT05843253 · Study recruiting · Age range: 12 Months to 39 Years"
+"meta": "NCT05843253 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"condition:glioblastoma multiforme",
+"mesh:Glioblastoma"
+]
+}
 }
 ]
 }

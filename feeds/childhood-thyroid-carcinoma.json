@@ -1,6 +1,7 @@
 {
 "name": "Childhood Thyroid Carcinoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43194433",
@@ -29,7 +30,22 @@
 "pmid": "43194433"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma"
+]
 }
 },
 {
@@ -59,7 +75,22 @@
 "pmid": "43191074"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -80,7 +111,18 @@
 ],
 "minAge": "6 Months",
 "maxAge": "98 Years",
-"meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years"
+"meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer",
+"condition:thyroid cancer",
+"condition:thyroid cancer",
+"condition:thyroid cancer"
+]
+}
 },
 {
 "id": "nct:NCT06207188",
@@ -102,7 +144,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "",
-"meta": "NCT06207188 · Completed · Age range: 8 Years or older"
+"meta": "NCT06207188 · Completed · Age range: 8 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43179213",
@@ -131,7 +181,21 @@
 "pmid": "43179213"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer"
+]
 }
 },
 {
@@ -162,7 +226,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13860425"
+"pmc": "PMC13860425",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -183,7 +261,17 @@
 ],
 "minAge": "4 Months",
 "maxAge": "",
-"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older"
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01247597",
@@ -203,7 +291,15 @@
 ],
 "minAge": "1 Month",
 "maxAge": "99 Years",
-"meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years"
+"meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43160132",
@@ -233,7 +329,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejca.2026.118221"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -254,7 +365,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07969494 · Study recruiting · Age range: check registry"
+"meta": "NCT07969494 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43147629",
@@ -283,7 +402,22 @@
 "pmid": "43147629"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -313,7 +447,23 @@
 "pmid": "43147324"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
 }
 },
 {
@@ -342,38 +492,24 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
 ]
 }
 },
-{
-"id": "pmid:43141018",
-"kind": "paper",
-"title": "Global patterns and trends in head and neck cancer burden from 1990 to 2021.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43141018/",
-"date": "2026-12-05",
-"pediatricQuery": true,
-"meta": "IScience · 2026 Dec 22",
-"c": {
-"au": [
-"Wang J",
-"Shen Y",
-"Xu C",
-"Yao J",
-"Zhou E",
-"Huang W"
-],
-"more": true,
-"j": "iScience",
-"y": "2026 Dec 22",
-"v": "29",
-"i": "12",
-"p": "118328",
-"doi": "10.1016/j.isci.2026.118328",
-"pmid": "43141018"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13835010"
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma",
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -406,7 +542,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13839141"
+"pmc": "PMC13839141",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
 }
 },
 {
@@ -427,7 +579,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid carcinoma"
+]
+}
 },
 {
 "id": "pmid:43130687",
@@ -454,77 +614,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
 ]
 }
 },
-{
-"id": "nct:NCT05503797",
-"kind": "trial",
-"title": "A Study to Assess the Efficacy and Safety of FORE8394 in Participants With Cancer Harboring BRAF Alterations",
-"url": "https://clinicaltrials.gov/study/NCT05503797",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington",
-"United States|West Virginia",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|Aquitaine",
-"France|Bouches-du-Rhône",
-"France|Finistère",
-"France|Pays de la Loire Region",
-"France|Val-de-Marne",
-"France|",
-"France|Île-de-France Region",
-"Germany|Baden-Wurttemberg",
-"Germany|",
-"Italy|Forli-Cesena",
-"Italy|Naples",
-"Italy|",
-"Netherlands|South Holland",
-"Norway|Hordaland",
-"Norway|",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeonggido",
-"South Korea|Gyeongsangnam-do",
-"South Korea|Jeollanam-do",
-"South Korea|Seoul Teugbyeoisi",
-"South Korea|Seoul Teugbyeolsi",
-"Spain|A Coruña",
-"Spain|Valencia",
-"Spain|",
-"Sweden|Stockholm County",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "",
-"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"keyword:thyroid cancer"
+]
+}
 },
 {
 "id": "pmid:43099767",
@@ -554,7 +659,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/ajmg.a.70364"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:thyroid cancer",
+"abstract:thyroid cancer"
+]
 }
 },
 {
@@ -587,7 +707,22 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1002/hed.70549"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma"
+]
 }
 },
 {
@@ -608,7 +743,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07357571 · Study recruiting · Age range: check registry"
+"meta": "NCT07357571 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT04284774",
@@ -674,7 +817,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43071370",
@@ -702,7 +853,22 @@
 "pmid": "43071370"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid cancer"
+]
 }
 },
 {
@@ -723,7 +889,16 @@
 ],
 "minAge": "7 Years",
 "maxAge": "90 Years",
-"meta": "NCT01109420 · Study recruiting · Age range: 7 Years to 90 Years"
+"meta": "NCT01109420 · Study recruiting · Age range: 7 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer"
+]
+}
 },
 {
 "id": "nct:NCT06961084",
@@ -743,7 +918,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06961084 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06961084 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03160274",
@@ -763,7 +948,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03160274 · Study recruiting · Age range: check registry"
+"meta": "NCT03160274 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01005654",
@@ -783,7 +976,15 @@
 ],
 "minAge": "4 Years",
 "maxAge": "",
-"meta": "NCT01005654 · Study recruiting · Age range: 4 Years or older"
+"meta": "NCT01005654 · Study recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05766098",
@@ -803,7 +1004,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05766098 · Study recruiting · Age range: check registry"
+"meta": "NCT05766098 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer"
+]
+}
 },
 {
 "id": "nct:NCT07620574",
@@ -826,7 +1035,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07620574 · Enrolling by invitation · Age range: check registry"
+"meta": "NCT07620574 · Enrolling by invitation · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer"
+]
+}
 },
 {
 "id": "nct:NCT03382158",
@@ -846,7 +1063,15 @@
 ],
 "minAge": "0 Minutes",
 "maxAge": "100 Years",
-"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years"
+"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05783323",
@@ -870,7 +1095,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "99 Years",
-"meta": "NCT05783323 · Study recruiting · Age range: 2 Years to 99 Years"
+"meta": "NCT05783323 · Study recruiting · Age range: 2 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06738888",
@@ -890,7 +1125,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06738888 · Study recruiting · Age range: check registry"
+"meta": "NCT06738888 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07776262",
@@ -910,7 +1154,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07776262 · Study recruiting · Age range: check registry"
+"meta": "NCT07776262 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06458036",
@@ -931,7 +1183,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "25 Years",
-"meta": "NCT06458036 · Study recruiting · Age range: 2 Years to 25 Years"
+"meta": "NCT06458036 · Study recruiting · Age range: 2 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07302672",
@@ -950,7 +1212,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "60 Years",
-"meta": "NCT07302672 · Study recruiting · Age range: 16 Years to 60 Years"
+"meta": "NCT07302672 · Study recruiting · Age range: 16 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"condition:thyroid carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT02747888",
@@ -970,7 +1241,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02747888 · Study recruiting · Age range: check registry"
+"meta": "NCT02747888 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03093116",
@@ -1030,7 +1311,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT03093116 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT03093116 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+]
+}
 }
 ]
 }

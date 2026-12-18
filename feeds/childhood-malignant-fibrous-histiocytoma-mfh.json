@@ -1,6 +1,7 @@
 {
 "name": "Childhood Malignant Fibrous Histiocytoma (MFH)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06526897",
@@ -18,7 +19,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "pmid:43045990",
@@ -48,7 +57,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13779626"
+"pmc": "PMC13779626",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:undifferentiated pleomorphic sarcoma"
+]
 }
 },
 {
@@ -69,7 +92,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "70 Years",
-"meta": "NCT03449108 · Active, not recruiting · Age range: 16 Years to 70 Years"
+"meta": "NCT03449108 · Active, not recruiting · Age range: 16 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT02180867",
@@ -147,7 +178,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT02180867 · Completed · Age range: 2 Years or older"
+"meta": "NCT02180867 · Completed · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT04332874",
@@ -168,7 +207,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04332874 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04332874 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"condition:undifferentiated pleomorphic sarcoma",
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT04055220",
@@ -188,7 +236,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"condition:undifferentiated pleomorphic sarcoma",
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT03425279",
@@ -229,7 +286,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT03425279 · Completed · Age range: 12 Years or older"
+"meta": "NCT03425279 · Completed · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"condition:undifferentiated pleomorphic sarcoma",
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT03277924",
@@ -253,7 +319,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "80 Years",
-"meta": "NCT03277924 · Completed · Age range: 12 Years to 80 Years"
+"meta": "NCT03277924 · Completed · Age range: 12 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT04480502",
@@ -292,7 +366,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04480502 · Status unknown · Age range: 12 Years or older"
+"meta": "NCT04480502 · Status unknown · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"title:undifferentiated pleomorphic sarcoma",
+"condition:undifferentiated pleomorphic sarcoma",
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 },
 {
 "id": "nct:NCT00020267",
@@ -312,7 +396,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT00020267 · Completed · Age range: 16 Years or older"
+"meta": "NCT00020267 · Completed · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114749",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytoma, Malignant Fibrous"
+]
+}
 }
 ]
 }

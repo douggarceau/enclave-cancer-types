@@ -1,6 +1,7 @@
 {
 "name": "Chronic Myelogenous Leukemia (CML)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT05589896",
@@ -26,7 +27,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"condition:CML",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT03862157",
@@ -45,7 +56,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03862157 · Terminated · Age range: 18 Years or older"
+"meta": "NCT03862157 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT03595917",
@@ -66,7 +85,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03595917 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03595917 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:CML",
+"condition:chronic myeloid leukemia",
+"condition:CML",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT02727803",
@@ -86,7 +116,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myelogenous leukemia, bcr-abl1 positive",
+"condition:chronic myelogenous leukemia, bcr-abl1 positive"
+]
+}
 },
 {
 "id": "nct:NCT07681258",
@@ -105,7 +144,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT07681258 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT07681258 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"condition:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT07604233",
@@ -124,7 +173,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "70 Years",
-"meta": "NCT07604233 · Study recruiting · Age range: 18 Years to 70 Years"
+"meta": "NCT07604233 · Study recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:CML"
+]
+}
 },
 {
 "id": "nct:NCT02566395",
@@ -143,7 +200,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT02566395 · Completed · Age range: 2 Years to 21 Years"
+"meta": "NCT02566395 · Completed · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myelogenous leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT01351545",
@@ -201,7 +267,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01351545 · Study recruiting · Age range: check registry"
+"meta": "NCT01351545 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myelogenous leukemia (cml)",
+"condition:CML",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT06629584",
@@ -220,7 +296,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06629584 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06629584 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT03849651",
@@ -239,7 +323,17 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"condition:CML",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "pmid:43129523",
@@ -268,7 +362,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13828559"
+"pmc": "PMC13828559",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:CML"
+]
 }
 },
 {
@@ -288,7 +396,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07758218 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07758218 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT05334069",
@@ -349,7 +466,16 @@
 ],
 "minAge": "40 Years",
 "maxAge": "75 Years",
-"meta": "NCT05334069 · Study recruiting · Age range: 40 Years to 75 Years"
+"meta": "NCT05334069 · Study recruiting · Age range: 40 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT03852407",
@@ -372,7 +498,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT03852407 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT03852407 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT07549516",
@@ -401,7 +535,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07549516 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07549516 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "pmid:43113592",
@@ -431,7 +574,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13820051"
+"pmc": "PMC13820051",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic myelogenous leukemia (cml)",
+"abstract:CML",
+"abstract:CML"
+]
 }
 },
 {
@@ -451,7 +610,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07538401 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07538401 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myelogenous leukemia",
+"condition:chronic myeloid leukemia",
+"condition:CML",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT07091019",
@@ -490,7 +660,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07091019 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07091019 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myelogenous leukemia (cml)",
+"title:CML",
+"title:CML",
+"condition:chronic myelogenous leukemia"
+]
+}
 },
 {
 "id": "pmid:43105783",
@@ -518,7 +699,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13813358"
+"pmc": "PMC13813358",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic myelogenous leukemia"
+]
 }
 },
 {
@@ -550,7 +745,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "80 Years",
-"meta": "NCT07145411 · Study recruiting · Age range: 12 Years to 80 Years"
+"meta": "NCT07145411 · Study recruiting · Age range: 12 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT06532084",
@@ -569,7 +772,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT06532084 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT06532084 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT07269470",
@@ -588,7 +800,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07269470 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07269470 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"condition:chronic myeloid leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "pmid:43053278",
@@ -618,7 +840,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13822744"
+"pmc": "PMC13822744",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myelogenous leukemia",
+"keyword:chronic myelogenous leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
 }
 },
 {
@@ -653,7 +891,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05304377 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05304377 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"condition:chronic myeloid leukemia",
+"condition:chronic myeloid leukemia, bcr-abl1 positive",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT04195633",
@@ -673,7 +922,16 @@
 ],
 "minAge": "6 Months",
 "maxAge": "",
-"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia, bcr-abl1 positive",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+}
 },
 {
 "id": "nct:NCT07905183",
@@ -695,7 +953,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07905183 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07905183 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myeloid leukemia",
+"condition:CML",
+"condition:chronic myeloid leukemia",
+"condition:CML"
+]
+}
 },
 {
 "id": "nct:NCT02115295",
@@ -714,7 +983,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "65 Years",
-"meta": "NCT02115295 · Study recruiting · Age range: 18 Years to 65 Years"
+"meta": "NCT02115295 · Study recruiting · Age range: 18 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"condition:chronic myelogenous leukemia, bcr-abl1 positive",
+"condition:chronic myelogenous leukemia, bcr-abl1 positive",
+"condition:chronic myelogenous leukemia, bcr-abl1 positive"
+]
+}
 },
 {
 "id": "nct:NCT03263572",
@@ -733,7 +1013,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03263572 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03263572 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3174",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myelogenous leukemia, bcr-abl1 positive",
+"condition:chronic myelogenous leukemia, bcr-abl1 positive"
+]
+}
 }
 ]
 }

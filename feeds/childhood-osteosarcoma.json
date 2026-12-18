@@ -1,6 +1,7 @@
 {
 "name": "Childhood Osteosarcoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43195536",
@@ -29,7 +30,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13871179"
+"pmc": "PMC13871179",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+]
 }
 },
 {
@@ -59,7 +75,18 @@
 ],
 "minAge": "",
 "maxAge": "40 Years",
-"meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years"
+"meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03698994",
@@ -117,7 +144,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00180947",
@@ -136,7 +171,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcomas",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43190066",
@@ -168,7 +212,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13866633"
+"pmc": "PMC13866633",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"keyword:osteosarcoma"
+]
 }
 },
 {
@@ -201,28 +259,24 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13865998"
+"pmc": "PMC13865998",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 }
 },
-{
-"id": "nct:NCT01200680",
-"kind": "trial",
-"title": "Genetic Clues to Chordoma Etiology: A Protocol to Identify Sporadic Chordoma Patients for Studies of Cancer-Susceptibility Genes",
-"url": "https://clinicaltrials.gov/study/NCT01200680",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Years",
-"maxAge": "99 Years",
-"meta": "NCT01200680 · Active, not recruiting · Age range: 6 Years to 99 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07801222",
@@ -243,7 +297,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06541262",
@@ -280,7 +345,16 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years"
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04851119",
@@ -315,7 +389,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02243605",
@@ -335,26 +417,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT00186992",
-"kind": "trial",
-"title": "Radiation Therapy to Treat Musculoskeletal Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00186992",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years"
+"meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43176334",
@@ -386,7 +460,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13858889"
+"pmc": "PMC13858889",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -419,7 +509,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13851202"
+"pmc": "PMC13851202",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:osteosarcoma"
+]
 }
 },
 {
@@ -448,7 +552,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "30 Years",
-"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years"
+"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43158936",
@@ -475,7 +588,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852160"
+"pmc": "PMC13852160",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -506,28 +635,23 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1093/jncics/pkag136"
-}
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 },
-{
-"id": "nct:NCT07888244",
-"kind": "trial",
-"title": "Effect of Medical Payment Case Management Service on Financial Toxicity and Catastrophic Health Expenditure in Patients With Bone Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07888244",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07888244 · Study recruiting · Age range: check registry"
+"oa": "https://doi.org/10.1093/jncics/pkag136"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:osteosarcoma",
+"abstract:osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43143908",
@@ -557,29 +681,23 @@
 "Case Reports"
 ],
 "pmc": "PMC13838967",
-"emb": "2027-12-01"
+"emb": "2027-12-01",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
 }
 },
-{
-"id": "nct:NCT06796543",
-"kind": "trial",
-"title": "Targeted Oligometastatic Radiation in Pediatric and Young Adult Patients With Soft Tissue and Bone Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT06796543",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Maryland",
-"United States|Minnesota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "39 Years",
-"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06709495",
@@ -600,7 +718,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "49 Years",
-"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years"
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43119370",
@@ -625,7 +752,22 @@
 "pmid": "43119370"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -655,7 +797,21 @@
 "pmid": "43118805"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:osteosarcoma"
+]
 }
 },
 {
@@ -685,7 +841,23 @@
 "pmid": "43114000"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"keyword:osteosarcoma"
+]
 }
 },
 {
@@ -716,7 +888,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1302/0301-620x.108b12.bjj-2026-0697.r1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -748,7 +934,24 @@
 "x": {
 "pt": [],
 "pmc": "PMC13849271",
-"emb": "2027-05-30"
+"emb": "2027-05-30",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -778,7 +981,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13819325"
+"pmc": "PMC13819325",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -811,7 +1029,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13816293"
+"pmc": "PMC13816293",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+]
 }
 },
 {
@@ -841,7 +1075,22 @@
 "pmid": "43102154"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+]
 }
 },
 {
@@ -861,7 +1110,15 @@
 ],
 "minAge": "5 Years",
 "maxAge": "20 Years",
-"meta": "NCT07502885 · Study recruiting · Age range: 5 Years to 20 Years"
+"meta": "NCT07502885 · Study recruiting · Age range: 5 Years to 20 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07321912",
@@ -883,7 +1140,17 @@
 ],
 "minAge": "0 Years",
 "maxAge": "50 Years",
-"meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years"
+"meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06492954",
@@ -903,27 +1170,18 @@
 ],
 "minAge": "",
 "maxAge": "50 Years",
-"meta": "NCT06492954 · Study recruiting · Age range: up to 50 Years"
-},
-{
-"id": "nct:NCT07729059",
-"kind": "trial",
-"title": "\"Exercise Intervention to Increase Physical Activity in Young Sarcoma Survivors (Sport Ist Herzenssache)\"",
-"url": "https://clinicaltrials.gov/study/NCT07729059",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Germany|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "",
-"meta": "NCT07729059 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT06492954 · Study recruiting · Age range: up to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06465199",
@@ -953,7 +1211,16 @@
 ],
 "minAge": "",
 "maxAge": "26 Years",
-"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
+"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04616560",
@@ -988,27 +1255,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years"
-},
-{
-"id": "nct:NCT04515459",
-"kind": "trial",
-"title": "Efficacy of Pre-operative Prehabilitation in Patients With Limb Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT04515459",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT04515459 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "pmid:43044702",
@@ -1037,7 +1295,22 @@
 "pmid": "43044702"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+]
 }
 },
 {
@@ -1057,30 +1330,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years"
-},
-{
-"id": "nct:NCT07197554",
-"kind": "trial",
-"title": "A Phase 1/1B Study of ST-01156, a Small Molecule RBM39 Degrader, in Patients With Advanced Solid Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07197554",
-"date": "2026-11-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Massachusetts",
-"United States|New York",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT07197554 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06235125",
@@ -1098,7 +1356,16 @@
 ],
 "minAge": "6 Years",
 "maxAge": "17 Years",
-"meta": "NCT06235125 · Study recruiting · Age range: 6 Years to 17 Years"
+"meta": "NCT06235125 · Study recruiting · Age range: 6 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03093909",
@@ -1117,58 +1384,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "50 Years",
-"meta": "NCT03093909 · Study recruiting · Age range: 12 Years to 50 Years"
-},
-{
-"id": "nct:NCT05734066",
-"kind": "trial",
-"title": "Study of Lurbinectedin Monotherapy in Pediatric and Young Adult Participants With Relapsed/Refractory Ewing Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT05734066",
-"date": "2026-11-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maryland",
-"United States|Michigan",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Canada|Ontario"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "30 Years",
-"meta": "NCT05734066 · Study recruiting · Age range: 2 Years to 30 Years"
-},
-{
-"id": "nct:NCT03160274",
-"kind": "trial",
-"title": "Genetic Analysis of Pheochromocytomas, Paragangliomas and Associated Conditions",
-"url": "https://clinicaltrials.gov/study/NCT03160274",
-"date": "2026-11-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03160274 · Study recruiting · Age range: check registry"
+"meta": "NCT03093909 · Study recruiting · Age range: 12 Years to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07560826",
@@ -1187,7 +1411,18 @@
 ],
 "minAge": "7 Years",
 "maxAge": "22 Years",
-"meta": "NCT07560826 · Study recruiting · Age range: 7 Years to 22 Years"
+"meta": "NCT07560826 · Study recruiting · Age range: 7 Years to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05726383",
@@ -1207,7 +1442,16 @@
 ],
 "minAge": "8 Years",
 "maxAge": "30 Years",
-"meta": "NCT05726383 · Study recruiting · Age range: 8 Years to 30 Years"
+"meta": "NCT05726383 · Study recruiting · Age range: 8 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteogenic sarcoma",
+"condition:osteogenic sarcoma"
+]
+}
 }
 ]
 }

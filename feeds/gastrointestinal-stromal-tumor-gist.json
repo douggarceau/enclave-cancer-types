@@ -1,6 +1,7 @@
 {
 "name": "Gastrointestinal Stromal Tumor (GIST)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43200938",
@@ -32,7 +33,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13873621"
+"pmc": "PMC13873621",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gist",
+"keyword:GIST"
+]
 }
 },
 {
@@ -92,7 +109,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05734105 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05734105 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gist",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "pmid:43195566",
@@ -122,7 +150,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13871289"
+"pmc": "PMC13871289",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -153,9 +195,24 @@
 },
 "x": {
 "pt": [
-"Case Reports"
+"Case Reports",
+"Review"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.62713/aic.4906"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -183,6 +240,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"keyword:gastrointestinal stromal tumor",
+"mesh:Gastrointestinal Stromal Tumors"
 ]
 }
 },
@@ -203,26 +276,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT05038254",
-"kind": "trial",
-"title": "Enhanced Outpatient Symptom Management to Reduce Acute Care Visits Due to Chemotherapy-Related Adverse Events",
-"url": "https://clinicaltrials.gov/study/NCT05038254",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05038254 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"condition:gist",
+"condition:gastrointestinal stromal tumor",
+"condition:GIST",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT04924075",
@@ -282,7 +347,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"title:gist",
+"title:GIST",
+"condition:gastrointestinal stromal tumor"
+]
+}
 },
 {
 "id": "pmid:43181280",
@@ -314,7 +390,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13864258"
+"pmc": "PMC13864258",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -344,7 +435,22 @@
 "pmid": "43171326"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gastrointestinal stromal tumor",
+"mesh:Gastrointestinal Stromal Tumors"
+]
 }
 },
 {
@@ -378,7 +484,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07406633 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07406633 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gist",
+"condition:gastrointestinal stromal tumor"
+]
+}
 },
 {
 "id": "nct:NCT01991379",
@@ -397,7 +514,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01991379 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT01991379 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor (gist)",
+"title:GIST",
+"condition:gastrointestinal stromal tumor (gist)",
+"condition:GIST"
+]
+}
 },
 {
 "id": "pmid:43157877",
@@ -429,7 +557,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847261"
+"pmc": "PMC13847261",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -458,7 +601,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847269"
+"pmc": "PMC13847269",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -491,7 +649,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847239"
+"pmc": "PMC13847239",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gist"
+]
 }
 },
 {
@@ -522,7 +695,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13845213"
+"pmc": "PMC13845213",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -555,7 +743,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13844203"
+"pmc": "PMC13844203",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gastrointestinal Stromal Tumors"
+]
 }
 },
 {
@@ -627,7 +829,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07585266 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07585266 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"condition:gastrointestinal stromal neoplasms",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT06760819",
@@ -681,7 +893,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06760819 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06760819 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT04557969",
@@ -701,7 +921,18 @@
 ],
 "minAge": "6 Years",
 "maxAge": "",
-"meta": "NCT04557969 · Study recruiting · Age range: 6 Years or older"
+"meta": "NCT04557969 · Study recruiting · Age range: 6 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"title:gists",
+"condition:gastrointestinal stromal neoplasm",
+"condition:gastrointestinal stromal tumor (gist)"
+]
+}
 },
 {
 "id": "pmid:43133125",
@@ -728,7 +959,22 @@
 "pmid": "43133125"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:gastrointestinal stromal tumor (gist)",
+"abstract:GIST"
+]
 }
 },
 {
@@ -748,7 +994,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07354919 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07354919 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"condition:gist",
+"condition:gastrointestinal stromal tumor",
+"condition:GIST",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT05503797",
@@ -817,7 +1074,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "",
-"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older"
+"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "pmid:43119377",
@@ -848,6 +1113,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"mesh:Gastrointestinal Stromal Tumors"
 ]
 }
 },
@@ -879,7 +1159,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13817418"
+"pmc": "PMC13817418",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -900,7 +1194,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01416714 · Study recruiting · Age range: check registry"
+"meta": "NCT01416714 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"title:gist",
+"title:GIST"
+]
+}
 },
 {
 "id": "pmid:43095614",
@@ -928,7 +1232,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13800726"
+"pmc": "PMC13800726",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:gastrointestinal stromal tumors",
+"abstract:gastrointestinal stromal tumor"
+]
 }
 },
 {
@@ -960,7 +1279,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastrointestinal stromal tumor",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT05208047",
@@ -1001,7 +1329,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05208047 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05208047 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"condition:gastrointestinal stromal tumors",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT06805825",
@@ -1023,7 +1361,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06805825 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06805825 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastrointestinal stromal tumors",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT07379047",
@@ -1045,7 +1392,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07379047 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07379047 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"title:gist",
+"title:GIST",
+"condition:gist"
+]
+}
 },
 {
 "id": "nct:NCT06630234",
@@ -1072,7 +1430,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06630234 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06630234 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor (gist)",
+"title:GIST",
+"condition:gastrointestinal stromal tumor (gist)",
+"condition:GIST"
+]
+}
 },
 {
 "id": "nct:NCT06655246",
@@ -1111,7 +1480,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06655246 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06655246 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"title:gist",
+"title:GIST",
+"condition:gastrointestinal stromal tumor (gist)"
+]
+}
 },
 {
 "id": "nct:NCT05366816",
@@ -1130,7 +1510,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05366816 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05366816 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gastrointestinal stromal tumors",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT07218926",
@@ -1210,7 +1601,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07218926 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07218926 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT07689201",
@@ -1229,7 +1629,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07689201 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07689201 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT05493215",
@@ -1248,7 +1658,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05493215 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05493215 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gastrointestinal stromal tumors",
+"mesh:Gastrointestinal Stromal Tumors"
+]
+}
 },
 {
 "id": "nct:NCT06640361",
@@ -1268,7 +1689,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06640361 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06640361 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gist"
+]
+}
 }
 ]
 }

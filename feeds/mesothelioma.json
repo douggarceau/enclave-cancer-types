@@ -1,7 +1,52 @@
 {
 "name": "Mesothelioma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208707",
+"kind": "paper",
+"title": "Utilization of Pembrolizumab Within and Across Tumor Types in Medicare Fee-for-Service Beneficiaries: A National Claims-Based Analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208707/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Journal of health economics and outcomes research · 2026",
+"c": {
+"au": [
+"Oskar S",
+"Betor N",
+"Houde L",
+"Norris K",
+"Hunt O",
+"Burke T"
+],
+"more": false,
+"j": "J Health Econ Outcomes Res",
+"y": "2026",
+"v": "13",
+"i": "2",
+"p": "326-335",
+"doi": "10.36469/001c.175452",
+"pmid": "43208707"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13880154",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mesothelioma"
+]
+}
+},
 {
 "id": "nct:NCT05642195",
 "kind": "trial",
@@ -19,7 +64,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years"
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT05001880",
@@ -46,7 +99,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05001880 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05001880 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"condition:mesothelioma"
+]
+}
 },
 {
 "id": "pmid:43199244",
@@ -75,7 +136,21 @@
 "pmid": "43199244"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma"
+]
 }
 },
 {
@@ -103,7 +178,21 @@
 "pmid": "43193131"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pleural mesothelioma",
+"abstract:mesothelioma"
+]
 }
 },
 {
@@ -134,6 +223,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma",
+"keyword:mesothelioma"
 ]
 }
 },
@@ -154,7 +258,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT04847063 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT04847063 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"condition:mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT04431024",
@@ -173,7 +285,16 @@
 ],
 "minAge": "30 Years",
 "maxAge": "120 Years",
-"meta": "NCT04431024 · Study recruiting · Age range: 30 Years to 120 Years"
+"meta": "NCT04431024 · Study recruiting · Age range: 30 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesotheliomas",
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT05579366",
@@ -229,7 +350,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "pmid:43179886",
@@ -259,7 +388,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.006"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:pleural mesothelioma",
+"keyword:pleural mesothelioma"
+]
 }
 },
 {
@@ -292,7 +435,20 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13855984"
+"pmc": "PMC13855984",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:malignant pleural mesothelioma"
+]
 }
 },
 {
@@ -325,7 +481,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13857786"
+"pmc": "PMC13857786",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma"
+]
 }
 },
 {
@@ -354,6 +524,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"mesh:Mesothelioma",
+"mesh:Mesothelioma, Malignant"
 ]
 }
 },
@@ -375,7 +560,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06623396 · Completed · Age range: 18 Years or older"
+"meta": "NCT06623396 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma"
+]
+}
 },
 {
 "id": "pmid:43166024",
@@ -405,7 +597,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.suronc.2026.102627"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mesothelioma"
+]
 }
 },
 {
@@ -434,7 +639,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05107674 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05107674 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT04491942",
@@ -459,7 +672,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT06535607",
@@ -489,7 +709,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06535607 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06535607 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleural mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT00242723",
@@ -509,7 +736,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "120 Years",
-"meta": "NCT00242723 · Study recruiting · Age range: 2 Years to 120 Years"
+"meta": "NCT00242723 · Study recruiting · Age range: 2 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant pleural mesotheliomas",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "pmid:43153957",
@@ -536,7 +771,20 @@
 "pmid": "43153957"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant pleural mesothelioma"
+]
 }
 },
 {
@@ -566,7 +814,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13844125"
+"pmc": "PMC13844125",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma",
+"mesh:Mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
 }
 },
 {
@@ -586,7 +850,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04400539 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04400539 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesotheliomas",
+"condition:malignant pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "pmid:43147461",
@@ -618,7 +891,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13844733"
+"pmc": "PMC13844733",
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma",
+"mesh:Mesothelioma"
+]
 }
 },
 {
@@ -648,7 +936,22 @@
 "pmid": "43147426"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
 }
 },
 {
@@ -679,7 +982,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04104776 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04104776 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "pmid:43144571",
@@ -706,7 +1017,20 @@
 "pmid": "43144571"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pleural mesothelioma"
+]
 }
 },
 {
@@ -737,7 +1061,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13839086"
+"pmc": "PMC13839086",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:mesothelioma"
+]
 }
 },
 {
@@ -757,7 +1094,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07354919 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07354919 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT06251310",
@@ -780,7 +1124,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06251310 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06251310 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT04515836",
@@ -799,7 +1151,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04515836 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04515836 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"condition:mesothelioma",
+"mesh:Mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT01416714",
@@ -819,7 +1181,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01416714 · Study recruiting · Age range: check registry"
+"meta": "NCT01416714 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma"
+]
+}
 },
 {
 "id": "pmid:43085131",
@@ -849,7 +1218,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13835082"
+"pmc": "PMC13835082",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"title:mesothelioma",
+"mesh:Mesothelioma"
+]
 }
 },
 {
@@ -869,7 +1253,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04115254 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04115254 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT07885319",
@@ -889,7 +1281,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07885319 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07885319 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant pleural mesothelioma",
+"condition:malignant pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
+}
 },
 {
 "id": "nct:NCT07277413",
@@ -925,7 +1326,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07277413 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07277413 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"condition:pleural mesothelioma",
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT06996249",
@@ -947,7 +1358,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06996249 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06996249 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT06503146",
@@ -966,7 +1385,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "nct:NCT07892300",
@@ -985,7 +1412,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07892300 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07892300 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 },
 {
 "id": "pmid:43045489",
@@ -1015,7 +1451,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1136/jcp-2026-210930"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant pleural mesothelioma",
+"mesh:Mesothelioma",
+"mesh:Mesothelioma, Malignant"
+]
 }
 },
 {
@@ -1039,7 +1490,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
 }
 ]
 }

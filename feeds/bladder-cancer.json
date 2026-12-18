@@ -1,7 +1,53 @@
 {
 "name": "Bladder Cancer",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43206531",
+"kind": "paper",
+"title": "A chemotherapy-induced UNC5D-derived fragment promotes MYC-mediated cell death reprogramming in bladder cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206531/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "EMBO molecular medicine · 2026 Dec 18",
+"c": {
+"au": [
+"Xing H",
+"Wang Z",
+"Sun L",
+"Li J",
+"Zhang L",
+"Hu Y"
+],
+"more": true,
+"j": "EMBO Mol Med",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1038/s44321-026-00573-8",
+"pmid": "43206531"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1038/s44321-026-00573-8"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
+},
 {
 "id": "pmid:43205851",
 "kind": "paper",
@@ -27,6 +73,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
 ]
 }
 },
@@ -57,7 +117,22 @@
 "pmid": "43205510"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer"
+]
 }
 },
 {
@@ -87,7 +162,21 @@
 "pmid": "43204631"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancers"
+]
 }
 },
 {
@@ -111,7 +200,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06011954 · Study recruiting · Age range: check registry"
+"meta": "NCT06011954 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43195505",
@@ -141,7 +238,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13870823"
+"pmc": "PMC13870823",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"keyword:bladder cancer"
+]
 }
 },
 {
@@ -161,7 +272,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07997899 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07997899 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07984171",
@@ -180,7 +301,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07984171 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07984171 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer"
+]
+}
 },
 {
 "id": "nct:NCT07061964",
@@ -235,7 +364,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07061964 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07061964 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04564781",
@@ -257,7 +397,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "90 Years",
-"meta": "NCT04564781 · Study recruiting · Age range: 18 Years to 90 Years"
+"meta": "NCT04564781 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03866382",
@@ -307,7 +456,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01710293",
@@ -329,7 +486,16 @@
 ],
 "minAge": "21 Years",
 "maxAge": "",
-"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older"
+"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07475806",
@@ -388,7 +554,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07475806 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07475806 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer"
+]
+}
 },
 {
 "id": "nct:NCT06926374",
@@ -407,7 +582,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03474107",
@@ -471,7 +655,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03474107 · Completed · Age range: 18 Years or older"
+"meta": "NCT03474107 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03244384",
@@ -540,7 +733,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03244384 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03244384 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
 },
 {
 "id": "nct:NCT00001823",
@@ -559,7 +760,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07829783",
@@ -589,7 +799,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07829783 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07829783 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07419295",
@@ -690,7 +910,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07419295 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07419295 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07222488",
@@ -715,7 +944,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07222488 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07222488 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06833073",
@@ -798,7 +1037,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06833073 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06833073 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07988461",
@@ -817,7 +1065,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07988461 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07988461 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07974850",
@@ -836,7 +1094,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07974850 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07974850 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07421700",
@@ -889,7 +1155,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07421700 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07421700 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07090499",
@@ -920,7 +1194,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06995898",
@@ -952,7 +1235,16 @@
 ],
 "minAge": "45 Years",
 "maxAge": "75 Years",
-"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years"
+"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder carcinoma",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06630416",
@@ -971,88 +1263,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06630416 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07860398",
-"kind": "trial",
-"title": "Feasibility of Automatic, Laser-based Distance Control in Persons With Superficial Bladder Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07860398",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Denmark|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07860398 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04585750",
-"kind": "trial",
-"title": "The Evaluation of PC14586 in Patients With Advanced Solid Tumors Harboring a TP53 Y220C Mutation (PYNNACLE)",
-"url": "https://clinicaltrials.gov/study/NCT04585750",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Massachusetts",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"France|Bas-Rhin",
-"France|Gironde",
-"France|Haute-Garonne",
-"France|Loire-Atlantique",
-"France|Puy-de-Dôme",
-"France|Val-de-Marne",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Bavaria",
-"Germany|Free and Hanseatic City of Hamburg",
-"Germany|North Rhine-Westphalia",
-"Italy|Lazio",
-"Italy|Lombardy",
-"Italy|Torino",
-"Italy|",
-"Singapore|",
-"South Korea|",
-"Spain|Madrid",
-"Spain|",
-"United Kingdom|Middlesex",
-"United Kingdom|Tyne and Wear"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06630416 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43159547",
@@ -1078,7 +1299,21 @@
 "pmid": "43159547"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
 }
 },
 {
@@ -1109,7 +1344,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13816447"
+"pmc": "PMC13816447",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer"
+]
 }
 },
 {
@@ -1142,7 +1392,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13815173"
+"pmc": "PMC13815173",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:bladder cancer"
+]
 }
 },
 {
@@ -1173,7 +1437,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13817794"
+"pmc": "PMC13817794",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer"
+]
 }
 },
 {
@@ -1203,7 +1482,23 @@
 "pmid": "43072148"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
 }
 },
 {
@@ -1234,7 +1529,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.bioadv.2026.215318"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:bladder cancer"
+]
 }
 },
 {
@@ -1262,6 +1571,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
 ]
 }
 },
@@ -1292,7 +1615,23 @@
 "pmid": "43063630"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
 }
 },
 {
@@ -1323,7 +1662,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13782952"
+"pmc": "PMC13782952",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
 }
 },
 {
@@ -1351,7 +1704,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13779228"
+"pmc": "PMC13779228",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"keyword:bladder cancer"
+]
 }
 },
 {
@@ -1381,7 +1748,22 @@
 "pmid": "43057410"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
 }
 },
 {
@@ -1410,6 +1792,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
 ]
 }
 },
@@ -1441,7 +1837,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.cellsig.2026.112992"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
 }
 }
 ]

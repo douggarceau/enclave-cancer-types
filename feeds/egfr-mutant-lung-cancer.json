@@ -1,6 +1,7 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43204792",
@@ -29,7 +30,22 @@
 "pmid": "43204792"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant nsclc",
+"abstract:egfr-mutant nsclc"
+]
 }
 },
 {
@@ -59,7 +75,21 @@
 "pmid": "43199333"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant non-small cell lung cancer"
+]
 }
 },
 {
@@ -89,7 +119,21 @@
 "pmid": "43194446"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+]
 }
 },
 {
@@ -145,7 +189,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant lung cancer"
+]
+}
 },
 {
 "id": "pmid:43190902",
@@ -172,6 +224,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant nsclc"
 ]
 }
 },
@@ -202,7 +268,21 @@
 "pmid": "43190313"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant nsclc"
+]
 }
 },
 {
@@ -233,7 +313,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1158/2767-9764.crc-26-0663"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+]
 }
 },
 {
@@ -251,7 +345,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "65 Years",
-"meta": "NCT07941583 · Not yet recruiting · Age range: 18 Years to 65 Years"
+"meta": "NCT07941583 · Not yet recruiting · Age range: 18 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"condition:egfr-mutant nsclc"
+]
+}
 },
 {
 "id": "pmid:43184808",
@@ -279,6 +381,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc",
+"keyword:egfr-mutant nsclc"
 ]
 }
 },
@@ -297,7 +414,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07990996 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07990996 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
+}
 },
 {
 "id": "pmid:43180424",
@@ -323,37 +448,21 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
 ]
 }
 },
-{
-"id": "pmid:43172360",
-"kind": "paper",
-"title": "SRPK1 promotes EMT-associated osimertinib resistance through kinase-independent stabilization of β-catenin in NSCLC.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43172360/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "The Journal of biological chemistry · 2026 Dec 11",
-"c": {
-"au": [
-"Huang JQ",
-"Li JL",
-"Chen KY",
-"Gong P",
-"Gong LY"
-],
-"more": false,
-"j": "J Biol Chem",
-"y": "2026 Dec 11",
-"v": "",
-"i": "",
-"p": "113838",
-"doi": "10.1016/j.jbc.2026.113838",
-"pmid": "43172360"
-},
-"x": {
-"pt": [],
-"oa": "https://doi.org/10.1016/j.jbc.2026.113838"
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant lung cancer"
+]
 }
 },
 {
@@ -384,7 +493,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852289"
+"pmc": "PMC13852289",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant nsclc"
+]
 }
 },
 {
@@ -416,6 +539,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer",
+"keyword:egfr-mutant non-small cell lung cancer"
 ]
 }
 },
@@ -446,7 +584,21 @@
 "pmid": "43166144"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant non-small cell lung cancer"
+]
 }
 },
 {
@@ -477,7 +629,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ccell.2026.11.008"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
 }
 },
 {
@@ -497,7 +663,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07911449 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07911449 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT05870319",
@@ -516,7 +690,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05870319 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05870319 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT04545710",
@@ -535,7 +717,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04545710 · Completed · Age range: 18 Years or older"
+"meta": "NCT04545710 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT03667820",
@@ -555,7 +745,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT03667820 · Active, not recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT03667820 · Active, not recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT03122717",
@@ -574,40 +772,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03122717 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05142189",
-"kind": "trial",
-"title": "Clinical Trial Evaluating the Safety, Tolerability and Preliminary Efficacy of BNT116 Alone and in Combinations in Patients With Advanced Non-small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05142189",
-"date": "2026-11-27",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Kentucky",
-"United States|Maryland",
-"United States|Ohio",
-"United States|Texas",
-"United States|Virginia",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|",
-"Germany|",
-"Hungary|",
-"Poland|",
-"Spain|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05142189 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03122717 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant lung cancer"
+]
+}
 },
 {
 "id": "pmid:43077812",
@@ -636,7 +809,21 @@
 "pmid": "43077812"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant non-small cell lung cancer"
+]
 }
 },
 {
@@ -674,7 +861,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07699328 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07699328 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer",
+"condition:egfr-mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "pmid:43054699",
@@ -701,7 +897,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13778729"
+"pmc": "PMC13778729",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:egfr-mutant non-small cell lung cancer",
+"abstract:egfr-mutant nsclc"
+]
 }
 },
 {
@@ -727,7 +938,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07462377 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07462377 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT05257967",
@@ -746,26 +965,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05257967 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07874490",
-"kind": "trial",
-"title": "Osimertinib and Cyclosporine A to Enhance Antitumor Efficacy in NSCLC",
-"url": "https://clinicaltrials.gov/study/NCT07874490",
-"date": "2026-10-15",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07874490 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05257967 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07028489",
@@ -789,7 +997,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07028489 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07028489 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT04780568",
@@ -808,7 +1024,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT06106802",
@@ -827,26 +1051,15 @@
 ],
 "minAge": "19 Years",
 "maxAge": "",
-"meta": "NCT06106802 · Study recruiting · Age range: 19 Years or older"
-},
-{
-"id": "nct:NCT07738172",
-"kind": "trial",
-"title": "Osimertinib With or Without Primary Lung Tumor Resection for EGFR-Mutant Oligometastatic Non-Small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07738172",
-"date": "2026-09-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Taiwan|Taipei City"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07738172 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06106802 · Study recruiting · Age range: 19 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT07806604",
@@ -866,27 +1079,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07806604 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07535437",
-"kind": "trial",
-"title": "A Study of Ivonescimab in Combination With Dato-DXd or Osimertinib in People With Non-Small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07535437",
-"date": "2026-07-13",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07535437 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07806604 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant non small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07348965",
@@ -905,7 +1106,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07348965 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07348965 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT04762199",
@@ -924,7 +1133,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04762199 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04762199 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT05805631",
@@ -943,26 +1160,15 @@
 ],
 "minAge": "20 Years",
 "maxAge": "",
-"meta": "NCT05805631 · Study recruiting · Age range: 20 Years or older"
-},
-{
-"id": "nct:NCT07362940",
-"kind": "trial",
-"title": "A Phase Ⅰ/Ⅱa Clinical Study of GEN-725 in Combination With Dositinib",
-"url": "https://clinicaltrials.gov/study/NCT07362940",
-"date": "2026-01-23",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07362940 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05805631 · Study recruiting · Age range: 20 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT07323056",
@@ -981,7 +1187,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07323056 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07323056 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer",
+"condition:egfr-mutant non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07092202",
@@ -1000,7 +1215,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07092202 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07092202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr mutant nsclc"
+]
+}
 },
 {
 "id": "nct:NCT06924398",
@@ -1019,7 +1242,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT06924398 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT06924398 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+]
+}
 }
 ]
 }

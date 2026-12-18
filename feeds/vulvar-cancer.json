@@ -1,6 +1,7 @@
 {
 "name": "Vulvar Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06906705",
@@ -19,7 +20,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05686226",
@@ -39,7 +48,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43169093",
@@ -69,7 +86,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852188"
+"pmc": "PMC13852188",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer",
+"keyword:vulvar cancer"
+]
 }
 },
 {
@@ -90,7 +122,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04343079 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04343079 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer"
+]
+}
 },
 {
 "id": "pmid:43166266",
@@ -117,7 +157,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.bpobgyn.2026.102798"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:vulvar cancer"
+]
 }
 },
 {
@@ -137,7 +191,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07672782 · Withdrawn · Age range: 18 Years or older"
+"meta": "NCT07672782 · Withdrawn · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the vulva",
+"condition:vulvar carcinoma",
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43138703",
@@ -167,7 +232,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ygyno.2026.11.016"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"keyword:vulvar cancer"
+]
 }
 },
 {
@@ -199,7 +278,27 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13834104"
+"pmc": "PMC13834104",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
+"cn": [
+{
+"t": "Published comment",
+"pmid": ""
+}
+]
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer"
+]
 }
 },
 {
@@ -232,7 +331,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejogrb.2026.115576"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer"
+]
 }
 },
 {
@@ -264,6 +377,20 @@
 "x": {
 "pt": [
 "Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"keyword:vulvar cancer"
 ]
 }
 },
@@ -295,7 +422,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13820109"
+"pmc": "PMC13820109",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:vulvar cancer"
+]
 }
 },
 {
@@ -325,7 +466,21 @@
 "pmid": "43111711"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:vulvar cancer"
+]
 }
 },
 {
@@ -345,7 +500,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07960654 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07960654 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43081489",
@@ -373,7 +536,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13797548"
+"pmc": "PMC13797548",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"keyword:vulvar cancer"
+]
 }
 },
 {
@@ -406,7 +583,23 @@
 "pt": [
 "Systematic Review"
 ],
-"pmc": "PMC13789716"
+"pmc": "PMC13789716",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:vulvar cancers",
+"abstract:vulvar cancer",
+"abstract:vulvar cancer"
+]
 }
 },
 {
@@ -438,7 +631,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06677190",
@@ -457,7 +658,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06677190 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06677190 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43051103",
@@ -489,7 +699,22 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.ijgc.2026.105658"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"keyword:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
 }
 },
 {
@@ -509,7 +734,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06871787 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT06871787 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06694116",
@@ -528,7 +762,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06694116 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06694116 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06023862",
@@ -567,7 +810,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06023862 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06023862 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04169763",
@@ -586,7 +838,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04169763 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04169763 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer",
+"condition:vulvar cancer",
+"condition:vulvar cancer",
+"condition:vulvar cancer"
+]
+}
 },
 {
 "id": "nct:NCT07902375",
@@ -605,27 +868,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07902375 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05969860",
-"kind": "trial",
-"title": "At-Home Cancer Directed Therapy Versus in Clinic for the Treatment of Patients With Advanced Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05969860",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|North Dakota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07902375 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05639972",
@@ -644,7 +896,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07883798",
@@ -663,7 +923,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07883798 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07883798 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07741968",
@@ -682,7 +951,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07741968 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07741968 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07667192",
@@ -701,7 +978,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07667192 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07667192 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05979610",
@@ -720,7 +1006,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05979610 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05979610 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04188535",
@@ -739,7 +1034,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04188535 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04188535 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06492070",
@@ -758,7 +1062,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06492070 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06492070 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar carcinoma",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05592626",
@@ -790,7 +1103,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05592626 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05592626 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05000294",
@@ -809,7 +1130,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT05000294 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT05000294 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07424664",
@@ -828,7 +1158,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07424664 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07424664 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06975410",
@@ -847,7 +1186,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06975410 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06975410 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vulvar Neoplasms"
+]
+}
 }
 ]
 }

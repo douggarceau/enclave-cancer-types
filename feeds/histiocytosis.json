@@ -1,61 +1,8 @@
 {
 "name": "Histiocytosis",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT05642221",
-"kind": "trial",
-"title": "Functional Near-Infrared Spectroscopy (fNIRS) Combined With Diffuse Correlation Spectroscopy (DCS) in Neurocognitive Disease as Compared to Healthy Neurotypical Controls",
-"url": "https://clinicaltrials.gov/study/NCT05642221",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Months",
-"maxAge": "110 Years",
-"meta": "NCT05642221 · Completed · Age range: 6 Months to 110 Years"
-},
-{
-"id": "nct:NCT07961343",
-"kind": "trial",
-"title": "A Trial to Evaluate the Efficacy and Safety of Emapalumab Treatment in Children and Adults With Secondary Hemophagocytic Lymphohistiocytosis or Post-Chimeric Antigen Receptor Therapy Hyperinflammation",
-"url": "https://clinicaltrials.gov/study/NCT07961343",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Georgia",
-"United States|Maryland",
-"United States|New York",
-"United States|Oregon",
-"Austria|",
-"Belgium|",
-"Canada|British Columbia",
-"Canada|Nova Scotia",
-"France|",
-"Israel|",
-"Italy|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "79 Years",
-"meta": "NCT07961343 · Not yet recruiting · Age range: up to 79 Years"
-},
 {
 "id": "nct:NCT05828069",
 "kind": "trial",
@@ -120,66 +67,18 @@
 ],
 "minAge": "180 Days",
 "maxAge": "22 Years",
-"meta": "NCT05828069 · Study recruiting · Age range: 180 Days to 22 Years"
-},
-{
-"id": "nct:NCT03827343",
-"kind": "trial",
-"title": "Retrospective Study of Immunotherapy Related Toxicities and Factors Impacting Outcomes in Children and Adults With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03827343",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Month",
-"maxAge": "120 Years",
-"meta": "NCT03827343 · Active, not recruiting · Age range: 1 Month to 120 Years"
-},
-{
-"id": "nct:NCT01962415",
-"kind": "trial",
-"title": "Reduced Intensity Conditioning for Non-Malignant Disorders Undergoing UCBT, BMT or PBSCT",
-"url": "https://clinicaltrials.gov/study/NCT01962415",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Months",
-"maxAge": "55 Years",
-"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years"
-},
-{
-"id": "nct:NCT00344331",
-"kind": "trial",
-"title": "Evaluation of Biochemical Markers and Clinical Investigation of Niemann-Pick Disease, Type C",
-"url": "https://clinicaltrials.gov/study/NCT00344331",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "120 Years",
-"meta": "NCT00344331 · Study recruiting · Age range: 1 Day to 120 Years"
+"meta": "NCT05828069 · Study recruiting · Age range: 180 Days to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"title:langerhans cell histiocytosis",
+"condition:histiocytosis",
+"condition:langerhans cell histiocytosis"
+]
+}
 },
 {
 "id": "pmid:43183825",
@@ -207,40 +106,25 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
 ]
 }
 },
-{
-"id": "nct:NCT06014762",
-"kind": "trial",
-"title": "P-CD19CD20-ALLO1 Allogeneic CAR-T Cells in the Treatment of Subjects With B Cell Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT06014762",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Indiana",
-"United States|Louisiana",
-"United States|Michigan",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06014762 · Active, not recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"title:langerhans cell histiocytosis",
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis"
+]
+}
 },
 {
 "id": "pmid:43175329",
@@ -272,7 +156,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13860543"
+"pmc": "PMC13860543",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:histiocytosis",
+"abstract:langerhans cell histiocytosis"
+]
 }
 },
 {
@@ -303,47 +202,25 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026036598"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:histiocytosis",
+"abstract:histiocytosis",
+"abstract:histiocytosis",
+"abstract:langerhans cell histiocytosis"
+]
 }
-},
-{
-"id": "nct:NCT07989202",
-"kind": "trial",
-"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07989202",
-"date": "2026-12-11",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Israel|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05588167",
-"kind": "trial",
-"title": "Establishment of Genomic and Phenotypic Database for Niemann-Pick Disease, Type C",
-"url": "https://clinicaltrials.gov/study/NCT05588167",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "3 Months",
-"maxAge": "",
-"meta": "NCT05588167 · Study recruiting · Age range: 3 Months or older"
 },
 {
 "id": "pmid:43146386",
@@ -373,7 +250,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/01676830.2026.2770013"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"keyword:histiocytosis"
+]
 }
 },
 {
@@ -406,7 +298,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13835682"
+"pmc": "PMC13835682",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis"
+]
 }
 },
 {
@@ -437,27 +343,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13830452"
+"pmc": "PMC13830452",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07974538",
-"kind": "trial",
-"title": "PAK-CAR19 (Pakistan CD19 CAR-T Programme)",
-"url": "https://clinicaltrials.gov/study/NCT07974538",
-"date": "2026-12-04",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Pakistan|Punjab Province"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT07974538 · Study recruiting · Age range: 18 Years to 70 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT07440290",
@@ -477,7 +378,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"condition:histiocytosis",
+"condition:langerhans cell histiocytosis",
+"condition:LCH",
+"mesh:Histiocytosis, Langerhans-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06712810",
@@ -498,7 +410,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"condition:histiocytosis",
+"condition:histiocytosis",
+"condition:langerhans cell histiocytosis",
+"mesh:Histiocytosis, Langerhans-Cell"
+]
+}
 },
 {
 "id": "pmid:43119376",
@@ -525,6 +448,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"title:langerhans cell histiocytosis",
+"mesh:Histiocytosis, Langerhans-Cell"
 ]
 }
 },
@@ -557,7 +496,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13814714"
+"pmc": "PMC13814714",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"keyword:histiocytosis",
+"keyword:histiocytosis"
+]
 }
 },
 {
@@ -587,7 +542,22 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1111/cup.70266"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"keyword:histiocytosis"
+]
 }
 },
 {
@@ -617,28 +587,22 @@
 "pmid": "43103359"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT05277272",
-"kind": "trial",
-"title": "INTO-HLH: A Disease Registry for Patients With Hemophagocytic Lymphohistiocytosis (HLH)",
-"url": "https://clinicaltrials.gov/study/NCT05277272",
-"date": "2026-11-27",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05277272 · Study recruiting · Age range: check registry"
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis"
+]
+}
 },
 {
 "id": "pmid:43095383",
@@ -668,7 +632,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13802568"
+"pmc": "PMC13802568",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis"
+]
 }
 },
 {
@@ -698,7 +676,24 @@
 "pmid": "43094155"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"title:langerhans cell histiocytosis",
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis"
+]
 }
 },
 {
@@ -746,7 +741,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05786924 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05786924 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"condition:histiocytosis",
+"mesh:Histiocytosis"
+]
+}
 },
 {
 "id": "pmid:43068697",
@@ -775,27 +779,25 @@
 "pmid": "43068697"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07057765",
-"kind": "trial",
-"title": "Predictive Value of CRP, Albumin, CAR, and mGPS in Treatment Outcomes of DLBCL",
-"url": "https://clinicaltrials.gov/study/NCT07057765",
-"date": "2026-11-20",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Egypt|Cairo Governorate"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "65 Years",
-"meta": "NCT07057765 · Study recruiting · Age range: 18 Years to 65 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:histiocytosis",
+"title:langerhans cell histiocytosis",
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT02285582",
@@ -827,49 +829,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02285582 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT07249905",
-"kind": "trial",
-"title": "Dose Escalation and Dose Expansion Study of MDX2003 in Patients With Different Types of Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT07249905",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Australia|Victoria",
-"Australia|Western Australia",
-"Israel|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07249905 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06339177",
-"kind": "trial",
-"title": "Hemophagocytic Lymphohistiocytosis (HLH) Evaluation and Research of Clinical, ImmUnoLogic and TranscriptomE Study",
-"url": "https://clinicaltrials.gov/study/NCT06339177",
-"date": "2026-11-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06339177 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT02285582 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"condition:histiocytosis",
+"condition:histiocytosis",
+"condition:histiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT03329274",
@@ -888,46 +858,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03329274 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07905066",
-"kind": "trial",
-"title": "Hemophagocytic Lymphohistiocytosis After Allogeneic Stem Cell Transplantation",
-"url": "https://clinicaltrials.gov/study/NCT07905066",
-"date": "2026-10-29",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07905066 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT01793168",
-"kind": "trial",
-"title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
-"url": "https://clinicaltrials.gov/study/NCT01793168",
-"date": "2026-10-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|South Dakota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
+"meta": "NCT03329274 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Histiocytosis, Langerhans-Cell"
+]
+}
 }
 ]
 }

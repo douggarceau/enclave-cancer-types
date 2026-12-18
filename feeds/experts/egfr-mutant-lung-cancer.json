@@ -1,8 +1,11 @@
 {
-"fetched": "2026-12-18T03:32Z",
-"v": 3,
+"fetched": "2026-12-18T11:29Z",
+"v": 4,
 "type": "EGFR Mutant Lung Cancer",
-"papers": 500,
+"papers": 485,
+"screenedOut": 15,
+"registry": "0.10.0",
+"requested": 500,
 "total": 845,
 "years": 3,
 "items": [
@@ -10,7 +13,7 @@
 "name": "Xiuning Le",
 "n": 11,
 "senior": 4,
-"aff": "Department of Thoracic/Head and Neck Medical Oncology, University of Texas MD Anderson Cancer Center, Houston",
+"aff": "Department of Thoracic/Head and Neck Medical Oncology, MD Anderson Cancer Center, Houston, TX, USA",
 "orcid": "0000-0002-8554-1185",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Le%20X%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
@@ -18,7 +21,7 @@
 "name": "Li Zhang",
 "n": 10,
 "senior": 2,
-"aff": "State Key Laboratory of Oncology in South China, Guangdong Provincial Clinical Research Center for Cancer, Sun Yat-sen University Cancer Center, Guangzhou, China",
+"aff": "Department of Oncology, Tongji Medical College, Tongji Hospital, Huazhong University of Science and Technology, Wuhan 430030, China",
 "orcid": "",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zhang%20L%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
@@ -29,14 +32,6 @@
 "aff": "Department of Medical Oncology, Shanghai Pulmonary Hospital, Tongji University School of Medicine, Shanghai, 200120, China",
 "orcid": "0000-0002-1072-9941",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Zhou%20C%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
-},
-{
-"name": "Kadoaki Ohashi",
-"n": 7,
-"senior": 4,
-"aff": "Center for Innovative Clinical Medicine, Okayama University Hospital, Okayama, Japan",
-"orcid": "0000-0002-5180-3933",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ohashi%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
 "name": "Suresh S Ramalingam",
@@ -58,49 +53,57 @@
 "name": "John V Heymach",
 "n": 7,
 "senior": 2,
-"aff": "Department of Thoracic/Head and Neck Medical Oncology, University of Texas MD Anderson Cancer Center, Houston",
+"aff": "Department of Thoracic/Head and Neck Medical Oncology, MD Anderson Cancer Center, Houston, TX, USA",
 "orcid": "0000-0001-9068-8942",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Heymach%20JV%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
+"name": "Kadoaki Ohashi",
+"n": 6,
+"senior": 3,
+"aff": "Center for Innovative Clinical Medicine, Okayama University Hospital, Okayama, Japan",
+"orcid": "0000-0002-5180-3933",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ohashi%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
+},
+{
 "name": "Kiichiro Ninomiya",
-"n": 7,
+"n": 6,
 "senior": 0,
 "aff": "Center for Comprehensive Genomic Medicine, Okayama University Hospital, Okayama, Japan",
 "orcid": "0000-0002-2134-2865",
 "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ninomiya%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
-"name": "Go Makimoto",
-"n": 6,
-"senior": 1,
-"aff": "Department of Allergy and Respiratory Medicine, Okayama University Hospital, Okayama, Japan",
-"orcid": "0000-0002-0638-8435",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Makimoto%20G%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
+"name": "Shi-Yong Sun",
+"n": 5,
+"senior": 5,
+"aff": "Winship Cancer Institute, Emory University, Atlanta, GA, USA",
+"orcid": "0000-0002-0117-8826",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Sun%20SY%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
-"name": "Eiki Ichihara",
-"n": 6,
-"senior": 1,
-"aff": "Center for Clinical Oncology, Okayama University Hospital, Okayama, Japan",
-"orcid": "0000-0002-2966-106X",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Ichihara%20E%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
+"name": "Koichi Takayama",
+"n": 5,
+"senior": 5,
+"aff": "Department of Pulmonary Medicine, Graduate School of Medical Science, Kyoto Prefectural University of Medicine, Kyoto, Japan",
+"orcid": "",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Takayama%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
-"name": "Katsuyuki Hotta",
-"n": 6,
-"senior": 1,
-"aff": "Center for Innovative Clinical Medicine, Okayama University Hospital, Okayama, Japan",
-"orcid": "0000-0002-0112-0843",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Hotta%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
+"name": "Rong Yin",
+"n": 5,
+"senior": 4,
+"aff": "Department of Thoracic Surgery, Jiangsu Key Laboratory of Innovative Cancer Diagnosis & Therapeutics, Jiangsu Cancer Hospital & Nanjing Medical University Affiliated Cancer Hospita",
+"orcid": "0000-0002-9744-4251",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Yin%20R%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 },
 {
-"name": "Katsuyuki Kiura",
-"n": 6,
-"senior": 0,
-"aff": "Department of Hematology, Oncology and Respiratory Medicine, Okayama University, Okayama, Japan",
-"orcid": "0000-0002-9172-9379",
-"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kiura%20K%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
+"name": "Jung Seop Eom",
+"n": 5,
+"senior": 3,
+"aff": "Department of Internal Medicine, Pusan National University School of Medicine, Busan, Korea",
+"orcid": "0000-0002-0832-1314",
+"url": "https://pubmed.ncbi.nlm.nih.gov/?term=Eom%20JS%5Bau%5D%20AND%20%28%22EGFR-mutant%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20non-small%20cell%20lung%20cancer%22%5Btiab%5D%20OR%20%22EGFR-mutant%20NSCLC%22%5Btiab%5D%29"
 }
 ]
 }

@@ -1,6 +1,7 @@
 {
 "name": "Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43202106",
@@ -30,7 +31,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13876397"
+"pmc": "PMC13876397",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia"
+]
 }
 },
 {
@@ -48,7 +64,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT08001760 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT08001760 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia (aml)",
+"condition:AML"
+]
+}
 },
 {
 "id": "nct:NCT07751991",
@@ -74,7 +100,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07751991 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07751991 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"condition:AML",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07507760",
@@ -97,7 +134,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07507760 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07507760 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:adult aml",
+"title:AML",
+"condition:acute myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT07478991",
@@ -121,7 +168,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07478991 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07478991 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT06317649",
@@ -184,7 +241,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06317649 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06317649 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia (aml)",
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT05589896",
@@ -210,7 +278,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT05564390",
@@ -280,7 +357,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT04581512",
@@ -304,7 +392,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04581512 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04581512 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07392242",
@@ -324,7 +421,17 @@
 ],
 "minAge": "60 Years",
 "maxAge": "",
-"meta": "NCT07392242 · Study recruiting · Age range: 60 Years or older"
+"meta": "NCT07392242 · Study recruiting · Age range: 60 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07075016",
@@ -357,7 +464,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07075016 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07075016 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT06954987",
@@ -376,7 +494,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT06954987 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT06954987 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07439211",
@@ -395,7 +523,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "90 Years",
-"meta": "NCT07439211 · Study recruiting · Age range: 18 Years to 90 Years"
+"meta": "NCT07439211 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT06829472",
@@ -413,7 +551,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "55 Years",
-"meta": "NCT06829472 · Study recruiting · Age range: 18 Years to 55 Years"
+"meta": "NCT06829472 · Study recruiting · Age range: 18 Years to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT05991908",
@@ -436,7 +582,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "55 Years",
-"meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years"
+"meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT05554406",
@@ -499,7 +654,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "59 Years",
-"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years"
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05554393",
@@ -565,7 +731,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "59 Years",
-"meta": "NCT05554393 · Study recruiting · Age range: 18 Years to 59 Years"
+"meta": "NCT05554393 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT03854318",
@@ -585,7 +761,15 @@
 ],
 "minAge": "1 Day",
 "maxAge": "100 Years",
-"meta": "NCT03854318 · Study recruiting · Age range: 1 Day to 100 Years"
+"meta": "NCT03854318 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT00923442",
@@ -605,7 +789,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "120 Years",
-"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myelogenous leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "pmid:43184965",
@@ -630,7 +823,24 @@
 "pmid": "43184965"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"keyword:AML",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
 }
 },
 {
@@ -661,7 +871,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863760"
+"pmc": "PMC13863760",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML"
+]
 }
 },
 {
@@ -681,7 +905,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07991776 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07991776 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07929740",
@@ -703,7 +937,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07929740 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07929740 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:AML",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT07007312",
@@ -821,7 +1065,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07007312 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07007312 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia (aml)",
+"condition:AML",
+"mesh:Leukemia, Myeloid, Acute"
+]
+}
 },
 {
 "id": "nct:NCT06917911",
@@ -869,7 +1124,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "59 Years",
-"meta": "NCT06917911 · Study recruiting · Age range: 18 Years to 59 Years"
+"meta": "NCT06917911 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+]
+}
 },
 {
 "id": "pmid:43170603",
@@ -898,7 +1162,23 @@
 "pmid": "43170603"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:adult acute myeloid leukemia",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
 }
 },
 {
@@ -927,7 +1207,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.3892/ijmm.2026.6080"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:acute myeloid leukemia"
+]
 }
 },
 {
@@ -958,7 +1252,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852699"
+"pmc": "PMC13852699",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML"
+]
 }
 },
 {
@@ -989,7 +1297,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13851759"
+"pmc": "PMC13851759",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML"
+]
 }
 },
 {
@@ -1022,7 +1344,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13841301"
+"pmc": "PMC13841301",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia"
+]
 }
 },
 {
@@ -1054,7 +1391,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13823947",
-"emb": "2028-02-01"
+"emb": "2028-02-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia"
+]
 }
 },
 {
@@ -1086,7 +1438,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13819658",
-"emb": "2027-01-01"
+"emb": "2027-01-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia"
+]
 }
 },
 {
@@ -1114,7 +1481,22 @@
 "pmid": "43111018"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:acute myeloid leukemia (aml)",
+"abstract:AML"
+]
 }
 },
 {
@@ -1145,6 +1527,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:acute myeloid leukemia"
 ]
 }
 },
@@ -1171,7 +1567,22 @@
 "pmid": "43108913"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"keyword:acute myeloid leukemia (aml)",
+"keyword:AML"
+]
 }
 },
 {
@@ -1201,7 +1612,22 @@
 "pmid": "43103572"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia"
+]
 }
 },
 {
@@ -1231,7 +1657,21 @@
 "pmid": "43085597"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+]
 }
 }
 ]

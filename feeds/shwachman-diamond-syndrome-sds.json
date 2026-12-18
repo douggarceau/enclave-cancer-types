@@ -1,6 +1,7 @@
 {
 "name": "Shwachman-Diamond Syndrome (SDS)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT00027274",
@@ -20,7 +21,16 @@
 ],
 "minAge": "1 Day",
 "maxAge": "100 Years",
-"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years"
+"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"condition:shwachman diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT06056297",
@@ -81,7 +91,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06056297 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06056297 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "pmid:43128357",
@@ -111,7 +129,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13823460"
+"pmc": "PMC13823460",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"title:shwachman-diamond syndrome",
+"keyword:shwachman-diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
 }
 },
 {
@@ -137,7 +171,22 @@
 "pmid": "43042571"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"title:shwachman diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
 }
 },
 {
@@ -160,7 +209,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06056908 · Study recruiting · Age range: check registry"
+"meta": "NCT06056908 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"title:shwachman diamond syndrome",
+"condition:shwachman-diamond syndrome",
+"condition:shwachman-diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT04965597",
@@ -196,7 +256,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "49 Years",
-"meta": "NCT04965597 · Completed · Age range: 1 Year to 49 Years"
+"meta": "NCT04965597 · Completed · Age range: 1 Year to 49 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"condition:shwachman-diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT01966367",
@@ -215,7 +284,15 @@
 ],
 "minAge": "",
 "maxAge": "40 Years",
-"meta": "NCT01966367 · Active, not recruiting · Age range: up to 40 Years"
+"meta": "NCT01966367 · Active, not recruiting · Age range: up to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT05687474",
@@ -233,7 +310,15 @@
 ],
 "minAge": "",
 "maxAge": "28 Days",
-"meta": "NCT05687474 · Completed · Age range: up to 28 Days"
+"meta": "NCT05687474 · Completed · Age range: up to 28 Days",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT03333486",
@@ -253,7 +338,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "75 Years",
-"meta": "NCT03333486 · Terminated · Age range: 1 Year to 75 Years"
+"meta": "NCT03333486 · Terminated · Age range: 1 Year to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT06999954",
@@ -273,7 +366,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06999954 · Study recruiting · Age range: check registry"
+"meta": "NCT06999954 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"title:shwachman-diamond syndrome",
+"condition:shwachman-diamond syndrome",
+"condition:shwachman syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT02179359",
@@ -292,7 +396,16 @@
 ],
 "minAge": "",
 "maxAge": "55 Years",
-"meta": "NCT02179359 · Terminated · Age range: up to 55 Years"
+"meta": "NCT02179359 · Terminated · Age range: up to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"condition:shwachman-diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 },
 {
 "id": "nct:NCT04275479",
@@ -312,7 +425,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT04275479 · Terminated · Age range: 3 Years or older"
+"meta": "NCT04275479 · Terminated · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C61235",
+"rule": "specific-mention",
+"evidence": [
+"title:SDS",
+"condition:shwachman-diamond syndrome",
+"mesh:Shwachman-Diamond Syndrome"
+]
+}
 }
 ]
 }

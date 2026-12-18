@@ -1,7 +1,49 @@
 {
 "name": "Childhood Multiple Endocrine Neoplasia (MEN)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207183",
+"kind": "paper",
+"title": "The Cardiovascular Spectrum of Pheochromocytoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207183/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Cardiology in review · 2026 Dec 18",
+"c": {
+"au": [
+"Manolis AA",
+"Manolis TA",
+"Manolis AS"
+],
+"more": false,
+"j": "Cardiol Rev",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/CRD.0000000000001585",
+"pmid": "43207183"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"keyword:multiple endocrine neoplasia"
+]
+}
+},
 {
 "id": "pmid:43194433",
 "kind": "paper",
@@ -29,48 +71,22 @@
 "pmid": "43194433"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT04074135",
-"kind": "trial",
-"title": "Natural History and Management of Von Hippel-Lindau (VHL) Associated Pancreatic Neuroendocrine Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04074135",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04074135 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT01660984",
-"kind": "trial",
-"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01660984",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Months",
-"maxAge": "",
-"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:multiple endocrine neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT04969926",
@@ -90,7 +106,15 @@
 ],
 "minAge": "6 Months",
 "maxAge": "100 Years",
-"meta": "NCT04969926 · Study recruiting · Age range: 6 Months to 100 Years"
+"meta": "NCT04969926 · Study recruiting · Age range: 6 Months to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"condition:multiple endocrine neoplasia"
+]
+}
 },
 {
 "id": "pmid:43147789",
@@ -119,7 +143,21 @@
 "pmid": "43147789"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:multiple endocrine neoplasia"
+]
 }
 },
 {
@@ -140,77 +178,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT03194893",
-"kind": "trial",
-"title": "A Rollover Study of Alectinib in Patients With Anaplastic Lymphoma Kinase (ALK)-Positive or Rearranged During Transfection (RET)-Positive Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03194893",
-"date": "2026-10-09",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California",
-"United States|Massachusetts",
-"France|",
-"Hong Kong|",
-"Italy|Friuli Venezia Giulia",
-"Italy|Lazio",
-"Italy|Tuscany",
-"Italy|Umbria",
-"Poland|",
-"Russia|Moscow Oblast",
-"South Korea|",
-"Spain|",
-"Turkey (Türkiye)|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03194893 · Completed · Age range: check registry"
-},
-{
-"id": "nct:NCT03655223",
-"kind": "trial",
-"title": "Early Check: Expanded Screening in Newborns",
-"url": "https://clinicaltrials.gov/study/NCT03655223",
-"date": "2026-07-01",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|North Carolina"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "1 Day",
-"maxAge": "31 Days",
-"meta": "NCT03655223 · Active, not recruiting · Age range: 1 Day to 31 Days"
-},
-{
-"id": "nct:NCT03050268",
-"kind": "trial",
-"title": "Familial Investigations of Childhood Cancer Predisposition",
-"url": "https://clinicaltrials.gov/study/NCT03050268",
-"date": "2026-06-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03050268 · Study recruiting · Age range: check registry"
+"meta": "NCT01793168 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Multiple Endocrine Neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT03048279",
@@ -230,7 +206,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03048279 · Active, not recruiting · Age range: check registry"
+"meta": "NCT03048279 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple endocrine neoplasia syndromes",
+"condition:multiple endocrine neoplasia syndromes",
+"mesh:Multiple Endocrine Neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT06573723",
@@ -250,7 +236,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06573723 · Study recruiting · Age range: check registry"
+"meta": "NCT06573723 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Multiple Endocrine Neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT06790251",
@@ -271,28 +265,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06790251 · Not yet recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT05602376",
-"kind": "trial",
-"title": "Improving HIV Testing, Linkage, and Retention in Care for Men Through U=U Messaging",
-"url": "https://clinicaltrials.gov/study/NCT05602376",
-"date": "2024-11-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"South Africa|Eastern Cape",
-"South Africa|Western Cape"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "",
-"meta": "NCT05602376 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT06790251 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple endocrine neoplasia",
+"condition:multiple endocrine neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT03966612",
@@ -312,7 +294,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03966612 · Study recruiting · Age range: check registry"
+"meta": "NCT03966612 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple endocrine neoplasia"
+]
+}
 },
 {
 "id": "nct:NCT03348501",
@@ -332,7 +322,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03348501 · Study recruiting · Age range: check registry"
+"meta": "NCT03348501 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6432",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple endocrine neoplasia",
+"condition:multiple endocrine neoplasia",
+"mesh:Multiple Endocrine Neoplasia"
+]
+}
 }
 ]
 }

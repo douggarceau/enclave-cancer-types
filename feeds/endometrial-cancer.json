@@ -1,6 +1,7 @@
 {
 "name": "Endometrial Cancer",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43206305",
@@ -31,6 +32,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancer"
 ]
 }
 },
@@ -62,7 +77,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13874470"
+"pmc": "PMC13874470",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer"
+]
 }
 },
 {
@@ -94,6 +123,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancers",
+"abstract:endometrial cancer"
 ]
 }
 },
@@ -117,7 +161,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07544680 · Terminated · Age range: 18 Years or older"
+"meta": "NCT07544680 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07316361",
@@ -137,7 +191,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07316361 · Enrolling by invitation · Age range: check registry"
+"meta": "NCT07316361 · Enrolling by invitation · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial carcinoma",
+"condition:endometrial carcinoma",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07198074",
@@ -198,7 +263,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07198074 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07198074 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial carcinoma",
+"condition:endometrial carcinoma",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07028242",
@@ -216,7 +292,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "45 Years",
-"meta": "NCT07028242 · Study recruiting · Age range: 18 Years to 45 Years"
+"meta": "NCT07028242 · Study recruiting · Age range: 18 Years to 45 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06906705",
@@ -235,7 +320,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06795009",
@@ -257,7 +350,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06795009 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06795009 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06293898",
@@ -289,7 +391,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02912572",
@@ -309,7 +420,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02912572 · Completed · Age range: 18 Years or older"
+"meta": "NCT02912572 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43199448",
@@ -339,7 +461,21 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1038/s41392-026-03116-2"
+"pmc": "PMC13877876",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancer"
+]
 }
 },
 {
@@ -368,7 +504,22 @@
 "pmid": "43199058"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancer",
+"abstract:endometrial cancer"
+]
 }
 },
 {
@@ -398,6 +549,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer"
 ]
 }
 },
@@ -425,7 +591,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06989112",
@@ -491,7 +666,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06989112 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06989112 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06952504",
@@ -659,7 +844,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06952504 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06952504 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43190507",
@@ -685,7 +880,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1097/gco.0000000000001163"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancers",
+"abstract:endometrial cancer"
+]
 }
 },
 {
@@ -716,7 +926,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13871180"
+"pmc": "PMC13871180",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:ucec"
+]
 }
 },
 {
@@ -746,7 +971,22 @@
 "pmid": "43190430"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer"
+]
 }
 },
 {
@@ -766,7 +1006,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07583329 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07583329 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07022483",
@@ -819,7 +1069,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07022483 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07022483 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06925724",
@@ -839,7 +1099,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06925724 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06925724 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06677112",
@@ -858,7 +1127,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06677112 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06677112 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05655260",
@@ -877,7 +1156,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT05655260 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT05655260 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial carcinoma",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01174121",
@@ -896,7 +1184,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "72 Years",
-"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years"
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43187330",
@@ -928,7 +1224,21 @@
 "pt": [
 "Published Erratum"
 ],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.compbiomed.2026.112137"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer"
+]
 }
 },
 {
@@ -985,7 +1295,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05564377",
@@ -1047,7 +1366,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05564377 · Study recruiting · Age range: check registry"
+"meta": "NCT05564377 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"condition:endometrial carcinoma",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04258449",
@@ -1066,7 +1394,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06855706",
@@ -1085,7 +1421,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06855706 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06855706 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial carcinoma",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03832361",
@@ -1104,7 +1450,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT03832361 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT03832361 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43148560",
@@ -1134,7 +1490,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103200"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+]
 }
 },
 {
@@ -1166,6 +1538,22 @@
 "x": {
 "pt": [
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer",
+"mesh:Endometrial Neoplasms"
 ]
 }
 },
@@ -1195,7 +1583,21 @@
 "pmid": "43127801"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Endometrial Neoplasms"
+]
 }
 },
 {
@@ -1227,7 +1629,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13849073"
+"pmc": "PMC13849073",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer"
+]
 }
 },
 {
@@ -1258,7 +1675,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.biomaterials.2026.124761"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancer"
+]
 }
 },
 {
@@ -1289,7 +1720,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13777791"
+"pmc": "PMC13777791",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:endometrial cancer"
+]
 }
 },
 {
@@ -1318,7 +1763,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13772654"
+"pmc": "PMC13772654",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial carcinoma"
+]
 }
 }
 ]

@@ -1,6 +1,7 @@
 {
 "name": "Childhood Pleomorphic Xanthoastrocytoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT03975829",
@@ -60,7 +61,17 @@
 "minAge": "1 Year",
 "maxAge": "99 Years",
 "meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years · Registered condition: Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03919071",
@@ -122,7 +133,16 @@
 "minAge": "3 Years",
 "maxAge": "25 Years",
 "meta": "NCT03919071 · Active, not recruiting · Age range: 3 Years to 25 Years · Registered condition: Anaplastic Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Anaplastic Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Anaplastic Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT04065776",
@@ -143,7 +163,16 @@
 "minAge": "6 Years",
 "maxAge": "21 Years",
 "meta": "NCT04065776 · Active, not recruiting · Age range: 6 Years to 21 Years · Registered condition: Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42695161",
@@ -173,6 +202,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -194,7 +239,16 @@
 "minAge": "1 Month",
 "maxAge": "25 Years",
 "meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years · Registered condition: Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT01837862",
@@ -214,7 +268,16 @@
 "minAge": "1 Year",
 "maxAge": "21 Years",
 "meta": "NCT01837862 · Active, not recruiting · Age range: 1 Year to 21 Years · Registered condition: Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42319547",
@@ -244,7 +307,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13282311"
+"pmc": "PMC13282311",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytomas",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -276,7 +355,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13738331",
-"emb": "2027-11-01"
+"emb": "2027-11-01",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -307,7 +401,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12337364"
+"pmc": "PMC12337364",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -338,7 +447,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC12188291"
+"pmc": "PMC12188291",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -371,7 +496,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC12174448"
+"pmc": "PMC12174448",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -403,6 +543,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -436,7 +591,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC11921182"
+"pmc": "PMC11921182",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -469,7 +640,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC11780143"
+"pmc": "PMC11780143",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -499,7 +686,21 @@
 "pt": [
 "News"
 ],
-"pmc": "PMC11347045"
+"pmc": "PMC11347045",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -530,7 +731,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11331820"
+"pmc": "PMC11331820",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -561,7 +777,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11576554"
+"pmc": "PMC11576554",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"keyword:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -591,7 +823,22 @@
 "pmid": "38940575"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -612,7 +859,16 @@
 "minAge": "1 Year",
 "maxAge": "39 Years",
 "meta": "NCT03434262 · Completed · Age range: 1 Year to 39 Years · Registered condition: Pleomorphic Xanthoastrocytoma, Anaplastic",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma, Anaplastic"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma, Anaplastic",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03043391",
@@ -632,7 +888,16 @@
 "minAge": "12 Years",
 "maxAge": "21 Years",
 "meta": "NCT03043391 · Completed · Age range: 12 Years to 21 Years · Registered condition: Pleomorphic Xanthoastrocytoma of Brain",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma of Brain"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma of Brain",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02684058",
@@ -689,7 +954,17 @@
 "minAge": "12 Months",
 "maxAge": "17 Years",
 "meta": "NCT02684058 · Completed · Age range: 12 Months to 17 Years · Registered condition: Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"condition:pleomorphic xanthoastrocytoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02194452",
@@ -709,7 +984,15 @@
 "minAge": "6 Months",
 "maxAge": "29 Years",
 "meta": "NCT02194452 · Withdrawn · Age range: 6 Months to 29 Years · Registered condition: Recurrent Childhood Pleomorphic Xanthoastrocytoma",
-"matchedCondition": "Recurrent Childhood Pleomorphic Xanthoastrocytoma"
+"matchedCondition": "Recurrent Childhood Pleomorphic Xanthoastrocytoma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114971",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 }
 ]
 }

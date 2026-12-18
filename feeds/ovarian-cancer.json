@@ -1,6 +1,7 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07815704",
@@ -19,7 +20,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "89 Years",
-"meta": "NCT07815704 · Study recruiting · Age range: 18 Years to 89 Years"
+"meta": "NCT07815704 · Study recruiting · Age range: 18 Years to 89 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07793201",
@@ -38,7 +48,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07793201 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07793201 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07779538",
@@ -59,26 +77,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07779538 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07587580",
-"kind": "trial",
-"title": "Fetal Ovarian Cysts and IOTA Terminology for Perinatal Management",
-"url": "https://clinicaltrials.gov/study/NCT07587580",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Italy|Roma"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07587580 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07779538 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:epithelial ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07504588",
@@ -113,7 +122,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07504588 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07504588 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer"
+]
+}
 },
 {
 "id": "nct:NCT07424547",
@@ -138,7 +155,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06906705",
@@ -157,7 +183,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06293898",
@@ -189,7 +223,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05984875",
@@ -208,7 +251,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05984875 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05984875 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:epithelial ovarian cancer",
+"condition:epithelial ovarian cancer"
+]
+}
 },
 {
 "id": "nct:NCT05721976",
@@ -227,7 +279,15 @@
 ],
 "minAge": "21 Years",
 "maxAge": "",
-"meta": "NCT05721976 · Study recruiting · Age range: 21 Years or older"
+"meta": "NCT05721976 · Study recruiting · Age range: 21 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43195557",
@@ -257,7 +317,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13871254"
+"pmc": "PMC13871254",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:ovarian cancer"
+]
 }
 },
 {
@@ -289,7 +363,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07821606 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07821606 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer"
+]
+}
 },
 {
 "id": "nct:NCT05417594",
@@ -317,7 +400,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04847063",
@@ -336,7 +427,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT04847063 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT04847063 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04503265",
@@ -358,7 +458,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03762733",
@@ -377,7 +486,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01174121",
@@ -396,7 +514,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "72 Years",
-"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years"
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07859215",
@@ -415,7 +542,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07859215 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07859215 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07743164",
@@ -453,7 +590,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07743164 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07743164 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07564141",
@@ -496,7 +643,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07564141 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07564141 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04918186",
@@ -518,7 +676,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04918186 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04918186 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04840589",
@@ -537,7 +705,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04840589 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04840589 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian carcinoma",
+"condition:ovarian carcinoma",
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04258449",
@@ -556,7 +734,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43178682",
@@ -586,7 +772,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13861069"
+"pmc": "PMC13861069",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:epithelial ovarian cancer",
+"keyword:epithelial ovarian cancer"
+]
 }
 },
 {
@@ -618,7 +819,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13871417"
+"pmc": "PMC13871417",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
 }
 },
 {
@@ -649,7 +864,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13831532"
+"pmc": "PMC13831532",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer"
+]
 }
 },
 {
@@ -680,7 +910,21 @@
 "Case Reports"
 ],
 "pmc": "PMC13819663",
-"emb": "2027-01-01"
+"emb": "2027-01-01",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer"
+]
 }
 },
 {
@@ -711,7 +955,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://hdl.handle.net/11380/1424351"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
 }
 },
 {
@@ -742,7 +1000,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.jconrel.2026.115573"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer"
+]
 }
 },
 {
@@ -773,7 +1045,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13817752"
+"pmc": "PMC13817752",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer"
+]
 }
 },
 {
@@ -802,7 +1089,23 @@
 "pmid": "43067292"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+]
 }
 },
 {
@@ -832,7 +1135,21 @@
 "pmid": "43064283"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:ovarian cancer"
+]
 }
 },
 {
@@ -863,7 +1180,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejphar.2026.179553"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+]
 }
 },
 {
@@ -895,6 +1226,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer",
+"mesh:Ovarian Neoplasms"
 ]
 }
 },
@@ -928,7 +1275,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13831549"
+"pmc": "PMC13831549",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:ovarian cancer"
+]
 }
 },
 {
@@ -959,6 +1320,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer"
 ]
 }
 },
@@ -990,7 +1365,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13777791"
+"pmc": "PMC13777791",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer"
+]
 }
 }
 ]

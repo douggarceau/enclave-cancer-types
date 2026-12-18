@@ -1,7 +1,52 @@
 {
 "name": "Gestational Trophoblastic Disease (GTD)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208624",
+"kind": "paper",
+"title": "Postmenopausal Invasive Mole Complicated by Spontaneous Uterine Rupture and Massive Haemorrhage: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208624/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Cureus · 2026 Nov",
+"c": {
+"au": [
+"Gomes MS",
+"Tavares MV",
+"Patrício V",
+"Pires MC"
+],
+"more": false,
+"j": "Cureus",
+"y": "2026 Nov",
+"v": "18",
+"i": "11",
+"p": "e119819",
+"doi": "10.7759/cureus.119819",
+"pmid": "43208624"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13879727",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
+}
+},
 {
 "id": "nct:NCT07989618",
 "kind": "trial",
@@ -18,7 +63,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "60 Years",
-"meta": "NCT07989618 · Not yet recruiting · Age range: 18 Years to 60 Years"
+"meta": "NCT07989618 · Not yet recruiting · Age range: 18 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT05635344",
@@ -37,7 +89,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05635344 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05635344 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:gestational trophoblastic disease",
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "pmid:43140575",
@@ -69,7 +129,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13833635"
+"pmc": "PMC13833635",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -100,7 +173,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13823344"
+"pmc": "PMC13823344",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -130,7 +216,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13814506"
+"pmc": "PMC13814506",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -161,7 +260,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13797156"
+"pmc": "PMC13797156",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -194,7 +306,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13780245"
+"pmc": "PMC13780245",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -224,7 +349,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13777608"
+"pmc": "PMC13777608",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gestational trophoblastic disease"
+]
 }
 },
 {
@@ -243,7 +381,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "60 Years",
-"meta": "NCT05139095 · Study recruiting · Age range: 18 Years to 60 Years"
+"meta": "NCT05139095 · Study recruiting · Age range: 18 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT03703271",
@@ -262,7 +407,14 @@
 ],
 "minAge": "12 Years",
 "maxAge": "60 Years",
-"meta": "NCT03703271 · Study recruiting · Age range: 12 Years to 60 Years"
+"meta": "NCT03703271 · Study recruiting · Age range: 12 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT06339827",
@@ -281,7 +433,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06339827 · Completed · Age range: 18 Years or older"
+"meta": "NCT06339827 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:gestational trophoblastic disease",
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT06790706",
@@ -300,7 +460,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06790706 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06790706 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT02834013",
@@ -369,27 +536,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02834013 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT01008501",
-"kind": "trial",
-"title": "Study of the Genetic and Epigenetic Causes of Recurrent Hydatidiform Moles",
-"url": "https://clinicaltrials.gov/study/NCT01008501",
-"date": "2026-04-23",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01008501 · Active, not recruiting · Age range: check registry"
+"meta": "NCT02834013 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT03785574",
@@ -408,7 +562,14 @@
 ],
 "minAge": "",
 "maxAge": "60 Years",
-"meta": "NCT03785574 · Study recruiting · Age range: up to 60 Years"
+"meta": "NCT03785574 · Study recruiting · Age range: up to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT07333326",
@@ -424,28 +585,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "45 Years",
-"meta": "NCT07333326 · Not yet recruiting · Age range: 18 Years to 45 Years"
-},
-{
-"id": "nct:NCT07202728",
-"kind": "trial",
-"title": "A Multi-center Cohort Study of Hydatidiform Mole in China (CN-HM-01)",
-"url": "https://clinicaltrials.gov/study/NCT07202728",
-"date": "2025-10-02",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Gansu",
-"China|Hainan",
-"China|Shanghai Municipality",
-"China|"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "60 Years",
-"meta": "NCT07202728 · Study recruiting · Age range: 18 Years to 60 Years"
+"meta": "NCT07333326 · Not yet recruiting · Age range: 18 Years to 45 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT06169644",
@@ -464,7 +611,14 @@
 ],
 "minAge": "16 Years",
 "maxAge": "55 Years",
-"meta": "NCT06169644 · Study recruiting · Age range: 16 Years to 55 Years"
+"meta": "NCT06169644 · Study recruiting · Age range: 16 Years to 55 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT06028672",
@@ -482,7 +636,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "60 Years",
-"meta": "NCT06028672 · Study recruiting · Age range: 18 Years to 60 Years"
+"meta": "NCT06028672 · Study recruiting · Age range: 18 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT06681259",
@@ -501,7 +662,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06681259 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06681259 · Study recruiting · Age range: 18 Years or older · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 },
 {
 "id": "nct:NCT02892877",
@@ -521,7 +689,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02892877 · Study recruiting · Age range: check registry"
+"meta": "NCT02892877 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:GTD",
+"condition:gestational trophoblastic disease",
+"mesh:Gestational Trophoblastic Disease"
+]
+}
 }
 ]
 }

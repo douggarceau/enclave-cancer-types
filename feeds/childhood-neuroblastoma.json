@@ -1,6 +1,7 @@
 {
 "name": "Childhood Neuroblastoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43203175",
@@ -28,27 +29,23 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
 ]
 }
 },
-{
-"id": "nct:NCT07954778",
-"kind": "trial",
-"title": "Chemotherapy With Autologous B7-H3-CAR T Cells for Pediatric Patients With CNS Embryonal Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07954778",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT07954778 · Not yet recruiting · Age range: up to 21 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06057948",
@@ -69,7 +66,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06057948 · Study recruiting · Age range: check registry"
+"meta": "NCT06057948 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03698994",
@@ -127,7 +135,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT00180947",
@@ -146,7 +163,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
+"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastomas",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43191820",
@@ -176,6 +202,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
 ]
 }
 },
@@ -206,7 +248,21 @@
 "pmid": "43191629"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"keyword:neuroblastoma"
+]
 }
 },
 {
@@ -236,7 +292,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT06540963 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT06540963 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06172296",
@@ -315,7 +381,17 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06172296 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06172296 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07437963",
@@ -344,7 +420,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT07437963 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT07437963 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06541262",
@@ -381,7 +468,16 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years"
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04851119",
@@ -416,7 +512,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43179377",
@@ -441,7 +546,23 @@
 "pmid": "43179377"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+]
 }
 },
 {
@@ -462,7 +583,16 @@
 ],
 "minAge": "2 Weeks",
 "maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older"
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43165044",
@@ -491,7 +621,23 @@
 "pmid": "43165044"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+]
 }
 },
 {
@@ -521,7 +667,22 @@
 "pmid": "43162157"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+]
 }
 },
 {
@@ -551,7 +712,22 @@
 "pmid": "43162077"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+]
 }
 },
 {
@@ -572,7 +748,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04936529 · Study recruiting · Age range: check registry"
+"meta": "NCT04936529 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43147001",
@@ -601,7 +787,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1128/jvi.01452-26"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:neuroblastoma",
+"abstract:neuroblastoma"
+]
 }
 },
 {
@@ -631,7 +832,21 @@
 "pmid": "43143533"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma"
+]
 }
 },
 {
@@ -663,7 +878,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13823176"
+"pmc": "PMC13823176",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+]
 }
 },
 {
@@ -696,7 +927,21 @@
 "pt": [
 "Preprint"
 ],
-"pmc": "PMC13826598"
+"pmc": "PMC13826598",
+"ev": {
+"g": "Preprint",
+"l": [
+"Not yet peer reviewed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma"
+]
 }
 },
 {
@@ -731,7 +976,16 @@
 ],
 "minAge": "18 Months",
 "maxAge": "18 Years",
-"meta": "NCT07549321 · Study recruiting · Age range: 18 Months to 18 Years"
+"meta": "NCT07549321 · Study recruiting · Age range: 18 Months to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05770037",
@@ -751,7 +1005,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05770037 · Study recruiting · Age range: check registry"
+"meta": "NCT05770037 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43132264",
@@ -781,6 +1044,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
 ]
 }
 },
@@ -804,7 +1082,16 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT07085338 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT07085338 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "pmid:43120063",
@@ -834,7 +1121,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1038/s41423-026-01476-x"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+]
 }
 },
 {
@@ -865,7 +1167,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13814554"
+"pmc": "PMC13814554",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+]
 }
 },
 {
@@ -896,7 +1213,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejps.2026.107724"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+]
 }
 },
 {
@@ -927,7 +1260,17 @@
 ],
 "minAge": "",
 "maxAge": "26 Years",
-"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
+"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07932808",
@@ -946,7 +1289,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT07932808 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT07932808 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04755205",
@@ -966,7 +1319,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "120 Years",
-"meta": "NCT04755205 · Study recruiting · Age range: 3 Years to 120 Years"
+"meta": "NCT04755205 · Study recruiting · Age range: 3 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT01050296",
@@ -985,7 +1347,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years"
+"meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06831552",
@@ -1011,7 +1381,18 @@
 ],
 "minAge": "",
 "maxAge": "17 Years",
-"meta": "NCT06831552 · Study recruiting · Age range: up to 17 Years"
+"meta": "NCT06831552 · Study recruiting · Age range: up to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07502287",
@@ -1030,7 +1411,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT07502287 · Study recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT07502287 · Study recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06804447",
@@ -1050,7 +1442,16 @@
 ],
 "minAge": "3 Months",
 "maxAge": "",
-"meta": "NCT06804447 · Study recruiting · Age range: 3 Months or older"
+"meta": "NCT06804447 · Study recruiting · Age range: 3 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04903899",
@@ -1076,7 +1477,18 @@
 ],
 "minAge": "18 Months",
 "maxAge": "",
-"meta": "NCT04903899 · Study recruiting · Age range: 18 Months or older"
+"meta": "NCT04903899 · Study recruiting · Age range: 18 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT01005654",
@@ -1096,7 +1508,16 @@
 ],
 "minAge": "4 Years",
 "maxAge": "",
-"meta": "NCT01005654 · Study recruiting · Age range: 4 Years or older"
+"meta": "NCT01005654 · Study recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04837547",
@@ -1116,7 +1537,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT04837547 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT04837547 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 },
 {
 "id": "nct:NCT06942039",
@@ -1139,7 +1569,16 @@
 ],
 "minAge": "",
 "maxAge": "6 Years",
-"meta": "NCT06942039 · Study recruiting · Age range: up to 6 Years"
+"meta": "NCT06942039 · Study recruiting · Age range: up to 6 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+}
 }
 ]
 }

@@ -1,57 +1,8 @@
 {
 "name": "Childhood Astrocytoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT04094610",
-"kind": "trial",
-"title": "A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations",
-"url": "https://clinicaltrials.gov/study/NCT04094610",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maine",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|",
-"Singapore|",
-"South Korea|Seodaemun-gu",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
-},
 {
 "id": "pmid:43197221",
 "kind": "paper",
@@ -82,6 +33,21 @@
 "pt": [
 "Systematic Review",
 "Case Reports"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"keyword:astrocytoma",
+"keyword:pilocytic astrocytoma"
 ]
 }
 },
@@ -148,7 +114,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT07286292",
@@ -172,26 +147,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "17 Years",
-"meta": "NCT07286292 · Study recruiting · Age range: 12 Years to 17 Years"
-},
-{
-"id": "nct:NCT05835687",
-"kind": "trial",
-"title": "Loc3CAR: Locoregional Delivery of B7-H3-CAR T Cells for Pediatric Patients With Primary CNS Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05835687",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT07286292 · Study recruiting · Age range: 12 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"condition:astrocytoma"
+]
+}
 },
 {
 "id": "pmid:43177995",
@@ -219,7 +184,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13855650"
+"pmc": "PMC13855650",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma"
+]
 }
 },
 {
@@ -239,7 +218,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:childhood anaplastic astrocytoma",
+"condition:astrocytoma",
+"condition:childhood anaplastic astrocytoma"
+]
+}
 },
 {
 "id": "pmid:43161497",
@@ -269,68 +259,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852100"
+"pmc": "PMC13852100",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
 }
 },
-{
-"id": "nct:NCT03452774",
-"kind": "trial",
-"title": "SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry",
-"url": "https://clinicaltrials.gov/study/NCT03452774",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma",
+"abstract:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT07891286",
@@ -349,7 +294,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "40 Years",
-"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years"
+"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "pmid:43122563",
@@ -376,7 +331,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832581"
+"pmc": "PMC13832581",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"keyword:astrocytoma",
+"keyword:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -407,7 +377,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.15407/exp-oncology.2026.03.246"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma"
+]
 }
 },
 {
@@ -462,27 +446,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07215910 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT06640582",
-"kind": "trial",
-"title": "TIL Therapy Combined With Pembrolizumab for Advanced Brain Cancer Including Gliomas and Meningiomas",
-"url": "https://clinicaltrials.gov/study/NCT06640582",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "90 Years",
-"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years"
+"meta": "NCT07215910 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "pmid:43119934",
@@ -508,7 +482,24 @@
 "pmid": "43119934"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma",
+"abstract:astrocytoma",
+"abstract:pilocytic astrocytoma",
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -539,7 +530,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13819074"
+"pmc": "PMC13819074",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"title:pilocytic astrocytoma",
+"keyword:astrocytoma",
+"keyword:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -570,7 +578,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13819085"
+"pmc": "PMC13819085",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"keyword:astrocytoma"
+]
 }
 },
 {
@@ -600,7 +623,22 @@
 "pmid": "43108447"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma",
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -630,7 +668,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13809003"
+"pmc": "PMC13809003",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"keyword:astrocytoma"
+]
 }
 },
 {
@@ -663,28 +716,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13801249"
+"pmc": "PMC13801249",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 }
 },
-{
-"id": "nct:NCT04044937",
-"kind": "trial",
-"title": "Fluoroethyltyrosine for Evaluation of Intracranial Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT04044937",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "",
-"meta": "NCT04044937 · Completed · Age range: 3 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06161974",
@@ -710,7 +757,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years"
+"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:astrocytoma",
+"condition:astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT05956821",
@@ -729,7 +787,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:anaplastic astrocytoma",
+"condition:astrocytomas",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT07608003",
@@ -749,7 +818,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07608003 · Study recruiting · Age range: check registry"
+"meta": "NCT07608003 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "pmid:43068313",
@@ -778,7 +857,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13788876"
+"pmc": "PMC13788876",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"keyword:astrocytoma"
+]
 }
 },
 {
@@ -810,6 +904,23 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"title:pilocytic astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
 ]
 }
 },
@@ -832,67 +943,18 @@
 ],
 "minAge": "36 Months",
 "maxAge": "22 Years",
-"meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years"
-},
-{
-"id": "nct:NCT07627334",
-"kind": "trial",
-"title": "Personalized Targeted Glioblastoma Therapies by ex Vivo Drug Screening: Advanced Brain Tumor TheRApy Clinical Trial In Patients Scheduled for shOrt Course radiatioN",
-"url": "https://clinicaltrials.gov/study/NCT07627334",
-"date": "2026-11-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Austria|State of Vienna"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07627334 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT05106296",
-"kind": "trial",
-"title": "Chemo-immunotherapy Using Ibrutinib Plus Indoximod for Patients With Pediatric Brain Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05106296",
-"date": "2026-11-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "25 Years",
-"meta": "NCT05106296 · Study recruiting · Age range: 3 Years to 25 Years"
-},
-{
-"id": "nct:NCT04573140",
-"kind": "trial",
-"title": "A Study of RNA-lipid Particle (RNA-LP) Vaccines for Newly Diagnosed Pediatric High-Grade Gliomas (pHGG) and Adult Glioblastoma (GBM)",
-"url": "https://clinicaltrials.gov/study/NCT04573140",
-"date": "2026-10-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Florida"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "",
-"meta": "NCT04573140 · Study recruiting · Age range: 4 Years or older"
+"meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06896110",
@@ -912,27 +974,17 @@
 ],
 "minAge": "13 Years",
 "maxAge": "",
-"meta": "NCT06896110 · Enrolling by invitation · Age range: 13 Years or older"
-},
-{
-"id": "nct:NCT07865195",
-"kind": "trial",
-"title": "Diffuse Gliomas in Reunion Island: Establishment of an Epidemiological, Clinical-biological and Socio-anthropological Cohorte",
-"url": "https://clinicaltrials.gov/study/NCT07865195",
-"date": "2026-10-08",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Reunion|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07865195 · Study recruiting · Age range: check registry"
+"meta": "NCT06896110 · Enrolling by invitation · Age range: 13 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT04923126",
@@ -951,7 +1003,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "24 Years",
-"meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years"
+"meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT05839379",
@@ -981,27 +1042,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years"
-},
-{
-"id": "nct:NCT04991870",
-"kind": "trial",
-"title": "Phase I CB-NK-TGF-ßR2-/NR3C1- in rGBM",
-"url": "https://clinicaltrials.gov/study/NCT04991870",
-"date": "2026-09-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04991870 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:anaplastic astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT05180825",
@@ -1020,7 +1072,17 @@
 ],
 "minAge": "1 Month",
 "maxAge": "25 Years",
-"meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years"
+"meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleomorphic xanthoastrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06333899",
@@ -1039,7 +1101,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"condition:anaplastic astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+]
+}
 }
 ]
 }

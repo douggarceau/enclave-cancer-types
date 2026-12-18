@@ -1,96 +1,160 @@
 {
-"updated": "2026-12-18T10:23Z",
+"updated": "2026-12-18T11:33Z",
 "types": 151,
 "failed": 0,
 "retained": [],
+"raw": 5793,
+"classification": {
+"accept": 4166,
+"reject": 490,
+"quarantine": 4,
+"invalid": 0
+},
 "stages": {
 "build_paperinfo": {
-"completed": "2026-12-18T10:22Z",
+"completed": "2026-12-18T11:23Z",
 "result": [
-1425,
-0,
+1441,
+15,
 0
 ]
 },
 "build_pediatric": {
-"completed": "2026-12-18T10:22Z",
+"completed": "2026-12-18T11:23Z",
 "result": 400
 },
 "build_grants": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": [
 100,
 0
 ]
 },
 "build_pdq": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 117
 },
 "build_patient": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 0
 },
 "build_clinicians": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 0
 },
 "build_fda": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 213
 },
 "build_questions": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 42
 },
 "build_funded": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 0
 },
 "build_seer": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:23Z",
 "result": 55
 },
 "build_experts": {
-"completed": "2026-12-18T10:23Z",
-"result": 0,
-"pending": []
+"completed": "2026-12-18T11:33Z",
+"result": 117,
+"pending": [
+"childhood-adrenal-tumors",
+"childhood-adrenocortical-carcinoma",
+"childhood-alveolar-soft-part-sarcoma-asps",
+"childhood-anaplastic-astrocytoma",
+"childhood-anaplastic-large-cell-lymphoma",
+"childhood-angiosarcoma",
+"childhood-chondrosarcoma",
+"childhood-desmoid-tumors",
+"childhood-germinoma",
+"childhood-leiomyosarcoma",
+"childhood-liposarcoma",
+"childhood-malignant-fibrous-histiocytoma-mfh",
+"childhood-melanoma",
+"childhood-multiple-endocrine-neoplasia-men",
+"childhood-myelodysplastic-syndrome-mds",
+"childhood-oligodendroglioma",
+"childhood-ovarian-tumors",
+"childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
+"childhood-pheochromocytoma-and-paraganglioma-tumors",
+"childhood-pleomorphic-xanthoastrocytoma",
+"childhood-primary-mediastinal-b-cell-lymphoma-pmbl",
+"childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
+"childhood-synovial-sarcoma",
+"childhood-testicular-tumors",
+"childhood-white-blood-cell-disorders",
+"chronic-myelogenous-leukemia-cml",
+"diamond-blackfan-anemia-dba",
+"endometrial-cancer",
+"juvenile-myelomonocytic-leukemia-jmml",
+"multiple-myeloma",
+"non-small-cell-lung-cancer",
+"salivary-gland-cancer",
+"shwachman-diamond-syndrome-sds",
+"systemic-mastocytosis"
+]
 },
 "build_top5": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:33Z",
 "result": 5
 },
 "build_glossary": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:33Z",
 "result": [
-1023,
-0
+1030,
+33
 ]
 },
 "build_patient_index": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:33Z",
 "result": 151
 },
 "build_rss": {
-"completed": "2026-12-18T10:23Z",
+"completed": "2026-12-18T11:33Z",
 "result": 151
+},
+"registry": {
+"completed": "2026-12-18T11:33Z",
+"result": {
+"rebuilt": true,
+"version": "0.10.0",
+"verified": 123,
+"partial": 9,
+"quarantined": 19,
+"changed": 151,
+"requests": 642
+}
+},
+"original": {
+"result": 3172,
+"completed": "2026-12-18T11:33Z"
 },
 "diagnosis_pages": {
 "result": 151,
-"completed": "2026-12-18T10:23Z"
+"completed": "2026-12-18T11:33Z"
 }
 },
 "validation": {
-"checked": "2026-12-18T10:23:08+00:00",
+"checked": "2026-12-18T11:33:33+00:00",
 "checks": "passed",
 "counts": {
 "diagnoses": 151,
 "nciTopics": 117,
 "seerCohorts": 55,
-"paper": 1597,
-"trial": 3025,
+"paper": 1619,
+"trial": 2547,
 "rss": 154,
-"fdaNotices": 213
-}
+"fdaNotices": 213,
+"registryVerified": 132,
+"registryQuarantined": 19,
+"classified": 4166,
+"quarantined": 4,
+"pagesChecked": 169
+},
+"stale": []
 }
 }

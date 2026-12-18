@@ -1,6 +1,7 @@
 {
 "name": "Childhood Thalamic and Hypothalamic Astrocytoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:42377275",
@@ -30,7 +31,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13635587"
+"pmc": "PMC13635587",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:thalamic glioma",
+"keyword:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -61,7 +77,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13240237"
+"pmc": "PMC13240237",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -92,6 +122,21 @@
 "x": {
 "pt": [
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"keyword:hypothalamic glioma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -125,7 +170,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC12875233"
+"pmc": "PMC12875233",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:thalamic gliomas",
+"keyword:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -153,7 +213,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC12840966"
+"pmc": "PMC12840966",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:thalamic glioma",
+"keyword:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -185,6 +260,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"keyword:hypothalamic glioma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -206,7 +296,15 @@
 "minAge": "4 Years",
 "maxAge": "21 Years",
 "meta": "NCT04804709 · Terminated · Age range: 4 Years to 21 Years · Registered condition: Diffuse Pontine and Thalamic Gliomas",
-"matchedCondition": "Diffuse Pontine and Thalamic Gliomas"
+"matchedCondition": "Diffuse Pontine and Thalamic Gliomas",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalamic gliomas",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:40213928",
@@ -236,7 +334,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1002/pbc.31704"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -257,7 +369,14 @@
 "minAge": "6 Months",
 "maxAge": "40 Years",
 "meta": "NCT00638898 · Completed · Age range: 6 Months to 40 Years · Registered condition: Recurrent Childhood Visual Pathway and Hypothalamic Glioma",
-"matchedCondition": "Recurrent Childhood Visual Pathway and Hypothalamic Glioma"
+"matchedCondition": "Recurrent Childhood Visual Pathway and Hypothalamic Glioma",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:40075564",
@@ -287,7 +406,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11898773"
+"pmc": "PMC11898773",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -318,7 +451,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11883347"
+"pmc": "PMC11883347",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"keyword:hypothalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -351,6 +499,21 @@
 "pt": [
 "Case Reports",
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic glioma",
+"keyword:hypothalamic gliomas",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -382,7 +545,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.4103/neurol-india.ni_521_22"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -412,7 +589,21 @@
 "pmid": "39053322"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:thalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -442,7 +633,28 @@
 "pmid": "39029116"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"cn": [
+{
+"t": "Published comment",
+"pmid": "39029132"
+}
+]
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:thalamic gliomas",
+"title:thalamic gliomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -473,7 +685,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11511755"
+"pmc": "PMC11511755",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic glioma",
+"keyword:hypothalamic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -506,6 +733,20 @@
 "pt": [
 "Systematic Review",
 "Meta-Analysis"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:hypothalamic gliomas",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -527,7 +768,15 @@
 "minAge": "3 Years",
 "maxAge": "18 Years",
 "meta": "NCT04264143 · Completed · Age range: 3 Years to 18 Years · Registered condition: Diffuse Pontine and Thalamic Gliomas",
-"matchedCondition": "Diffuse Pontine and Thalamic Gliomas"
+"matchedCondition": "Diffuse Pontine and Thalamic Gliomas",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalamic gliomas",
+"title:verified diagnosis pattern"
+]
+}
 }
 ]
 }

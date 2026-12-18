@@ -1,6 +1,7 @@
 {
 "name": "Chronic Lymphocytic Leukemia (CLL)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43200795",
@@ -27,7 +28,21 @@
 "pmid": "43200795"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -53,7 +68,21 @@
 "pmid": "43200760"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -73,7 +102,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07582159 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07582159 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:chronic lymphocytic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05589896",
@@ -99,7 +139,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"condition:CLL"
+]
+}
 },
 {
 "id": "pmid:43197113",
@@ -129,7 +178,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13877715"
+"pmc": "PMC13877715",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"keyword:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -150,7 +215,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07997977 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07997977 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06564038",
@@ -187,7 +263,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06333262",
@@ -207,7 +293,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06333262 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06333262 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT05168930",
@@ -227,7 +324,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05168930 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05168930 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia (cll)",
+"condition:CLL",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43191919",
@@ -257,7 +365,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1200/op-26-00793"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -284,7 +406,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13873981"
+"pmc": "PMC13873981",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -304,7 +440,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05803395 · Completed · Age range: 18 Years or older"
+"meta": "NCT05803395 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT05602363",
@@ -333,7 +479,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT03932331",
@@ -352,7 +509,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT03932331 · Active, not recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT03932331 · Active, not recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"condition:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT02048813",
@@ -417,7 +584,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "70 Years",
-"meta": "NCT02048813 · Active, not recruiting · Age range: 18 Years to 70 Years"
+"meta": "NCT02048813 · Active, not recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT00923507",
@@ -436,7 +614,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "110 Years",
-"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years"
+"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"title:CLL",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43187665",
@@ -466,7 +655,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1038/s41375-026-03203-x"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -486,7 +689,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06792994 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06792994 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia (cll)",
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06757647",
@@ -505,7 +719,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06757647 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06757647 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05417165",
@@ -524,7 +749,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05417165 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05417165 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT02863692",
@@ -543,7 +779,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02863692 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT02863692 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL"
+]
+}
 },
 {
 "id": "pmid:43171580",
@@ -573,7 +817,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1101/2025.01.22.634212"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -602,7 +860,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852982"
+"pmc": "PMC13852982",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -630,7 +903,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852953"
+"pmc": "PMC13852953",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -658,7 +946,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852807"
+"pmc": "PMC13852807",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -686,7 +988,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13853004"
+"pmc": "PMC13853004",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -706,7 +1023,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"condition:CLL"
+]
+}
 },
 {
 "id": "nct:NCT07516093",
@@ -736,7 +1062,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07516093 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07516093 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07428707",
@@ -755,7 +1092,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07428707 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07428707 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia (cll)",
+"condition:CLL",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07052695",
@@ -774,7 +1122,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07052695 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07052695 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "pmid:43166665",
@@ -804,7 +1163,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026020420"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL"
+]
 }
 },
 {
@@ -835,7 +1208,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026022621"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:CLL"
+]
 }
 },
 {
@@ -863,7 +1251,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07342478 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07342478 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"condition:CLL",
+"condition:CLL"
+]
+}
 },
 {
 "id": "nct:NCT01087333",
@@ -882,7 +1281,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01087333 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT01087333 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia (cll)",
+"condition:CLL",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT07709000",
@@ -904,7 +1313,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07709000 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07709000 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06528301",
@@ -931,7 +1350,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06528301 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06528301 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia (cll)",
+"condition:CLL",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "nct:NCT05371808",
@@ -953,7 +1382,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05371808 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05371808 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05006716",
@@ -1012,7 +1452,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
+}
 },
 {
 "id": "pmid:43149607",
@@ -1045,7 +1495,23 @@
 "Clinical Trial, Phase I",
 "Clinical Trial, Phase II"
 ],
-"pmc": "PMC13845089"
+"pmc": "PMC13845089",
+"ev": {
+"g": "Early-phase or non-randomized trial",
+"l": [
+"Small or without a randomized comparison."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+]
 }
 },
 {
@@ -1075,7 +1541,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/10428194.2026.2762721"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"keyword:chronic lymphocytic leukemia"
+]
 }
 },
 {
@@ -1157,7 +1638,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04728893 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04728893 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia"
+]
+}
 }
 ]
 }

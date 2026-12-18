@@ -1,6 +1,7 @@
 {
 "name": "Juvenile Myelomonocytic Leukemia (JMML)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43185815",
@@ -30,28 +31,23 @@
 },
 "x": {
 "pt": [],
-"oa": "https://doi.org/10.1182/bloodadvances.2026020783"
-}
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 },
-{
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"oa": "https://doi.org/10.1182/bloodadvances.2026020783"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "pmid:43170793",
@@ -81,7 +77,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026036599"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:juvenile myelomonocytic leukemia",
+"abstract:jmml",
+"abstract:JMML"
+]
 }
 },
 {
@@ -109,7 +121,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13855667"
+"pmc": "PMC13855667",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:juvenile myelomonocytic leukemia",
+"title:jmml",
+"title:JMML",
+"keyword:jmml"
+]
 }
 },
 {
@@ -149,7 +178,18 @@
 ],
 "minAge": "1 Month",
 "maxAge": "21 Years",
-"meta": "NCT05849662 · Study recruiting · Age range: 1 Month to 21 Years"
+"meta": "NCT05849662 · Study recruiting · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:juvenile myelomonocytic leukemia",
+"condition:jmml",
+"condition:jcml",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT03849651",
@@ -168,7 +208,18 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years"
+"meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"condition:jmml",
+"condition:JMML",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT05656248",
@@ -187,7 +238,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "pmid:43076359",
@@ -216,7 +275,22 @@
 "pmid": "43076359"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:jmml",
+"title:JMML"
+]
 }
 },
 {
@@ -237,7 +311,16 @@
 ],
 "minAge": "",
 "maxAge": "80 Years",
-"meta": "NCT03326921 · Suspended · Age range: up to 80 Years"
+"meta": "NCT03326921 · Suspended · Age range: up to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT04726241",
@@ -315,27 +398,16 @@
 ],
 "minAge": "",
 "maxAge": "22 Years",
-"meta": "NCT04726241 · Study recruiting · Age range: up to 22 Years"
-},
-{
-"id": "nct:NCT04195633",
-"kind": "trial",
-"title": "Donor Stem Cell Transplant With Treosulfan, Fludarabine, and Total-Body Irradiation for the Treatment of Hematological Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT04195633",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Months",
-"maxAge": "",
-"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT04726241 · Study recruiting · Age range: up to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT03190915",
@@ -384,47 +456,17 @@
 ],
 "minAge": "1 Month",
 "maxAge": "21 Years",
-"meta": "NCT03190915 · Active, not recruiting · Age range: 1 Month to 21 Years"
-},
-{
-"id": "nct:NCT05364762",
-"kind": "trial",
-"title": "Adding Itacitinib to Cyclophosphamide and Tacrolimus for the Prevention of Graft Versus Host Disease in Patients Undergoing Hematopoietic Stem Cell Transplants",
-"url": "https://clinicaltrials.gov/study/NCT05364762",
-"date": "2026-10-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "80 Years",
-"meta": "NCT05364762 · Active, not recruiting · Age range: up to 80 Years"
-},
-{
-"id": "nct:NCT03383575",
-"kind": "trial",
-"title": "Azacitidine and Enasidenib in Treating Patients With IDH2-Mutant Myelodysplastic Syndrome",
-"url": "https://clinicaltrials.gov/study/NCT03383575",
-"date": "2026-09-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT03383575 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT03190915 · Active, not recruiting · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:juvenile myelomonocytic leukemia",
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT06247787",
@@ -458,27 +500,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT06247787 · Study recruiting · Age range: 1 Year to 18 Years"
-},
-{
-"id": "nct:NCT05092451",
-"kind": "trial",
-"title": "Phase I/II Study of CAR.70- Engineered IL15-transduced Cord Blood-derived NK Cells in Conjunction With Lymphodepleting Chemotherapy for the Management of Relapse/Refractory Hematological Malignances",
-"url": "https://clinicaltrials.gov/study/NCT05092451",
-"date": "2026-08-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "80 Years",
-"meta": "NCT05092451 · Study recruiting · Age range: 12 Years to 80 Years"
+"meta": "NCT06247787 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:jmml",
+"title:JMML",
+"condition:juvenile myelomonocytic leukemia",
+"condition:juvenile myelomonocytic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT03810196",
@@ -497,7 +530,16 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT03810196 · Study recruiting · Age range: up to 25 Years"
+"meta": "NCT03810196 · Study recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT03314974",
@@ -516,7 +558,15 @@
 ],
 "minAge": "",
 "maxAge": "60 Years",
-"meta": "NCT03314974 · Study recruiting · Age range: up to 60 Years"
+"meta": "NCT03314974 · Study recruiting · Age range: up to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT04024761",
@@ -536,7 +586,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04024761 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04024761 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT05800210",
@@ -555,28 +614,16 @@
 ],
 "minAge": "6 Months",
 "maxAge": "39 Years",
-"meta": "NCT05800210 · Study recruiting · Age range: 6 Months to 39 Years"
-},
-{
-"id": "nct:NCT04888741",
-"kind": "trial",
-"title": "Methods of T Cell Depletion Trial (MoTD)",
-"url": "https://clinicaltrials.gov/study/NCT04888741",
-"date": "2026-05-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United Kingdom|Wales",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "70 Years",
-"meta": "NCT04888741 · Study recruiting · Age range: 16 Years to 70 Years"
+"meta": "NCT05800210 · Study recruiting · Age range: 6 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT00662090",
@@ -594,7 +641,18 @@
 ],
 "minAge": "",
 "maxAge": "17 Years",
-"meta": "NCT00662090 · Study recruiting · Age range: up to 17 Years"
+"meta": "NCT00662090 · Study recruiting · Age range: up to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"title:jmml",
+"title:JMML",
+"condition:juvenile myelomonocytic leukemia",
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 },
 {
 "id": "nct:NCT05735717",
@@ -613,35 +671,15 @@
 ],
 "minAge": "",
 "maxAge": "60 Years",
-"meta": "NCT05735717 · Study recruiting · Age range: up to 60 Years"
-},
-{
-"id": "nct:NCT06994676",
-"kind": "trial",
-"title": "A Study of CBX-250 in Participants With Relapsed or Refractory Myeloid Leukemias",
-"url": "https://clinicaltrials.gov/study/NCT06994676",
-"date": "2026-03-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT06994676 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05735717 · Study recruiting · Age range: up to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
 }
 ]
 }

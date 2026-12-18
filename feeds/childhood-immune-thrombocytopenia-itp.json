@@ -1,7 +1,97 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43206588",
+"kind": "paper",
+"title": "Is switching to romiplostim still worthwhile after failure of multiple oral TPO-RAs in pediatric refractory ITP?",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206588/",
+"date": "2026-12-17",
+"pediatricQuery": true,
+"meta": "Annals of hematology · 2026 Sep 28",
+"c": {
+"au": [
+"Dong S",
+"Jia Y",
+"Lin X",
+"Hu Y",
+"Ma J",
+"Chen Z"
+],
+"more": true,
+"j": "Ann Hematol",
+"y": "2026 Sep 28",
+"v": "106",
+"i": "1",
+"p": "",
+"doi": "10.1007/s00277-026-07174-y",
+"pmid": "43206588"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1007/s00277-026-07174-y"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP",
+"keyword:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
+},
+{
+"id": "pmid:43206372",
+"kind": "paper",
+"title": "Varying taxonomic composition of the intestinal microbiome of pediatric patients with severe immune cytopenias with or without inborn errors of immunity in comparison to healthy children and adolescents.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206372/",
+"date": "2026-12-17",
+"pediatricQuery": true,
+"meta": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology · 2026 Dec",
+"c": {
+"au": [
+"Aldover KS",
+"Durdevic M",
+"Bauer TM",
+"Benesch M",
+"Crazzolara R",
+"Kashofer K"
+],
+"more": true,
+"j": "Pediatr Allergy Immunol",
+"y": "2026 Dec",
+"v": "37",
+"i": "12",
+"p": "",
+"doi": "10.1111/pai.70611",
+"pmid": "43206372"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:immune thrombocytopenia"
+]
+}
+},
 {
 "id": "nct:NCT07996781",
 "kind": "trial",
@@ -18,7 +108,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07996781 · Not yet recruiting · Age range: check registry"
+"meta": "NCT07996781 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07194850",
@@ -48,7 +145,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "17 Years",
-"meta": "NCT07194850 · Study recruiting · Age range: 12 Years to 17 Years"
+"meta": "NCT07194850 · Study recruiting · Age range: 12 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"condition:ITP"
+]
+}
 },
 {
 "id": "pmid:43188114",
@@ -76,8 +183,24 @@
 "pmid": "43188114"
 },
 "x": {
-"pt": [],
-"pmc": "PMC13871546"
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13871546",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
 }
 },
 {
@@ -109,7 +232,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13871698"
+"pmc": "PMC13871698",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:immune thrombocytopenia"
+]
 }
 },
 {
@@ -140,7 +276,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13858188"
+"pmc": "PMC13858188",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia",
+"keyword:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
 }
 },
 {
@@ -170,7 +322,20 @@
 "pmid": "43167536"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia"
+]
 }
 },
 {
@@ -199,7 +364,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026022128"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia"
+]
 }
 },
 {
@@ -230,7 +408,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13848259"
+"pmc": "PMC13848259",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia",
+"keyword:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
 }
 },
 {
@@ -260,7 +454,20 @@
 "pmid": "43159315"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP"
+]
 }
 },
 {
@@ -291,7 +498,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/aje/kwag309"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:immune thrombocytopenia",
+"abstract:ITP",
+"abstract:ITP",
+"abstract:ITP"
+]
 }
 },
 {
@@ -321,7 +544,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13824678"
+"pmc": "PMC13824678",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia"
+]
 }
 },
 {
@@ -352,7 +589,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13812825"
+"pmc": "PMC13812825",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
 }
 },
 {
@@ -379,7 +631,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.3324/haematol.2026.302363"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia"
+]
 }
 },
 {
@@ -412,7 +677,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13797281"
+"pmc": "PMC13797281",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:ITP"
+]
 }
 },
 {
@@ -438,7 +717,21 @@
 "pmid": "43068440"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:childhood immune thrombocytopenia",
+"keyword:immune thrombocytopenia"
+]
 }
 },
 {
@@ -467,7 +760,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13809793"
+"pmc": "PMC13809793",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:immune thrombocytopenia"
+]
 }
 },
 {
@@ -495,7 +801,21 @@
 "pmid": "43061894"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia"
+]
 }
 },
 {
@@ -514,7 +834,15 @@
 ],
 "minAge": "",
 "maxAge": "12 Years",
-"meta": "NCT07928895 · Completed · Age range: up to 12 Years"
+"meta": "NCT07928895 · Completed · Age range: up to 12 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia"
+]
+}
 },
 {
 "id": "nct:NCT07900334",
@@ -534,7 +862,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07900334 · Not yet recruiting · Age range: check registry"
+"meta": "NCT07900334 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenic purpura",
+"condition:immune thrombocytopenic purpura",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT04562766",
@@ -625,7 +962,17 @@
 ],
 "minAge": "10 Years",
 "maxAge": "",
-"meta": "NCT04562766 · Completed · Age range: 10 Years or older"
+"meta": "NCT04562766 · Completed · Age range: 10 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT04902807",
@@ -644,7 +991,14 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT04902807 · Completed · Age range: 1 Year to 18 Years"
+"meta": "NCT04902807 · Completed · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07680010",
@@ -663,7 +1017,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT07680010 · Not yet recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT07680010 · Not yet recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:immune thrombocytopenic purpura",
+"condition:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07476846",
@@ -681,7 +1044,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "75 Years",
-"meta": "NCT07476846 · Not yet recruiting · Age range: 12 Years to 75 Years"
+"meta": "NCT07476846 · Not yet recruiting · Age range: 12 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP",
+"condition:immune thrombocytopenia",
+"condition:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07660172",
@@ -697,7 +1070,17 @@
 ],
 "minAge": "5 Years",
 "maxAge": "17 Years",
-"meta": "NCT07660172 · Not yet recruiting · Age range: 5 Years to 17 Years"
+"meta": "NCT07660172 · Not yet recruiting · Age range: 5 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP",
+"condition:immune thrombocytopenia",
+"condition:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT04070612",
@@ -714,7 +1097,14 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT04070612 · Completed · Age range: up to 18 Years"
+"meta": "NCT04070612 · Completed · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07072247",
@@ -734,7 +1124,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "65 Years",
-"meta": "NCT07072247 · Study recruiting · Age range: 16 Years to 65 Years"
+"meta": "NCT07072247 · Study recruiting · Age range: 16 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT04323748",
@@ -753,7 +1151,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04323748 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04323748 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenic purpura",
+"condition:immune thrombocytopenic purpura",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06107582",
@@ -771,7 +1178,17 @@
 ],
 "minAge": "6 Years",
 "maxAge": "17 Years",
-"meta": "NCT06107582 · Study recruiting · Age range: 6 Years to 17 Years"
+"meta": "NCT06107582 · Study recruiting · Age range: 6 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07362238",
@@ -790,7 +1207,17 @@
 ],
 "minAge": "6 Years",
 "maxAge": "18 Years",
-"meta": "NCT07362238 · Study recruiting · Age range: 6 Years to 18 Years"
+"meta": "NCT07362238 · Study recruiting · Age range: 6 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06962631",
@@ -810,7 +1237,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "",
-"meta": "NCT06962631 · Study recruiting · Age range: 1 Year or older"
+"meta": "NCT06962631 · Study recruiting · Age range: 1 Year or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia",
+"condition:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07206823",
@@ -830,7 +1267,15 @@
 ],
 "minAge": "14 Years",
 "maxAge": "",
-"meta": "NCT07206823 · Study recruiting · Age range: 14 Years or older"
+"meta": "NCT07206823 · Study recruiting · Age range: 14 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia"
+]
+}
 },
 {
 "id": "nct:NCT06168851",
@@ -848,7 +1293,17 @@
 ],
 "minAge": "6 Years",
 "maxAge": "17 Years",
-"meta": "NCT06168851 · Study recruiting · Age range: 6 Years to 17 Years"
+"meta": "NCT06168851 · Study recruiting · Age range: 6 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06838962",
@@ -867,7 +1322,17 @@
 ],
 "minAge": "6 Years",
 "maxAge": "18 Years",
-"meta": "NCT06838962 · Study recruiting · Age range: 6 Years to 18 Years"
+"meta": "NCT06838962 · Study recruiting · Age range: 6 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT07068126",
@@ -885,7 +1350,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "10 Years",
-"meta": "NCT07068126 · Study recruiting · Age range: 1 Year to 10 Years"
+"meta": "NCT07068126 · Study recruiting · Age range: 1 Year to 10 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP",
+"condition:immune thrombocytopenia"
+]
+}
 },
 {
 "id": "nct:NCT06919341",
@@ -923,7 +1396,17 @@
 ],
 "minAge": "2 Months",
 "maxAge": "",
-"meta": "NCT06919341 · Study recruiting · Age range: 2 Months or older"
+"meta": "NCT06919341 · Study recruiting · Age range: 2 Months or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia",
+"condition:ITP"
+]
+}
 },
 {
 "id": "nct:NCT06281327",
@@ -942,7 +1425,16 @@
 ],
 "minAge": "6 Years",
 "maxAge": "18 Years",
-"meta": "NCT06281327 · Study recruiting · Age range: 6 Years to 18 Years"
+"meta": "NCT06281327 · Study recruiting · Age range: 6 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06094881",
@@ -961,7 +1453,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "18 Years",
-"meta": "NCT06094881 · Study recruiting · Age range: 12 Years to 18 Years"
+"meta": "NCT06094881 · Study recruiting · Age range: 12 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06757257",
@@ -981,7 +1483,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06757257 · Study recruiting · Age range: check registry"
+"meta": "NCT06757257 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:idiopathic thrombocytopenic purpura"
+]
+}
 },
 {
 "id": "nct:NCT06727669",
@@ -1001,7 +1510,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06727669 · Study recruiting · Age range: check registry"
+"meta": "NCT06727669 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06715215",
@@ -1020,7 +1537,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "50 Years",
-"meta": "NCT06715215 · Study recruiting · Age range: 1 Year to 50 Years"
+"meta": "NCT06715215 · Study recruiting · Age range: 1 Year to 50 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT04014413",
@@ -1040,7 +1566,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04014413 · Study recruiting · Age range: check registry"
+"meta": "NCT04014413 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06556888",
@@ -1060,7 +1593,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06556888 · Study recruiting · Age range: check registry"
+"meta": "NCT06556888 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+]
+}
 },
 {
 "id": "nct:NCT06352281",
@@ -1080,7 +1621,17 @@
 ],
 "minAge": "8 Years",
 "maxAge": "75 Years",
-"meta": "NCT06352281 · Study recruiting · Age range: 8 Years to 75 Years"
+"meta": "NCT06352281 · Study recruiting · Age range: 8 Years to 75 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"title:ITP",
+"condition:immune thrombocytopenia",
+"condition:ITP"
+]
+}
 },
 {
 "id": "nct:NCT06479304",
@@ -1102,7 +1653,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "99 Years",
-"meta": "NCT06479304 · Study recruiting · Age range: 15 Years to 99 Years"
+"meta": "NCT06479304 · Study recruiting · Age range: 15 Years to 99 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:ITP",
+"condition:immune thrombocytopenia"
+]
+}
 }
 ]
 }

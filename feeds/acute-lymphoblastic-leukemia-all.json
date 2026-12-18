@@ -1,7 +1,56 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43206511",
+"kind": "paper",
+"title": "Decitabine-induced CD38 upregulation augments daratumumab activity in xenograft T-cell acute lymphoblastic leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206511/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "Leukemia · 2026 Dec 17",
+"c": {
+"au": [
+"Heymann J",
+"Wurm AA",
+"Thömke MP",
+"Logvinova E",
+"Mahachi DT",
+"Münch G"
+],
+"more": true,
+"j": "Leukemia",
+"y": "2026 Dec 17",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1038/s41375-026-03198-5",
+"pmid": "43206511"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
+"oa": "https://doi.org/10.1038/s41375-026-03198-5"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
+},
 {
 "id": "pmid:43200780",
 "kind": "paper",
@@ -29,7 +78,22 @@
 "pmid": "43200780"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -93,7 +157,18 @@
 "minAge": "15 Years",
 "maxAge": "40 Years",
 "meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years · Registered condition: B Acute Lymphoblastic Leukemia",
-"matchedCondition": "B Acute Lymphoblastic Leukemia"
+"matchedCondition": "B Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia"
+]
+}
 },
 {
 "id": "nct:NCT05589896",
@@ -120,7 +195,17 @@
 "minAge": "18 Years",
 "maxAge": "75 Years",
 "meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years · Registered condition: Acute Lymphoblastic Leukemia",
-"matchedCondition": "Acute Lymphoblastic Leukemia"
+"matchedCondition": "Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43196463",
@@ -150,7 +235,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70930"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -168,7 +268,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "70 Years",
-"meta": "NCT07996768 · Not yet recruiting · Age range: 18 Years to 70 Years"
+"meta": "NCT07996768 · Not yet recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07328503",
@@ -188,7 +298,18 @@
 ],
 "minAge": "3 Years",
 "maxAge": "65 Years",
-"meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years"
+"meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06124157",
@@ -262,7 +383,17 @@
 ],
 "minAge": "366 Days",
 "maxAge": "46 Years",
-"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years"
+"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03589326",
@@ -347,7 +478,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03589326 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03589326 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43193494",
@@ -379,7 +520,22 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13874431"
+"pmc": "PMC13874431",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -409,7 +565,23 @@
 "pmid": "43192867"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -439,8 +611,26 @@
 "pmid": "43190734"
 },
 "x": {
-"pt": [],
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1080/16078454.2026.2776947"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -471,7 +661,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13870949"
+"pmc": "PMC13870949",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -491,7 +696,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT07572136 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT07572136 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07109219",
@@ -523,7 +739,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT05621291",
@@ -549,7 +776,17 @@
 "minAge": "1 Year",
 "maxAge": "25 Years",
 "meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years · Registered condition: B-All",
-"matchedCondition": "B-All"
+"matchedCondition": "B-All",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02345915",
@@ -568,7 +805,16 @@
 "minAge": "18 Years",
 "maxAge": "30 Years",
 "meta": "NCT02345915 · Completed · Age range: 18 Years to 30 Years · Registered condition: Acute Lymphoid Leukemia",
-"matchedCondition": "Acute Lymphoid Leukemia"
+"matchedCondition": "Acute Lymphoid Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT00923442",
@@ -589,7 +835,17 @@
 "minAge": "1 Year",
 "maxAge": "120 Years",
 "meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years · Registered condition: Acute Lymphoblastic Leukemia",
-"matchedCondition": "Acute Lymphoblastic Leukemia"
+"matchedCondition": "Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43185811",
@@ -619,7 +875,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2025032346"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -641,7 +912,18 @@
 "minAge": "15 Years",
 "maxAge": "80 Years",
 "meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years · Registered condition: Acute Lymphoblastic Leukemia",
-"matchedCondition": "Acute Lymphoblastic Leukemia"
+"matchedCondition": "Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "pmid:43179986",
@@ -671,7 +953,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.jtct.2026.12.009"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -702,7 +1000,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026022075"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -733,7 +1045,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13853001"
+"pmc": "PMC13853001",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -761,7 +1089,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852951"
+"pmc": "PMC13852951",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -792,7 +1135,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/03007995.2026.2774527"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -822,7 +1181,22 @@
 "pmid": "43168087"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -843,7 +1217,15 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older · Registered condition: CD19-positive ALL",
-"matchedCondition": "CD19-positive ALL"
+"matchedCondition": "CD19-positive ALL",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07856758",
@@ -862,7 +1244,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07856758 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07856758 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43164403",
@@ -893,6 +1286,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -913,7 +1322,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "65 Years",
-"meta": "NCT06061094 · Study recruiting · Age range: 18 Years to 65 Years"
+"meta": "NCT06061094 · Study recruiting · Age range: 18 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06533748",
@@ -935,7 +1353,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06289673",
@@ -959,7 +1388,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07155226",
@@ -991,7 +1431,17 @@
 "minAge": "16 Years",
 "maxAge": "",
 "meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older · Registered condition: Acute Lymphoblastic Leukaemia",
-"matchedCondition": "Acute Lymphoblastic Leukaemia"
+"matchedCondition": "Acute Lymphoblastic Leukaemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06863259",
@@ -1011,7 +1461,16 @@
 "minAge": "1 Year",
 "maxAge": "39 Years",
 "meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years · Registered condition: B-cell Acute Lymphoblastic Leukemia",
-"matchedCondition": "B-cell Acute Lymphoblastic Leukemia"
+"matchedCondition": "B-cell Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT01351545",
@@ -1070,7 +1529,17 @@
 "minAge": "",
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry · Registered condition: Acute Lymphoblastic Leukemia (ALL)",
-"matchedCondition": "Acute Lymphoblastic Leukemia (ALL)"
+"matchedCondition": "Acute Lymphoblastic Leukemia (ALL)",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia (all)",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43053469",
@@ -1100,7 +1569,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/16078454.2026.2762620"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
 }
 }
 ]

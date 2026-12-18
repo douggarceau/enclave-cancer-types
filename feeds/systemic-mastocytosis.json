@@ -1,6 +1,7 @@
 {
 "name": "Systemic Mastocytosis",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205583",
@@ -26,7 +27,20 @@
 "pmid": "43205583"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis"
+]
 }
 },
 {
@@ -52,7 +66,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07264959 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07264959 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT07255638",
@@ -71,7 +94,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07255638 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07255638 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT06915766",
@@ -106,7 +138,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06915766 · Available · Age range: 18 Years or older"
+"meta": "NCT06915766 · Available · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"title:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT06748001",
@@ -134,7 +175,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06748001 · Study recruiting · Age range: check registry"
+"meta": "NCT06748001 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT04910685",
@@ -205,7 +253,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04910685 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04910685 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "pmid:43191142",
@@ -234,7 +292,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.18176/jiaci.1219"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:systemic mastocytosis"
+]
 }
 },
 {
@@ -264,7 +335,20 @@
 "pmid": "43172984"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:systemic mastocytosis"
+]
 }
 },
 {
@@ -284,7 +368,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06065007 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06065007 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "pmid:43147976",
@@ -314,7 +406,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026035552"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis"
+]
 }
 },
 {
@@ -334,7 +439,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07757893 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07757893 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "pmid:43119369",
@@ -363,7 +477,21 @@
 "pmid": "43119369"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
 }
 },
 {
@@ -394,7 +522,20 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.36740/wlek/242246"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:systemic mastocytosis"
+]
 }
 },
 {
@@ -425,7 +566,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026035031"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis"
+]
 }
 },
 {
@@ -455,7 +609,20 @@
 "pmid": "43111467"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:systemic mastocytosis"
+]
 }
 },
 {
@@ -486,7 +653,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.23822/eurannaci.1764-1489.470"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:systemic mastocytosis"
+]
 }
 },
 {
@@ -517,7 +697,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026035298"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis"
+]
 }
 },
 {
@@ -548,7 +741,20 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2025031428"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis"
+]
 }
 },
 {
@@ -568,45 +774,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07917156 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT01137643",
-"kind": "trial",
-"title": "Tissue, Blood, and Body Fluid Sample Collection From Patients With Hematologic Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01137643",
-"date": "2026-10-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|North Carolina"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT01137643 · Study recruiting · Age range: 18 Years to 120 Years"
-},
-{
-"id": "nct:NCT01199562",
-"kind": "trial",
-"title": "Infection Prophylaxis and Management in Treating Cytomegalovirus (CMV) Infection in Patients With Hematologic Malignancies Previously Treated With Donor Stem Cell Transplant",
-"url": "https://clinicaltrials.gov/study/NCT01199562",
-"date": "2026-10-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01199562 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT07917156 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT04996875",
@@ -638,7 +814,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04996875 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04996875 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT06210698",
@@ -658,25 +844,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "75 Years",
-"meta": "NCT06210698 · Study recruiting · Age range: 12 Years to 75 Years"
-},
-{
-"id": "nct:NCT01137825",
-"kind": "trial",
-"title": "Registry of Older Patients With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01137825",
-"date": "2026-06-29",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|North Carolina"
-],
-"ageGroups": [
-"OLDER_ADULT"
-],
-"minAge": "65 Years",
-"maxAge": "",
-"meta": "NCT01137825 · Study recruiting · Age range: 65 Years or older"
+"meta": "NCT06210698 · Study recruiting · Age range: 12 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT07562542",
@@ -695,7 +871,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07562542 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07562542 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+]
+}
 },
 {
 "id": "nct:NCT06327685",
@@ -715,7 +900,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06327685 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06327685 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:systemic mastocytosis"
+]
+}
 }
 ]
 }

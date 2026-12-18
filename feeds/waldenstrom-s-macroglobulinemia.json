@@ -1,6 +1,7 @@
 {
 "name": "Waldenström's Macroglobulinemia",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43200548",
@@ -31,6 +32,21 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia"
 ]
 }
 },
@@ -51,7 +67,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07882173 · Not yet recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07882173 · Not yet recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT05602363",
@@ -80,7 +105,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT04840602",
@@ -116,7 +150,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04840602 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04840602 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"title:lymphoplasmacytic lymphoma",
+"condition:lymphoplasmacytic lymphoma",
+"condition:waldenstrom macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT00923507",
@@ -135,7 +180,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "110 Years",
-"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years"
+"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:lymphoplasmacytic lymphoma",
+"title:waldenstrom macroglobulinemia",
+"condition:waldenstrom macroglobulinemia",
+"condition:lymphoplasmacytic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43184844",
@@ -163,7 +219,23 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13870011"
+"pmc": "PMC13870011",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
 }
 },
 {
@@ -183,7 +255,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT04830137",
@@ -212,7 +293,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT00039676",
@@ -232,7 +322,16 @@
 ],
 "minAge": "11 Months",
 "maxAge": "",
-"meta": "NCT00039676 · Active, not recruiting · Age range: 11 Months or older"
+"meta": "NCT00039676 · Active, not recruiting · Age range: 11 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "pmid:43160608",
@@ -261,7 +360,21 @@
 "pmid": "43160608"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -321,7 +434,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT07691606",
@@ -346,7 +468,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT04728893",
@@ -427,7 +557,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04728893 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04728893 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "pmid:43144382",
@@ -459,7 +597,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13840222"
+"pmc": "PMC13840222",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:lymphoplasmacytic lymphoma",
+"abstract:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -490,7 +643,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13840220"
+"pmc": "PMC13840220",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -528,7 +695,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07101328 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07101328 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "pmid:43131428",
@@ -558,7 +734,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026022126"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -588,6 +778,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia"
 ]
 }
 },
@@ -610,7 +815,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoplasmacytic lymphoma",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "pmid:43109130",
@@ -635,7 +849,21 @@
 "pmid": "43109130"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"keyword:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -674,7 +902,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "pmid:43081628",
@@ -701,7 +938,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13797475"
+"pmc": "PMC13797475",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -734,7 +986,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13793561"
+"pmc": "PMC13793561",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
 }
 },
 {
@@ -754,7 +1022,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoplasmacytic lymphoma",
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT04545762",
@@ -773,7 +1051,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04545762 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04545762 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoplasmacytic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43064036",
@@ -801,7 +1087,21 @@
 "pmid": "43064036"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -832,7 +1132,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13785434"
+"pmc": "PMC13785434",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"keyword:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -853,7 +1167,15 @@
 ],
 "minAge": "6 Months",
 "maxAge": "",
-"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoplasmacytic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43048614",
@@ -884,7 +1206,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13776979"
+"pmc": "PMC13776979",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -915,7 +1252,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13777202"
+"pmc": "PMC13777202",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:lymphoplasmacytic lymphoma",
+"keyword:waldenstrom macroglobulinemia"
+]
 }
 },
 {
@@ -935,7 +1288,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05643235 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05643235 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT06561347",
@@ -956,7 +1317,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06561347 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06561347 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT07249905",
@@ -978,7 +1348,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07249905 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07249905 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"condition:lymphoplasmacytic lymphoma",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT07231952",
@@ -999,7 +1379,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07231952 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07231952 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"title:lymphoplasmacytic lymphoma",
+"condition:waldenstrom macroglobulinemia",
+"condition:lymphoplasmacytic lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT01137643",
@@ -1018,7 +1409,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT01137643 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT01137643 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT07424833",
@@ -1041,7 +1440,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07424833 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07424833 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT07420959",
@@ -1060,7 +1468,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07420959 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07420959 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"condition:waldenstrom macroglobulinemia",
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 },
 {
 "id": "nct:NCT06224309",
@@ -1079,7 +1498,16 @@
 ],
 "minAge": "19 Years",
 "maxAge": "100 Years",
-"meta": "NCT06224309 · Study recruiting · Age range: 19 Years to 100 Years"
+"meta": "NCT06224309 · Study recruiting · Age range: 19 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+]
+}
 }
 ]
 }

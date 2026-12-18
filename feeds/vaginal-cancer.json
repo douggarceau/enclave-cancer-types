@@ -1,29 +1,8 @@
 {
 "name": "Vaginal Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT07544680",
-"kind": "trial",
-"title": "Endometrial Cancer Vaginal Fluid Specimen Collection Study",
-"url": "https://clinicaltrials.gov/study/NCT07544680",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Florida",
-"United States|Maine",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07544680 · Terminated · Age range: 18 Years or older"
-},
 {
 "id": "nct:NCT05686226",
 "kind": "trial",
@@ -42,7 +21,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43182348",
@@ -70,7 +58,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13863929"
+"pmc": "PMC13863929",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"keyword:vaginal cancer"
+]
 }
 },
 {
@@ -101,7 +104,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852611"
+"pmc": "PMC13852611",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"keyword:vaginal cancer"
+]
 }
 },
 {
@@ -134,7 +152,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13835073"
+"pmc": "PMC13835073",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"keyword:vaginal cancer"
+]
 }
 },
 {
@@ -165,7 +198,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ygyno.2026.11.016"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"keyword:vaginal cancer"
+]
 }
 },
 {
@@ -229,7 +277,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02466971 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT02466971 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancers",
+"condition:vaginal cancer",
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04115254",
@@ -248,7 +307,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04115254 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04115254 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43066135",
@@ -276,7 +343,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13787586"
+"pmc": "PMC13787586",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"keyword:vaginal carcinoma"
+]
 }
 },
 {
@@ -308,7 +390,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03956498",
@@ -327,7 +417,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03956498 · Completed · Age range: 18 Years or older"
+"meta": "NCT03956498 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06677190",
@@ -346,7 +446,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06677190 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06677190 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06023862",
@@ -385,7 +494,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06023862 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06023862 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02595879",
@@ -412,7 +529,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02595879 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT02595879 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"condition:vaginal cancer",
+"condition:vaginal cancer"
+]
+}
 },
 {
 "id": "nct:NCT07940361",
@@ -431,7 +558,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07940361 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07940361 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07902375",
@@ -450,27 +585,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07902375 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05969860",
-"kind": "trial",
-"title": "At-Home Cancer Directed Therapy Versus in Clinic for the Treatment of Patients With Advanced Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05969860",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|North Dakota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07902375 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05639972",
@@ -489,7 +613,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05639972 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07883798",
@@ -508,7 +640,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07883798 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07883798 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07741968",
@@ -527,7 +668,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07741968 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07741968 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07667192",
@@ -546,7 +696,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07667192 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07667192 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05979610",
@@ -565,7 +724,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05979610 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05979610 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07818850",
@@ -584,7 +752,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07818850 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07818850 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02012699",
@@ -620,7 +797,15 @@
 ],
 "minAge": "19 Years",
 "maxAge": "110 Years",
-"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years"
+"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07424664",
@@ -639,7 +824,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07424664 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07424664 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07594327",
@@ -658,7 +852,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07594327 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT07594327 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancers",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07407647",
@@ -677,7 +880,16 @@
 ],
 "minAge": "50 Years",
 "maxAge": "",
-"meta": "NCT07407647 · Study recruiting · Age range: 50 Years or older"
+"meta": "NCT07407647 · Study recruiting · Age range: 50 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal carcinoma",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03968406",
@@ -697,7 +909,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03968406 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03968406 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal carcinoma",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06432478",
@@ -716,7 +937,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06432478 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06432478 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07179757",
@@ -736,7 +966,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07179757 · Study recruiting · Age range: check registry"
+"meta": "NCT07179757 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer"
+]
+}
 },
 {
 "id": "nct:NCT02993900",
@@ -755,7 +993,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT02993900 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT02993900 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06514235",
@@ -774,7 +1021,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06514235 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06514235 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"title:vaginal cancer",
+"mesh:Vaginal Neoplasms"
+]
+}
 }
 ]
 }

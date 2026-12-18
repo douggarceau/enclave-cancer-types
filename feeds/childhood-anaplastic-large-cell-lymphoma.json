@@ -1,6 +1,7 @@
 {
 "name": "Childhood Anaplastic Large Cell Lymphoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205264",
@@ -30,7 +31,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ctarc.2026.101594"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large-cell lymphoma",
+"keyword:anaplastic large-cell lymphoma"
+]
 }
 },
 {
@@ -81,7 +97,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
+"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT00006455",
@@ -109,7 +133,16 @@
 ],
 "minAge": "0 Years",
 "maxAge": "21 Years",
-"meta": "NCT00006455 · Completed · Age range: 0 Years to 21 Years"
+"meta": "NCT00006455 · Completed · Age range: 0 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "pmid:43189779",
@@ -139,7 +172,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13865817"
+"pmc": "PMC13865817",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large cell lymphoma",
+"keyword:anaplastic large cell lymphoma"
+]
 }
 },
 {
@@ -170,7 +218,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.47391/jpma.30797"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"keyword:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
 }
 },
 {
@@ -198,7 +261,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13847933"
+"pmc": "PMC13847933",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"keyword:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
 }
 },
 {
@@ -219,7 +297,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05770037 · Study recruiting · Age range: check registry"
+"meta": "NCT05770037 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "pmid:43054140",
@@ -250,7 +337,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13777725"
+"pmc": "PMC13777725",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large cell lymphoma"
+]
 }
 },
 {
@@ -271,7 +372,16 @@
 ],
 "minAge": "6 Months",
 "maxAge": "",
-"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT07729397",
@@ -291,7 +401,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "75 Years",
-"meta": "NCT07729397 · Not yet recruiting · Age range: 16 Years to 75 Years"
+"meta": "NCT07729397 · Not yet recruiting · Age range: 16 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT00788125",
@@ -310,27 +430,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
-},
-{
-"id": "nct:NCT01793168",
-"kind": "trial",
-"title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
-"url": "https://clinicaltrials.gov/study/NCT01793168",
-"date": "2026-10-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|South Dakota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
+"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT06176690",
@@ -350,7 +458,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "75 Years",
-"meta": "NCT06176690 · Study recruiting · Age range: 12 Years to 75 Years"
+"meta": "NCT06176690 · Study recruiting · Age range: 12 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"condition:anaplastic large cell lymphoma",
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT04074746",
@@ -370,7 +489,17 @@
 ],
 "minAge": "15 Years",
 "maxAge": "75 Years",
-"meta": "NCT04074746 · Completed · Age range: 15 Years to 75 Years"
+"meta": "NCT04074746 · Completed · Age range: 15 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT02902874",
@@ -390,7 +519,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02902874 · Completed · Age range: check registry"
+"meta": "NCT02902874 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07013565",
@@ -409,7 +546,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "39 Years",
-"meta": "NCT07013565 · Study recruiting · Age range: 1 Year to 39 Years"
+"meta": "NCT07013565 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT05978141",
@@ -430,7 +576,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05978141 · Study recruiting · Age range: check registry"
+"meta": "NCT05978141 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 },
 {
 "id": "nct:NCT04925609",
@@ -450,7 +604,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "25 Years",
-"meta": "NCT04925609 · Study recruiting · Age range: 1 Year to 25 Years"
+"meta": "NCT04925609 · Study recruiting · Age range: 1 Year to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"condition:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+]
+}
 }
 ]
 }

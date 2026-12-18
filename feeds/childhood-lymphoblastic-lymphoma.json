@@ -1,6 +1,7 @@
 {
 "name": "Childhood Lymphoblastic Lymphoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06795126",
@@ -18,68 +19,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "8 Years",
-"meta": "NCT06795126 · Completed · Age range: 2 Years to 8 Years"
-},
-{
-"id": "nct:NCT06317662",
-"kind": "trial",
-"title": "Testing the Addition of the Anti-cancer Drug Venetoclax and/or the Anti-cancer Immunotherapy Blinatumomab to the Usual Chemotherapy Treatment for Infants With Newly Diagnosed KMT2A-rearranged or KMT2A-non-rearranged Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT06317662",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "",
-"maxAge": "365 Days",
-"meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days"
+"meta": "NCT06795126 · Completed · Age range: 2 Years to 8 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05602194",
@@ -141,7 +89,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "40 Years",
-"meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years"
+"meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoblastic lymphoma",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07780123",
@@ -159,7 +116,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "7 Years",
-"meta": "NCT07780123 · Study recruiting · Age range: 2 Years to 7 Years"
+"meta": "NCT07780123 · Study recruiting · Age range: 2 Years to 7 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07328503",
@@ -179,81 +144,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "65 Years",
-"meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years"
-},
-{
-"id": "nct:NCT06124157",
-"kind": "trial",
-"title": "A Study Testing the Combination of Dasatinib or Imatinib to Chemotherapy Treatment With Blinatumomab for Children, Adolescents, and Young Adults With Philadelphia Chromosome Positive (Ph+) or ABL-Class Philadelphia Chromosome-Like (Ph-Like) B-cell Acute Lymphoblastic Leukemia (B-ALL)",
-"url": "https://clinicaltrials.gov/study/NCT06124157",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "366 Days",
-"maxAge": "46 Years",
-"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years"
+"meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07109219",
@@ -285,7 +184,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05621291",
@@ -310,57 +217,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "25 Years",
-"meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years"
-},
-{
-"id": "nct:NCT03876769",
-"kind": "trial",
-"title": "Study of Efficacy and Safety of Tisagenlecleucel in HR B-ALL EOC MRD Positive Patients",
-"url": "https://clinicaltrials.gov/study/NCT03876769",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Utah",
-"United States|Wisconsin",
-"Belgium|",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|RM",
-"Netherlands|",
-"Norway|",
-"Spain|Barcelona",
-"Sweden|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT03876769 · Active, not recruiting · Age range: 1 Year to 25 Years"
+"meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT00923442",
@@ -380,7 +245,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "120 Years",
-"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06560879",
@@ -398,7 +271,15 @@
 ],
 "minAge": "6 Years",
 "maxAge": "17 Years",
-"meta": "NCT06560879 · Enrolling by invitation · Age range: 6 Years to 17 Years"
+"meta": "NCT06560879 · Enrolling by invitation · Age range: 6 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06050850",
@@ -416,7 +297,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "12 Years",
-"meta": "NCT06050850 · Study recruiting · Age range: 2 Years to 12 Years"
+"meta": "NCT06050850 · Study recruiting · Age range: 2 Years to 12 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT02727803",
@@ -436,7 +325,15 @@
 ],
 "minAge": "15 Years",
 "maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06074666",
@@ -455,7 +352,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "9 Years",
-"meta": "NCT06074666 · Study recruiting · Age range: 3 Years to 9 Years"
+"meta": "NCT06074666 · Study recruiting · Age range: 3 Years to 9 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06533748",
@@ -477,7 +382,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoblastic lymphoma",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06289673",
@@ -501,7 +415,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "18 Years",
-"meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years"
+"meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"condition:lymphoblastic lymphoma",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05929976",
@@ -524,37 +447,14 @@
 ],
 "minAge": "3 Years",
 "maxAge": "18 Years",
-"meta": "NCT05929976 · Study recruiting · Age range: 3 Years to 18 Years"
-},
-{
-"id": "pmid:43150754",
-"kind": "paper",
-"title": "Bilateral Breast Involvement as the Presenting Manifestation of T-Lymphoblastic Lymphoma: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43150754/",
-"date": "2026-12-08",
-"pediatricQuery": true,
-"meta": "Cancer reports (Hoboken, N.J.) · 2026 Dec",
-"c": {
-"au": [
-"Yeh MH",
-"Chao WR",
-"Ng SH",
-"Fan FS"
-],
-"more": false,
-"j": "Cancer Rep (Hoboken)",
-"y": "2026 Dec",
-"v": "9",
-"i": "12",
-"p": "",
-"doi": "10.1002/cnr2.70798",
-"pmid": "43150754"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13845484"
+"meta": "NCT05929976 · Study recruiting · Age range: 3 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
 }
 },
 {
@@ -575,7 +475,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07969494 · Study recruiting · Age range: check registry"
+"meta": "NCT07969494 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07884474",
@@ -595,7 +503,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "",
-"meta": "NCT07884474 · Study recruiting · Age range: 8 Years or older"
+"meta": "NCT07884474 · Study recruiting · Age range: 8 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07155226",
@@ -626,26 +542,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older"
-},
-{
-"id": "nct:NCT06863259",
-"kind": "trial",
-"title": "Study of Inotuzumab Ozogamicin, Venetoclax, and Dexamethasone for Relapsed B-cell ALL",
-"url": "https://clinicaltrials.gov/study/NCT06863259",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years"
+"meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT01351545",
@@ -703,7 +608,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01351545 · Study recruiting · Age range: check registry"
+"meta": "NCT01351545 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07513129",
@@ -722,7 +635,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "30 Years",
-"meta": "NCT07513129 · Study recruiting · Age range: 12 Years to 30 Years"
+"meta": "NCT07513129 · Study recruiting · Age range: 12 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"title:lymphoblastic lymphoma"
+]
+}
 },
 {
 "id": "pmid:43128681",
@@ -754,7 +675,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13823615"
+"pmc": "PMC13823615",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:lymphoblastic lymphoma",
+"abstract:lymphoblastic lymphoma"
+]
 }
 },
 {
@@ -785,7 +721,21 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70824"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"title:lymphoblastic lymphoma"
+]
 }
 },
 {
@@ -816,7 +766,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13774958"
+"pmc": "PMC13774958",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"title:lymphoblastic lymphoma",
+"keyword:lymphoblastic lymphoma"
+]
 }
 }
 ]

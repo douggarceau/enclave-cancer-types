@@ -1,6 +1,7 @@
 {
 "name": "Childhood Spinal Cord Tumor",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT00060541",
@@ -20,7 +21,15 @@
 ],
 "minAge": "4 Years",
 "maxAge": "99 Years",
-"meta": "NCT00060541 · Study recruiting · Age range: 4 Years to 99 Years"
+"meta": "NCT00060541 · Study recruiting · Age range: 4 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00598351",
@@ -40,7 +49,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years"
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43130767",
@@ -69,6 +86,21 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"keyword:intramedullary tumor",
+"mesh:Spinal Cord Neoplasms"
 ]
 }
 },
@@ -90,7 +122,16 @@
 ],
 "minAge": "5 Years",
 "maxAge": "18 Years",
-"meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years"
+"meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"condition:spinal cord tumor",
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06161974",
@@ -116,7 +157,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years"
+"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00788125",
@@ -135,7 +184,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
+"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07849868",
@@ -155,7 +212,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT07849868 · Completed · Age range: 16 Years or older"
+"meta": "NCT07849868 · Completed · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00005902",
@@ -175,7 +240,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "75 Years",
-"meta": "NCT00005902 · Active, not recruiting · Age range: 8 Years to 75 Years"
+"meta": "NCT00005902 · Active, not recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"title:spinal cord tumor"
+]
+}
 },
 {
 "id": "nct:NCT06413706",
@@ -209,7 +282,15 @@
 ],
 "minAge": "0 Years",
 "maxAge": "20 Years",
-"meta": "NCT06413706 · Active, not recruiting · Age range: 0 Years to 20 Years"
+"meta": "NCT06413706 · Active, not recruiting · Age range: 0 Years to 20 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04732065",
@@ -234,7 +315,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"condition:spinal cord glioma"
+]
+}
 },
 {
 "id": "nct:NCT07527728",
@@ -252,26 +341,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07527728 · Not yet recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT04196413",
-"kind": "trial",
-"title": "GD2 CAR T Cells in Diffuse Intrinsic Pontine Gliomas (DIPG) & Spinal Diffuse Midline Glioma(DMG)",
-"url": "https://clinicaltrials.gov/study/NCT04196413",
-"date": "2026-01-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "60 Years",
-"meta": "NCT04196413 · Study recruiting · Age range: 2 Years to 60 Years"
+"meta": "NCT07527728 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Spinal Cord Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07066475",
@@ -291,27 +369,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "75 Years",
-"meta": "NCT07066475 · Study recruiting · Age range: 3 Years to 75 Years"
-},
-{
-"id": "nct:NCT06023212",
-"kind": "trial",
-"title": "Tranexamic Acid Use for Bleeding Prevention in the Surgical Treatment of Metastatic Spinal Tumor in Lung Cancer Patients",
-"url": "https://clinicaltrials.gov/study/NCT06023212",
-"date": "2025-02-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Zhejiang"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "10 Years",
-"maxAge": "80 Years",
-"meta": "NCT06023212 · Study recruiting · Age range: 10 Years to 80 Years"
+"meta": "NCT07066475 · Study recruiting · Age range: 3 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"title:spinal cord glioma",
+"condition:spinal cord tumor",
+"mesh:Spinal Cord Neoplasms"
+]
+}
 }
 ]
 }

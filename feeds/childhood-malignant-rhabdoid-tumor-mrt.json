@@ -1,84 +1,8 @@
 {
 "name": "Childhood Malignant Rhabdoid Tumor (MRT)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT05835687",
-"kind": "trial",
-"title": "Loc3CAR: Locoregional Delivery of B7-H3-CAR T Cells for Pediatric Patients With Primary CNS Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05835687",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years"
-},
 {
 "id": "pmid:43151023",
 "kind": "paper",
@@ -108,27 +32,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13841422"
+"pmc": "PMC13841422",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 }
 },
-{
-"id": "nct:NCT07390539",
-"kind": "trial",
-"title": "B7-H3.CD28Z.CART in CNS Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT07390539",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "21 Years",
-"meta": "NCT07390539 · Study recruiting · Age range: 2 Years to 21 Years"
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:malignant rhabdoid tumor"
+]
+}
 },
 {
 "id": "pmid:43119970",
@@ -158,7 +76,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13824455"
+"pmc": "PMC13824455",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant rhabdoid tumor"
+]
 }
 },
 {
@@ -189,538 +120,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70854"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant rhabdoid tumors",
+"keyword:malignant rhabdoid tumor",
+"keyword:rhabdoid tumor of the kidney"
+]
 }
-},
-{
-"id": "nct:NCT07447076",
-"kind": "trial",
-"title": "Study of Novel Therapies for Young People With Recurrent/Progressive Atypical Teratoid Rhabdoid Tumor (ATRT)",
-"url": "https://clinicaltrials.gov/study/NCT07447076",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT07447076 · Study recruiting · Age range: 1 Year to 39 Years"
-},
-{
-"id": "nct:NCT04320888",
-"kind": "trial",
-"title": "Selpercatinib for the Treatment of Advanced Solid Tumors, Lymphomas, or Histiocytic Disorders With Activating RET Gene Alterations, a Pediatric MATCH Treatment Trial",
-"url": "https://clinicaltrials.gov/study/NCT04320888",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|Western Australia",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT04284774",
-"kind": "trial",
-"title": "Tipifarnib for the Treatment of Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With HRAS Gene Alterations, a Pediatric MATCH Treatment Trial",
-"url": "https://clinicaltrials.gov/study/NCT04284774",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT04195555",
-"kind": "trial",
-"title": "Ivosidenib in Treating Patients With Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With IDH1 Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT04195555",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|Western Australia",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT03210714",
-"kind": "trial",
-"title": "Erdafitinib in Treating Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With FGFR Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03210714",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT03155620",
-"kind": "trial",
-"title": "Targeted Therapy Directed by Genetic Testing in Treating Pediatric Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphomas, or Histiocytic Disorders (The Pediatric MATCH Screening Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03155620",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|Western Australia",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03155620 · Active, not recruiting · Age range: 12 Months to 21 Years"
-},
-{
-"id": "nct:NCT06465199",
-"kind": "trial",
-"title": "Eflornithine (DFMO) and AMXT 1501 for Neuroblastoma, CNS Tumors, and Sarcomas",
-"url": "https://clinicaltrials.gov/study/NCT06465199",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arkansas",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Kansas",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "26 Years",
-"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
-},
-{
-"id": "nct:NCT03911388",
-"kind": "trial",
-"title": "HSV G207 in Children With Recurrent or Refractory Cerebellar Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03911388",
-"date": "2026-11-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Missouri",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "36 Months",
-"maxAge": "22 Years",
-"meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years"
-},
-{
-"id": "nct:NCT06942039",
-"kind": "trial",
-"title": "Pilot Study of IT Topotecan and Maintenance Chemotherapy for HR-EBTs in Children < 6 Years, Post Consolidation",
-"url": "https://clinicaltrials.gov/study/NCT06942039",
-"date": "2026-11-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "",
-"maxAge": "6 Years",
-"meta": "NCT06942039 · Study recruiting · Age range: up to 6 Years"
-},
-{
-"id": "nct:NCT05985161",
-"kind": "trial",
-"title": "A Study of Selinexor in People With Wilms Tumors and Other Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05985161",
-"date": "2026-10-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "",
-"meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older"
-},
-{
-"id": "nct:NCT06193759",
-"kind": "trial",
-"title": "Immunotherapy for Malignant Pediatric Brain Tumors Employing Adoptive Cellular Therapy (IMPACT)",
-"url": "https://clinicaltrials.gov/study/NCT06193759",
-"date": "2026-10-13",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "30 Years",
-"meta": "NCT06193759 · Study recruiting · Age range: 1 Year to 30 Years"
-},
-{
-"id": "nct:NCT07087002",
-"kind": "trial",
-"title": "GPC2-CAR T Cell Therapy for Relapsed or Refractory Medulloblastoma in Children and Young Adults",
-"url": "https://clinicaltrials.gov/study/NCT07087002",
-"date": "2026-10-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "30 Years",
-"meta": "NCT07087002 · Study recruiting · Age range: 1 Year to 30 Years"
-},
-{
-"id": "nct:NCT07664176",
-"kind": "trial",
-"title": "NgFUS NIVO: NeuroNavigation-Guided Focused Ultrasound With Nivolumab in Relapsed and Progressive DMG and Other High Grade Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07664176",
-"date": "2026-09-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "25 Years",
-"meta": "NCT07664176 · Study recruiting · Age range: 3 Years to 25 Years"
-},
-{
-"id": "nct:NCT03959800",
-"kind": "trial",
-"title": "Molecular Basis of Pediatric Liver Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03959800",
-"date": "2026-08-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "0 Years",
-"maxAge": "99 Years",
-"meta": "NCT03959800 · Study recruiting · Age range: 0 Years to 99 Years"
 },
 {
 "id": "nct:NCT04715191",
@@ -739,175 +155,14 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years"
-},
-{
-"id": "nct:NCT06622941",
-"kind": "trial",
-"title": "Study to ONO-4538 in Patients With Rhabdoid Tumor",
-"url": "https://clinicaltrials.gov/study/NCT06622941",
-"date": "2026-08-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Japan|Aichi-ken",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "",
-"meta": "NCT06622941 · Study recruiting · Age range: 1 Year or older"
-},
-{
-"id": "nct:NCT04099797",
-"kind": "trial",
-"title": "C7R-GD2.CAR T Cells for Patients With GD2-expressing Brain Tumors (GAIL-B)",
-"url": "https://clinicaltrials.gov/study/NCT04099797",
-"date": "2026-08-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "25 Years",
-"meta": "NCT04099797 · Study recruiting · Age range: 12 Months to 25 Years"
-},
-{
-"id": "nct:NCT01238250",
-"kind": "trial",
-"title": "Online Study of People Who Have Genetic Changes and Features of Autism: Simons Searchlight",
-"url": "https://clinicaltrials.gov/study/NCT01238250",
-"date": "2026-07-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01238250 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT06625190",
-"kind": "trial",
-"title": "Alpha/Beta T and B Cell Depletion With Zoledronic Acid for Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06625190",
-"date": "2026-06-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "6 Months",
-"maxAge": "25 Years",
-"meta": "NCT06625190 · Study recruiting · Age range: 6 Months to 25 Years"
-},
-{
-"id": "nct:NCT03050268",
-"kind": "trial",
-"title": "Familial Investigations of Childhood Cancer Predisposition",
-"url": "https://clinicaltrials.gov/study/NCT03050268",
-"date": "2026-06-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03050268 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT04901702",
-"kind": "trial",
-"title": "Study of Onivyde With Talazoparib or Temozolomide in Children With Recurrent Solid Tumors and Ewing Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT04901702",
-"date": "2026-05-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Minnesota",
-"United States|Tennessee",
-"Canada|Ontario",
-"Canada|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "30 Years",
-"meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years"
-},
-{
-"id": "nct:NCT04897321",
-"kind": "trial",
-"title": "B7-H3-Specific Chimeric Antigen Receptor Autologous T-Cell Therapy for Pediatric Patients With Solid Tumors (3CAR)",
-"url": "https://clinicaltrials.gov/study/NCT04897321",
-"date": "2026-05-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years"
-},
-{
-"id": "nct:NCT07584499",
-"kind": "trial",
-"title": "Phase I Study of Becotatug Vedotin for Safety and Efficacy in EGFR-Positive Pediatric Relapsed/Refractory or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07584499",
-"date": "2026-05-13",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "18 Years",
-"meta": "NCT07584499 · Study recruiting · Age range: 2 Years to 18 Years"
+"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant rhabdoid tumor"
+]
+}
 }
 ]
 }

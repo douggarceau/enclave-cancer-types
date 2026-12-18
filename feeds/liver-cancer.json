@@ -1,6 +1,7 @@
 {
 "name": "Liver Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07823348",
@@ -20,7 +21,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07823348 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07823348 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT07511504",
@@ -39,7 +51,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07511504 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07511504 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05743842",
@@ -58,27 +81,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05743842 · Terminated · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07996989",
-"kind": "trial",
-"title": "Queen Cancer Stem Cell Hypothesis",
-"url": "https://clinicaltrials.gov/study/NCT07996989",
-"date": "2026-12-16",
-"label": "New trial",
-"st": "COMPLETED",
-"loc": [
-"Egypt|Dakahlia Governorate"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07996989 · Completed · Age range: check registry"
+"meta": "NCT05743842 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"mesh:Liver Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07996820",
@@ -95,7 +107,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07996820 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07996820 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07836530",
@@ -117,7 +140,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07836530 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07836530 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07594340",
@@ -136,7 +170,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07594340 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07594340 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT06690970",
@@ -156,7 +201,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06690970 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06690970 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatic cancer",
+"mesh:Liver Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03383458",
@@ -240,7 +294,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03383458 · Completed · Age range: 18 Years or older"
+"meta": "NCT03383458 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT01710293",
@@ -262,7 +327,17 @@
 ],
 "minAge": "21 Years",
 "maxAge": "",
-"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older"
+"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT07994753",
@@ -281,7 +356,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07994753 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07994753 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06066138",
@@ -300,7 +386,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT00451022",
@@ -319,7 +416,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"mesh:Liver Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07075120",
@@ -338,7 +444,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07075120 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07075120 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular cancer",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:HCC"
+]
+}
 },
 {
 "id": "nct:NCT07027436",
@@ -357,7 +474,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07027436 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07027436 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06880523",
@@ -380,7 +508,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06880523 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06880523 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+]
+}
 },
 {
 "id": "pmid:43170154",
@@ -412,7 +551,22 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.3892/or.2026.9239"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatocellular carcinoma",
+"abstract:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -440,7 +594,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13854709"
+"pmc": "PMC13854709",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -473,7 +642,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852704"
+"pmc": "PMC13852704",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -506,7 +690,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852792"
+"pmc": "PMC13852792",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatocellular carcinoma",
+"abstract:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -539,7 +738,15 @@
 ],
 "minAge": "45 Years",
 "maxAge": "75 Years",
-"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years"
+"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT06198296",
@@ -558,7 +765,17 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT06198296 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT06198296 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT06184152",
@@ -578,7 +795,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06184152 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06184152 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT05443087",
@@ -597,7 +825,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05443087 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05443087 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "pmid:43163725",
@@ -626,7 +864,24 @@
 "pt": [
 "Editorial"
 ],
-"pmc": "PMC13849376"
+"pmc": "PMC13849376",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -659,7 +914,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13849363"
+"pmc": "PMC13849363",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -679,7 +951,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07630610 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07630610 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Liver Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07983417",
@@ -698,7 +978,18 @@
 ],
 "minAge": "19 Years",
 "maxAge": "",
-"meta": "NCT07983417 · Study recruiting · Age range: 19 Years or older"
+"meta": "NCT07983417 · Study recruiting · Age range: 19 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:HCC"
+]
+}
 },
 {
 "id": "nct:NCT05887661",
@@ -717,7 +1008,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05887661 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05887661 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "pmid:43150962",
@@ -747,7 +1048,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13841360"
+"pmc": "PMC13841360",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatocellular carcinoma",
+"abstract:liver-cancer",
+"abstract:hepatocellular carcinoma",
+"abstract:HCC"
+]
 }
 },
 {
@@ -768,7 +1086,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07979933 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT07979933 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Liver Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06795022",
@@ -796,7 +1122,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06795022 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06795022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -856,7 +1192,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:cancer of liver",
+"mesh:Liver Neoplasms",
+"mesh:Carcinoma, Hepatocellular",
+"mesh:Cholangiocarcinoma"
+]
+}
 },
 {
 "id": "pmid:43146256",
@@ -886,7 +1233,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13841271"
+"pmc": "PMC13841271",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -918,7 +1280,24 @@
 "x": {
 "pt": [],
 "pmc": "PMC13835651",
-"emb": "2028-03-01"
+"emb": "2028-03-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -947,6 +1326,23 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
 ]
 }
 },
@@ -978,7 +1374,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13815646"
+"pmc": "PMC13815646",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatocellular carcinoma",
+"abstract:hepatocellular carcinoma",
+"abstract:HCC",
+"abstract:HCC"
+]
 }
 },
 {
@@ -1008,7 +1421,24 @@
 "pmid": "43067463"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -1038,7 +1468,24 @@
 "pmid": "43063775"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 },
 {
@@ -1067,6 +1514,23 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"mesh:Liver Neoplasms",
+"mesh:Carcinoma, Hepatocellular"
 ]
 }
 },
@@ -1097,7 +1561,23 @@
 "pmid": "43057494"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer",
+"mesh:Liver Neoplasms",
+"mesh:Carcinoma, Hepatocellular"
+]
 }
 },
 {
@@ -1127,7 +1607,24 @@
 "pmid": "43051087"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+]
 }
 }
 ]

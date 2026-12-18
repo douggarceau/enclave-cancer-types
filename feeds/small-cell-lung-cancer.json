@@ -1,7 +1,103 @@
 {
 "name": "Small Cell Lung Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208439",
+"kind": "paper",
+"title": "Chemoradiotherapy for Limited-Stage Small-Cell Lung Cancer in a Patient Undergoing Peritoneal Dialysis: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208439/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Respirology case reports · 2026 Dec",
+"c": {
+"au": [
+"Sakamoto H",
+"Tanaka H",
+"Makiguchi T",
+"Taima K",
+"Abo M",
+"Nakagawa J"
+],
+"more": true,
+"j": "Respirol Case Rep",
+"y": "2026 Dec",
+"v": "14",
+"i": "12",
+"p": "e70867",
+"doi": "10.1002/rcr2.70867",
+"pmid": "43208439"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13879345",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"keyword:small-cell lung cancer",
+"title:verified diagnosis pattern"
+]
+}
+},
+{
+"id": "pmid:43206590",
+"kind": "paper",
+"title": "Prevalence and Expression Patterns of Delta-Like Ligand 3 in Small-Cell Lung Cancer: A Multicenter Real-World Cohort Study in the USA.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43206590/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "Oncology and therapy · 2026 Dec 17",
+"c": {
+"au": [
+"Liu YJ",
+"Sharma K",
+"Elkhouly E",
+"Shaw J",
+"Reich A",
+"McCracken A"
+],
+"more": true,
+"j": "Oncol Ther",
+"y": "2026 Dec 17",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1007/s40487-026-00476-1",
+"pmid": "43206590"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1007/s40487-026-00476-1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"keyword:small-cell lung cancer",
+"keyword:sclc",
+"title:verified diagnosis pattern"
+]
+}
+},
 {
 "id": "pmid:43206174",
 "kind": "paper",
@@ -32,7 +128,22 @@
 "pt": [
 "Published Erratum"
 ],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.lungcan.2026.109718"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -63,6 +174,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"keyword:small cell lung cancer",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -93,7 +220,22 @@
 "pmid": "43203099"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -131,7 +273,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT07531095 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT07531095 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"title:sclc",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07103408",
@@ -150,7 +303,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07103408 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07103408 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small-cell lung cancer",
+"condition:sclc",
+"mesh:Small Cell Lung Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT03392064",
@@ -170,7 +334,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03392064 · Terminated · Age range: 18 Years or older"
+"meta": "NCT03392064 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43197284",
@@ -199,7 +374,24 @@
 "pmid": "43197284"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -229,7 +421,23 @@
 "pmid": "43196313"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -266,7 +474,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06598306 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06598306 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43187740",
@@ -290,7 +509,22 @@
 "pmid": "43187740"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -317,7 +551,23 @@
 "pmid": "43183089"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"keyword:small-cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -349,7 +599,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13863866"
+"pmc": "PMC13863866",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -377,7 +643,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07057791 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07057791 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06717243",
@@ -396,7 +672,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "85 Years",
-"meta": "NCT06717243 · Study recruiting · Age range: 18 Years to 85 Years"
+"meta": "NCT06717243 · Study recruiting · Age range: 18 Years to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT05882058",
@@ -430,7 +717,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05882058 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05882058 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung carcinoma",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT04696575",
@@ -449,7 +747,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04696575 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04696575 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:lung small cell carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03043872",
@@ -505,7 +813,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT03043872 · Active, not recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT03043872 · Active, not recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung carcinoma",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43173303",
@@ -535,7 +854,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1111/ajco.70303"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -565,7 +900,24 @@
 "Case Reports",
 "Review"
 ],
-"pmc": "PMC13868981"
+"pmc": "PMC13868981",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -596,7 +948,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13854417"
+"pmc": "PMC13854417",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"keyword:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -626,7 +994,22 @@
 "pmid": "43165825"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -646,7 +1029,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07798947 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07798947 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"condition:small-cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07473128",
@@ -665,7 +1059,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07473128 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07473128 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43159291",
@@ -695,7 +1099,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13850944"
+"pmc": "PMC13850944",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:sclc",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -720,7 +1140,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07843940 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07843940 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung carcinoma",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07802821",
@@ -739,7 +1170,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07802821 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07802821 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07226999",
@@ -782,7 +1224,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07226999 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07226999 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"condition:sclc",
+"mesh:Small Cell Lung Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06287775",
@@ -815,7 +1268,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06287775 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06287775 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:lung small cell carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43154629",
@@ -844,6 +1307,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -870,7 +1349,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07707895 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07707895 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07476287",
@@ -926,7 +1416,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07476287 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07476287 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"condition:small cell lung cancer",
+"condition:sclc"
+]
+}
 },
 {
 "id": "nct:NCT07472517",
@@ -988,7 +1489,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07472517 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07472517 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"condition:sclc",
+"condition:small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07107490",
@@ -1014,7 +1526,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07107490 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07107490 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"condition:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT03460977",
@@ -1043,7 +1565,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03460977 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03460977 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"condition:small cell lung cancer",
+"condition:sclc",
+"mesh:Small Cell Lung Carcinoma"
+]
+}
 },
 {
 "id": "pmid:43085108",
@@ -1073,7 +1606,24 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.intimp.2026.117715"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 }
 ]

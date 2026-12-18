@@ -1,6 +1,7 @@
 {
 "name": "Chronic Granulomatous Disease (CGD)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43201079",
@@ -30,7 +31,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13873712"
+"pmc": "PMC13873712",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chronic granulomatous disease"
+]
 }
 },
 {
@@ -50,7 +65,15 @@
 ],
 "minAge": "2 Months",
 "maxAge": "55 Years",
-"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years"
+"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT01852370",
@@ -69,7 +92,17 @@
 ],
 "minAge": "5 Years",
 "maxAge": "45 Years",
-"meta": "NCT01852370 · Enrolling by invitation · Age range: 5 Years to 45 Years"
+"meta": "NCT01852370 · Enrolling by invitation · Age range: 5 Years to 45 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "pmid:43167521",
@@ -99,7 +132,21 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1007/s12098-026-06594-y"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease"
+]
 }
 },
 {
@@ -119,7 +166,18 @@
 ],
 "minAge": "3 Years",
 "maxAge": "60 Years",
-"meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years"
+"meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT03910452",
@@ -139,7 +197,18 @@
 ],
 "minAge": "4 Years",
 "maxAge": "65 Years",
-"meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years"
+"meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT02629120",
@@ -159,7 +228,16 @@
 ],
 "minAge": "4 Years",
 "maxAge": "65 Years",
-"meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years"
+"meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease"
+]
+}
 },
 {
 "id": "pmid:43150534",
@@ -191,7 +269,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13844189"
+"pmc": "PMC13844189",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"keyword:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
 }
 },
 {
@@ -222,7 +316,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13781386"
+"pmc": "PMC13781386",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Granulomatous Disease, Chronic"
+]
 }
 },
 {
@@ -255,7 +363,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13796113"
+"pmc": "PMC13796113",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"keyword:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
 }
 },
 {
@@ -276,7 +400,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT02116764 · Completed · Age range: 3 Years or older"
+"meta": "NCT02116764 · Completed · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT06253507",
@@ -296,7 +430,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "65 Years",
-"meta": "NCT06253507 · Enrolling by invitation · Age range: 3 Years to 65 Years"
+"meta": "NCT06253507 · Enrolling by invitation · Age range: 3 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT00128973",
@@ -316,7 +460,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00128973 · Study recruiting · Age range: check registry"
+"meta": "NCT00128973 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT03645486",
@@ -336,7 +490,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03645486 · Not yet recruiting · Age range: check registry"
+"meta": "NCT03645486 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT01821781",
@@ -355,7 +519,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT01821781 · Completed · Age range: up to 21 Years"
+"meta": "NCT01821781 · Completed · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT05463133",
@@ -375,7 +548,18 @@
 ],
 "minAge": "4 Years",
 "maxAge": "65 Years",
-"meta": "NCT05463133 · Study recruiting · Age range: 4 Years to 65 Years"
+"meta": "NCT05463133 · Study recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT07826767",
@@ -395,7 +579,17 @@
 ],
 "minAge": "18 Months",
 "maxAge": "",
-"meta": "NCT07826767 · Study recruiting · Age range: 18 Months or older"
+"meta": "NCT07826767 · Study recruiting · Age range: 18 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT06605378",
@@ -463,7 +657,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06605378 · Study recruiting · Age range: check registry"
+"meta": "NCT06605378 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT07284641",
@@ -482,7 +687,15 @@
 ],
 "minAge": "5 Years",
 "maxAge": "40 Years",
-"meta": "NCT07284641 · Study recruiting · Age range: 5 Years to 40 Years"
+"meta": "NCT07284641 · Study recruiting · Age range: 5 Years to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT06559176",
@@ -506,7 +719,18 @@
 ],
 "minAge": "6 Years",
 "maxAge": "",
-"meta": "NCT06559176 · Enrolling by invitation · Age range: 6 Years or older"
+"meta": "NCT06559176 · Enrolling by invitation · Age range: 6 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 },
 {
 "id": "nct:NCT05333471",
@@ -525,7 +749,16 @@
 ],
 "minAge": "10 Years",
 "maxAge": "60 Years",
-"meta": "NCT05333471 · Study recruiting · Age range: 10 Years to 60 Years"
+"meta": "NCT05333471 · Study recruiting · Age range: 10 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease"
+]
+}
 },
 {
 "id": "nct:NCT04528355",
@@ -544,27 +777,15 @@
 ],
 "minAge": "2 Months",
 "maxAge": "60 Years",
-"meta": "NCT04528355 · Study recruiting · Age range: 2 Months to 60 Years"
-},
-{
-"id": "nct:NCT05207657",
-"kind": "trial",
-"title": "Lentiviral Gene Therapy for p47 AR-CGD",
-"url": "https://clinicaltrials.gov/study/NCT05207657",
-"date": "2023-05-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "23 Months",
-"maxAge": "",
-"meta": "NCT05207657 · Study recruiting · Age range: 23 Months or older"
+"meta": "NCT04528355 · Study recruiting · Age range: 2 Months to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Granulomatous Disease, Chronic"
+]
+}
 }
 ]
 }

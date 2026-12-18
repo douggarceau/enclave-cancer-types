@@ -1,7 +1,53 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207859",
+"kind": "paper",
+"title": "Atg5 Deletion Augments Inflammasome Responses to Influence Epithelial Repair Through Amphiregulin in Macrophages During Pseudomonas aeruginosa Infection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207859/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "MedComm · 2027 Jan",
+"c": {
+"au": [
+"Liu Y",
+"Wang J",
+"Zhang L",
+"Liu T",
+"Yang F",
+"Wei J"
+],
+"more": true,
+"j": "MedComm (2020)",
+"y": "2027 Jan",
+"v": "8",
+"i": "1",
+"p": "e71096",
+"doi": "10.1002/mco2.71096",
+"pmid": "43207859"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13877731",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
+}
+},
 {
 "id": "pmid:43202626",
 "kind": "paper",
@@ -29,7 +75,24 @@
 "pmid": "43202626"
 },
 "x": {
-"pt": []
+"pt": [],
+"pmc": "PMC13878765",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"keyword:melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
+]
 }
 },
 {
@@ -50,7 +113,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05896839",
@@ -78,7 +151,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05669352",
@@ -97,7 +181,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05446155",
@@ -116,7 +210,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT03315975",
@@ -135,7 +240,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03315975 · Completed · Age range: 18 Years or older"
+"meta": "NCT03315975 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT06608511",
@@ -154,7 +267,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06608511 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06608511 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04291105",
@@ -185,7 +308,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04291105 · Completed · Age range: 18 Years or older"
+"meta": "NCT04291105 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07804186",
@@ -216,7 +348,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07804186 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07804186 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07631325",
@@ -235,7 +376,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07631325 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07631325 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07492680",
@@ -281,7 +431,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT07328516",
@@ -300,7 +458,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years"
+"meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT06999980",
@@ -319,53 +486,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06999980 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06585410",
-"kind": "trial",
-"title": "Study of Intralesional Cemiplimab in Adult Patients With Early Stage Cutaneous Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT06585410",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06585410 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06999980 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT06066138",
@@ -384,7 +515,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT03584334",
@@ -404,7 +545,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03584334 · Completed · Age range: 18 Years or older"
+"meta": "NCT03584334 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT00001823",
@@ -423,7 +574,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43184963",
@@ -450,7 +610,23 @@
 "pmid": "43184963"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanomas",
+"keyword:melanoma",
+"mesh:Melanoma"
+]
 }
 },
 {
@@ -478,7 +654,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06150664 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06150664 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05655312",
@@ -506,7 +691,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "90 Years",
-"meta": "NCT05655312 · Study recruiting · Age range: 18 Years to 90 Years"
+"meta": "NCT05655312 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "nct:NCT04903119",
@@ -526,26 +722,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04903119 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT02896335",
-"kind": "trial",
-"title": "Palbociclib and Pembrolizumab In Central Nervous System Metastases",
-"url": "https://clinicaltrials.gov/study/NCT02896335",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02896335 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04903119 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43180638",
@@ -575,7 +762,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13862676"
+"pmc": "PMC13862676",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -602,7 +803,21 @@
 "pmid": "43170878"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -632,7 +847,21 @@
 "pmid": "43170872"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -664,7 +893,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13854349"
+"pmc": "PMC13854349",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"keyword:melanoma"
+]
 }
 },
 {
@@ -694,7 +937,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07519655 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07519655 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT06022029",
@@ -714,7 +966,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06022029 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06022029 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "nct:NCT05370807",
@@ -733,7 +994,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05370807 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05370807 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+]
+}
 },
 {
 "id": "pmid:43167559",
@@ -763,6 +1035,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
 ]
 }
 },
@@ -783,7 +1069,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07320222 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07320222 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+]
+}
 },
 {
 "id": "pmid:43160263",
@@ -810,6 +1106,20 @@
 "x": {
 "pt": [
 "Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
 ]
 }
 },
@@ -838,6 +1148,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
 ]
 }
 },
@@ -866,6 +1190,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
 ]
 }
 },
@@ -894,6 +1232,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
 ]
 }
 },
@@ -927,7 +1279,21 @@
 "pt": [
 "Published Erratum"
 ],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ijpharm.2026.127740"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+]
 }
 },
 {
@@ -958,7 +1324,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
 "oa": "https://doi.org/10.1016/j.vaccine.2026.129393"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -988,7 +1368,21 @@
 "pmid": "43072642"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:melanoma"
+]
 }
 },
 {
@@ -1017,7 +1411,24 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.cellsig.2026.113014"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
+]
 }
 }
 ]

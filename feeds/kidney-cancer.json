@@ -1,7 +1,53 @@
 {
 "name": "Kidney Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207163",
+"kind": "paper",
+"title": "In Situ Transformable Bispecific Peptide Fluorescence Probe for Image-Guided Surgery of Clear Cell Renal Cell Carcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207163/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Nano letters · 2026 Dec 18",
+"c": {
+"au": [
+"Wu XH",
+"Cao SK",
+"Duan HZ",
+"Teng Y",
+"Su D",
+"Luo ZJ"
+],
+"more": true,
+"j": "Nano Lett",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1021/acs.nanolett.6c05435",
+"pmid": "43207163"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
+}
+},
 {
 "id": "pmid:43206315",
 "kind": "paper",
@@ -26,7 +72,22 @@
 "pmid": "43206315"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"keyword:kidney cancer"
+]
 }
 },
 {
@@ -55,6 +116,20 @@
 "x": {
 "pt": [
 "Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer"
 ]
 }
 },
@@ -85,7 +160,21 @@
 "pmid": "43205649"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma"
+]
 }
 },
 {
@@ -115,7 +204,22 @@
 "pmid": "43204505"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
 }
 },
 {
@@ -136,7 +240,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT08001188 · Not yet recruiting · Age range: check registry"
+"meta": "NCT08001188 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT07999459",
@@ -155,7 +268,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07999459 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07999459 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT07990346",
@@ -172,7 +294,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07990346 · Not yet recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT07990346 · Not yet recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT07590310",
@@ -191,7 +321,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07590310 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07590310 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:kidney cancers",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05239533",
@@ -211,7 +350,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05239533 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05239533 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"condition:renal cell carcinoma",
+"condition:kidney cancer",
+"condition:renal cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07307157",
@@ -231,7 +381,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07307157 · Completed · Age range: check registry"
+"meta": "NCT07307157 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07195682",
@@ -258,7 +417,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07195682 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07195682 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06722807",
@@ -277,7 +447,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06722807 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06722807 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT03866382",
@@ -327,7 +506,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT07510334",
@@ -346,7 +534,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07510334 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07510334 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"condition:renal cell carcinoma",
+"condition:renal cell carcinoma",
+"condition:renal cell cancer"
+]
+}
 },
 {
 "id": "nct:NCT07301827",
@@ -365,7 +564,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07301827 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07301827 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT06965192",
@@ -384,7 +593,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06965192 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06965192 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:kidney cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06926374",
@@ -403,7 +621,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:kidney cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06302569",
@@ -422,7 +649,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06302569 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06302569 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT00033137",
@@ -442,7 +677,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT00033137 · Study recruiting · Age range: 2 Years or older"
+"meta": "NCT00033137 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"condition:kidney cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT00001238",
@@ -462,7 +707,18 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older"
+"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:kidney cancer",
+"condition:renal cell carcinoma",
+"condition:renal cancer",
+"condition:renal cancer"
+]
+}
 },
 {
 "id": "pmid:43182305",
@@ -494,7 +750,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13863551"
+"pmc": "PMC13863551",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma"
+]
 }
 },
 {
@@ -515,7 +785,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07814872 · Study recruiting · Age range: check registry"
+"meta": "NCT07814872 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07297667",
@@ -537,7 +815,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT07227402",
@@ -663,7 +950,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07227402 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07227402 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "pmid:43180638",
@@ -693,7 +990,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13862676"
+"pmc": "PMC13862676",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:renal-cell-carcinoma"
+]
 }
 },
 {
@@ -724,27 +1035,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13853027"
+"pmc": "PMC13853027",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT06198296",
-"kind": "trial",
-"title": "Immunotherapy For Adults With GPC3-Positive Solid Tumors Using IL-15 and IL-21 Armored GPC3-CAR T Cells",
-"url": "https://clinicaltrials.gov/study/NCT06198296",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT06198296 · Study recruiting · Age range: up to 21 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05969496",
@@ -763,7 +1070,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05969496 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05969496 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"condition:renal cancer",
+"condition:kidney cancer",
+"condition:renal cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT01109394",
@@ -783,7 +1101,16 @@
 ],
 "minAge": "2 Weeks",
 "maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older"
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43164074",
@@ -810,7 +1137,21 @@
 "pt": [
 "Editorial"
 ],
-"pmc": "PMC13851397"
+"pmc": "PMC13851397",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma"
+]
 }
 },
 {
@@ -830,7 +1171,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07714018 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07714018 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"condition:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "nct:NCT04895709",
@@ -872,7 +1223,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04895709 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04895709 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Renal Cell"
+]
+}
 },
 {
 "id": "pmid:43150948",
@@ -904,7 +1263,21 @@
 "pt": [
 "Published Erratum"
 ],
-"pmc": "PMC13841307"
+"pmc": "PMC13841307",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma"
+]
 }
 },
 {
@@ -924,7 +1297,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06145139 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT06145139 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cancer",
+"condition:renal cancer",
+"mesh:Kidney Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43135755",
@@ -954,7 +1337,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832513"
+"pmc": "PMC13832513",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:kidney cancer"
+]
 }
 },
 {
@@ -983,7 +1381,21 @@
 "pmid": "43110497"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"keyword:renal cell carcinoma"
+]
 }
 },
 {
@@ -1014,7 +1426,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13815149",
-"emb": "2028-02-01"
+"emb": "2028-02-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
 }
 },
 {
@@ -1047,6 +1474,22 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
 ]
 }
 },
@@ -1078,7 +1521,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13835672"
+"pmc": "PMC13835672",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
 }
 },
 {
@@ -1109,7 +1567,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13788393"
+"pmc": "PMC13788393",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma"
+]
 }
 },
 {
@@ -1142,7 +1615,24 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13818573"
+"pmc": "PMC13818573",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
+]
 }
 },
 {
@@ -1172,7 +1662,24 @@
 "pmid": "43045592"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
+]
 }
 },
 {
@@ -1205,7 +1712,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13771862"
+"pmc": "PMC13771862",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9385",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:renal cell carcinoma"
+]
 }
 }
 ]

@@ -1,7 +1,53 @@
 {
 "name": "Non-Hodgkin Lymphoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43207569",
+"kind": "paper",
+"title": "Prognostic factors and unmet needs lead to poor outcomes for patients with relapsed/refractory follicular lymphoma: a real-world analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207569/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Future oncology (London, England) · 2026 Dec 18",
+"c": {
+"au": [
+"Sehn LH",
+"Philips T",
+"Wang A",
+"Yu J",
+"Kamalakar R",
+"Sail K"
+],
+"more": true,
+"j": "Future Oncol",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "1-11",
+"doi": "10.1080/14796694.2026.2770418",
+"pmid": "43207569"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"keyword:non-hodgkin lymphoma"
+]
+}
+},
 {
 "id": "nct:NCT07283822",
 "kind": "trial",
@@ -19,7 +65,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "95 Years",
-"meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years"
+"meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:t-cell lymphoma",
+"condition:t-cell lymphomas"
+]
+}
 },
 {
 "id": "nct:NCT07225985",
@@ -38,7 +95,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"title:t-cell non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:t-cell non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT07192471",
@@ -61,7 +129,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"title:t cell non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06446128",
@@ -80,7 +157,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT04288726",
@@ -100,26 +186,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "75 Years",
-"meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years"
-},
-{
-"id": "nct:NCT06923397",
-"kind": "trial",
-"title": "Interrupting Sedentary Time to Improve Cardiometabolic Health and Toxicity in Patients With Lymphoma Receiving Chemotherapy: The iSTAND Trial",
-"url": "https://clinicaltrials.gov/study/NCT06923397",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06923397 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:t-cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06768905",
@@ -138,7 +213,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06768905 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06768905 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06564038",
@@ -175,7 +258,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle-cell lymphoma",
+"condition:non-hodgkin lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43189678",
@@ -205,7 +298,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13865561"
+"pmc": "PMC13865561",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -237,7 +344,22 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13871841"
+"pmc": "PMC13871841",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -257,26 +379,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07335328 · Study recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT05907759",
-"kind": "trial",
-"title": "Daratumumab for Relapsed/Refractory Primary Effusion Lymphoma, Plasmablastic Lymphoma, and Multicentric Castleman Disease",
-"url": "https://clinicaltrials.gov/study/NCT05907759",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05907759 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT07335328 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05602363",
@@ -305,7 +416,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:mantle cell lymphoma",
+"condition:marginal zone lymphoma",
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "pmid:43186776",
@@ -335,7 +457,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/humupd/dmag037"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -365,7 +501,21 @@
 "pmid": "43185865"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -427,7 +577,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06970496",
@@ -446,7 +605,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "70 Years",
-"meta": "NCT06970496 · Study recruiting · Age range: 18 Years to 70 Years"
+"meta": "NCT06970496 · Study recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06393738",
@@ -486,7 +654,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non hodgkin lymphoma",
+"condition:t-cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06318884",
@@ -505,7 +683,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06318884 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06318884 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT05998642",
@@ -528,27 +715,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05998642 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"meta": "NCT05998642 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "pmid:43172239",
@@ -578,7 +753,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13869049"
+"pmc": "PMC13869049",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"keyword:non-hodgkin lymphoma",
+"mesh:Lymphoma, Follicular",
+"mesh:Lymphoma, Mantle-Cell"
+]
 }
 },
 {
@@ -607,7 +799,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852749"
+"pmc": "PMC13852749",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma",
+"mesh:Lymphoma, Follicular"
+]
 }
 },
 {
@@ -635,7 +842,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852807"
+"pmc": "PMC13852807",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -664,7 +885,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852952"
+"pmc": "PMC13852952",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -696,7 +931,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13854066"
+"pmc": "PMC13854066",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"keyword:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -727,7 +976,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13851758"
+"pmc": "PMC13851758",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -747,7 +1010,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma",
+"condition:follicular lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
 },
 {
 "id": "nct:NCT06536049",
@@ -768,36 +1042,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07607925",
-"kind": "trial",
-"title": "A Study to Evaluate Safety and Clinical Activity of GSK5926371 in Adult Participants With Relapsed or Refractory B-NHL",
-"url": "https://clinicaltrials.gov/study/NCT07607925",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Iowa",
-"United States|New York",
-"United States|Ohio",
-"Australia|Victoria",
-"Canada|Ontario",
-"Finland|",
-"France|",
-"Italy|MI",
-"Italy|",
-"Japan|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07607925 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:follicular lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:follicular lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06090539",
@@ -848,7 +1104,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06090539 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06090539 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphomas",
+"condition:non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT03223610",
@@ -867,7 +1132,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT03223610 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT03223610 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma"
+]
+}
 },
 {
 "id": "pmid:43159311",
@@ -897,7 +1170,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026034061"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -927,7 +1214,22 @@
 "pmid": "43148715"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"keyword:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -957,6 +1259,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma",
+"abstract:non-hodgkin lymphoma"
 ]
 }
 },
@@ -985,7 +1302,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13833540"
+"pmc": "PMC13833540",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 },
 {
@@ -1015,7 +1346,21 @@
 "pmid": "43057415"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7704",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-hodgkin lymphoma"
+]
 }
 }
 ]

@@ -1,7 +1,55 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208113",
+"kind": "paper",
+"title": "Gliomas: Epidemiology, Etiology, Classification, Signal Pathways, and Therapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208113/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "MedComm · 2027 Jan",
+"c": {
+"au": [
+"Xing Y",
+"Fu M",
+"You M",
+"Zeng G",
+"Lin Z",
+"Huang Y"
+],
+"more": true,
+"j": "MedComm (2020)",
+"y": "2027 Jan",
+"v": "8",
+"i": "1",
+"p": "e71211",
+"doi": "10.1002/mco2.71211",
+"pmid": "43208113"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13878256",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas"
+]
+}
+},
 {
 "id": "pmid:43204791",
 "kind": "paper",
@@ -25,7 +73,21 @@
 "pmid": "43204791"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma"
+]
 }
 },
 {
@@ -47,7 +109,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07703436 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07703436 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:glioma",
+"condition:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT07077616",
@@ -66,7 +139,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07077616 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07077616 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT06964737",
@@ -85,7 +167,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06964737 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06964737 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas",
+"condition:glioma",
+"condition:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT05669352",
@@ -104,7 +197,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05588141",
@@ -124,7 +225,17 @@
 ],
 "minAge": "15 Years",
 "maxAge": "120 Years",
-"meta": "NCT05588141 · Study recruiting · Age range: 15 Years to 120 Years"
+"meta": "NCT05588141 · Study recruiting · Age range: 15 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas",
+"condition:brain tumor",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05047913",
@@ -141,57 +252,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05047913 · Withdrawn · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04094610",
-"kind": "trial",
-"title": "A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations",
-"url": "https://clinicaltrials.gov/study/NCT04094610",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maine",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|",
-"Singapore|",
-"South Korea|Seodaemun-gu",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
+"meta": "NCT05047913 · Withdrawn · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:brain tumor",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01200134",
@@ -210,7 +281,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01200134 · Completed · Age range: 18 Years or older"
+"meta": "NCT01200134 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors",
+"condition:glioma"
+]
+}
 },
 {
 "id": "pmid:43199118",
@@ -239,7 +319,22 @@
 "pmid": "43199118"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors",
+"keyword:brain tumor"
+]
 }
 },
 {
@@ -259,7 +354,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "70 Years",
-"meta": "NCT07455045 · Study recruiting · Age range: 18 Years to 70 Years"
+"meta": "NCT07455045 · Study recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT07416188",
@@ -278,7 +383,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT07416188 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT07416188 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"condition:glioma",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07379463",
@@ -298,7 +413,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "90 Years",
-"meta": "NCT07379463 · Study recruiting · Age range: 18 Years to 90 Years"
+"meta": "NCT07379463 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT07286903",
@@ -317,7 +440,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07286903 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07286903 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT07243470",
@@ -337,7 +469,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07243470 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07243470 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma"
+]
+}
 },
 {
 "id": "nct:NCT06159335",
@@ -356,7 +496,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06159335 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06159335 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05432804",
@@ -389,7 +537,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05432804 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05432804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors"
+]
+}
 },
 {
 "id": "nct:NCT04047264",
@@ -408,7 +564,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04047264 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04047264 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02639325",
@@ -428,7 +593,16 @@
 ],
 "minAge": "8 Years",
 "maxAge": "99 Years",
-"meta": "NCT02639325 · Study recruiting · Age range: 8 Years to 99 Years"
+"meta": "NCT02639325 · Study recruiting · Age range: 8 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:brain neoplasm",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07492680",
@@ -474,7 +648,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07326566",
@@ -516,54 +698,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07326566 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06779890",
-"kind": "trial",
-"title": "Effect of Volatile- Based Versus Total Intravenous Anesthesia on Brain Homeostasis and Neurocognitive Outcome",
-"url": "https://clinicaltrials.gov/study/NCT06779890",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Greece|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT06779890 · Study recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT05417594",
-"kind": "trial",
-"title": "Study of AZD9574 as Monotherapy and in Combination With Anti-cancer Agents in Participants With Advanced Solid Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT05417594",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|New York",
-"United States|Texas",
-"Australia|",
-"South Korea|",
-"Spain|",
-"Sweden|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "130 Years",
-"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT07326566 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"mesh:Brain Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04166409",
@@ -628,7 +772,18 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:glioma",
+"condition:glioma",
+"condition:glioma"
+]
+}
 },
 {
 "id": "pmid:43169981",
@@ -658,7 +813,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13854415"
+"pmc": "PMC13854415",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"keyword:brain tumor"
+]
 }
 },
 {
@@ -690,7 +859,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13854349"
+"pmc": "PMC13854349",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma"
+]
 }
 },
 {
@@ -721,7 +905,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13849356"
+"pmc": "PMC13849356",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma"
+]
 }
 },
 {
@@ -752,7 +950,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13876382"
+"pmc": "PMC13876382",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+]
 }
 },
 {
@@ -785,7 +998,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13834977"
+"pmc": "PMC13834977",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma"
+]
 }
 },
 {
@@ -815,7 +1042,24 @@
 "pmid": "43103517"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:glioma",
+"abstract:glioma",
+"abstract:glioma",
+"abstract:glioma"
+]
 }
 },
 {
@@ -846,7 +1090,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.envres.2026.126266"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"keyword:brain tumor",
+"mesh:Brain Neoplasms"
+]
 }
 },
 {
@@ -872,7 +1132,23 @@
 "pmid": "43072354"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"keyword:brain tumor",
+"mesh:Brain Neoplasms"
+]
 }
 },
 {
@@ -903,7 +1179,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.media.2026.104408"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"keyword:brain tumor"
+]
 }
 },
 {
@@ -934,6 +1224,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:gliomas",
+"mesh:Brain Neoplasms"
 ]
 }
 },
@@ -964,7 +1270,22 @@
 "pmid": "43067464"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"mesh:Brain Neoplasms"
+]
 }
 },
 {
@@ -994,7 +1315,23 @@
 "pmid": "43057668"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+]
 }
 },
 {
@@ -1024,7 +1361,21 @@
 "pmid": "43050960"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"keyword:glioma"
+]
 }
 },
 {
@@ -1054,7 +1405,24 @@
 "pmid": "43044445"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"title:glioma",
+"keyword:glioma",
+"keyword:glioma"
+]
 }
 }
 ]

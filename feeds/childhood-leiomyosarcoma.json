@@ -1,7 +1,53 @@
 {
 "name": "Childhood Leiomyosarcoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43188055",
+"kind": "paper",
+"title": "Neuroradiological spectrum of sarcoma intracranial metastases: a single center study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43188055/",
+"date": "2026-12-14",
+"pediatricQuery": true,
+"meta": "BMC cancer · 2026 Sep 23",
+"c": {
+"au": [
+"Librizzi G",
+"Murtas F",
+"Chiusole B",
+"Tortorelli I",
+"Valeggia S",
+"Vizzaccaro S"
+],
+"more": true,
+"j": "BMC Cancer",
+"y": "2026 Sep 23",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12885-026-17009-8",
+"pmid": "43188055"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13866351",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:leiomyosarcoma"
+]
+}
+},
 {
 "id": "pmid:43182646",
 "kind": "paper",
@@ -32,7 +78,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13864229"
+"pmc": "PMC13864229",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"title:leiomyosarcoma",
+"keyword:leiomyosarcoma"
+]
 }
 },
 {
@@ -63,7 +124,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852870"
+"pmc": "PMC13852870",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"keyword:leiomyosarcoma"
+]
 }
 },
 {
@@ -82,7 +157,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04554914",
@@ -130,7 +214,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04554914 · Active, not recruiting · Age range: check registry"
+"meta": "NCT04554914 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "pmid:43058450",
@@ -162,7 +255,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13783865"
+"pmc": "PMC13783865",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"title:leiomyosarcoma",
+"keyword:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
 }
 },
 {
@@ -183,7 +292,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
+"meta": "NCT01793168 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06239272",
@@ -208,7 +325,15 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04925089",
@@ -230,7 +355,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04925089 · Study recruiting · Age range: check registry"
+"meta": "NCT04925089 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"title:leiomyosarcoma",
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05653388",
@@ -260,7 +395,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05653388 · Study recruiting · Age range: check registry"
+"meta": "NCT05653388 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"title:leiomyosarcoma",
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02180867",
@@ -338,7 +483,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT02180867 · Completed · Age range: 2 Years or older"
+"meta": "NCT02180867 · Completed · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04055220",
@@ -358,7 +511,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT01956084",
@@ -378,7 +540,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01956084 · Completed · Age range: check registry"
+"meta": "NCT01956084 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"condition:leiomyosarcoma",
+"mesh:Leiomyosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06678763",
@@ -398,7 +569,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06678763 · Completed · Age range: check registry"
+"meta": "NCT06678763 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8093",
+"rule": "specific-mention",
+"evidence": [
+"condition:leiomyosarcoma"
+]
+}
 }
 ]
 }

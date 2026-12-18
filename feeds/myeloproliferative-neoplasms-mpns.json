@@ -1,25 +1,55 @@
 {
 "name": "Myeloproliferative Neoplasms (MPNs)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
-"id": "nct:NCT08000863",
-"kind": "trial",
-"title": "Ropeginterferon Alfa-2b in Polycythemia Vera (PV) Patients After Hydroxyurea Failure. A Prospective, Longitudinal, Multicenter, Observational Study in Germany",
-"url": "https://clinicaltrials.gov/study/NCT08000863",
-"date": "2026-12-17",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Germany|"
+"id": "pmid:43208037",
+"kind": "paper",
+"title": "Histopathological Aspects of Myeloproliferative Neoplasms: When Morphology Still Matters Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208037/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Sage open pathology · 2026 Jan-Dec",
+"c": {
+"au": [
+"Derqaoui S",
+"Aaboudech TY",
+"Mesmoudi S",
+"Ahmed J",
+"Znati K",
+"Bernoussi Z"
 ],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
+"more": false,
+"j": "Sage Open Pathol",
+"y": "2026 Jan-Dec",
+"v": "19",
+"i": "",
+"p": "30502098261510806",
+"doi": "10.1177/30502098261510806",
+"pmid": "43208037"
+},
+"x": {
+"pt": [
+"Review"
 ],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08000863 · Not yet recruiting · Age range: 18 Years or older"
+"pmc": "PMC13878127",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"keyword:myeloproliferative neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05745285",
@@ -38,33 +68,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05589896",
-"kind": "trial",
-"title": "A First-in-Human Study of HLA-Partially to Fully Matched Allogenic Cryopreserved Deceased Donor Bone Marrow Transplantation for Patients With Hematologic Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT05589896",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Michigan",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT05564390",
@@ -134,7 +147,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "pmid:43199239",
@@ -163,54 +185,23 @@
 "pmid": "43199239"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
 }
 },
-{
-"id": "nct:NCT06985147",
-"kind": "trial",
-"title": "A Phase 2, Open-Label Study of DISC-3405 in Participants With Polycythemia Vera (PV)",
-"url": "https://clinicaltrials.gov/study/NCT06985147",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06985147 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05883904",
-"kind": "trial",
-"title": "Real World Evidence of Fedratinib Effectiveness in MF",
-"url": "https://clinicaltrials.gov/study/NCT05883904",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Italy|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05883904 · Active, not recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT05123365",
@@ -229,7 +220,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05123365 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05123365 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT04378855",
@@ -248,7 +249,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04378855 · Completed · Age range: 18 Years or older"
+"meta": "NCT04378855 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT03862157",
@@ -267,7 +278,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03862157 · Terminated · Age range: 18 Years or older"
+"meta": "NCT03862157 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"condition:myeloproliferative neoplasm",
+"condition:myeloproliferative neoplasm",
+"condition:myeloproliferative neoplasm",
+"condition:myeloproliferative neoplasm"
+]
+}
 },
 {
 "id": "nct:NCT06303193",
@@ -287,7 +309,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "120 Years",
-"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years"
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT05554406",
@@ -350,57 +381,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "59 Years",
-"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years"
-},
-{
-"id": "nct:NCT07722611",
-"kind": "trial",
-"title": "A Clinical Trial of Bomedemstat in Participants With Polycythemia Vera (MK-3543-025).",
-"url": "https://clinicaltrials.gov/study/NCT07722611",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Delaware",
-"United States|Georgia",
-"United States|Maryland",
-"United States|Oregon",
-"United States|Virginia",
-"Australia|Victoria",
-"Canada|Ontario",
-"Israel|",
-"Netherlands|North Brabant",
-"Netherlands|Utrecht",
-"Poland|Greater Poland Voivodeship",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07722611 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "pmid:43181193",
@@ -429,7 +419,22 @@
 "pmid": "43181193"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"keyword:myeloproliferative neoplasms"
+]
 }
 },
 {
@@ -460,7 +465,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863346"
+"pmc": "PMC13863346",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"keyword:myeloproliferative disorders"
+]
 }
 },
 {
@@ -490,7 +510,21 @@
 "pmid": "43179932"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myeloproliferative neoplasms"
+]
 }
 },
 {
@@ -520,7 +554,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852828"
+"pmc": "PMC13852828",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myeloproliferative neoplasms"
+]
 }
 },
 {
@@ -549,7 +597,21 @@
 "Review",
 "Case Reports"
 ],
-"pmc": "PMC13852773"
+"pmc": "PMC13852773",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
 }
 },
 {
@@ -578,7 +640,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852765"
+"pmc": "PMC13852765",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
 }
 },
 {
@@ -608,7 +684,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852764"
+"pmc": "PMC13852764",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
 }
 },
 {
@@ -634,227 +724,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13853076"
+"pmc": "PMC13853076",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07681258",
-"kind": "trial",
-"title": "A Study of Asciminib Safety and Efficacy in Young Adults With Chronic Myeloid Leukemia in the Gulf Region",
-"url": "https://clinicaltrials.gov/study/NCT07681258",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Qatar|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT07681258 · Study recruiting · Age range: 18 Years to 99 Years"
-},
-{
-"id": "nct:NCT07623200",
-"kind": "trial",
-"title": "A Phase 3 Study of INCA033989 Versus Best Available Therapy in Participants With Essential Thrombocythemia",
-"url": "https://clinicaltrials.gov/study/NCT07623200",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|",
-"Canada|Ontario",
-"Japan|",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07623200 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07429266",
-"kind": "trial",
-"title": "INTREPID: A Study of Sapablursen Evaluating the Safety and Efficacy in Participants With Polycythemia Vera (PV)",
-"url": "https://clinicaltrials.gov/study/NCT07429266",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maryland",
-"United States|Michigan",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Virginia",
-"United States|Wisconsin",
-"Argentina|",
-"Australia|Western Australia",
-"Australia|",
-"Austria|",
-"Brazil|Pará",
-"Brazil|Santa Catarina",
-"Brazil|",
-"Canada|Ontario",
-"Canada|Quebec",
-"Czechia|",
-"France|",
-"Germany|",
-"Hungary|",
-"Italy|",
-"Japan|",
-"Poland|",
-"South Korea|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07429266 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07357727",
-"kind": "trial",
-"title": "A Phase 3 Study of Pelabresib (DAK539) and Ruxolitinib in Myelofibrosis (MF)",
-"url": "https://clinicaltrials.gov/study/NCT07357727",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Argentina|Buenos Aires",
-"Argentina|Buenos Aires F.D.",
-"Argentina|",
-"Australia|South Australia",
-"Australia|Victoria",
-"Austria|",
-"Belgium|Brussels Capital",
-"Brazil|Goiás",
-"Brazil|Paraná",
-"Brazil|Santa Catarina",
-"Brazil|São Paulo",
-"Canada|Ontario",
-"Canada|Quebec",
-"China|Anhui",
-"China|Guangdong",
-"China|Hubei",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
-"China|Shandong",
-"China|Yunnan",
-"China|Zhejiang",
-"China|",
-"Czechia|Poruba",
-"Czechia|",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Thuringia",
-"Germany|",
-"India|Maharashtra",
-"India|Uttarakhand",
-"India|West Bengal",
-"India|",
-"Italy|BO",
-"Italy|FC",
-"Italy|FI",
-"Italy|MB",
-"Italy|PA",
-"Italy|PD",
-"Italy|RM",
-"Italy|TO",
-"Italy|VR",
-"Italy|",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Iwate",
-"Japan|Kanagawa",
-"Japan|Mie-ken",
-"Japan|Okayama-ken",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|Yamanashi",
-"Japan|",
-"Malaysia|Pulau Pinang",
-"Malaysia|Sabah",
-"Malaysia|Sarawak",
-"Malaysia|",
-"Mexico|Morelos",
-"Mexico|",
-"Netherlands|North Holland",
-"Netherlands|",
-"Poland|",
-"South Korea|Gyeonggi-do",
-"South Korea|Jeollabuk-do",
-"South Korea|Yangcheon Gu",
-"South Korea|",
-"Spain|Gipuzkoa",
-"Spain|Madrid",
-"Spain|Murcia",
-"Spain|Navarre",
-"Spain|",
-"Switzerland|",
-"Taiwan|",
-"Turkey (Türkiye)|Adapazari",
-"Turkey (Türkiye)|Fatih",
-"Turkey (Türkiye)|Kecioren",
-"Turkey (Türkiye)|Nilufer",
-"Turkey (Türkiye)|Pendik",
-"Turkey (Türkiye)|Sihhiye Altindag",
-"Turkey (Türkiye)|",
-"United Kingdom|",
-"Vietnam|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07357727 · Study recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06743035",
@@ -873,7 +758,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06743035 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06743035 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT06541249",
@@ -892,63 +785,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06541249 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04176198",
-"kind": "trial",
-"title": "A Study of Oral Nuvisertib (TP-3654) in Patients With Myelofibrosis",
-"url": "https://clinicaltrials.gov/study/NCT04176198",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|",
-"Belgium|Vlaams-Brabant",
-"Belgium|",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|",
-"Germany|",
-"Italy|",
-"Japan|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04176198 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06541249 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms"
+]
+}
 },
 {
 "id": "pmid:43161585",
@@ -980,7 +825,22 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1002/ajh.70569"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasm",
+"keyword:myeloproliferative neoplasms"
+]
 }
 },
 {
@@ -1011,7 +871,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1038/s41375-026-03197-6"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myeloproliferative neoplasms"
+]
 }
 },
 {
@@ -1043,6 +917,21 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"keyword:myeloproliferative neoplasms"
 ]
 }
 },
@@ -1073,6 +962,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"keyword:myeloproliferative neoplasms"
 ]
 }
 },
@@ -1094,7 +997,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07529951 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07529951 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT07469891",
@@ -1129,7 +1040,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07469891 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07469891 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"condition:myeloproliferative neoplasms",
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -1189,84 +1110,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT01351545",
-"kind": "trial",
-"title": "A Multicenter Access and Distribution Protocol for Unlicensed Cryopreserved Cord Blood Units (CBUs)",
-"url": "https://clinicaltrials.gov/study/NCT01351545",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01351545 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT06327100",
-"kind": "trial",
-"title": "Open Label Phase 1/2 Study of Tasquinimod in Patients With Primary Myelofibrosis (PMF), Post-Polycythemia Vera Myelofibrosis (Post-PV MF), or Post-Essential Thrombocytosis Myelofibrosis (Post-ET MF)",
-"url": "https://clinicaltrials.gov/study/NCT06327100",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06327100 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myeloproliferative Disorders"
+]
+}
 },
 {
 "id": "pmid:43072369",
@@ -1296,7 +1148,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.immuni.2026.10.017"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"keyword:myeloproliferative neoplasms"
+]
 }
 }
 ]

@@ -1,6 +1,7 @@
 {
 "name": "Childhood Angiosarcoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06526897",
@@ -18,7 +19,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04668300",
@@ -38,7 +48,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04668300 · Active, not recruiting · Age range: 12 Years or older"
+"meta": "NCT04668300 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"condition:angiosarcoma",
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06239272",
@@ -63,7 +83,16 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05826600",
@@ -86,7 +115,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT05826600 · Terminated · Age range: 16 Years or older"
+"meta": "NCT05826600 · Terminated · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06715579",
@@ -106,7 +143,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06715579 · Study recruiting · Age range: check registry"
+"meta": "NCT06715579 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"title:angiosarcoma",
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04055220",
@@ -126,7 +173,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06375941",
@@ -148,7 +204,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06375941 · Study recruiting · Age range: check registry"
+"meta": "NCT06375941 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"title:angiosarcoma",
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03277924",
@@ -172,7 +238,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "80 Years",
-"meta": "NCT03277924 · Completed · Age range: 12 Years to 80 Years"
+"meta": "NCT03277924 · Completed · Age range: 12 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Hemangiosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03009201",
@@ -192,25 +266,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT03009201 · Completed · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT05515068",
-"kind": "trial",
-"title": "Registry For Children, Adolescents And Adults With Osteosarcoma And Biologically Related Bone Sarcomas",
-"url": "https://clinicaltrials.gov/study/NCT05515068",
-"date": "2022-08-25",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05515068 · Not yet recruiting · Age range: check registry"
+"meta": "NCT03009201 · Completed · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9174",
+"rule": "specific-mention",
+"evidence": [
+"condition:angiosarcoma",
+"condition:angiosarcoma",
+"mesh:Hemangiosarcoma"
+]
+}
 }
 ]
 }

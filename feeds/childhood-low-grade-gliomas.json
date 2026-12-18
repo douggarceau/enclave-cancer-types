@@ -1,6 +1,7 @@
 {
 "name": "Childhood Low-Grade Gliomas",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06712875",
@@ -19,7 +20,14 @@
 ],
 "minAge": "1 Year",
 "maxAge": "26 Years",
-"meta": "NCT06712875 · Study recruiting · Age range: 1 Year to 26 Years"
+"meta": "NCT06712875 · Study recruiting · Age range: 1 Year to 26 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT04166409",
@@ -84,7 +92,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "pmid:43184809",
@@ -114,7 +131,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13869928"
+"pmc": "PMC13869928",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"keyword:low-grade glioma"
+]
 }
 },
 {
@@ -145,7 +176,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852100"
+"pmc": "PMC13852100",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low grade glioma",
+"keyword:low-grade glioma"
+]
 }
 },
 {
@@ -175,7 +220,20 @@
 "pmid": "43161055"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:low-grade glioma"
+]
 }
 },
 {
@@ -207,7 +265,17 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT07110246 · Study recruiting · Age range: 12 Months to 25 Years"
+"meta": "NCT07110246 · Study recruiting · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade gliomas",
+"condition:low-grade glioma",
+"condition:low grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "pmid:43137542",
@@ -237,96 +305,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/neuonc/noag293"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:low-grade glioma"
+]
 }
-},
-{
-"id": "nct:NCT03194906",
-"kind": "trial",
-"title": "Memantine for Prevention of Cognitive Late Effects in Pediatric Patients Receiving Cranial Radiation Therapy for Localized Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03194906",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "6 Years",
-"maxAge": "21 Years",
-"meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years"
-},
-{
-"id": "nct:NCT05503797",
-"kind": "trial",
-"title": "A Study to Assess the Efficacy and Safety of FORE8394 in Participants With Cancer Harboring BRAF Alterations",
-"url": "https://clinicaltrials.gov/study/NCT05503797",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington",
-"United States|West Virginia",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|Aquitaine",
-"France|Bouches-du-Rhône",
-"France|Finistère",
-"France|Pays de la Loire Region",
-"France|Val-de-Marne",
-"France|",
-"France|Île-de-France Region",
-"Germany|Baden-Wurttemberg",
-"Germany|",
-"Italy|Forli-Cesena",
-"Italy|Naples",
-"Italy|",
-"Netherlands|South Holland",
-"Norway|Hordaland",
-"Norway|",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeonggido",
-"South Korea|Gyeongsangnam-do",
-"South Korea|Jeollanam-do",
-"South Korea|Seoul Teugbyeoisi",
-"South Korea|Seoul Teugbyeolsi",
-"Spain|A Coruña",
-"Spain|Valencia",
-"Spain|",
-"Sweden|Stockholm County",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "",
-"meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older"
 },
 {
 "id": "pmid:43108447",
@@ -355,7 +348,21 @@
 "pmid": "43108447"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"keyword:low-grade glioma"
+]
 }
 },
 {
@@ -373,7 +380,14 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT07963098 · Not yet recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT07963098 · Not yet recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "pmid:43082129",
@@ -405,7 +419,20 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70897"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma"
+]
 }
 },
 {
@@ -426,7 +453,14 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT04044937 · Completed · Age range: 3 Years or older"
+"meta": "NCT04044937 · Completed · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT03871257",
@@ -493,7 +527,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "21 Years",
-"meta": "NCT03871257 · Active, not recruiting · Age range: 2 Years to 21 Years"
+"meta": "NCT03871257 · Active, not recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "pmid:43068321",
@@ -525,7 +567,20 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13788923"
+"pmc": "PMC13788923",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:low-grade glioma"
+]
 }
 },
 {
@@ -558,7 +613,21 @@
 "pt": [
 "Systematic Review"
 ],
-"pmc": "PMC13788063"
+"pmc": "PMC13788063",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"keyword:low-grade glioma"
+]
 }
 },
 {
@@ -618,7 +687,14 @@
 ],
 "minAge": "1 Year",
 "maxAge": "99 Years",
-"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years"
+"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT04576117",
@@ -683,7 +759,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "25 Years",
-"meta": "NCT04576117 · Active, not recruiting · Age range: 2 Years to 25 Years"
+"meta": "NCT04576117 · Active, not recruiting · Age range: 2 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT06159478",
@@ -708,7 +792,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06159478 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06159478 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT06666348",
@@ -731,7 +823,14 @@
 ],
 "minAge": "2 Years",
 "maxAge": "25 Years",
-"meta": "NCT06666348 · Study recruiting · Age range: 2 Years to 25 Years"
+"meta": "NCT06666348 · Study recruiting · Age range: 2 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT05555550",
@@ -750,7 +849,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT05555550 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT05555550 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low-grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT04923126",
@@ -769,7 +876,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "24 Years",
-"meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years"
+"meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low-grade glioma",
+"condition:low-grade glioma",
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT05180825",
@@ -788,7 +905,14 @@
 ],
 "minAge": "1 Month",
 "maxAge": "25 Years",
-"meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years"
+"meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT04485559",
@@ -819,7 +943,14 @@
 ],
 "minAge": "1 Year",
 "maxAge": "25 Years",
-"meta": "NCT04485559 · Study recruiting · Age range: 1 Year to 25 Years"
+"meta": "NCT04485559 · Study recruiting · Age range: 1 Year to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT07506239",
@@ -838,7 +969,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "25 Years",
-"meta": "NCT07506239 · Study recruiting · Age range: 2 Years to 25 Years"
+"meta": "NCT07506239 · Study recruiting · Age range: 2 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low-grade glioma",
+"condition:low grade glioma",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT02358187",
@@ -857,7 +998,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT02358187 · Study recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT02358187 · Study recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low grade gliomas",
+"condition:low grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT06381570",
@@ -876,7 +1025,15 @@
 ],
 "minAge": "0 Weeks",
 "maxAge": "25 Years",
-"meta": "NCT06381570 · Study recruiting · Age range: 0 Weeks to 25 Years"
+"meta": "NCT06381570 · Study recruiting · Age range: 0 Weeks to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low grade gliomas",
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT04775485",
@@ -916,27 +1073,15 @@
 ],
 "minAge": "6 Months",
 "maxAge": "25 Years",
-"meta": "NCT04775485 · Study recruiting · Age range: 6 Months to 25 Years"
-},
-{
-"id": "nct:NCT06572475",
-"kind": "trial",
-"title": "USPIO Enhanced MR Imaging in CNS Tumours (UMIC)",
-"url": "https://clinicaltrials.gov/study/NCT06572475",
-"date": "2024-08-27",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United Kingdom|Greater Manchester"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "100 Years",
-"meta": "NCT06572475 · Study recruiting · Age range: 16 Years to 100 Years"
+"meta": "NCT04775485 · Study recruiting · Age range: 6 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low-grade glioma"
+]
+}
 },
 {
 "id": "nct:NCT05996653",
@@ -956,7 +1101,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05996653 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05996653 · Study recruiting · Age range: 12 Years or older · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:low-grade glioma",
+"condition:low-grade glioma"
+]
+}
 }
 ]
 }

@@ -1,6 +1,7 @@
 {
 "name": "Childhood Meningioma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT05130866",
@@ -29,7 +30,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05130866 · Terminated · Age range: 12 Years or older"
+"meta": "NCT05130866 · Terminated · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningiomas"
+]
+}
 },
 {
 "id": "pmid:43169930",
@@ -61,7 +70,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13854354"
+"pmc": "PMC13854354",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:meningioma"
+]
 }
 },
 {
@@ -94,7 +117,22 @@
 "pt": [
 "Systematic Review"
 ],
-"pmc": "PMC13847216"
+"pmc": "PMC13847216",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric meningiomas",
+"keyword:meningioma"
+]
 }
 },
 {
@@ -115,7 +153,15 @@
 ],
 "minAge": "8 Years",
 "maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years"
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "pmid:43142231",
@@ -146,7 +192,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1080/14740338.2026.2774689"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:meningioma"
+]
 }
 },
 {
@@ -171,7 +231,23 @@
 "pmid": "43139361"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"keyword:meningioma",
+"mesh:Meningioma"
+]
 }
 },
 {
@@ -199,7 +275,23 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13873222"
+"pmc": "PMC13873222",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"keyword:meningioma",
+"mesh:Meningioma"
+]
 }
 },
 {
@@ -228,7 +320,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13835947"
+"pmc": "PMC13835947",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"keyword:meningiomas",
+"mesh:Meningioma"
+]
 }
 },
 {
@@ -255,7 +363,23 @@
 "pmid": "43130389"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric meningiomas",
+"keyword:pediatric meningiomas",
+"mesh:Meningioma"
+]
 }
 },
 {
@@ -287,7 +411,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13823721"
+"pmc": "PMC13823721",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"keyword:meningioma"
+]
 }
 },
 {
@@ -308,7 +446,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "90 Years",
-"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years"
+"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningiomas",
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT05023018",
@@ -330,7 +478,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT05023018 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT05023018 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"condition:meningioma"
+]
+}
 },
 {
 "id": "pmid:43097124",
@@ -356,7 +513,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1007/s00247-026-06843-4"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma"
+]
 }
 },
 {
@@ -386,7 +557,23 @@
 "pmid": "43043997"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric meningiomas",
+"keyword:pediatric meningioma",
+"mesh:Meningioma"
+]
 }
 },
 {
@@ -406,7 +593,16 @@
 ],
 "minAge": "4 Years",
 "maxAge": "39 Years",
-"meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years"
+"meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT04374305",
@@ -430,7 +626,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT07926633",
@@ -450,26 +655,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07926633 · Completed · Age range: check registry"
-},
-{
-"id": "nct:NCT00788125",
-"kind": "trial",
-"title": "Dasatinib, Ifosfamide, Carboplatin, and Etoposide in Treating Young Patients With Metastatic or Recurrent Malignant Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00788125",
-"date": "2026-11-04",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
+"meta": "NCT07926633 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT07707947",
@@ -489,7 +685,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older"
+"meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT04792463",
@@ -509,7 +714,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04792463 · Study recruiting · Age range: check registry"
+"meta": "NCT04792463 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma"
+]
+}
 },
 {
 "id": "nct:NCT04427384",
@@ -551,7 +764,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04427384 · Study recruiting · Age range: check registry"
+"meta": "NCT04427384 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT06607692",
@@ -571,7 +793,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older"
+"meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT06104930",
@@ -591,7 +822,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06104930 · Study recruiting · Age range: check registry"
+"meta": "NCT06104930 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 },
 {
 "id": "nct:NCT06830356",
@@ -611,7 +852,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT06830356 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT06830356 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningiomas",
+"condition:meningioma",
+"mesh:Meningioma"
+]
+}
 }
 ]
 }

@@ -1,6 +1,7 @@
 {
 "name": "Marginal Zone Lymphoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43194682",
@@ -30,7 +31,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/ajh.70574"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -61,7 +77,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/s0140-6736(26)02292-0"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:marginal zone lymphoma"
+]
 }
 },
 {
@@ -88,7 +118,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13873981"
+"pmc": "PMC13873981",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:marginal zone lymphoma"
+]
 }
 },
 {
@@ -120,7 +164,22 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13871841"
+"pmc": "PMC13871841",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -138,7 +197,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07713459 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07713459 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone b cell lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT05602363",
@@ -167,7 +235,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT04659044",
@@ -190,7 +267,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04659044 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04659044 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT00923507",
@@ -209,7 +295,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "110 Years",
-"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years"
+"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "pmid:43182135",
@@ -238,7 +333,21 @@
 "pmid": "43182135"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
 }
 },
 {
@@ -259,7 +368,16 @@
 ],
 "minAge": "20 Years",
 "maxAge": "",
-"meta": "NCT04542824 · Active, not recruiting · Age range: 20 Years or older"
+"meta": "NCT04542824 · Active, not recruiting · Age range: 20 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT03625037",
@@ -307,7 +425,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03625037 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03625037 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT01479842",
@@ -326,7 +453,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone b-cell lymphoma",
+"condition:marginal zone b-cell lymphoma",
+"condition:marginal zone lymphoma",
+"condition:marginal zone lymphoma"
+]
+}
 },
 {
 "id": "pmid:43181283",
@@ -358,7 +496,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13864253"
+"pmc": "PMC13864253",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
 }
 },
 {
@@ -388,7 +540,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13856553"
+"pmc": "PMC13856553",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:marginal zone lymphoma"
+]
 }
 },
 {
@@ -417,7 +583,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852695"
+"pmc": "PMC13852695",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
 }
 },
 {
@@ -448,7 +628,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ctarc.2026.101569"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -479,7 +673,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.47102/annals-acadmedsg.2026313"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -509,7 +718,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "pmid:43156913",
@@ -539,7 +757,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13845275"
+"pmc": "PMC13845275",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:marginal zone lymphoma"
+]
 }
 },
 {
@@ -563,7 +795,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07638722 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07638722 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"condition:marginal zone lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT02568553",
@@ -595,7 +838,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02568553 · Completed · Age range: 18 Years or older"
+"meta": "NCT02568553 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "pmid:43151591",
@@ -627,7 +879,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13842762"
+"pmc": "PMC13842762",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"keyword:marginal zone lymphoma"
+]
 }
 },
 {
@@ -687,7 +953,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -747,7 +1022,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT07691606",
@@ -772,7 +1055,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06390956",
@@ -792,7 +1083,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06390956 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06390956 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06563505",
@@ -811,7 +1112,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06563505 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06563505 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
+}
 },
 {
 "id": "pmid:43128213",
@@ -841,7 +1150,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.3324/haematol.2026.301869"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
 }
 },
 {
@@ -880,7 +1203,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06340737",
@@ -899,7 +1231,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT04195633",
@@ -919,7 +1260,15 @@
 ],
 "minAge": "6 Months",
 "maxAge": "",
-"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT07945470",
@@ -939,7 +1288,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07945470 · Study recruiting · Age range: check registry"
+"meta": "NCT07945470 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06510361",
@@ -960,7 +1318,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06510361 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06510361 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06149286",
@@ -1067,7 +1433,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06149286 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06149286 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT01137643",
@@ -1086,7 +1462,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT01137643 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT01137643 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT07029217",
@@ -1106,7 +1490,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07029217 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07029217 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06533579",
@@ -1135,7 +1528,16 @@
 ],
 "minAge": "13 Years",
 "maxAge": "90 Years",
-"meta": "NCT06533579 · Study recruiting · Age range: 13 Years to 90 Years"
+"meta": "NCT06533579 · Study recruiting · Age range: 13 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT07424833",
@@ -1158,7 +1560,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07424833 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07424833 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+]
+}
 },
 {
 "id": "nct:NCT06796998",
@@ -1177,7 +1588,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06796998 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06796998 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"condition:marginal zone lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06569680",
@@ -1196,7 +1618,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06569680 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06569680 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma"
+]
+}
 }
 ]
 }

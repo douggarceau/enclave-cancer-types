@@ -1,6 +1,7 @@
 {
 "name": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205264",
@@ -30,7 +31,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ctarc.2026.101594"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -65,7 +80,17 @@
 ],
 "minAge": "",
 "maxAge": "79 Years",
-"meta": "NCT07961343 · Not yet recruiting · Age range: up to 79 Years"
+"meta": "NCT07961343 · Not yet recruiting · Age range: up to 79 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT03827343",
@@ -85,7 +110,16 @@
 ],
 "minAge": "1 Month",
 "maxAge": "120 Years",
-"meta": "NCT03827343 · Active, not recruiting · Age range: 1 Month to 120 Years"
+"meta": "NCT03827343 · Active, not recruiting · Age range: 1 Month to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"condition:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT01962415",
@@ -104,7 +138,15 @@
 ],
 "minAge": "2 Months",
 "maxAge": "55 Years",
-"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years"
+"meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "pmid:43182376",
@@ -132,7 +174,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13863949"
+"pmc": "PMC13863949",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -165,7 +221,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13852369"
+"pmc": "PMC13852369",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -193,7 +264,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13847933"
+"pmc": "PMC13847933",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -223,7 +310,21 @@
 "pmid": "43149811"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -251,7 +352,23 @@
 "pmid": "43145768"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis",
+"keyword:HLH"
+]
 }
 },
 {
@@ -280,7 +397,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13831947"
+"pmc": "PMC13831947",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -313,7 +446,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13820030"
+"pmc": "PMC13820030",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -345,7 +494,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13817909"
+"pmc": "PMC13817909",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"title:HLH",
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -375,7 +540,22 @@
 "pmid": "43110205"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -396,7 +576,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05277272 · Study recruiting · Age range: check registry"
+"meta": "NCT05277272 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"title:HLH",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "pmid:43085037",
@@ -425,7 +615,22 @@
 "pmid": "43085037"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -456,27 +661,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13798378"
+"pmc": "PMC13798378",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT07741747",
-"kind": "trial",
-"title": "Impact of Ultra-fast Genetic Diagnosis of Familial Lymphohistiocytosis on the Time to Bone Marrow Transplantation and Overall Survival",
-"url": "https://clinicaltrials.gov/study/NCT07741747",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "18 Years",
-"meta": "NCT07741747 · Not yet recruiting · Age range: up to 18 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hemophagocytic lymphohistiocytosis"
+]
+}
 },
 {
 "id": "pmid:43077692",
@@ -506,7 +706,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/bloodadvances.2026021571"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH"
+]
 }
 },
 {
@@ -535,7 +749,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13795153"
+"pmc": "PMC13795153",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH"
+]
 }
 },
 {
@@ -562,7 +790,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1080/16078454.2026.2766018"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -591,7 +835,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13780433"
+"pmc": "PMC13780433",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -622,7 +880,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13784216"
+"pmc": "PMC13784216",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
 }
 },
 {
@@ -653,7 +927,22 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.5546/aap.2026-11152.eng"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"keyword:hemophagocytic lymphohistiocytosis"
+]
 }
 },
 {
@@ -686,7 +975,18 @@
 ],
 "minAge": "",
 "maxAge": "80 Years",
-"meta": "NCT07909005 · Not yet recruiting · Age range: up to 80 Years"
+"meta": "NCT07909005 · Not yet recruiting · Age range: up to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"condition:hemophagocytic lymphohistiocytosis",
+"condition:HLH",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT01793168",
@@ -706,7 +1006,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
+"meta": "NCT01793168 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT01821781",
@@ -725,7 +1033,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT01821781 · Completed · Age range: up to 21 Years"
+"meta": "NCT01821781 · Completed · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"condition:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT05146336",
@@ -751,7 +1068,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05146336 · Study recruiting · Age range: check registry"
+"meta": "NCT05146336 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT07208058",
@@ -779,7 +1104,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "80 Years",
-"meta": "NCT07208058 · Study recruiting · Age range: 16 Years to 80 Years"
+"meta": "NCT07208058 · Study recruiting · Age range: 16 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT05416307",
@@ -819,7 +1153,16 @@
 ],
 "minAge": "6 Years",
 "maxAge": "",
-"meta": "NCT05416307 · Study recruiting · Age range: 6 Years or older"
+"meta": "NCT05416307 · Study recruiting · Age range: 6 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT07800234",
@@ -838,7 +1181,16 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT07800234 · Study recruiting · Age range: up to 18 Years"
+"meta": "NCT07800234 · Study recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT05762640",
@@ -857,7 +1209,17 @@
 ],
 "minAge": "",
 "maxAge": "22 Years",
-"meta": "NCT05762640 · Study recruiting · Age range: up to 22 Years"
+"meta": "NCT05762640 · Study recruiting · Age range: up to 22 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT07488728",
@@ -876,7 +1238,16 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT07488728 · Study recruiting · Age range: up to 18 Years"
+"meta": "NCT07488728 · Study recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT05898477",
@@ -896,7 +1267,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05898477 · Study recruiting · Age range: check registry"
+"meta": "NCT05898477 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT07339345",
@@ -916,7 +1296,16 @@
 ],
 "minAge": "14 Years",
 "maxAge": "70 Years",
-"meta": "NCT07339345 · Study recruiting · Age range: 14 Years to 70 Years"
+"meta": "NCT07339345 · Study recruiting · Age range: 14 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT04528355",
@@ -935,7 +1324,15 @@
 ],
 "minAge": "2 Months",
 "maxAge": "60 Years",
-"meta": "NCT04528355 · Study recruiting · Age range: 2 Months to 60 Years"
+"meta": "NCT04528355 · Study recruiting · Age range: 2 Months to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT07270835",
@@ -955,7 +1352,17 @@
 ],
 "minAge": "14 Years",
 "maxAge": "80 Years",
-"meta": "NCT07270835 · Study recruiting · Age range: 14 Years to 80 Years"
+"meta": "NCT07270835 · Study recruiting · Age range: 14 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"condition:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 },
 {
 "id": "nct:NCT06135922",
@@ -974,7 +1381,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "60 Years",
-"meta": "NCT06135922 · Study recruiting · Age range: 1 Year to 60 Years"
+"meta": "NCT06135922 · Study recruiting · Age range: 1 Year to 60 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"condition:hemophagocytic lymphohistiocytosis"
+]
+}
 },
 {
 "id": "nct:NCT03491605",
@@ -994,7 +1410,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03491605 · Study recruiting · Age range: check registry"
+"meta": "NCT03491605 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+]
+}
 }
 ]
 }

@@ -1,7 +1,54 @@
 {
 "name": "Childhood Chondrosarcoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43188055",
+"kind": "paper",
+"title": "Neuroradiological spectrum of sarcoma intracranial metastases: a single center study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43188055/",
+"date": "2026-12-14",
+"pediatricQuery": true,
+"meta": "BMC cancer · 2026 Sep 23",
+"c": {
+"au": [
+"Librizzi G",
+"Murtas F",
+"Chiusole B",
+"Tortorelli I",
+"Valeggia S",
+"Vizzaccaro S"
+],
+"more": true,
+"j": "BMC Cancer",
+"y": "2026 Sep 23",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12885-026-17009-8",
+"pmid": "43188055"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13866351",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma",
+"abstract:chondrosarcoma"
+]
+}
+},
 {
 "id": "pmid:43174337",
 "kind": "paper",
@@ -30,36 +77,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13858754"
+"pmc": "PMC13858754",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "pmid:43172225",
-"kind": "paper",
-"title": "Pituitary adenomas in Li-Fraumeni syndrome: Pituitary gigantism due to a germline pathogenic missense TP53 variant.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43172225/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Journal of neuroendocrinology · 2026 Dec",
-"c": {
-"au": [
-"Mezősi E",
-"Kajtár B",
-"Pétrossians P",
-"Daly AF"
-],
-"more": false,
-"j": "J Neuroendocrinol",
-"y": "2026 Dec",
-"v": "38",
-"i": "12",
-"p": "",
-"doi": "10.1111/jne.70358",
-"pmid": "43172225"
-},
-"x": {
-"pt": [
-"Case Reports"
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma"
 ]
 }
 },
@@ -81,7 +112,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "100 Years",
-"meta": "NCT06749366 · Study recruiting · Age range: 2 Years to 100 Years"
+"meta": "NCT06749366 · Study recruiting · Age range: 2 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "pmid:43128727",
@@ -112,7 +151,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13823721"
+"pmc": "PMC13823721",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma"
+]
 }
 },
 {
@@ -131,7 +184,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "85 Years",
-"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years"
+"meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "pmid:43112898",
@@ -161,7 +222,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1302/0301-620x.108b12.bjj-2026-0697.r1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma"
+]
 }
 },
 {
@@ -194,7 +269,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13809723"
+"pmc": "PMC13809723",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma"
+]
 }
 },
 {
@@ -225,7 +314,18 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT04458922 · Active, not recruiting · Age range: 2 Years or older"
+"meta": "NCT04458922 · Active, not recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"title:chondrosarcoma",
+"condition:chondrosarcoma",
+"condition:chondrosarcoma",
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "pmid:43045990",
@@ -255,7 +355,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13779626"
+"pmc": "PMC13779626",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:chondrosarcoma"
+]
 }
 },
 {
@@ -276,7 +390,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "70 Years",
-"meta": "NCT03449108 · Active, not recruiting · Age range: 16 Years to 70 Years"
+"meta": "NCT03449108 · Active, not recruiting · Age range: 16 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT00496522",
@@ -296,32 +418,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00496522 · Active, not recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT06239272",
-"kind": "trial",
-"title": "NRSTS2021, A Risk Adapted Study Evaluating Maintenance Pazopanib, Limited Margin, Dose-Escalated Radiation Therapy and Selinexor in Non-Rhabdomyosarcoma Soft Tissue Sarcoma (NRSTS)",
-"url": "https://clinicaltrials.gov/study/NCT06239272",
-"date": "2026-08-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia",
-"United States|Illinois",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|Ohio",
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT00496522 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"title:chondrosarcoma",
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07734805",
@@ -339,7 +446,15 @@
 ],
 "minAge": "1 Month",
 "maxAge": "16 Years",
-"meta": "NCT07734805 · Active, not recruiting · Age range: 1 Month to 16 Years"
+"meta": "NCT07734805 · Active, not recruiting · Age range: 1 Month to 16 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02389244",
@@ -359,7 +474,16 @@
 ],
 "minAge": "10 Years",
 "maxAge": "",
-"meta": "NCT02389244 · Completed · Age range: 10 Years or older"
+"meta": "NCT02389244 · Completed · Age range: 10 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcomas",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT02180867",
@@ -437,7 +561,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT02180867 · Completed · Age range: 2 Years or older"
+"meta": "NCT02180867 · Completed · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT03442465",
@@ -458,7 +590,16 @@
 ],
 "minAge": "4 Years",
 "maxAge": "",
-"meta": "NCT03442465 · Study recruiting · Age range: 4 Years or older"
+"meta": "NCT03442465 · Study recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04305548",
@@ -480,7 +621,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT04305548 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT04305548 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"title:chondrosarcoma",
+"condition:chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05033288",
@@ -502,7 +652,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT05033288 · Study recruiting · Age range: 15 Years or older"
+"meta": "NCT05033288 · Study recruiting · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04055220",
@@ -522,7 +681,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06387485",
@@ -544,7 +712,16 @@
 ],
 "minAge": "13 Years",
 "maxAge": "",
-"meta": "NCT06387485 · Study recruiting · Age range: 13 Years or older"
+"meta": "NCT06387485 · Study recruiting · Age range: 13 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05779670",
@@ -564,7 +741,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "90 Years",
-"meta": "NCT05779670 · Study recruiting · Age range: 12 Years to 90 Years"
+"meta": "NCT05779670 · Study recruiting · Age range: 12 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcoma",
+"mesh:Chondrosarcoma"
+]
+}
 },
 {
 "id": "nct:NCT07315542",
@@ -584,7 +770,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07315542 · Study recruiting · Age range: check registry"
+"meta": "NCT07315542 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C189027",
+"rule": "specific-mention",
+"evidence": [
+"condition:chondrosarcomas",
+"mesh:Chondrosarcoma"
+]
+}
 }
 ]
 }

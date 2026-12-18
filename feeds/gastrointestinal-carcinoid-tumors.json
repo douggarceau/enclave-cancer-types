@@ -1,6 +1,7 @@
 {
 "name": "Gastrointestinal Carcinoid Tumors",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43189120",
@@ -30,7 +31,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13864362"
+"pmc": "PMC13864362",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -58,7 +74,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13846388"
+"pmc": "PMC13846388",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -89,7 +119,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13797425"
+"pmc": "PMC13797425",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumors",
+"keyword:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -111,7 +157,16 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT05988918 · Completed · Age range: 18 Years or older · Registered condition: Gastrointestinal Neuroendocrine Tumor",
-"matchedCondition": "Gastrointestinal Neuroendocrine Tumor"
+"matchedCondition": "Gastrointestinal Neuroendocrine Tumor",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastrointestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT01841736",
@@ -179,7 +234,18 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT01841736 · Active, not recruiting · Age range: 18 Years or older · Registered condition: Midgut Neuroendocrine Tumor G1",
-"matchedCondition": "Midgut Neuroendocrine Tumor G1"
+"matchedCondition": "Midgut Neuroendocrine Tumor G1",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"condition:digestive system neuroendocrine tumor g1",
+"condition:midgut neuroendocrine tumor",
+"condition:digestive system neuroendocrine tumor g1",
+"condition:digestive system neuroendocrine tumor g1"
+]
+}
 },
 {
 "id": "pmid:43054735",
@@ -206,7 +272,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13779127"
+"pmc": "PMC13779127",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -239,7 +320,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13777214"
+"pmc": "PMC13777214",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumors",
+"keyword:gastric neuroendocrine tumor",
+"keyword:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -272,7 +370,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13747359"
+"pmc": "PMC13747359",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:small intestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -304,7 +417,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13723298"
+"pmc": "PMC13723298",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gastrointestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -335,7 +463,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13702773"
+"pmc": "PMC13702773",
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:small intestinal neuroendocrine tumor",
+"keyword:small intestinal neuroendocrine tumors",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -362,7 +506,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.31557/apjcp.2026.27.10.3857"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:appendiceal neuroendocrine tumors",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -393,7 +552,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.5603/ep.113433"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -413,7 +587,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06427798 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06427798 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal neuroendocrine tumor",
+"condition:gastrointestinal neuroendocrine tumors",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT05196087",
@@ -433,7 +617,16 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT05196087 · Study recruiting · Age range: 18 Years or older · Registered condition: Gastrointestinal Neuroendocrine Tumor",
-"matchedCondition": "Gastrointestinal Neuroendocrine Tumor"
+"matchedCondition": "Gastrointestinal Neuroendocrine Tumor",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastrointestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42607265",
@@ -463,7 +656,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13694081"
+"pmc": "PMC13694081",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumors",
+"keyword:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -493,6 +702,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal neuroendocrine tumor",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -513,7 +737,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07759960 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07759960 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal neuroendocrine tumors",
+"condition:rectal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42406530",
@@ -540,6 +774,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -561,7 +810,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05884255 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05884255 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT07150546",
@@ -580,7 +837,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07150546 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07150546 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"condition:digestive system neuroendocrine tumor g1",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:41525258",
@@ -608,7 +874,22 @@
 "pmid": "41525258"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"keyword:gastrointestinal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -641,7 +922,22 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1272/jnms.jnms.2026_93-502"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+]
 }
 }
 ]

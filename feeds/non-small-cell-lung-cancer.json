@@ -1,6 +1,7 @@
 {
 "name": "Non-Small Cell Lung Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43202113",
@@ -26,7 +27,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13876398"
+"pmc": "PMC13876398",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"keyword:non-small cell lung cancer"
+]
 }
 },
 {
@@ -46,7 +62,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07986914 · Completed · Age range: 18 Years to 80 Years"
+"meta": "NCT07986914 · Completed · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07939815",
@@ -65,7 +91,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07939815 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07939815 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07659782",
@@ -104,7 +138,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07659782 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07659782 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07513376",
@@ -212,7 +256,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07513376 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07513376 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07491497",
@@ -248,7 +302,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07491497 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07491497 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"condition:nsclc",
+"condition:non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07424547",
@@ -273,7 +337,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07388524",
@@ -315,7 +388,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"title:nsclc",
+"condition:lung non-small cell carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07357597",
@@ -352,7 +436,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07357597 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07357597 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07349537",
@@ -383,7 +475,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"condition:nsclc",
+"condition:nsclc",
+"condition:nsclc"
+]
+}
 },
 {
 "id": "nct:NCT07285434",
@@ -403,7 +506,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07285434 · Enrolling by invitation · Age range: check registry"
+"meta": "NCT07285434 · Enrolling by invitation · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:nsclc",
+"condition:non-small cell lung cancer",
+"condition:non small cell lung cancer"
+]
+}
 },
 {
 "id": "nct:NCT07144280",
@@ -571,7 +685,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07144280 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07144280 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small-cell lung cancer",
+"title:nsclc",
+"condition:non-small cell lung cancer",
+"condition:non-small cell lung carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07140016",
@@ -599,7 +724,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07140016 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07140016 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"title:nsclc",
+"condition:non-small cell lung cancer",
+"condition:nsclc"
+]
+}
 },
 {
 "id": "nct:NCT06899126",
@@ -656,7 +792,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06899126 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06899126 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT06618287",
@@ -712,7 +858,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06618287 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06618287 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT06617416",
@@ -731,7 +885,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06617416 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06617416 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"condition:nsclc",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT06606847",
@@ -750,7 +915,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06606847 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06606847 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT06205927",
@@ -769,7 +944,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT06205927 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT06205927 · Study recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT06162221",
@@ -814,7 +999,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06162221 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06162221 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"condition:non-small cell lung cancer",
+"condition:nsclc",
+"condition:nsclc"
+]
+}
 },
 {
 "id": "nct:NCT06096844",
@@ -866,7 +1062,15 @@
 ],
 "minAge": "70 Years",
 "maxAge": "",
-"meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older"
+"meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:lung non-small cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT05642195",
@@ -885,7 +1089,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years"
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung carcinoma",
+"condition:nsclc",
+"condition:non-small cell lung cancer",
+"condition:nsclc"
+]
+}
 },
 {
 "id": "nct:NCT05570825",
@@ -904,7 +1119,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05570825 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05570825 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:lung non-small cell carcinoma",
+"condition:lung non-small cell carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT04267848",
@@ -968,7 +1194,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:lung non-small cell carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "pmid:43195654",
@@ -997,7 +1233,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13871416"
+"pmc": "PMC13871416",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"keyword:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1092,7 +1343,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07431827 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07431827 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "nct:NCT07284186",
@@ -1119,7 +1380,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
+}
 },
 {
 "id": "pmid:43193296",
@@ -1147,7 +1417,21 @@
 "pmid": "43193296"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1180,7 +1464,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.3892/or.2026.9239"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1211,7 +1509,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13845547"
+"pmc": "PMC13845547",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"keyword:non-small cell lung cancer",
+"keyword:nsclc"
+]
 }
 },
 {
@@ -1242,7 +1556,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13841230"
+"pmc": "PMC13841230",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1273,7 +1601,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13835562"
+"pmc": "PMC13835562",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1304,7 +1646,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13834689"
+"pmc": "PMC13834689",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"keyword:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1334,7 +1690,22 @@
 "pmid": "43113260"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
 }
 },
 {
@@ -1364,7 +1735,23 @@
 "pmid": "43097867"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"keyword:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
 }
 },
 {
@@ -1394,7 +1781,22 @@
 "pmid": "43078438"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
 }
 },
 {
@@ -1424,7 +1826,21 @@
 "pmid": "43077812"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"keyword:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1454,7 +1870,21 @@
 "pmid": "43074125"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1482,7 +1912,21 @@
 "pmid": "43064061"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1515,7 +1959,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejphar.2026.179504"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:non-small cell lung cancer"
+]
 }
 },
 {
@@ -1545,7 +2003,23 @@
 "pmid": "43044743"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"keyword:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+]
 }
 }
 ]

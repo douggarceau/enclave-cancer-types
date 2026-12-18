@@ -1,6 +1,7 @@
 {
 "name": "Childhood Diffuse Intrinsic Pontine Glioma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43191175",
@@ -27,7 +28,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1097/mop.0000000000001649"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse midline glioma",
+"keyword:diffuse intrinsic pontine glioma",
+"keyword:diffuse midline glioma"
+]
 }
 },
 {
@@ -47,7 +64,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"condition:childhood diffuse intrinsic pontine glioma"
+]
+}
 },
 {
 "id": "nct:NCT05009992",
@@ -85,7 +111,18 @@
 ],
 "minAge": "2 Years",
 "maxAge": "39 Years",
-"meta": "NCT05009992 · Study recruiting · Age range: 2 Years to 39 Years"
+"meta": "NCT05009992 · Study recruiting · Age range: 2 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse midline gliomas",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma"
+]
+}
 },
 {
 "id": "nct:NCT01445288",
@@ -104,7 +141,16 @@
 ],
 "minAge": "1 Month",
 "maxAge": "21 Years",
-"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years"
+"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT06161974",
@@ -130,7 +176,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years"
+"meta": "NCT06161974 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT05956821",
@@ -149,7 +205,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT05956821 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:dipg",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT04870944",
@@ -192,7 +258,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04870944 · Suspended · Age range: 12 Months to 21 Years"
+"meta": "NCT04870944 · Suspended · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "pmid:43058379",
@@ -220,7 +297,24 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13785164"
+"pmc": "PMC13785164",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse midline glioma",
+"keyword:diffuse intrinsic pontine glioma",
+"keyword:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
 }
 },
 {
@@ -251,7 +345,17 @@
 ],
 "minAge": "",
 "maxAge": "26 Years",
-"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years"
+"meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:dipg",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT05096481",
@@ -278,7 +382,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "39 Years",
-"meta": "NCT05096481 · Study recruiting · Age range: 3 Years to 39 Years"
+"meta": "NCT05096481 · Study recruiting · Age range: 3 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:dipg",
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "pmid:43049793",
@@ -307,7 +421,21 @@
 "pmid": "43049793"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:diffuse intrinsic pontine glioma"
+]
 }
 },
 {
@@ -382,7 +510,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT05099003 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT05099003 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:pontine (dipg)"
+]
+}
 },
 {
 "id": "nct:NCT07680439",
@@ -404,7 +540,18 @@
 ],
 "minAge": "1 Year",
 "maxAge": "26 Years",
-"meta": "NCT07680439 · Study recruiting · Age range: 1 Year to 26 Years"
+"meta": "NCT07680439 · Study recruiting · Age range: 1 Year to 26 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"title:dipg",
+"condition:diffuse intrinsic pontine glioma",
+"condition:dipg"
+]
+}
 },
 {
 "id": "nct:NCT06838676",
@@ -431,7 +578,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT06838676 · Study recruiting · Age range: 12 Months to 39 Years"
+"meta": "NCT06838676 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine gliomas",
+"condition:diffuse intrinsic pontine gliomas",
+"condition:dipg",
+"condition:dipg"
+]
+}
 },
 {
 "id": "nct:NCT05278208",
@@ -450,7 +608,17 @@
 ],
 "minAge": "4 Years",
 "maxAge": "39 Years",
-"meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years"
+"meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT04837547",
@@ -470,7 +638,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT04837547 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT04837547 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT03101813",
@@ -490,7 +667,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03101813 · Study recruiting · Age range: check registry"
+"meta": "NCT03101813 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"title:dipg",
+"title:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma"
+]
+}
 },
 {
 "id": "nct:NCT05476939",
@@ -518,7 +706,18 @@
 ],
 "minAge": "6 Months",
 "maxAge": "",
-"meta": "NCT05476939 · Study recruiting · Age range: 6 Months or older"
+"meta": "NCT05476939 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"title:dipg",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma"
+]
+}
 },
 {
 "id": "nct:NCT07076498",
@@ -538,7 +737,16 @@
 ],
 "minAge": "36 Months",
 "maxAge": "",
-"meta": "NCT07076498 · Study recruiting · Age range: 36 Months or older"
+"meta": "NCT07076498 · Study recruiting · Age range: 36 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT05298995",
@@ -557,7 +765,17 @@
 ],
 "minAge": "6 Months",
 "maxAge": "30 Years",
-"meta": "NCT05298995 · Study recruiting · Age range: 6 Months to 30 Years"
+"meta": "NCT05298995 · Study recruiting · Age range: 6 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT07664176",
@@ -576,7 +794,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "25 Years",
-"meta": "NCT07664176 · Study recruiting · Age range: 3 Years to 25 Years"
+"meta": "NCT07664176 · Study recruiting · Age range: 3 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT05839379",
@@ -606,7 +834,17 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years"
+"meta": "NCT05839379 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT06624371",
@@ -625,7 +863,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "25 Years",
-"meta": "NCT06624371 · Study recruiting · Age range: 2 Years to 25 Years"
+"meta": "NCT06624371 · Study recruiting · Age range: 2 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT04099797",
@@ -644,7 +892,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "25 Years",
-"meta": "NCT04099797 · Study recruiting · Age range: 12 Months to 25 Years"
+"meta": "NCT04099797 · Study recruiting · Age range: 12 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT06333899",
@@ -663,7 +920,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT06333899 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 },
 {
 "id": "nct:NCT05843253",
@@ -692,7 +959,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "39 Years",
-"meta": "NCT05843253 · Study recruiting · Age range: 12 Months to 39 Years"
+"meta": "NCT05843253 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:dipg",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"mesh:Diffuse Intrinsic Pontine Glioma"
+]
+}
 }
 ]
 }

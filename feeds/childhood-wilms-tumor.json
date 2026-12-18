@@ -1,6 +1,7 @@
 {
 "name": "Childhood Wilms Tumor",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT03698994",
@@ -58,7 +59,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "pmid:43191472",
@@ -88,6 +97,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor"
 ]
 }
 },
@@ -124,7 +147,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "pmid:43181872",
@@ -156,7 +187,21 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1002/ajmg.a.70369"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:wilms tumor"
+]
 }
 },
 {
@@ -185,7 +230,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13863441"
+"pmc": "PMC13863441",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor"
+]
 }
 },
 {
@@ -218,27 +278,25 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13859493"
+"pmc": "PMC13859493",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 }
 },
-{
-"id": "nct:NCT07796061",
-"kind": "trial",
-"title": "Blood-Brain Barrier Disruption Using Exablate Magnetic Resonance-Guided Low Intensity Focused Ultrasound With Microbubbles in Combination With T-Cell Infusion in Patients With Newly Diagnosed Diffuse Midline Glioma (LIFT)",
-"url": "https://clinicaltrials.gov/study/NCT07796061",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "25 Years",
-"meta": "NCT07796061 · Study recruiting · Age range: 3 Years to 25 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor",
+"keyword:nephroblastoma",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "pmid:43160500",
@@ -266,6 +324,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:wilms tumor"
 ]
 }
 },
@@ -298,7 +370,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13841422"
+"pmc": "PMC13841422",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:wilms tumor"
+]
 }
 },
 {
@@ -325,7 +411,23 @@
 "pmid": "43147326"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor",
+"mesh:Wilms Tumor"
+]
 }
 },
 {
@@ -358,7 +460,21 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.4103/ijpm.ijpm_725_26"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
 }
 },
 {
@@ -389,7 +505,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13854707"
+"pmc": "PMC13854707",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor",
+"mesh:Wilms Tumor"
+]
 }
 },
 {
@@ -416,7 +548,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13825166"
+"pmc": "PMC13825166",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"keyword:wilms tumor"
+]
 }
 },
 {
@@ -437,7 +583,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04968990 · Study recruiting · Age range: check registry"
+"meta": "NCT04968990 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "pmid:43097706",
@@ -463,7 +618,22 @@
 "pmid": "43097706"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor"
+]
 }
 },
 {
@@ -494,7 +664,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13802219"
+"pmc": "PMC13802219",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"keyword:wilms tumor"
+]
 }
 },
 {
@@ -562,7 +746,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04284774",
@@ -628,7 +820,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04195555",
@@ -695,7 +896,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT03210714",
@@ -756,7 +965,15 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT02867592",
@@ -815,7 +1032,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "30 Years",
-"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years"
+"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "pmid:43073406",
@@ -845,40 +1071,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13793198"
+"pmc": "PMC13793198",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "pmid:43058036",
-"kind": "paper",
-"title": "From Vein to Vaccine: Monocentric Analysis of Monocyte Apheresis and Dendritic Cell Vaccine Manufacturing Procedures in the Pediatric Setting.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43058036/",
-"date": "2026-11-19",
-"pediatricQuery": true,
-"meta": "Journal of clinical apheresis · 2026 Dec",
-"c": {
-"au": [
-"Van Genechten T",
-"De Laere M",
-"Stein B",
-"Couttenye M",
-"Van De Walle K",
-"Bouziotis J"
-],
-"more": true,
-"j": "J Clin Apher",
-"y": "2026 Dec",
-"v": "41",
-"i": "6",
-"p": "",
-"doi": "10.1002/jca.70214",
-"pmid": "43058036"
-},
-"x": {
-"pt": [
-"Clinical Trial"
-],
-"pmc": "PMC13785435"
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
 }
 },
 {
@@ -914,7 +1121,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "39 Years",
-"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years"
+"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"condition:wilms tumor",
+"condition:wilms tumor",
+"condition:wilms tumor"
+]
+}
 },
 {
 "id": "pmid:43041372",
@@ -946,28 +1164,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13770846"
+"pmc": "PMC13770846",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
 }
 },
-{
-"id": "nct:NCT01793168",
-"kind": "trial",
-"title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
-"url": "https://clinicaltrials.gov/study/NCT01793168",
-"date": "2026-10-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|South Dakota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry"
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"keyword:wilms tumor"
+]
+}
 },
 {
 "id": "nct:NCT03382158",
@@ -987,7 +1199,16 @@
 ],
 "minAge": "0 Minutes",
 "maxAge": "100 Years",
-"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years"
+"meta": "NCT03382158 · Study recruiting · Age range: 0 Minutes to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT05985161",
@@ -1016,7 +1237,18 @@
 ],
 "minAge": "12 Months",
 "maxAge": "",
-"meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older"
+"meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumors",
+"condition:wilms tumor",
+"condition:nephroblastoma",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT06674811",
@@ -1035,32 +1267,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "25 Years",
-"meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years"
-},
-{
-"id": "nct:NCT05918640",
-"kind": "trial",
-"title": "Lurbinectedin in FET-Fused Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05918640",
-"date": "2026-09-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Iowa",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|New York",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "10 Years",
-"maxAge": "",
-"meta": "NCT05918640 · Study recruiting · Age range: 10 Years or older"
+"meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT06401330",
@@ -1133,7 +1349,18 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT06401330 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT06401330 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumors",
+"condition:wilms tumor",
+"condition:wilms tumor",
+"condition:wilms tumor"
+]
+}
 },
 {
 "id": "nct:NCT04322318",
@@ -1212,7 +1439,18 @@
 ],
 "minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT04322318 · Study recruiting · Age range: up to 30 Years"
+"meta": "NCT04322318 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"condition:wilms tumor",
+"condition:wilms tumor",
+"condition:wilms tumor"
+]
+}
 },
 {
 "id": "nct:NCT07172958",
@@ -1231,7 +1469,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "23 Years",
-"meta": "NCT07172958 · Study recruiting · Age range: 1 Year to 23 Years"
+"meta": "NCT07172958 · Study recruiting · Age range: 1 Year to 23 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04715191",
@@ -1250,7 +1497,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT06625190",
@@ -1269,27 +1525,15 @@
 ],
 "minAge": "6 Months",
 "maxAge": "25 Years",
-"meta": "NCT06625190 · Study recruiting · Age range: 6 Months to 25 Years"
-},
-{
-"id": "nct:NCT03050268",
-"kind": "trial",
-"title": "Familial Investigations of Childhood Cancer Predisposition",
-"url": "https://clinicaltrials.gov/study/NCT03050268",
-"date": "2026-06-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT03050268 · Study recruiting · Age range: check registry"
+"meta": "NCT06625190 · Study recruiting · Age range: 6 Months to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04901702",
@@ -1315,7 +1559,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years"
+"meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04897321",
@@ -1334,7 +1587,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT07584499",
@@ -1353,7 +1615,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "18 Years",
-"meta": "NCT07584499 · Study recruiting · Age range: 2 Years to 18 Years"
+"meta": "NCT07584499 · Study recruiting · Age range: 2 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT04308330",
@@ -1372,7 +1643,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT04308330 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT04308330 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 },
 {
 "id": "nct:NCT03810651",
@@ -1391,7 +1671,16 @@
 ],
 "minAge": "0 Years",
 "maxAge": "30 Years",
-"meta": "NCT03810651 · Study recruiting · Age range: 0 Years to 30 Years"
+"meta": "NCT03810651 · Study recruiting · Age range: 0 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+]
+}
 }
 ]
 }

@@ -1,6 +1,7 @@
 {
 "name": "Childhood Pilocytic Astrocytoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43197221",
@@ -32,6 +33,20 @@
 "pt": [
 "Systematic Review",
 "Case Reports"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"keyword:pilocytic astrocytoma"
 ]
 }
 },
@@ -63,7 +78,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852100"
+"pmc": "PMC13852100",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -91,7 +120,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832581"
+"pmc": "PMC13832581",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"keyword:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -118,7 +161,22 @@
 "pmid": "43119934"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pilocytic astrocytoma",
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -149,7 +207,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13819074"
+"pmc": "PMC13819074",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"title:pilocytic astrocytoma",
+"keyword:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -180,7 +253,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13819085"
+"pmc": "PMC13819085",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -210,7 +297,21 @@
 "pmid": "43108447"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -240,7 +341,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13809003"
+"pmc": "PMC13809003",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pilocytic astrocytoma",
+"abstract:pilocytic astrocytoma"
+]
 }
 },
 {
@@ -272,6 +388,20 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"title:pilocytic astrocytoma"
 ]
 }
 },
@@ -332,7 +462,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "99 Years",
-"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years"
+"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT01089101",
@@ -362,7 +500,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "21 Years",
-"meta": "NCT01089101 · Active, not recruiting · Age range: 3 Years to 21 Years"
+"meta": "NCT01089101 · Active, not recruiting · Age range: 3 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT04065776",
@@ -382,26 +528,15 @@
 ],
 "minAge": "6 Years",
 "maxAge": "21 Years",
-"meta": "NCT04065776 · Active, not recruiting · Age range: 6 Years to 21 Years"
-},
-{
-"id": "nct:NCT04923126",
-"kind": "trial",
-"title": "SJ901: Evaluation of Mirdametinib in Children, Adolescents, and Young Adults With Low-Grade Glioma",
-"url": "https://clinicaltrials.gov/study/NCT04923126",
-"date": "2026-09-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "24 Years",
-"meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years"
+"meta": "NCT04065776 · Active, not recruiting · Age range: 6 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT01837862",
@@ -420,7 +555,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT01837862 · Active, not recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT01837862 · Active, not recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT05934630",
@@ -446,39 +589,15 @@
 ],
 "minAge": "",
 "maxAge": "40 Years",
-"meta": "NCT05934630 · Terminated · Age range: up to 40 Years"
-},
-{
-"id": "nct:NCT04985604",
-"kind": "trial",
-"title": "Tovorafenib (DAY101) Monotherapy for Patients With Melanoma and Other Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04985604",
-"date": "2025-10-02",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Indiana",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"Australia|Victoria",
-"Belgium|",
-"Canada|Ontario",
-"France|Bouches-du-Rhône",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04985604 · Terminated · Age range: 12 Years or older"
+"meta": "NCT05934630 · Terminated · Age range: up to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT07121829",
@@ -505,7 +624,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07121829 · Terminated · Age range: 12 Years or older"
+"meta": "NCT07121829 · Terminated · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06915649",
@@ -525,7 +652,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06915649 · Study recruiting · Age range: check registry"
+"meta": "NCT06915649 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"condition:pilocytic astrocytoma"
+]
+}
 },
 {
 "id": "nct:NCT01553149",
@@ -594,7 +729,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT01553149 · Completed · Age range: up to 21 Years"
+"meta": "NCT01553149 · Completed · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4048",
+"rule": "specific-mention",
+"evidence": [
+"title:pilocytic astrocytoma",
+"condition:childhood pilocytic astrocytoma"
+]
+}
 }
 ]
 }

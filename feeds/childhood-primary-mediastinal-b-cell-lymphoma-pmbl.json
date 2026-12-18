@@ -1,6 +1,7 @@
 {
 "name": "Childhood Primary Mediastinal B-cell Lymphoma (PMBL)",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43081823",
@@ -29,6 +30,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"keyword:primary mediastinal b-cell lymphoma"
 ]
 }
 },
@@ -63,7 +78,22 @@
 "Case Reports",
 "Review"
 ],
-"pmc": "PMC13789353"
+"pmc": "PMC13789353",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"title:primary mediastinal b-cell lymphoma",
+"keyword:primary mediastinal large b-cell lymphoma"
+]
 }
 },
 {
@@ -143,7 +173,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT04759586 · Active, not recruiting · Age range: 2 Years or older"
+"meta": "NCT04759586 · Active, not recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"title:primary mediastinal b-cell lymphoma",
+"condition:primary mediastinal large b-cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT02393157",
@@ -162,71 +201,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "31 Years",
-"meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years"
-},
-{
-"id": "nct:NCT05255601",
-"kind": "trial",
-"title": "A Study to Evaluate the Safety, Tolerability, Drug Levels, and Preliminary Efficacy of Relatlimab Plus Nivolumab in Pediatric and Young Adults With Hodgkin and Non-Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT05255601",
-"date": "2026-06-26",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Maryland",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|New Jersey",
-"United States|New York",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"France|Angers Cedex 9",
-"France|",
-"Italy|Milano",
-"Italy|",
-"Netherlands|",
-"Spain|Barcelona",
-"Spain|Madrid",
-"Spain|",
-"United Kingdom|Cambridgeshire",
-"United Kingdom|England",
-"United Kingdom|Londonderry",
-"United Kingdom|Tyne and Wear",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT05255601 · Terminated · Age range: up to 30 Years"
-},
-{
-"id": "nct:NCT04787263",
-"kind": "trial",
-"title": "CD19-CAR_Lenti T Cells in Pediatric Patients Affected by Relapsed/Refractory CD19+ ALL and DLBCL or PML",
-"url": "https://clinicaltrials.gov/study/NCT04787263",
-"date": "2025-12-02",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Italy|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT04787263 · Active, not recruiting · Age range: 1 Year to 25 Years"
+"meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"condition:primary mediastinal b-cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT00001337",
@@ -249,7 +232,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT00001337 · Completed · Age range: 12 Years or older"
+"meta": "NCT00001337 · Completed · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"condition:primary mediastinal large b-cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT04049513",
@@ -269,29 +260,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "75 Years",
-"meta": "NCT04049513 · Active, not recruiting · Age range: 16 Years to 75 Years"
-},
-{
-"id": "nct:NCT01859819",
-"kind": "trial",
-"title": "Treatment for Advanced B-Cell Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT01859819",
-"date": "2022-10-25",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|New York",
-"United States|North Carolina",
-"United States|Oklahoma",
-"United States|Utah"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "31 Years",
-"meta": "NCT01859819 · Completed · Age range: 3 Years to 31 Years"
+"meta": "NCT04049513 · Active, not recruiting · Age range: 16 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9280",
+"rule": "specific-mention",
+"evidence": [
+"condition:primary mediastinal b-cell lymphoma"
+]
+}
 }
 ]
 }

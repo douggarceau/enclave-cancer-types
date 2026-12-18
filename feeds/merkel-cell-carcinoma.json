@@ -1,7 +1,53 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
+{
+"id": "pmid:43208707",
+"kind": "paper",
+"title": "Utilization of Pembrolizumab Within and Across Tumor Types in Medicare Fee-for-Service Beneficiaries: A National Claims-Based Analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208707/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Journal of health economics and outcomes research · 2026",
+"c": {
+"au": [
+"Oskar S",
+"Betor N",
+"Houde L",
+"Norris K",
+"Hunt O",
+"Burke T"
+],
+"more": false,
+"j": "J Health Econ Outcomes Res",
+"y": "2026",
+"v": "13",
+"i": "2",
+"p": "326-335",
+"doi": "10.36469/001c.175452",
+"pmid": "43208707"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13880154",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:merkel cell carcinoma"
+]
+}
+},
 {
 "id": "pmid:43205597",
 "kind": "paper",
@@ -29,7 +75,21 @@
 "pmid": "43205597"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma"
+]
 }
 },
 {
@@ -59,6 +119,21 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
 ]
 }
 },
@@ -88,7 +163,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06608511",
@@ -107,7 +193,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06608511 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06608511 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "pmid:43182132",
@@ -137,7 +231,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/jso.70483"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma"
+]
 }
 },
 {
@@ -158,7 +266,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05859074 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05859074 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43179966",
@@ -187,6 +304,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma"
 ]
 }
 },
@@ -218,7 +349,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13855220"
+"pmc": "PMC13855220",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -280,7 +426,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03712605 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03712605 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "pmid:43159611",
@@ -307,7 +464,23 @@
 "pmid": "43159611"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell",
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -339,6 +512,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"keyword:merkel cell carcinoma"
 ]
 }
 },
@@ -366,7 +553,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07115043 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07115043 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43133158",
@@ -396,6 +592,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
 ]
 }
 },
@@ -416,7 +627,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04157985 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04157985 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT06047379",
@@ -440,7 +660,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06047379 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06047379 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43115977",
@@ -472,7 +701,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13817867"
+"pmc": "PMC13817867",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -492,7 +736,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07472322 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07472322 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06223659",
@@ -511,7 +766,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06223659 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06223659 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43099276",
@@ -540,7 +804,21 @@
 "pmid": "43099276"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:merkel cell carcinoma"
+]
 }
 },
 {
@@ -571,7 +849,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13800697"
+"pmc": "PMC13800697",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -604,7 +897,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
 "oa": "https://doi.org/10.1016/j.jid.2026.10.006"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:merkel cell carcinoma"
+]
 }
 },
 {
@@ -633,6 +940,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
 ]
 }
 },
@@ -653,7 +976,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05251389 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05251389 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43074841",
@@ -683,7 +1015,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13789695"
+"pmc": "PMC13789695",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -703,7 +1050,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07957820 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07957820 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "pmid:43067461",
@@ -729,6 +1085,21 @@
 "x": {
 "pt": [
 "Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
 ]
 }
 },
@@ -760,7 +1131,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13777655"
+"pmc": "PMC13777655",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma"
+]
 }
 },
 {
@@ -784,7 +1170,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT07600476",
@@ -805,7 +1199,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07600476 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07600476 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "pmid:43045480",
@@ -835,7 +1237,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13783053"
+"pmc": "PMC13783053",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma"
+]
 }
 },
 {
@@ -859,7 +1275,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07080242",
@@ -892,7 +1316,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07080242 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07080242 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT02471352",
@@ -912,7 +1345,16 @@
 ],
 "minAge": "1 Day",
 "maxAge": "100 Years",
-"meta": "NCT02471352 · Study recruiting · Age range: 1 Day to 100 Years"
+"meta": "NCT02471352 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT07387198",
@@ -937,27 +1379,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07387198 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05969860",
-"kind": "trial",
-"title": "At-Home Cancer Directed Therapy Versus in Clinic for the Treatment of Patients With Advanced Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05969860",
-"date": "2026-11-06",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|North Dakota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07387198 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT06940440",
@@ -977,7 +1410,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06940440 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06940440 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT06536257",
@@ -996,7 +1439,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06536257 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06536257 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT06814496",
@@ -1016,7 +1468,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT06814496 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT06814496 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT07285044",
@@ -1035,7 +1496,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07285044 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07285044 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT05583708",
@@ -1056,7 +1525,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05583708 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05583708 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell cancer",
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT07006727",
@@ -1082,7 +1561,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 },
 {
 "id": "nct:NCT06021626",
@@ -1102,7 +1590,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06021626 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06021626 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+]
+}
 }
 ]
 }

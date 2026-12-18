@@ -1,6 +1,7 @@
 {
 "name": "Pheochromocytoma and Paraganglioma Syndromes",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205850",
@@ -30,7 +31,24 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.humpath.2026.106336"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"keyword:pheochromocytoma",
+"keyword:paraganglioma"
+]
 }
 },
 {
@@ -61,7 +79,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1007/s00108-026-02214-1"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"keyword:paraganglioma"
+]
 }
 },
 {
@@ -92,7 +124,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13871362"
+"pmc": "PMC13871362",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pheochromocytoma"
+]
 }
 },
 {
@@ -123,7 +169,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13870698"
+"pmc": "PMC13870698",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"keyword:paraganglioma",
+"keyword:pheochromocytoma"
+]
 }
 },
 {
@@ -154,7 +217,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/hed.70580"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:paraganglioma",
+"keyword:paraganglioma"
+]
 }
 },
 {
@@ -185,7 +263,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1172/jci209967"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma"
+]
 }
 },
 {
@@ -206,7 +298,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older"
+"meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT04924075",
@@ -266,7 +366,18 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "pmid:43172260",
@@ -298,7 +409,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13869042"
+"pmc": "PMC13869042",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:paraganglioma",
+"keyword:paraganglioma",
+"keyword:paraganglioma",
+"mesh:Paraganglioma"
+]
 }
 },
 {
@@ -332,7 +460,24 @@
 "Case Reports",
 "Review"
 ],
-"pmc": "PMC13869056"
+"pmc": "PMC13869056",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:paraganglioma",
+"keyword:paraganglioma",
+"keyword:pheochromocytoma",
+"mesh:Paraganglioma"
+]
 }
 },
 {
@@ -359,7 +504,21 @@
 "pmid": "43168088"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"keyword:paraganglioma"
+]
 }
 },
 {
@@ -379,7 +538,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT03206060 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT03206060 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT01660984",
@@ -399,7 +569,15 @@
 ],
 "minAge": "4 Months",
 "maxAge": "",
-"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older"
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "pmid:43161162",
@@ -430,6 +608,20 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma"
 ]
 }
 },
@@ -460,7 +652,22 @@
 "pmid": "43159289"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"keyword:paraganglioma",
+"keyword:pheochromocytoma"
+]
 }
 },
 {
@@ -490,7 +697,22 @@
 "pmid": "43159280"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:paragangliomas",
+"keyword:paraganglioma"
+]
 }
 },
 {
@@ -521,7 +743,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13847511"
+"pmc": "PMC13847511",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pheochromocytoma"
+]
 }
 },
 {
@@ -552,7 +788,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13824695"
+"pmc": "PMC13824695",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:paraganglioma",
+"keyword:paraganglioma",
+"keyword:pheochromocytoma"
+]
 }
 },
 {
@@ -582,7 +834,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT04895748 · Terminated · Age range: 18 Years to 100 Years"
+"meta": "NCT04895748 · Terminated · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "pmid:43095322",
@@ -613,7 +874,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13797344"
+"pmc": "PMC13797344",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"keyword:pheochromocytoma"
+]
 }
 },
 {
@@ -633,7 +909,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07743138 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07743138 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT05702944",
@@ -652,7 +939,18 @@
 ],
 "minAge": "19 Years",
 "maxAge": "70 Years",
-"meta": "NCT05702944 · Study recruiting · Age range: 19 Years to 70 Years"
+"meta": "NCT05702944 · Study recruiting · Age range: 19 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"condition:pheochromocytoma",
+"condition:paraganglioma",
+"mesh:Paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT07538791",
@@ -671,7 +969,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07538791 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07538791 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:pheochromocytomas",
+"condition:paragangliomas",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06503146",
@@ -690,7 +999,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:pheochromocytoma",
+"condition:paraganglioma",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "pmid:43045206",
@@ -718,6 +1038,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"keyword:paraganglioma"
 ]
 }
 },
@@ -738,7 +1072,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06870396 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT06870396 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:pheochromocytoma",
+"condition:paraganglioma",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT07920198",
@@ -757,7 +1102,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07920198 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07920198 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06041516",
@@ -776,7 +1130,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06041516 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06041516 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT03160274",
@@ -796,7 +1159,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03160274 · Study recruiting · Age range: check registry"
+"meta": "NCT03160274 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytomas",
+"title:paragangliomas",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT07907341",
@@ -816,7 +1190,18 @@
 ],
 "minAge": "14 Years",
 "maxAge": "85 Years",
-"meta": "NCT07907341 · Study recruiting · Age range: 14 Years to 85 Years"
+"meta": "NCT07907341 · Study recruiting · Age range: 14 Years to 85 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT04081701",
@@ -835,7 +1220,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT04081701 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT04081701 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:paraganglioma",
+"mesh:Paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT07282587",
@@ -861,7 +1255,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07282587 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07282587 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paraganglioma"
+]
+}
 },
 {
 "id": "nct:NCT07200245",
@@ -880,7 +1285,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT07200245 · Study recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT07200245 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"condition:pheochromocytoma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06427798",
@@ -899,7 +1314,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06427798 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06427798 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"condition:pheochromocytoma",
+"condition:paragangliomas"
+]
+}
 },
 {
 "id": "nct:NCT05636618",
@@ -932,7 +1358,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "90 Years",
-"meta": "NCT05636618 · Study recruiting · Age range: 18 Years to 90 Years"
+"meta": "NCT05636618 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:paraganglioma",
+"condition:pheochromocytoma",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT00004847",
@@ -952,7 +1389,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "120 Years",
-"meta": "NCT00004847 · Study recruiting · Age range: 3 Years to 120 Years"
+"meta": "NCT00004847 · Study recruiting · Age range: 3 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"condition:pheochromocytoma",
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06479811",
@@ -971,7 +1418,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT06479811 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT06479811 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paragangliomas",
+"condition:pheochromocytoma",
+"condition:paragangliomas"
+]
+}
 },
 {
 "id": "nct:NCT05944237",
@@ -990,7 +1448,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05944237 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05944237 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pheochromocytoma"
+]
+}
 },
 {
 "id": "nct:NCT06377033",
@@ -1009,7 +1475,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06377033 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06377033 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"condition:paraganglioma",
+"condition:pheochromocytoma",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+]
+}
 }
 ]
 }

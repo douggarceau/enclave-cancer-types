@@ -1,6 +1,7 @@
 {
 "name": "Childhood Desmoid Tumors",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43196465",
@@ -29,7 +30,21 @@
 "pmid": "43196465"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid-type fibromatosis",
+"keyword:desmoid-type fibromatosis"
+]
 }
 },
 {
@@ -61,7 +76,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13872948"
+"pmc": "PMC13872948",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:desmoid tumor"
+]
 }
 },
 {
@@ -91,7 +119,22 @@
 "pmid": "43185360"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid-type fibromatosis",
+"keyword:aggressive fibromatosis",
+"keyword:desmoid-type fibromatosis"
+]
 }
 },
 {
@@ -127,91 +170,14 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
-},
-{
-"id": "nct:NCT02402244",
-"kind": "trial",
-"title": "Project: Every Child for Younger Patients With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT02402244",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Newfoundland and Labrador",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|Saskatchewan",
-"Canada|",
-"New Zealand|Auckland",
-"New Zealand|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid tumors"
+]
+}
 },
 {
 "id": "pmid:43117445",
@@ -241,7 +207,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13824075"
+"pmc": "PMC13824075",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:desmoid-type fibromatosis"
+]
 }
 },
 {
@@ -289,7 +268,15 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT04871282 · Active, not recruiting · Age range: 12 Years or older"
+"meta": "NCT04871282 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid tumors",
+"condition:desmoid tumor"
+]
+}
 },
 {
 "id": "pmid:43040082",
@@ -319,6 +306,20 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid-type fibromatosis",
+"keyword:desmoid-type fibromatosis"
 ]
 }
 },
@@ -341,7 +342,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05041036 · Available · Age range: check registry"
+"meta": "NCT05041036 · Available · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:desmoid tumor"
+]
+}
 },
 {
 "id": "nct:NCT04195399",
@@ -403,7 +411,14 @@
 ],
 "minAge": "12 Months",
 "maxAge": "18 Years",
-"meta": "NCT04195399 · Active, not recruiting · Age range: 12 Months to 18 Years"
+"meta": "NCT04195399 · Active, not recruiting · Age range: 12 Months to 18 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid tumors"
+]
+}
 },
 {
 "id": "nct:NCT06224283",
@@ -423,7 +438,14 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06224283 · Study recruiting · Age range: check registry"
+"meta": "NCT06224283 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid tumor"
+]
+}
 },
 {
 "id": "nct:NCT02867033",
@@ -443,7 +465,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02867033 · Active, not recruiting · Age range: check registry"
+"meta": "NCT02867033 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:aggressive fibromatosis",
+"condition:aggressive fibromatosis"
+]
+}
 },
 {
 "id": "nct:NCT07461246",
@@ -463,7 +493,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07461246 · Active, not recruiting · Age range: check registry"
+"meta": "NCT07461246 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:desmoid tumor",
+"condition:desmoid-type fibromatosis"
+]
+}
 },
 {
 "id": "nct:NCT06081400",
@@ -483,27 +521,15 @@
 ],
 "minAge": "13 Years",
 "maxAge": "",
-"meta": "NCT06081400 · Study recruiting · Age range: 13 Years or older"
-},
-{
-"id": "nct:NCT06945887",
-"kind": "trial",
-"title": "Treatment of Desmoid Fibromatosis With Arterial Embolization",
-"url": "https://clinicaltrials.gov/study/NCT06945887",
-"date": "2025-09-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|BO"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT06945887 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06081400 · Study recruiting · Age range: 13 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:desmoid tumors",
+"condition:desmoid tumor"
+]
+}
 }
 ]
 }

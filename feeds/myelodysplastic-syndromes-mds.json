@@ -1,6 +1,7 @@
 {
 "name": "Myelodysplastic Syndromes (MDS)",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT06196203",
@@ -31,7 +32,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06196203 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT06196203 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"condition:myelodysplastic syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05745285",
@@ -50,7 +60,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05745285 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05589896",
@@ -76,7 +95,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndrome",
+"condition:MDS"
+]
+}
 },
 {
 "id": "nct:NCT05564390",
@@ -146,7 +174,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplasia",
+"condition:myelodysplastic syndrome",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05552469",
@@ -182,7 +220,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "100 Years",
-"meta": "NCT05552469 · Active, not recruiting · Age range: 18 Years to 100 Years"
+"meta": "NCT05552469 · Active, not recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT04581512",
@@ -206,7 +252,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04581512 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04581512 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "pmid:43199578",
@@ -236,7 +291,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1038/s41586-026-11430-6"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes"
+]
 }
 },
 {
@@ -268,27 +337,23 @@
 "pt": [
 "Review"
 ],
-"oa": "https://doi.org/10.1111/ejh.70393"
-}
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
 },
-{
-"id": "nct:NCT05476887",
-"kind": "trial",
-"title": "To Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy of KP104",
-"url": "https://clinicaltrials.gov/study/NCT05476887",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05476887 · Completed · Age range: 18 Years or older"
+"oa": "https://doi.org/10.1111/ejh.70393"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"keyword:myelodysplastic syndromes"
+]
+}
 },
 {
 "id": "nct:NCT03862157",
@@ -307,7 +372,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03862157 · Terminated · Age range: 18 Years or older"
+"meta": "NCT03862157 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndrome",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "pmid:43192739",
@@ -336,26 +410,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
 ]
 }
 },
-{
-"id": "nct:NCT06829472",
-"kind": "trial",
-"title": "Conditioning Regimen of Melphalan-busulfan and Fludarabine: a Randomized Study of Different Dose of Melphalan",
-"url": "https://clinicaltrials.gov/study/NCT06829472",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "55 Years",
-"meta": "NCT06829472 · Study recruiting · Age range: 18 Years to 55 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"keyword:myelodysplastic syndromes"
+]
+}
 },
 {
 "id": "nct:NCT06303193",
@@ -375,7 +445,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "120 Years",
-"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years"
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05991908",
@@ -398,7 +478,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "55 Years",
-"meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years"
+"meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05554406",
@@ -461,7 +550,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "59 Years",
-"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years"
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplasia"
+]
+}
 },
 {
 "id": "nct:NCT00923442",
@@ -481,7 +578,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "120 Years",
-"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years"
+"meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndrome",
+"condition:MDS",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "pmid:43186556",
@@ -510,7 +617,23 @@
 "pmid": "43186556"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myelodysplastic syndromes",
+"abstract:MDS",
+"abstract:MDS"
+]
 }
 },
 {
@@ -533,7 +656,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07929740 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07929740 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"condition:myelodysplastic syndrome",
+"condition:MDS",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT07384715",
@@ -555,7 +689,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07384715 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07384715 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndrome",
+"condition:myelodysplastic syndrome"
+]
+}
 },
 {
 "id": "nct:NCT07019155",
@@ -575,7 +718,16 @@
 ],
 "minAge": "1 Month",
 "maxAge": "120 Years",
-"meta": "NCT07019155 · Study recruiting · Age range: 1 Month to 120 Years"
+"meta": "NCT07019155 · Study recruiting · Age range: 1 Month to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT03520647",
@@ -595,7 +747,17 @@
 ],
 "minAge": "4 Years",
 "maxAge": "75 Years",
-"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years"
+"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"condition:myelodysplastic syndrome",
+"condition:MDS"
+]
+}
 },
 {
 "id": "nct:NCT03173937",
@@ -615,7 +777,18 @@
 ],
 "minAge": "4 Years",
 "maxAge": "75 Years",
-"meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years"
+"meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"condition:MDS",
+"condition:myelodysplastic syndrome",
+"condition:MDS"
+]
+}
 },
 {
 "id": "nct:NCT02727803",
@@ -635,7 +808,16 @@
 ],
 "minAge": "15 Years",
 "maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years"
+"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplasia",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT01174108",
@@ -655,7 +837,17 @@
 ],
 "minAge": "4 Years",
 "maxAge": "80 Years",
-"meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years"
+"meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndrome",
+"condition:MDS",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "pmid:43179982",
@@ -684,7 +876,22 @@
 "pmid": "43179982"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"keyword:myelodysplastic syndromes"
+]
 }
 },
 {
@@ -713,7 +920,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13852733"
+"pmc": "PMC13852733",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
 }
 },
 {
@@ -742,7 +964,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852795"
+"pmc": "PMC13852795",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myelodysplastic Syndromes"
+]
 }
 },
 {
@@ -771,7 +1007,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852780"
+"pmc": "PMC13852780",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
 }
 },
 {
@@ -799,7 +1050,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13852730"
+"pmc": "PMC13852730",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"mesh:Myelodysplastic Syndromes"
+]
 }
 },
 {
@@ -830,7 +1096,24 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026036600"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myelodysplastic syndromes",
+"abstract:myelodysplasia",
+"abstract:MDS",
+"abstract:MDS"
+]
 }
 },
 {
@@ -861,7 +1144,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1182/blood.2026036595"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myelodysplastic syndromes",
+"abstract:MDS"
+]
 }
 },
 {
@@ -890,7 +1188,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.3892/ijmm.2026.6080"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"keyword:myelodysplastic syndromes"
+]
 }
 },
 {
@@ -910,25 +1222,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07894861 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07760467",
-"kind": "trial",
-"title": "To Evaluate Safety, Tolerability, PK/PD & Food Effect of Single/Multiple Oral TUL321 Capsules in Healthy Participants.",
-"url": "https://clinicaltrials.gov/study/NCT07760467",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Hunan"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "45 Years",
-"meta": "NCT07760467 · Study recruiting · Age range: 18 Years to 45 Years"
+"meta": "NCT07894861 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT06577441",
@@ -978,7 +1282,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06577441 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06577441 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndrome",
+"title:MDS",
+"condition:myelodysplastic syndrome",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT05350748",
@@ -998,7 +1313,17 @@
 ],
 "minAge": "1 Day",
 "maxAge": "120 Years",
-"meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years"
+"meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT04115241",
@@ -1017,7 +1342,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "99 Years",
-"meta": "NCT04115241 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT04115241 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "nct:NCT03016806",
@@ -1037,7 +1370,16 @@
 ],
 "minAge": "2 Months",
 "maxAge": "75 Years",
-"meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years"
+"meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
+}
 },
 {
 "id": "pmid:43163774",
@@ -1067,7 +1409,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13849589"
+"pmc": "PMC13849589",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes"
+]
 }
 },
 {
@@ -1094,6 +1450,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS",
+"keyword:myelodysplastic syndromes"
 ]
 }
 },
@@ -1122,7 +1493,22 @@
 "pmid": "43152821"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:myelodysplastic syndromes",
+"abstract:MDS"
+]
 }
 },
 {
@@ -1150,7 +1536,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1080/16078454.2026.2763294"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"keyword:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+]
 }
 }
 ]

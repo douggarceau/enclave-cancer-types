@@ -1,0 +1,51 @@
+{
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
+"note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
+"items": [
+{
+"dx": "childhood-thyroid-carcinoma",
+"id": "pmid:43141018",
+"title": "Global patterns and trends in head and neck cancer burden from 1990 to 2021.",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"abstract:thyroid cancer (negated or excluded)"
+],
+"date": "2026-12-05"
+},
+{
+"dx": "thyroid-cancer",
+"id": "pmid:43141018",
+"title": "Global patterns and trends in head and neck cancer burden from 1990 to 2021.",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"abstract:thyroid cancer (negated or excluded)"
+],
+"date": "2026-12-05"
+},
+{
+"dx": "childhood-melanoma",
+"id": "nct:NCT07440290",
+"title": "DETERMINE Trial Treatment Arm 07: Dabrafenib in Combination With Trametinib in Adult, Paediatric and Teenage/Young Adult Patients With BRAF V600 Mutation-Positive Cancers.",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"condition:melanoma (prefixed by non-)"
+],
+"date": "2026-12-04"
+},
+{
+"dx": "thymoma-thymic-malignancies",
+"id": "nct:NCT04182984",
+"title": "TheRapeutic Effect of Different immunosuppressAnts on Non-Thymoma Ocular Myasthenia Gravis: a Real-world Study",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"title:thymoma (prefixed by non-)"
+],
+"date": "2026-01-30"
+}
+]
+}

@@ -1,6 +1,7 @@
 {
 "name": "Childhood Germinoma",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT02537548",
@@ -30,7 +31,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT02537548 · Active, not recruiting · Age range: 16 Years or older"
+"meta": "NCT02537548 · Active, not recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"title:seminoma",
+"condition:seminoma",
+"condition:seminoma"
+]
+}
 },
 {
 "id": "nct:NCT01445288",
@@ -49,7 +60,16 @@
 ],
 "minAge": "1 Month",
 "maxAge": "21 Years",
-"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years"
+"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"mesh:Germinoma"
+]
+}
 },
 {
 "id": "pmid:43130767",
@@ -78,6 +98,20 @@
 "pt": [
 "Case Reports",
 "Review"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:germinoma"
 ]
 }
 },
@@ -111,7 +145,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13814639"
+"pmc": "PMC13814639",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"title:germinoma",
+"keyword:germinoma"
+]
 }
 },
 {
@@ -138,7 +187,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13799316"
+"pmc": "PMC13799316",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"title:germinoma",
+"keyword:germinoma"
+]
 }
 },
 {
@@ -159,26 +223,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05564026 · Study recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT00788125",
-"kind": "trial",
-"title": "Dasatinib, Ifosfamide, Carboplatin, and Etoposide in Treating Young Patients With Metastatic or Recurrent Malignant Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00788125",
-"date": "2026-11-04",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
+"meta": "NCT05564026 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"mesh:Germinoma"
+]
+}
 },
 {
 "id": "nct:NCT04876456",
@@ -198,7 +252,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT04876456 · Completed · Age range: check registry"
+"meta": "NCT04876456 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:seminoma"
+]
+}
 },
 {
 "id": "nct:NCT06368817",
@@ -271,7 +333,18 @@
 ],
 "minAge": "3 Years",
 "maxAge": "29 Years",
-"meta": "NCT06368817 · Study recruiting · Age range: 3 Years to 29 Years"
+"meta": "NCT06368817 · Study recruiting · Age range: 3 Years to 29 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"title:germinoma",
+"condition:germinoma",
+"condition:germinoma",
+"condition:germinoma"
+]
+}
 },
 {
 "id": "nct:NCT02375204",
@@ -333,7 +406,18 @@
 ],
 "minAge": "14 Years",
 "maxAge": "",
-"meta": "NCT02375204 · Active, not recruiting · Age range: 14 Years or older"
+"meta": "NCT02375204 · Active, not recruiting · Age range: 14 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"condition:seminoma",
+"condition:seminoma",
+"mesh:Germinoma"
+]
+}
 },
 {
 "id": "nct:NCT07589361",
@@ -350,7 +434,16 @@
 ],
 "minAge": "4 Years",
 "maxAge": "18 Years",
-"meta": "NCT07589361 · Not yet recruiting · Age range: 4 Years to 18 Years"
+"meta": "NCT07589361 · Not yet recruiting · Age range: 4 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"mesh:Germinoma"
+]
+}
 },
 {
 "id": "nct:NCT06309745",
@@ -370,7 +463,15 @@
 ],
 "minAge": "16 Years",
 "maxAge": "",
-"meta": "NCT06309745 · Study recruiting · Age range: 16 Years or older"
+"meta": "NCT06309745 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:seminoma"
+]
+}
 },
 {
 "id": "nct:NCT01602666",
@@ -442,7 +543,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "21 Years",
-"meta": "NCT01602666 · Completed · Age range: 3 Years to 21 Years"
+"meta": "NCT01602666 · Completed · Age range: 3 Years to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood germinoma"
+]
+}
 },
 {
 "id": "nct:NCT05982691",
@@ -462,7 +571,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05982691 · Study recruiting · Age range: check registry"
+"meta": "NCT05982691 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"mesh:Germinoma"
+]
+}
 }
 ]
 }

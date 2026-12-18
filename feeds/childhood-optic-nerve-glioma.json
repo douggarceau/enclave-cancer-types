@@ -1,6 +1,7 @@
 {
 "name": "Childhood Optic Nerve Glioma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT00924196",
@@ -21,7 +22,17 @@
 "minAge": "4 Weeks",
 "maxAge": "",
 "meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older · Registered condition: Optic Glioma",
-"matchedCondition": "Optic Glioma"
+"matchedCondition": "Optic Glioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"condition:optic glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:43055549",
@@ -48,7 +59,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13821670"
+"pmc": "PMC13821670",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -79,7 +106,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1136/bjo-2026-330317"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -101,7 +143,16 @@
 "minAge": "3 Years",
 "maxAge": "30 Years",
 "meta": "NCT06104488 · Completed · Age range: 3 Years to 30 Years · Registered condition: Optic Pathway Gliomas",
-"matchedCondition": "Optic Pathway Gliomas"
+"matchedCondition": "Optic Pathway Gliomas",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"condition:optic pathway gliomas",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT05733572",
@@ -120,7 +171,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "40 Years",
-"meta": "NCT05733572 · Active, not recruiting · Age range: 3 Years to 40 Years"
+"meta": "NCT05733572 · Active, not recruiting · Age range: 3 Years to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"condition:optic pathway glioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42826282",
@@ -150,7 +211,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13632962"
+"pmc": "PMC13632962",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -180,7 +258,24 @@
 "pmid": "42822097"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -211,7 +306,22 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1111/jpc.70609"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway gliomas",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -233,7 +343,16 @@
 "minAge": "6 Years",
 "maxAge": "21 Years",
 "meta": "NCT04065776 · Active, not recruiting · Age range: 6 Years to 21 Years · Registered condition: Optic Pathway Glioma",
-"matchedCondition": "Optic Pathway Glioma"
+"matchedCondition": "Optic Pathway Glioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"condition:optic pathway glioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42681266",
@@ -266,7 +385,22 @@
 "Clinical Trial, Phase II",
 "Randomized Controlled Trial"
 ],
-"pmc": "PMC13534215"
+"pmc": "PMC13534215",
+"ev": {
+"g": "Randomized or phase 3 trial",
+"l": []
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway gliomas",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -296,6 +430,23 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway gliomas",
+"keyword:optic glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -327,7 +478,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13461031"
+"pmc": "PMC13461031",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic glioma",
+"keyword:optic nerve glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -353,7 +520,24 @@
 "pmid": "42574743"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -374,7 +558,17 @@
 "minAge": "1 Year",
 "maxAge": "21 Years",
 "meta": "NCT01837862 · Active, not recruiting · Age range: 1 Year to 21 Years · Registered condition: Optic Nerve Glioma",
-"matchedCondition": "Optic Nerve Glioma"
+"matchedCondition": "Optic Nerve Glioma",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"condition:optic nerve glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42527998",
@@ -406,7 +600,22 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1002/1545-5017.70433"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -437,7 +646,24 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13533860"
+"pmc": "PMC13533860",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -469,7 +695,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13268981",
-"emb": "2026-12-23"
+"emb": "2026-12-23",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"keyword:optic pathway glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -497,6 +738,23 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic glioma",
+"keyword:optic glioma",
+"keyword:optic glioma",
+"mesh:Optic Nerve Glioma"
 ]
 }
 },
@@ -528,7 +786,24 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.jpeds.2026.115068"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic pathway glioma",
+"keyword:optic pathway glioma",
+"mesh:Optic Nerve Glioma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -558,7 +833,23 @@
 "pmid": "41460689"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4537",
+"rule": "specific-mention",
+"evidence": [
+"title:optic nerve glioma",
+"keyword:optic nerve glioma",
+"title:verified diagnosis pattern"
+]
 }
 }
 ]

@@ -1,6 +1,7 @@
 {
 "name": "Mantle Cell Lymphoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43200220",
@@ -31,6 +32,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"keyword:mantle cell lymphoma"
 ]
 }
 },
@@ -69,7 +85,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle-cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43193484",
@@ -96,7 +121,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13873894"
+"pmc": "PMC13873894",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mantle cell lymphoma"
+]
 }
 },
 {
@@ -127,7 +166,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/s0140-6736(26)02292-0"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mantle cell lymphoma"
+]
 }
 },
 {
@@ -157,7 +210,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT04659044",
@@ -180,7 +242,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04659044 · Terminated · Age range: 18 Years or older"
+"meta": "NCT04659044 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT03932331",
@@ -199,7 +272,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT03932331 · Active, not recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT03932331 · Active, not recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43187085",
@@ -229,7 +312,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13872148"
+"pmc": "PMC13872148",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mantle cell lymphoma"
+]
 }
 },
 {
@@ -259,7 +356,21 @@
 "pmid": "43183195"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle-cell lymphoma"
+]
 }
 },
 {
@@ -281,7 +392,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07341191 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07341191 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT01479842",
@@ -300,7 +421,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT01479842 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43178156",
@@ -330,7 +460,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13855659"
+"pmc": "PMC13855659",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"keyword:mantle cell lymphoma"
+]
 }
 },
 {
@@ -361,7 +506,21 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13869049"
+"pmc": "PMC13869049",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Mantle-Cell"
+]
 }
 },
 {
@@ -381,7 +540,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT07207785",
@@ -399,7 +567,17 @@
 ],
 "minAge": "70 Years",
 "maxAge": "",
-"meta": "NCT07207785 · Study recruiting · Age range: 70 Years or older"
+"meta": "NCT07207785 · Study recruiting · Age range: 70 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT04830137",
@@ -428,7 +606,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43158279",
@@ -458,7 +645,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1111/bjh.70970"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"keyword:mantle cell lymphoma"
+]
 }
 },
 {
@@ -478,7 +680,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06553872 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06553872 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT02568553",
@@ -510,7 +721,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02568553 · Completed · Age range: 18 Years or older"
+"meta": "NCT02568553 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT05006716",
@@ -569,7 +789,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -629,7 +858,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43147983",
@@ -658,7 +895,21 @@
 "pmid": "43147983"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma"
+]
 }
 },
 {
@@ -678,7 +929,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07784101 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07784101 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT07691606",
@@ -703,7 +964,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07691606 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43137883",
@@ -734,6 +1003,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"keyword:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
 ]
 }
 },
@@ -772,7 +1057,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07101328 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07101328 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06084936",
@@ -821,7 +1114,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06084936 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06084936 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma"
+]
+}
 },
 {
 "id": "pmid:43131919",
@@ -847,6 +1148,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"keyword:mantle cell lymphoma"
 ]
 }
 },
@@ -880,7 +1196,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13824030"
+"pmc": "PMC13824030",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mantle cell lymphoma"
+]
 }
 },
 {
@@ -900,7 +1230,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05202782 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05202782 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma"
+]
+}
 },
 {
 "id": "nct:NCT06712810",
@@ -921,7 +1259,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT05976763",
@@ -971,7 +1317,17 @@
 ],
 "minAge": "60 Years",
 "maxAge": "",
-"meta": "NCT05976763 · Study recruiting · Age range: 60 Years or older"
+"meta": "NCT05976763 · Study recruiting · Age range: 60 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT04855695",
@@ -991,7 +1347,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04855695 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04855695 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "pmid:43113785",
@@ -1020,6 +1385,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:mantle cell lymphoma"
 ]
 }
 },
@@ -1051,7 +1430,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13811542"
+"pmc": "PMC13811542",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma"
+]
 }
 },
 {
@@ -1090,7 +1483,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT06340737",
@@ -1109,7 +1511,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06340737 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 },
 {
 "id": "nct:NCT04545762",
@@ -1128,27 +1539,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04545762 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT03824483",
-"kind": "trial",
-"title": "Study of Zanubrutinib, Obinutuzumab, and Venetoclax in Patients With Chronic Lymphocytic Leukemia (CLL) or Small Lymphocytic Leukemia (SLL)",
-"url": "https://clinicaltrials.gov/study/NCT03824483",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03824483 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04545762 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+]
+}
 }
 ]
 }

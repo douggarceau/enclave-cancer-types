@@ -1,6 +1,7 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205393",
@@ -30,7 +31,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103229"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -60,7 +75,22 @@
 "pmid": "43205061"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer"
+]
 }
 },
 {
@@ -86,7 +116,21 @@
 "pmid": "43204472"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -116,7 +160,23 @@
 "pmid": "43203486"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer",
+"abstract:colon cancer",
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -146,7 +206,21 @@
 "pmid": "43203392"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer"
+]
 }
 },
 {
@@ -177,7 +251,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13875675"
+"pmc": "PMC13875675",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer"
+]
 }
 },
 {
@@ -198,7 +287,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT08000018 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT08000018 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon adenocarcinoma",
+"condition:colon cancer",
+"condition:colon cancer"
+]
+}
 },
 {
 "id": "nct:NCT07999511",
@@ -217,7 +317,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer"
+]
+}
 },
 {
 "id": "nct:NCT06490536",
@@ -250,7 +358,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06490536 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06490536 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT02448173",
@@ -269,7 +387,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02448173 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT02448173 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07996989",
@@ -289,7 +417,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07996989 · Completed · Age range: check registry"
+"meta": "NCT07996989 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06802991",
@@ -309,7 +445,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06802991 · Study recruiting · Age range: check registry"
+"meta": "NCT06802991 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43191941",
@@ -338,7 +484,21 @@
 "pmid": "43191941"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer"
+]
 }
 },
 {
@@ -366,7 +526,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1002/ijc.70870"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer",
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -392,7 +567,22 @@
 "pmid": "43191022"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer",
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -423,7 +613,21 @@
 "pt": [
 "Letter"
 ],
-"pmc": "PMC13865952"
+"pmc": "PMC13865952",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"keyword:colon cancer"
+]
 }
 },
 {
@@ -440,7 +644,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "60 Years",
-"meta": "NCT07995299 · Not yet recruiting · Age range: 18 Years to 60 Years"
+"meta": "NCT07995299 · Not yet recruiting · Age range: 18 Years to 60 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"condition:colon adenocarcinoma",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05970471",
@@ -459,7 +673,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05970471 · Completed · Age range: 18 Years or older"
+"meta": "NCT05970471 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05308446",
@@ -509,7 +731,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05308446 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05308446 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon adenocarcinoma",
+"condition:colon cancer",
+"condition:colon cancer",
+"condition:colon adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT00451022",
@@ -528,7 +761,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07991035",
@@ -547,7 +789,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07991035 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07991035 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07629960",
@@ -572,7 +823,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06731894",
@@ -591,7 +850,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06731894 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06731894 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon carcinoma",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43181431",
@@ -618,6 +887,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"keyword:colon cancer"
 ]
 }
 },
@@ -649,7 +932,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13856685"
+"pmc": "PMC13856685",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer"
+]
 }
 },
 {
@@ -669,7 +967,16 @@
 ],
 "minAge": "45 Years",
 "maxAge": "75 Years",
-"meta": "NCT07781774 · Study recruiting · Age range: 45 Years to 75 Years"
+"meta": "NCT07781774 · Study recruiting · Age range: 45 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07318805",
@@ -694,7 +1001,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07318805 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07318805 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07213609",
@@ -725,7 +1040,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07213609 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07213609 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07808151",
@@ -749,7 +1072,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07808151 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07808151 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07981298",
@@ -768,7 +1101,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07230639",
@@ -787,7 +1129,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07230639 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07230639 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer"
+]
+}
 },
 {
 "id": "nct:NCT07222800",
@@ -908,7 +1258,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07222800 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07222800 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03452774",
@@ -968,7 +1326,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT03452774 · Study recruiting · Age range: check registry"
+"meta": "NCT03452774 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07897721",
@@ -992,7 +1358,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07897721 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07897721 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07127874",
@@ -1028,7 +1402,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07127874 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07127874 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43135342",
@@ -1058,7 +1441,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13832819"
+"pmc": "PMC13832819",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer"
+]
 }
 },
 {
@@ -1135,7 +1533,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05174169 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05174169 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07283939",
@@ -1193,7 +1600,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07283939 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07283939 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon carcinoma",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07143487",
@@ -1245,7 +1661,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07143487 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07143487 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon adenocarcinoma",
+"condition:colon cancer",
+"condition:colon cancer",
+"condition:colon cancer"
+]
+}
 },
 {
 "id": "nct:NCT06530303",
@@ -1265,7 +1692,16 @@
 ],
 "minAge": "16 Years",
 "maxAge": "90 Years",
-"meta": "NCT06530303 · Study recruiting · Age range: 16 Years to 90 Years"
+"meta": "NCT06530303 · Study recruiting · Age range: 16 Years to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+]
+}
 },
 {
 "id": "pmid:43068536",
@@ -1295,7 +1731,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13815634"
+"pmc": "PMC13815634",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer",
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -1324,6 +1775,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"keyword:colon cancer"
 ]
 }
 },
@@ -1355,7 +1820,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13779187"
+"pmc": "PMC13779187",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:colon cancer"
+]
 }
 },
 {
@@ -1386,7 +1865,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13814606"
+"pmc": "PMC13814606",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer",
+"mesh:Colonic Neoplasms"
+]
 }
 }
 ]

@@ -1,6 +1,7 @@
 {
 "name": "Pancreatic Cancer",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07562152",
@@ -67,7 +68,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07562152 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07562152 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"condition:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07349537",
@@ -98,7 +110,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04858334",
@@ -151,7 +173,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04858334 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04858334 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07998224",
@@ -168,7 +199,16 @@
 ],
 "minAge": "35 Years",
 "maxAge": "80 Years",
-"meta": "NCT07998224 · Completed · Age range: 35 Years to 80 Years"
+"meta": "NCT07998224 · Completed · Age range: 35 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07124611",
@@ -187,7 +227,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07124611 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07124611 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic cancer",
+"condition:pancreatic cancer"
+]
+}
 },
 {
 "id": "nct:NCT07114315",
@@ -207,27 +258,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "80 Years",
-"meta": "NCT07114315 · Active, not recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT06725693",
-"kind": "trial",
-"title": "Glucagon-like Peptide-1 Receptor PET/CT in GLP-1R Related Disease",
-"url": "https://clinicaltrials.gov/study/NCT06725693",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Shandong",
-"China|Tianjin Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT06725693 · Study recruiting · Age range: 18 Years to 80 Years"
+"meta": "NCT07114315 · Active, not recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06094140",
@@ -247,7 +288,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06094140 · Completed · Age range: 18 Years or older"
+"meta": "NCT06094140 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT05859750",
@@ -271,7 +322,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT05859750 · Active, not recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT05859750 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03351296",
@@ -306,7 +367,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03351296 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT03351296 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07963059",
@@ -326,7 +396,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07963059 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07963059 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07805954",
@@ -350,7 +430,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07805954 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07805954 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"condition:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07621718",
@@ -392,7 +483,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07621718 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07621718 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"condition:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07492680",
@@ -438,7 +540,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07132541",
@@ -457,7 +567,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "75 Years",
-"meta": "NCT07132541 · Study recruiting · Age range: 18 Years to 75 Years"
+"meta": "NCT07132541 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreas cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT06423326",
@@ -477,7 +596,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06423326 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06423326 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic cancer",
+"condition:pancreatic cancer"
+]
+}
 },
 {
 "id": "nct:NCT05417594",
@@ -505,7 +635,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "130 Years",
-"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years"
+"meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT04503265",
@@ -527,7 +665,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT03334708",
@@ -548,7 +695,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03334708 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03334708 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01915225",
@@ -568,7 +724,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "",
-"meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older"
+"meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreas cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT01174121",
@@ -587,26 +752,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "72 Years",
-"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years"
-},
-{
-"id": "nct:NCT00001276",
-"kind": "trial",
-"title": "Diagnosing and Treating Low Blood Sugar Levels",
-"url": "https://clinicaltrials.gov/study/NCT00001276",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT00001276 · Study recruiting · Age range: 18 Years to 120 Years"
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07629960",
@@ -631,7 +786,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreatic ductal adenocarcinoma",
+"mesh:Pancreatic Neoplasms"
+]
+}
 },
 {
 "id": "nct:NCT07619521",
@@ -651,67 +815,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07619521 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04924075",
-"kind": "trial",
-"title": "Belzutifan/MK-6482 for the Treatment of Advanced Pheochromocytoma/Paraganglioma (PPGL), Pancreatic Neuroendocrine Tumor (pNET), Von Hippel-Lindau (VHL) Disease-Associated Tumors, Advanced Gastrointestinal Stromal Tumor (wt GIST), or Solid Tumors With HIF-2α Related Genetic Alterations (MK-6482-015)",
-"url": "https://clinicaltrials.gov/study/NCT04924075",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Canada|Alberta",
-"Canada|Ontario",
-"Chile|Region M. de Santiago",
-"China|Beijing Municipality",
-"China|Shanghai Municipality",
-"France|Alsace",
-"France|Auvergne-Rhône-Alpes",
-"France|Paris",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Bavaria",
-"Germany|",
-"Hungary|",
-"Israel|",
-"Italy|Lombardy",
-"Italy|Tuscany",
-"Italy|",
-"Japan|",
-"Netherlands|",
-"Portugal|Lisbon District",
-"Portugal|",
-"Singapore|Central Singapore",
-"Spain|Asturias",
-"Spain|Madrid, Comunidad de",
-"Spain|",
-"Turkey (Türkiye)|Adana",
-"Turkey (Türkiye)|İzmir",
-"Turkey (Türkiye)|",
-"United Kingdom|Cambridgeshire",
-"United Kingdom|Glasgow City",
-"United Kingdom|London, City of"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07619521 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:pancreatic cancer"
+]
+}
 },
 {
 "id": "pmid:43178352",
@@ -737,7 +852,22 @@
 "x": {
 "pt": [],
 "pmc": "PMC13855820",
-"emb": "2027-12-10"
+"emb": "2027-12-10",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer"
+]
 }
 },
 {
@@ -764,7 +894,23 @@
 "pmid": "43170869"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic ductal adenocarcinoma",
+"mesh:Pancreatic Neoplasms"
+]
 }
 },
 {
@@ -794,7 +940,21 @@
 "pmid": "43170669"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer"
+]
 }
 },
 {
@@ -824,7 +984,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13871415"
+"pmc": "PMC13871415",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pancreatic cancer"
+]
 }
 },
 {
@@ -855,7 +1029,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852072"
+"pmc": "PMC13852072",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer"
+]
 }
 },
 {
@@ -884,7 +1072,21 @@
 "pt": [
 "Editorial"
 ],
-"pmc": "PMC13841275"
+"pmc": "PMC13841275",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer"
+]
 }
 },
 {
@@ -915,7 +1117,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13838547"
+"pmc": "PMC13838547",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer"
+]
 }
 },
 {
@@ -948,7 +1165,22 @@
 "pt": [
 "Expression of Concern"
 ],
-"pmc": "PMC13831758"
+"pmc": "PMC13831758",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic carcinoma"
+]
 }
 },
 {
@@ -980,7 +1212,23 @@
 "x": {
 "pt": [],
 "pmc": "PMC13822326",
-"emb": "2027-01-01"
+"emb": "2027-01-01",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
 }
 },
 {
@@ -1010,7 +1258,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13815765"
+"pmc": "PMC13815765",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pancreatic cancer"
+]
 }
 },
 {
@@ -1043,7 +1305,22 @@
 "pt": [
 "Expression of Concern"
 ],
-"pmc": "PMC13811139"
+"pmc": "PMC13811139",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic carcinoma"
+]
 }
 },
 {
@@ -1076,7 +1353,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.bcp.2026.118685"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pancreatic cancer"
+]
 }
 },
 {
@@ -1106,7 +1397,23 @@
 "pmid": "43057412"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic ductal adenocarcinoma",
+"mesh:Pancreatic Neoplasms"
+]
 }
 },
 {
@@ -1136,7 +1443,23 @@
 "pmid": "43057411"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
 }
 },
 {
@@ -1169,7 +1492,21 @@
 "pt": [
 "Review"
 ],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejphar.2026.179504"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:pancreatic cancer"
+]
 }
 },
 {
@@ -1199,7 +1536,22 @@
 "pmid": "43044444"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+]
 }
 },
 {
@@ -1229,7 +1581,24 @@
 "pmid": "43044259"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer",
+"keyword:pancreatic ductal adenocarcinoma",
+"mesh:Pancreatic Neoplasms"
+]
 }
 }
 ]

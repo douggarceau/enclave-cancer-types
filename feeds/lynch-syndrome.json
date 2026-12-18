@@ -1,6 +1,7 @@
 {
 "name": "Lynch Syndrome",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43205392",
@@ -30,7 +31,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103228"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -62,6 +77,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
 ]
 }
 },
@@ -92,7 +121,21 @@
 "pmid": "43197051"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome"
+]
 }
 },
 {
@@ -123,7 +166,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1111/his.70330"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -155,6 +213,20 @@
 "x": {
 "pt": [
 "Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
 ]
 }
 },
@@ -183,7 +255,21 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1016/j.dld.2026.11.037"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome"
+]
 }
 },
 {
@@ -214,7 +300,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.gim.2026.102834"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:lynch syndrome"
+]
 }
 },
 {
@@ -245,7 +345,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13857877"
+"pmc": "PMC13857877",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -276,7 +391,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.004"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -296,7 +425,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07542405 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT07542405 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "pmid:43164098",
@@ -327,6 +465,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
 ]
 }
 },
@@ -357,7 +510,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13850258"
+"pmc": "PMC13850258",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -390,7 +557,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847247"
+"pmc": "PMC13847247",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -420,7 +602,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13847258"
+"pmc": "PMC13847258",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:lynch syndrome",
+"abstract:lynch syndrome"
+]
 }
 },
 {
@@ -440,7 +637,15 @@
 ],
 "minAge": "30 Years",
 "maxAge": "75 Years",
-"meta": "NCT03805919 · Study recruiting · Age range: 30 Years to 75 Years"
+"meta": "NCT03805919 · Study recruiting · Age range: 30 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "pmid:43143445",
@@ -468,7 +673,21 @@
 "pt": [
 "Letter"
 ],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
 "oa": "https://doi.org/10.1016/j.dld.2026.11.027"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome"
+]
 }
 },
 {
@@ -498,7 +717,21 @@
 "pmid": "43138530"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:lynch syndrome"
+]
 }
 },
 {
@@ -530,7 +763,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13833164"
+"pmc": "PMC13833164",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+]
 }
 },
 {
@@ -550,7 +798,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07304063 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07304063 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT05419011",
@@ -580,41 +837,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05419011 · Active, not recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT02978625",
-"kind": "trial",
-"title": "Talimogene Laherparepvec and Nivolumab in Treating Patients With Refractory Lymphomas or Advanced or Refractory Non-melanoma Skin Cancers",
-"url": "https://clinicaltrials.gov/study/NCT02978625",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kansas",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Utah"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02978625 · Active, not recruiting · Age range: 18 Years or older"
+"meta": "NCT05419011 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT02912559",
@@ -686,7 +919,16 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT02912559 · Active, not recruiting · Age range: 12 Years or older"
+"meta": "NCT02912559 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT07937696",
@@ -709,7 +951,18 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07937696 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07937696 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"condition:lynch syndrome",
+"condition:lynch syndrome"
+]
+}
 },
 {
 "id": "nct:NCT07811193",
@@ -743,7 +996,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07811193 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07811193 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT07936682",
@@ -760,7 +1021,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07936682 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT07936682 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT05129605",
@@ -779,7 +1048,16 @@
 ],
 "minAge": "35 Years",
 "maxAge": "",
-"meta": "NCT05129605 · Study recruiting · Age range: 35 Years or older"
+"meta": "NCT05129605 · Study recruiting · Age range: 35 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT05411718",
@@ -798,7 +1076,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05411718 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05411718 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT06898996",
@@ -819,7 +1107,16 @@
 ],
 "minAge": "20 Years",
 "maxAge": "80 Years",
-"meta": "NCT06898996 · Study recruiting · Age range: 20 Years to 80 Years"
+"meta": "NCT06898996 · Study recruiting · Age range: 20 Years to 80 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT02705846",
@@ -838,7 +1135,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02705846 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT02705846 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT02000089",
@@ -863,26 +1168,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT02000089 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05772130",
-"kind": "trial",
-"title": "Provider-Mediated Communication of Genetic Testing Results to At-Risk Relatives of Cancer Patients to Improve Genetic Counseling and Testing Rates, Family HOPE Study",
-"url": "https://clinicaltrials.gov/study/NCT05772130",
-"date": "2026-10-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05772130 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT02000089 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT06726642",
@@ -906,26 +1201,15 @@
 ],
 "minAge": "",
 "maxAge": "90 Years",
-"meta": "NCT06726642 · Study recruiting · Age range: up to 90 Years"
-},
-{
-"id": "nct:NCT07411599",
-"kind": "trial",
-"title": "Dual Administration Of Intraperitoneal And Intravenous TROP2-Directed CAR-NK With TGF-Beta Receptor 2 (TGFBR2) Knock Out (KO) Therapy For Colorectal Cancer-Related Peritoneal Carcinomatosis: A Phase 1/2 Trial (\"Chip-CRC Trial\")",
-"url": "https://clinicaltrials.gov/study/NCT07411599",
-"date": "2026-10-05",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07411599 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06726642 · Study recruiting · Age range: up to 90 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT03702309",
@@ -944,7 +1228,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03702309 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT03702309 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT07194551",
@@ -963,7 +1256,17 @@
 ],
 "minAge": "30 Years",
 "maxAge": "",
-"meta": "NCT07194551 · Study recruiting · Age range: 30 Years or older"
+"meta": "NCT07194551 · Study recruiting · Age range: 30 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT05410977",
@@ -988,7 +1291,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05410977 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05410977 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT07106359",
@@ -1007,7 +1320,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07106359 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07106359 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT04494945",
@@ -1026,7 +1349,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04494945 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT04494945 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT06914726",
@@ -1045,7 +1377,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06914726 · Enrolling by invitation · Age range: 18 Years or older"
+"meta": "NCT06914726 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT02012699",
@@ -1081,7 +1422,15 @@
 ],
 "minAge": "19 Years",
 "maxAge": "110 Years",
-"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years"
+"meta": "NCT02012699 · Study recruiting · Age range: 19 Years to 110 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 },
 {
 "id": "nct:NCT07201012",
@@ -1101,7 +1450,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07201012 · Study recruiting · Age range: check registry"
+"meta": "NCT07201012 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
 }
 ]
 }

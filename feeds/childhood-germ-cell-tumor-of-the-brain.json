@@ -1,26 +1,8 @@
 {
 "name": "Childhood Germ Cell Tumor of the Brain",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
-{
-"id": "nct:NCT00788125",
-"kind": "trial",
-"title": "Dasatinib, Ifosfamide, Carboplatin, and Etoposide in Treating Young Patients With Metastatic or Recurrent Malignant Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00788125",
-"date": "2026-11-04",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years"
-},
 {
 "id": "nct:NCT01049230",
 "kind": "trial",
@@ -38,110 +20,15 @@
 ],
 "minAge": "3 Years",
 "maxAge": "25 Years",
-"meta": "NCT01049230 · Active, not recruiting · Age range: 3 Years to 25 Years"
-},
-{
-"id": "nct:NCT04684368",
-"kind": "trial",
-"title": "A Study of a New Way to Treat Children and Young Adults With a Brain Tumor Called NGGCT",
-"url": "https://clinicaltrials.gov/study/NCT04684368",
-"date": "2026-09-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|",
-"New Zealand|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "29 Years",
-"meta": "NCT04684368 · Study recruiting · Age range: 3 Years to 29 Years"
-},
-{
-"id": "nct:NCT05934630",
-"kind": "trial",
-"title": "Testing Cerebrospinal Fluid for Cell-free Tumor DNA in Children, Adolescents, and Young Adults With Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05934630",
-"date": "2026-04-23",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Illinois",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"Canada|Ontario"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "40 Years",
-"meta": "NCT05934630 · Terminated · Age range: up to 40 Years"
+"meta": "NCT01049230 · Active, not recruiting · Age range: 3 Years to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6205",
+"rule": "specific-mention",
+"evidence": [
+"condition:central nervous system germ cell tumor"
+]
+}
 },
 {
 "id": "nct:NCT01270724",
@@ -164,7 +51,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT01270724 · Completed · Age range: check registry"
+"meta": "NCT01270724 · Completed · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6205",
+"rule": "specific-mention",
+"evidence": [
+"condition:cns germ cell tumor"
+]
+}
 },
 {
 "id": "nct:NCT00638898",
@@ -183,7 +78,16 @@
 ],
 "minAge": "6 Months",
 "maxAge": "40 Years",
-"meta": "NCT00638898 · Completed · Age range: 6 Months to 40 Years"
+"meta": "NCT00638898 · Completed · Age range: 6 Months to 40 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6205",
+"rule": "specific-mention",
+"evidence": [
+"condition:central nervous system germ cell tumor",
+"condition:childhood central nervous system germ cell tumor"
+]
+}
 },
 {
 "id": "nct:NCT04521946",
@@ -200,27 +104,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT04521946 · Withdrawn · Age range: up to 25 Years"
-},
-{
-"id": "nct:NCT05836701",
-"kind": "trial",
-"title": "Retrospective Study of Germ Cell Tumors of the Central Nervous System",
-"url": "https://clinicaltrials.gov/study/NCT05836701",
-"date": "2024-10-15",
-"label": "Trial update",
-"st": "UNKNOWN",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05836701 · Status unknown · Age range: check registry"
+"meta": "NCT04521946 · Withdrawn · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6205",
+"rule": "specific-mention",
+"evidence": [
+"condition:central nervous system germ cell tumor"
+]
+}
 },
 {
 "id": "nct:NCT03990597",
@@ -238,27 +130,15 @@
 ],
 "minAge": "2 Years",
 "maxAge": "17 Years",
-"meta": "NCT03990597 · Withdrawn · Age range: 2 Years to 17 Years"
-},
-{
-"id": "nct:NCT00019630",
-"kind": "trial",
-"title": "Liposomal Doxorubicin in Treating Children With Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT00019630",
-"date": "2024-03-04",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT00019630 · Completed · Age range: up to 21 Years"
+"meta": "NCT03990597 · Withdrawn · Age range: 2 Years to 17 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C6205",
+"rule": "specific-mention",
+"evidence": [
+"condition:intracranial germ cell tumor"
+]
+}
 }
 ]
 }

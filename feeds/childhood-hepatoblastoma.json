@@ -1,6 +1,7 @@
 {
 "name": "Childhood Hepatoblastoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43196824",
@@ -30,7 +31,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.23736/s0026-4806.26.09951-9"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma"
+]
 }
 },
 {
@@ -60,7 +75,22 @@
 "pmid": "43194486"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma"
+]
 }
 },
 {
@@ -119,7 +149,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "pmid:43188099",
@@ -151,7 +190,23 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13871590"
+"pmc": "PMC13871590",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
 }
 },
 {
@@ -187,7 +242,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years"
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "pmid:43181872",
@@ -219,7 +283,21 @@
 "pt": [
 "Case Reports"
 ],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
 "oa": "https://doi.org/10.1002/ajmg.a.70369"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatoblastoma"
+]
 }
 },
 {
@@ -249,7 +327,23 @@
 "Case Reports",
 "Review"
 ],
-"pmc": "PMC13849721"
+"pmc": "PMC13849721",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
 }
 },
 {
@@ -280,7 +374,21 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13842904"
+"pmc": "PMC13842904",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hepatoblastoma"
+]
 }
 },
 {
@@ -311,7 +419,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13841755"
+"pmc": "PMC13841755",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
 }
 },
 {
@@ -342,7 +465,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1590/0100-6991e-2026003725"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
 }
 },
 {
@@ -373,7 +511,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13823501"
+"pmc": "PMC13823501",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma"
+]
 }
 },
 {
@@ -403,7 +556,23 @@
 "pmid": "43113161"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatoblastoma",
+"abstract:hepatoblastoma",
+"abstract:hepatoblastoma"
+]
 }
 },
 {
@@ -434,7 +603,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13800556"
+"pmc": "PMC13800556",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:hepatoblastoma"
+]
 }
 },
 {
@@ -502,7 +685,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04284774",
@@ -568,7 +760,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04195555",
@@ -635,7 +836,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03213652",
@@ -700,7 +910,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03210714",
@@ -761,7 +980,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03155620",
@@ -828,7 +1056,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT03155620 · Active, not recruiting · Age range: 12 Months to 21 Years"
+"meta": "NCT03155620 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT02867592",
@@ -887,7 +1124,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "30 Years",
-"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years"
+"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04478292",
@@ -906,7 +1152,17 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT04478292 · Study recruiting · Age range: up to 18 Years"
+"meta": "NCT04478292 · Study recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "pmid:43058500",
@@ -935,7 +1191,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13786673"
+"pmc": "PMC13786673",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
 }
 },
 {
@@ -959,7 +1231,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04928677 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04928677 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT03959800",
@@ -979,7 +1259,16 @@
 ],
 "minAge": "0 Years",
 "maxAge": "99 Years",
-"meta": "NCT03959800 · Study recruiting · Age range: 0 Years to 99 Years"
+"meta": "NCT03959800 · Study recruiting · Age range: 0 Years to 99 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04634357",
@@ -999,7 +1288,17 @@
 ],
 "minAge": "1 Year",
 "maxAge": "21 Years",
-"meta": "NCT04634357 · Study recruiting · Age range: 1 Year to 21 Years"
+"meta": "NCT04634357 · Study recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04901702",
@@ -1025,7 +1324,16 @@
 ],
 "minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years"
+"meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04897321",
@@ -1044,7 +1352,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT04308330",
@@ -1063,7 +1380,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "30 Years",
-"meta": "NCT04308330 · Study recruiting · Age range: 1 Year to 30 Years"
+"meta": "NCT04308330 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT05556642",
@@ -1083,7 +1409,18 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT05556642 · Study recruiting · Age range: check registry"
+"meta": "NCT05556642 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"condition:hepatoblastoma",
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT01804634",
@@ -1103,7 +1440,15 @@
 ],
 "minAge": "1 Year",
 "maxAge": "50 Years",
-"meta": "NCT01804634 · Study recruiting · Age range: 1 Year to 50 Years"
+"meta": "NCT01804634 · Study recruiting · Age range: 1 Year to 50 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07148050",
@@ -1122,7 +1467,16 @@
 ],
 "minAge": "1 Year",
 "maxAge": "26 Years",
-"meta": "NCT07148050 · Study recruiting · Age range: 1 Year to 26 Years"
+"meta": "NCT07148050 · Study recruiting · Age range: 1 Year to 26 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07300449",
@@ -1141,7 +1495,17 @@
 ],
 "minAge": "",
 "maxAge": "18 Years",
-"meta": "NCT07300449 · Study recruiting · Age range: up to 18 Years"
+"meta": "NCT07300449 · Study recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 },
 {
 "id": "nct:NCT07188311",
@@ -1160,7 +1524,17 @@
 ],
 "minAge": "2 Years",
 "maxAge": "18 Years",
-"meta": "NCT07188311 · Study recruiting · Age range: 2 Years to 18 Years"
+"meta": "NCT07188311 · Study recruiting · Age range: 2 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"condition:hepatoblastoma",
+"mesh:Hepatoblastoma"
+]
+}
 }
 ]
 }

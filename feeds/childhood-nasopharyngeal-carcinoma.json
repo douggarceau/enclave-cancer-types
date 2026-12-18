@@ -1,6 +1,7 @@
 {
 "name": "Childhood Nasopharyngeal Carcinoma",
-"updated": "2026-12-18T10:21Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT07999615",
@@ -20,7 +21,17 @@
 ],
 "minAge": "16 Years",
 "maxAge": "65 Years",
-"meta": "NCT07999615 · Not yet recruiting · Age range: 16 Years to 65 Years"
+"meta": "NCT07999615 · Not yet recruiting · Age range: 16 Years to 65 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "pmid:43162046",
@@ -49,7 +60,22 @@
 "pmid": "43162046"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric nasopharyngeal carcinoma",
+"keyword:pediatric nasopharyngeal carcinoma"
+]
 }
 },
 {
@@ -110,7 +136,18 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT06064097 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT06064097 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07267338",
@@ -130,27 +167,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT07267338 · Active, not recruiting · Age range: check registry"
-},
-{
-"id": "nct:NCT00963326",
-"kind": "trial",
-"title": "Study of Blood and Tissue Samples From Patients With Larynx Cancer, Pharynx Cancer, or Oral Cavity Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00963326",
-"date": "2026-09-17",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "120 Years",
-"meta": "NCT00963326 · Completed · Age range: 15 Years to 120 Years"
+"meta": "NCT07267338 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"condition:nasopharyngeal carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07741110",
@@ -168,35 +193,17 @@
 ],
 "minAge": "15 Years",
 "maxAge": "",
-"meta": "NCT07741110 · Completed · Age range: 15 Years or older"
-},
-{
-"id": "nct:NCT06457503",
-"kind": "trial",
-"title": "A Study of Toripalimab in Combination With Cisplatin and Gemcitabine in Participants With Recurrent Metastatic Nasopharyngeal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06457503",
-"date": "2026-07-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|California",
-"United States|Georgia",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Wisconsin",
-"Canada|Canada"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT06457503 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT07741110 · Completed · Age range: 15 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07584499",
@@ -215,7 +222,16 @@
 ],
 "minAge": "2 Years",
 "maxAge": "18 Years",
-"meta": "NCT07584499 · Study recruiting · Age range: 2 Years to 18 Years"
+"meta": "NCT07584499 · Study recruiting · Age range: 2 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT02287311",
@@ -235,7 +251,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02287311 · Active, not recruiting · Age range: check registry"
+"meta": "NCT02287311 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT02065362",
@@ -255,7 +280,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT02065362 · Active, not recruiting · Age range: check registry"
+"meta": "NCT02065362 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07198802",
@@ -273,27 +308,17 @@
 ],
 "minAge": "15 Years",
 "maxAge": "75 Years",
-"meta": "NCT07198802 · Not yet recruiting · Age range: 15 Years to 75 Years"
-},
-{
-"id": "nct:NCT05305131",
-"kind": "trial",
-"title": "Randomised Trial of Induction Gemcitabine and Cisplatin Versus Gemcitabine, Cisplatin, Pembrolizumab and Bevacizumab (GPPB) in Nasopharyngeal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05305131",
-"date": "2025-09-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Singapore|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "21 Months",
-"maxAge": "99 Years",
-"meta": "NCT05305131 · Study recruiting · Age range: 21 Months to 99 Years"
+"meta": "NCT07198802 · Not yet recruiting · Age range: 15 Years to 75 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT07072143",
@@ -312,7 +337,16 @@
 ],
 "minAge": "0 Years",
 "maxAge": "18 Years",
-"meta": "NCT07072143 · Study recruiting · Age range: 0 Years to 18 Years"
+"meta": "NCT07072143 · Study recruiting · Age range: 0 Years to 18 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06831357",
@@ -332,7 +366,15 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06831357 · Study recruiting · Age range: check registry"
+"meta": "NCT06831357 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06829147",
@@ -352,7 +394,16 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06829147 · Study recruiting · Age range: check registry"
+"meta": "NCT06829147 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06445088",
@@ -374,7 +425,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT06445088 · Study recruiting · Age range: check registry"
+"meta": "NCT06445088 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 },
 {
 "id": "nct:NCT06019130",
@@ -394,7 +455,17 @@
 ],
 "minAge": "3 Years",
 "maxAge": "",
-"meta": "NCT06019130 · Study recruiting · Age range: 3 Years or older"
+"meta": "NCT06019130 · Study recruiting · Age range: 3 Years or older · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"condition:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+}
 }
 ]
 }

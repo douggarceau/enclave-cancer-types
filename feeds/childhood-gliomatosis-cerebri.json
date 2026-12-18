@@ -1,6 +1,7 @@
 {
 "name": "Childhood Gliomatosis Cerebri",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:42832820",
@@ -30,7 +31,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13635757"
+"pmc": "PMC13635757",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -60,7 +77,23 @@
 "pmid": "40314840"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -91,7 +124,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11575044"
+"pmc": "PMC11575044",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -122,7 +171,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC11376460"
+"pmc": "PMC11376460",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -142,7 +207,16 @@
 "minAge": "3 Years",
 "maxAge": "17 Years",
 "meta": "NCT03243461 · Status unknown · Age range: 3 Years to 17 Years · Registered condition: Gliomatosis Cerebri",
-"matchedCondition": "Gliomatosis Cerebri"
+"matchedCondition": "Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"condition:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT00879437",
@@ -163,7 +237,16 @@
 "minAge": "3 Years",
 "maxAge": "21 Years",
 "meta": "NCT00879437 · Completed · Age range: 3 Years to 21 Years · Registered condition: Gliomatosis Cerebri",
-"matchedCondition": "Gliomatosis Cerebri"
+"matchedCondition": "Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"condition:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02255461",
@@ -192,7 +275,15 @@
 "minAge": "4 Years",
 "maxAge": "21 Years",
 "meta": "NCT02255461 · Terminated · Age range: 4 Years to 21 Years · Registered condition: Recurrent Childhood Gliomatosis Cerebri",
-"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri"
+"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02758366",
@@ -212,7 +303,16 @@
 "minAge": "3 Years",
 "maxAge": "30 Years",
 "meta": "NCT02758366 · Terminated · Age range: 3 Years to 30 Years · Registered condition: Gliomatosis Cerebri",
-"matchedCondition": "Gliomatosis Cerebri"
+"matchedCondition": "Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"condition:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:33222957",
@@ -243,6 +343,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -276,6 +391,21 @@
 "pt": [
 "Case Reports",
 "Letter"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -308,6 +438,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -339,7 +485,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC8018049"
+"pmc": "PMC8018049",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -370,6 +532,22 @@
 "pt": [
 "Meta-Analysis",
 "Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -401,7 +579,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC6519760"
+"pmc": "PMC6519760",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -431,7 +625,23 @@
 "pmid": "29464663"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -462,6 +672,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -491,7 +716,24 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC5545748"
+"pmc": "PMC5545748",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"keyword:gliomatosis cerebri",
+"keyword:gliomatosis cerebri"
+]
 }
 },
 {
@@ -523,6 +765,21 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -544,7 +801,15 @@
 "minAge": "6 Months",
 "maxAge": "29 Years",
 "meta": "NCT02194452 · Withdrawn · Age range: 6 Months to 29 Years · Registered condition: Recurrent Childhood Gliomatosis Cerebri",
-"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri"
+"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:28421462",
@@ -572,6 +837,21 @@
 "x": {
 "pt": [
 "Letter"
+],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomatosis cerebri",
+"title:verified diagnosis pattern"
 ]
 }
 },
@@ -594,7 +874,15 @@
 "minAge": "16 Years",
 "maxAge": "",
 "meta": "NCT02175745 · Terminated · Age range: 16 Years or older · Registered condition: Recurrent Childhood Gliomatosis Cerebri",
-"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri"
+"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT02031965",
@@ -614,7 +902,16 @@
 "minAge": "12 Years",
 "maxAge": "21 Years",
 "meta": "NCT02031965 · Terminated · Age range: 12 Years to 21 Years · Registered condition: Recurrent Childhood Gliomatosis Cerebri",
-"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri"
+"matchedCondition": "Recurrent Childhood Gliomatosis Cerebri",
+"cls": {
+"v": "0.10.0",
+"ncit": "C114969",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood gliomatosis cerebri",
+"title:verified diagnosis pattern"
+]
+}
 }
 ]
 }

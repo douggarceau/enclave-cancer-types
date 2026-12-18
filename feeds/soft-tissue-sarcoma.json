@@ -1,6 +1,7 @@
 {
 "name": "Soft Tissue Sarcoma",
-"updated": "2026-12-18T10:22Z",
+"updated": "2026-12-18T11:23Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "nct:NCT08001266",
@@ -19,7 +20,17 @@
 ],
 "minAge": "19 Years",
 "maxAge": "",
-"meta": "NCT08001266 · Study recruiting · Age range: 19 Years or older"
+"meta": "NCT08001266 · Study recruiting · Age range: 19 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT08001149",
@@ -38,26 +49,16 @@
 ],
 "minAge": "19 Years",
 "maxAge": "",
-"meta": "NCT08001149 · Study recruiting · Age range: 19 Years or older"
-},
-{
-"id": "nct:NCT08000330",
-"kind": "trial",
-"title": "Zanzalintinib for Osteosarcoma",
-"url": "https://clinicaltrials.gov/study/NCT08000330",
-"date": "2026-12-17",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Connecticut"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08000330 · Not yet recruiting · Age range: 18 Years or older"
+"meta": "NCT08001149 · Study recruiting · Age range: 19 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06422806",
@@ -117,7 +118,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06422806 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06422806 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"condition:soft tissue sarcoma",
+"condition:soft tissue sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05109494",
@@ -136,7 +146,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05109494 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT05109494 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcomas",
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT04094610",
@@ -186,93 +206,15 @@
 ],
 "minAge": "",
 "maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years"
-},
-{
-"id": "nct:NCT06029218",
-"kind": "trial",
-"title": "Analysis of the Toxicity and Efficacy of Daily 1 vs 2 Beam Proton Therapy",
-"url": "https://clinicaltrials.gov/study/NCT06029218",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06029218 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT05691478",
-"kind": "trial",
-"title": "A Study to Test the Addition of the Drug Cabozantinib to Chemotherapy in Patients With Newly Diagnosed Osteosarcoma",
-"url": "https://clinicaltrials.gov/study/NCT05691478",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois",
-"United States|Indiana",
-"United States|Missouri",
-"United States|New York",
-"United States|Rhode Island",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"New Zealand|Auckland",
-"New Zealand|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "40 Years",
-"meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years"
-},
-{
-"id": "nct:NCT00180947",
-"kind": "trial",
-"title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
-"url": "https://clinicaltrials.gov/study/NCT00180947",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years"
-},
-{
-"id": "nct:NCT00162721",
-"kind": "trial",
-"title": "The Addition of Polychemotherapy to Adjuvant Radiotherapy in the Treatment of Non-metastatic Uterine Sarcomas",
-"url": "https://clinicaltrials.gov/study/NCT00162721",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "65 Years",
-"meta": "NCT00162721 · Terminated · Age range: 18 Years to 65 Years"
+"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "pmid:43192377",
@@ -301,7 +243,22 @@
 "pmid": "43192377"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"keyword:soft tissue sarcoma"
+]
 }
 },
 {
@@ -331,222 +288,22 @@
 "pmid": "43190791"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
 }
 },
-{
-"id": "nct:NCT06751355",
-"kind": "trial",
-"title": "Precision Imaging to Evaluate Kaposi Sarcoma (PRIME-KS): A Device Feasibility Trial",
-"url": "https://clinicaltrials.gov/study/NCT06751355",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Missouri"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06751355 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06345729",
-"kind": "trial",
-"title": "A Study of Calderasib (MK-1084) Plus Pembrolizumab (MK-3475) in Participants With KRAS G12C Mutant Non-small Cell Lung Cancer (NSCLC) With Programmed Cell Death Ligand 1 (PD-L1) Tumor Proportion Score (TPS) ≥50% (MK-1084-004/KANDLELIT-004)",
-"url": "https://clinicaltrials.gov/study/NCT06345729",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Illinois",
-"United States|Missouri",
-"United States|Montana",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Wisconsin",
-"Argentina|Buenos Aires",
-"Argentina|Río Negro Province",
-"Argentina|Santa Fe Province",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Austria|Styria",
-"Austria|",
-"Brazil|Minas Gerais",
-"Brazil|Pernambuco",
-"Brazil|Rio Grande do Norte",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"Brazil|",
-"Bulgaria|Pazardzhik",
-"Bulgaria|",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Chile|Maule Region",
-"Chile|Region M. de Santiago",
-"Colombia|Cesar Department",
-"Colombia|Cundinamarca",
-"Colombia|Risaralda Department",
-"Colombia|Valle del Cauca Department",
-"Costa Rica|",
-"France|Alpes-Maritimes",
-"France|Bourgogne-Franche-Comté",
-"France|Finistere",
-"France|Gard",
-"France|Nord",
-"France|Puy-de-Dome",
-"France|Vaucluse",
-"France|Île-de-France Region",
-"Georgia|Adjara",
-"Georgia|Imereti",
-"Georgia|",
-"Germany|Baden-Wurttemberg",
-"Germany|Mecklenburg-Vorpommern",
-"Germany|North Rhine-Westphalia",
-"Greece|Achaia",
-"Greece|Attica",
-"Greece|Thessaly",
-"Greece|",
-"India|Maharashtra",
-"Italy|Campania",
-"Italy|Emilia-Romagna",
-"Italy|Friuli Venezia Giulia",
-"Italy|Lazio",
-"Italy|Lombardy",
-"Italy|Napoli",
-"Italy|Roma",
-"Italy|Tuscany",
-"Italy|",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Ehime",
-"Japan|Fukuoka",
-"Japan|Gunma",
-"Japan|Hokkaido",
-"Japan|Ishikawa-ken",
-"Japan|Kanagawa",
-"Japan|Mie-ken",
-"Japan|Miyagi",
-"Japan|Osaka",
-"Japan|Saitama",
-"Japan|Tokyo",
-"Japan|",
-"Mexico|Mexico City",
-"Mexico|Nuevo León",
-"Mexico|",
-"Netherlands|Gelderland",
-"Netherlands|Overijssel",
-"Netherlands|",
-"New Zealand|",
-"Peru|",
-"Philippines|National Capital Region",
-"Poland|Lublin Voivodeship",
-"Poland|Podkarpackie Voivodeship",
-"Poland|Warmian-Masurian Voivodeship",
-"Romania|Bucharest",
-"Romania|Dolj",
-"Romania|Timiș County",
-"Romania|",
-"Serbia|Beograd",
-"South Korea|Incheon",
-"South Korea|Kyonggi-do",
-"South Korea|Kyongsangnam-do",
-"South Korea|Taegu-Kwangyokshi",
-"South Korea|Taejon-Kwangyokshi",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Las Palmas",
-"Spain|Madrid, Comunidad de",
-"Spain|Malaga",
-"Spain|",
-"Turkey (Türkiye)|İzmir",
-"Turkey (Türkiye)|",
-"Ukraine|Chernivetska Oblast",
-"Ukraine|Ivano-Frankivsk Oblast",
-"Ukraine|Kirovohrad Oblast",
-"Ukraine|Kyivska Oblast",
-"Ukraine|Lviv Oblast",
-"Ukraine|Rivne Oblast",
-"Ukraine|Vinnytsia Oblast",
-"Ukraine|Volyn Oblast",
-"United Kingdom|Buckinghamshire",
-"United Kingdom|Devon"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06345729 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT06066138",
-"kind": "trial",
-"title": "A Study of Therapeutic Drug Monitoring-Based Atezolizumab Dosing",
-"url": "https://clinicaltrials.gov/study/NCT06066138",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years"
-},
-{
-"id": "nct:NCT05907759",
-"kind": "trial",
-"title": "Daratumumab for Relapsed/Refractory Primary Effusion Lymphoma, Plasmablastic Lymphoma, and Multicentric Castleman Disease",
-"url": "https://clinicaltrials.gov/study/NCT05907759",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05907759 · Study recruiting · Age range: 18 Years to 120 Years"
-},
-{
-"id": "nct:NCT00006518",
-"kind": "trial",
-"title": "Specimen Collections From Participants With HIV Infection, KSHV Infection, Viral-Related Pre-malignant Lesions and Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00006518",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT00006518 · Study recruiting · Age range: 18 Years to 120 Years"
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft-tissue sarcomas"
+]
+}
 },
 {
 "id": "pmid:43184847",
@@ -574,7 +331,22 @@
 "pt": [
 "Review"
 ],
-"pmc": "PMC13870037"
+"pmc": "PMC13870037",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
 }
 },
 {
@@ -601,6 +373,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
 ]
 }
 },
@@ -623,96 +409,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older"
-},
-{
-"id": "nct:NCT07629960",
-"kind": "trial",
-"title": "A First-in-Human Trial of BLU-924 (SAR449336) in Advanced Solid Tumors Harboring KRAS Mutations",
-"url": "https://clinicaltrials.gov/study/NCT07629960",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT07297667",
-"kind": "trial",
-"title": "GCAR1, Chimeric Antigen Receptor (CAR) T-CELL Therapy for Relapsed/Refractory GPNMB-Expressing Solid Tumours",
-"url": "https://clinicaltrials.gov/study/NCT07297667",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "",
-"meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older"
-},
-{
-"id": "nct:NCT06884618",
-"kind": "trial",
-"title": "A Study to Evaluate the Safety, Tolerability, Pharmacokinetics (PK) and Preliminary Clinical Activity of RO7673396 in Participants With Advanced Solid Tumors Harboring Rat Sarcoma Viral Oncogene Homolog (RAS) Mutation(s)",
-"url": "https://clinicaltrials.gov/study/NCT06884618",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Belgium|",
-"Canada|Ontario",
-"China|Guangdong",
-"China|",
-"Denmark|",
-"France|Haute-Garonne",
-"France|Val-de-Marne",
-"Germany|",
-"Hong Kong|",
-"Netherlands|North Holland",
-"New Zealand|",
-"Singapore|",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"United Kingdom|West Midlands",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06884618 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT06500065",
@@ -731,7 +438,17 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06500065 · Study recruiting · Age range: 18 Years or older"
+"meta": "NCT06500065 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcomas",
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "nct:NCT05926700",
@@ -750,26 +467,16 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT05926700 · Study recruiting · Age range: 18 Years or older"
-},
-{
-"id": "nct:NCT04941274",
-"kind": "trial",
-"title": "Abemaciclib in Patients With HIV-associated and HIV-negative Kaposi Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT04941274",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT04941274 · Study recruiting · Age range: 18 Years to 99 Years"
+"meta": "NCT05926700 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"condition:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "pmid:43179691",
@@ -799,7 +506,22 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejso.2026.113288"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma",
+"abstract:soft tissue sarcoma"
+]
 }
 },
 {
@@ -830,7 +552,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852870"
+"pmc": "PMC13852870",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft-tissue sarcoma"
+]
 }
 },
 {
@@ -861,7 +597,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13852788"
+"pmc": "PMC13852788",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
+]
 }
 },
 {
@@ -892,46 +642,24 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13853784"
+"pmc": "PMC13853784",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
 }
 },
-{
-"id": "nct:NCT07261657",
-"kind": "trial",
-"title": "N-803 in Patients With Progressive Synovial Sarcoma and Myxoid/Round Cell Liposarcoma Previously Treated With Adoptive Cellular Therapy",
-"url": "https://clinicaltrials.gov/study/NCT07261657",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT07261657 · Study recruiting · Age range: 18 Years to 80 Years"
-},
-{
-"id": "nct:NCT03300830",
-"kind": "trial",
-"title": "Molecular Characterization of Viral-associated Tumors, Tumors Occurring in the Setting of HIV or Other Immune Disorders and Castleman Disease",
-"url": "https://clinicaltrials.gov/study/NCT03300830",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03300830 · Study recruiting · Age range: 18 Years or older"
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
+}
 },
 {
 "id": "pmid:43166638",
@@ -960,7 +688,21 @@
 "pmid": "43166638"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcomas"
+]
 }
 },
 {
@@ -991,7 +733,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1007/s00104-026-02623-w"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma"
+]
 }
 },
 {
@@ -1014,7 +770,21 @@
 "pmid": "43164149"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
+]
 }
 },
 {
@@ -1042,7 +812,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13856893"
+"pmc": "PMC13856893",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
+]
 }
 },
 {
@@ -1072,7 +858,21 @@
 "pmid": "43150678"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
+]
 }
 },
 {
@@ -1100,7 +900,21 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/oncolo/oyag484"
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
+]
 }
 },
 {
@@ -1130,7 +944,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13830921"
+"pmc": "PMC13830921",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft-tissue sarcoma"
+]
 }
 },
 {
@@ -1158,6 +986,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1190,6 +1032,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"keyword:soft tissue-sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1219,6 +1077,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1250,6 +1123,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1280,6 +1168,20 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:soft tissue sarcoma"
 ]
 }
 },
@@ -1308,6 +1210,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1336,6 +1253,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcomas",
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1368,6 +1301,21 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 },
@@ -1397,6 +1345,22 @@
 "x": {
 "pt": [
 "Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcomas",
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
 ]
 }
 }

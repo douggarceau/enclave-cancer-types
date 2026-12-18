@@ -1,6 +1,7 @@
 {
 "name": "Childhood Adrenal Tumors",
-"updated": "2026-12-18T10:20Z",
+"updated": "2026-12-18T11:22Z",
+"registry": "0.10.0",
 "items": [
 {
 "id": "pmid:43195686",
@@ -32,7 +33,20 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13871446"
+"pmc": "PMC13871446",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -53,7 +67,16 @@
 ],
 "minAge": "3 Years",
 "maxAge": "70 Years",
-"meta": "NCT00005927 · Completed · Age range: 3 Years to 70 Years"
+"meta": "NCT00005927 · Completed · Age range: 3 Years to 70 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenal gland neoplasm",
+"mesh:Adrenal Gland Neoplasms",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT06900595",
@@ -94,7 +117,17 @@
 ],
 "minAge": "12 Years",
 "maxAge": "",
-"meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older"
+"meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical cancer",
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortical carcinoma",
+"condition:adrenal cortical carcinoma"
+]
+}
 },
 {
 "id": "pmid:43123604",
@@ -123,7 +156,23 @@
 "pmid": "43123604"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -154,7 +203,21 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13759524"
+"pmc": "PMC13759524",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumors",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -176,7 +239,15 @@
 "minAge": "4 Years",
 "maxAge": "",
 "meta": "NCT01005654 · Study recruiting · Age range: 4 Years or older · Registered condition: Adrenal Neoplasm",
-"matchedCondition": "Adrenal Neoplasm"
+"matchedCondition": "Adrenal Neoplasm",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Adrenal Gland Neoplasms",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42736301",
@@ -206,7 +277,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13575229"
+"pmc": "PMC13575229",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -239,7 +326,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13688359"
+"pmc": "PMC13688359",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumor",
+"keyword:adrenocortical tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -260,7 +362,17 @@
 ],
 "minAge": "",
 "maxAge": "",
-"meta": "NCT00453674 · Study recruiting · Age range: check registry"
+"meta": "NCT00453674 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma"
+]
+}
 },
 {
 "id": "pmid:42564057",
@@ -292,7 +404,22 @@
 "pt": [
 "Case Reports"
 ],
-"pmc": "PMC13441778"
+"pmc": "PMC13441778",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumor",
+"keyword:adrenocortical tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -320,7 +447,22 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13638925"
+"pmc": "PMC13638925",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenal tumor",
+"keyword:adrenal tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -351,7 +493,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
 "oa": "https://doi.org/10.1093/ejendo/lvag086"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumors",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -382,7 +540,23 @@
 },
 "x": {
 "pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
 "oa": "https://doi.org/10.1016/j.ejso.2026.111986"
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumors",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical tumor"
+]
 }
 },
 {
@@ -412,7 +586,23 @@
 "pmid": "42324800"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical cancer",
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -434,7 +624,17 @@
 "minAge": "",
 "maxAge": "",
 "meta": "NCT03050268 · Study recruiting · Age range: check registry · Registered condition: Adrenocortical Carcinoma",
-"matchedCondition": "Adrenocortical Carcinoma"
+"matchedCondition": "Adrenocortical Carcinoma",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical carcinoma",
+"condition:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42281905",
@@ -464,7 +664,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13250649"
+"pmc": "PMC13250649",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical tumor",
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -495,7 +711,23 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13482471"
+"pmc": "PMC13482471",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -517,7 +749,16 @@
 "minAge": "3 Years",
 "maxAge": "",
 "meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older · Registered condition: Adrenal Tumours",
-"matchedCondition": "Adrenal Tumours"
+"matchedCondition": "Adrenal Tumours",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenal tumors",
+"mesh:Adrenal Gland Neoplasms",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:42201467",
@@ -547,7 +788,20 @@
 },
 "x": {
 "pt": [],
-"pmc": "PMC13396299"
+"pmc": "PMC13396299",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:verified diagnosis pattern"
+]
 }
 },
 {
@@ -568,7 +822,16 @@
 ],
 "minAge": "",
 "maxAge": "21 Years",
-"meta": "NCT00700414 · Study recruiting · Age range: up to 21 Years"
+"meta": "NCT00700414 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumor",
+"condition:adrenocortical tumor",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "nct:NCT04897321",
@@ -588,7 +851,15 @@
 "minAge": "",
 "maxAge": "21 Years",
 "meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years · Registered condition: Adrenocortical Cancer",
-"matchedCondition": "Adrenocortical Cancer"
+"matchedCondition": "Adrenocortical Cancer",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical cancer",
+"title:verified diagnosis pattern"
+]
+}
 },
 {
 "id": "pmid:41886317",
@@ -614,7 +885,23 @@
 "pmid": "41886317"
 },
 "x": {
-"pt": []
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma"
+]
 }
 },
 {
@@ -646,6 +933,22 @@
 "x": {
 "pt": [
 "Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenal cortical carcinoma",
+"keyword:adrenal tumor"
 ]
 }
 },
@@ -667,7 +970,15 @@
 "minAge": "0 Years",
 "maxAge": "18 Years",
 "meta": "NCT07072143 · Study recruiting · Age range: 0 Years to 18 Years · Registered condition: Adrenocortical Tumor",
-"matchedCondition": "Adrenocortical Tumor"
+"matchedCondition": "Adrenocortical Tumor",
+"cls": {
+"v": "0.10.0",
+"rule": "specific-mention",
+"evidence": [
+"condition:adrenocortical tumor",
+"title:verified diagnosis pattern"
+]
+}
 }
 ]
 }
