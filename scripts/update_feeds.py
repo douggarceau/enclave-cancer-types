@@ -1104,8 +1104,41 @@ def build_top5():
     return len(picks[:5])
 
 
+def build_patient_index():
+    """Short description of each cancer type for the For Patients list."""
+    import re
+    out = {}
+    gl = {}
+    for t in TYPES:
+        base = re.sub(r"\s*\([^)]*\)", "", t["n"])
+        base = re.sub(r"^(Rare |Relapsed )?Childhood ", "", base).strip().lower()
+        g = os.path.join(FEEDS, "glossary", (base[:1] or "_") + ".json")
+        if g not in gl:
+            gl[g] = json.load(open(g, encoding="utf-8")) if os.path.exists(g) else {}
+        d = (gl[g].get(base) or {}).get("d", "")
+        if not d:
+            pp = os.path.join(FEEDS, "patient", t["k"] + ".json")
+            rec = json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else {}
+            paras = ((rec.get("gen") or {}).get("paras") or []) + (((rec.get("mlp") or {}).get("summary")) or [])
+            for x in paras:
+                x = re.sub(r"^[^?]{5,90}\?(?=[A-Z])", "", x)
+                if not x.startswith("• ") and not x.endswith("?") and len(x) > 60:
+                    d = x
+                    break
+        if d:
+            parts = re.split(r"(?<=[.!?])\s+", d)
+            short = ""
+            for sp in parts:
+                if len(short) + len(sp) > 260 and short:
+                    break
+                short = (short + " " + sp).strip()
+            out[t["k"]] = short
+    json.dump({"updated": _now(), "items": out}, open(os.path.join(FEEDS, "_patient_index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out)
+
+
 STEPS = [("Paper details (papers, open-access lookups, retracted)", "build_paperinfo"), ("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
-         ("NCI summaries matched", "build_pdq"), ("Plain-language summaries fetched", "build_patient"),
+         ("NCI summaries matched", "build_pdq"), ("Plain-language summaries fetched", "build_patient"), ("Patient list descriptions", "build_patient_index"),
          ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Key numbers (SEER) matched", "build_seer"), ("Expert lists built", "build_experts"), ("Today's top five", "build_top5"), ("Glossary terms, new lookups", "build_glossary"), ("News reader feeds", "build_rss")]
 
 
