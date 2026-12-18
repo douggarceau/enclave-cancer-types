@@ -10,13 +10,13 @@ Summary: 20 operational, 1 built and tested; nothing to verify yet, 1 partial, 2
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
 - **How:** scripts/registry.py builds data/registry/diseases.json: NCIt concept per diagnosis from the NCI EVS API, versioned; every published record carries the registry version and NCIt code (cls).
 - **Tests:** scripts/test_controls.py RegistryBuild
-- **Limits:** Codes exist only after the first live registry build. Unresolved diagnoses stay quarantined with no codes. First live build (registry 0.10.0) verified NCIt codes for 132 of 151 diagnoses; 19 stayed quarantined without codes.
+- **Limits:** Codes exist only after a live registry build. Registry 0.11.0 (2026-12-18): NCIt codes verified for 148 of 151 diagnoses, MeSH for 137, ICD-O-3 morphology for 86, ICD-10-CM for 18 (only where NCIt declares the map). Three diagnoses stay quarantined without codes: thalamic and hypothalamic astrocytoma, white blood cell disorders, gestational trophoblastic disease.
 
 ### 2. Cross-validation between terminology systems
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
 - **How:** Registry build rejects retired concepts, adult/childhood population mismatches, a concept shared with an exclusive sibling, and ICD-O-3 morphology outside the expected family; records MeSH-NCIt shared terms; confirms each ICD-10-CM code in the current table.
 - **Tests:** test_controls.RegistryBuild
-- **Limits:** Morphology families are checked for 55 histology-defined diagnoses. In production it rejected a retired NCIt concept (mesothelioma) and left unresolved names quarantined.
+- **Limits:** Morphology families are checked for 55 histology-defined diagnoses. In production it rejected a retired NCIt concept for mesothelioma and resolved the active one instead.
 
 ### 3. Cancer subtype protection
 - **Status:** operational (verified in the production run 2026-12-18 11:33 UTC)
