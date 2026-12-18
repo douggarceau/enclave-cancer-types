@@ -41,6 +41,12 @@ ul{list-style:none;margin:0;padding:0}
 .gpanel li em{font-style:normal;font-weight:700;color:#ffc65c}
 .gpanel .pbtn{background:#fff;color:var(--navy);border-color:#fff}.gpanel .pbtn:hover{background:var(--navy);color:#fff}
 .gpanel .gcount{font-weight:700;color:#fff}
+.top5{margin:0 0 50px}.top5 ol{list-style:none;margin:0;padding:0;counter-reset:t5;border-top:1px solid var(--line)}
+.top5 li{counter-increment:t5;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
+.top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#00629b;font-weight:300}
+.top5 li i{display:block;font-style:normal;font-size:13px;line-height:18px;text-transform:uppercase;letter-spacing:.5px;color:#555;font-weight:700}
+.top5 li a{font-size:19px;line-height:27px}.top5 li span{display:block;font-size:14px;line-height:20px;margin-top:2px}
+html.dark .top5 li i{color:#c9d6df}
 @media(max-width:600px){.gpanel .gin{padding:24px 18px}.gpanel h2{font-size:30px;line-height:36px}}
 html.hc body,html.hc main,html.hc .mid,html.hc .alert,html.hc .cta,html.hc .half,html.hc .foot,html.hc .base,html.hc .qbar,html.hc .gray,html.hc .box{background:#fff!important}
 html.hc *:not(svg):not(path):not(rect){color:#000!important;border-color:#000!important;box-shadow:none!important;text-shadow:none!important}
@@ -221,6 +227,23 @@ h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;ba
 @media(max-width:700px){.hero h1{font-size:26px;line-height:32px;padding:8px 16px 8px 20px}}
 @media(max-width:600px){h2.sec{font-size:30px;line-height:36px}}
 
+.ptags{margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.ptag{display:inline-block;font-style:normal;font-size:12px;line-height:18px;padding:0 7px;border:1px solid #8a8a8a;border-radius:4px;color:#333;background:#fff}
+.ptag.top{border-color:#00629b;color:#00629b;font-weight:700}
+.ptag.warn{background:#1a1a1a;border-color:#1a1a1a;color:#fff;font-weight:700}
+.ptag.warn::before{content:"\26A0\FE0E  "}
+.pfil{display:flex;flex-wrap:wrap;gap:8px 24px;margin:8px 0 0}
+.jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 6px;font-size:16px;line-height:24px}.jump span{font-weight:700}
+.kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:8px 0 4px}
+.kn div{border:.5px solid var(--line);border-top:4px solid #00629b;padding:12px 14px}
+.kn b{display:block;font-size:26px;line-height:32px;font-weight:400;color:#00629b}.kn span{display:block;font-size:14px;line-height:20px}
+.exl{list-style:none;margin:8px 0 0;padding:0;counter-reset:ex}
+.exl li{border-bottom:1px solid var(--line);padding:14px 0 14px 44px;position:relative;counter-increment:ex}
+.exl li::before{content:counter(ex);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#00629b;color:#fff;text-align:center;font:700 15px/30px inherit}
+.exl b{font-size:19px;line-height:26px;font-weight:400;color:#1a1a1a}.exl span{display:block;font-size:15px;line-height:22px}
+.exl .acts{padding:6px 0 0}
+html.dark .ptag{background:#0b2233;color:#fff;border-color:#9fb3c2}html.dark .kn b{color:#7cc4ff}
+html.hc .ptag{background:#fff!important;color:#000!important;border-color:#000!important}html.hc .ptag.warn{background:#000!important;color:#fff!important}
 .newtag{display:inline-block;font-style:normal;font-weight:700;background:#ffa300;color:#1a1a1a;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px}
 
 .feed .it{border-bottom:1px solid var(--line)}
@@ -522,6 +545,10 @@ if(gl)fetch("feeds/_grants.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promi
   document.getElementById("gpCount").textContent=open.length+" open now, "+n30+" closing in the next 30 days.";
   if(soon.length)gl.innerHTML=soon.slice(0,4).map(g=>'<li><a href="grants.html#g'+esc(g.id)+'">'+esc(g.title)+'</a><span><em>Closes '+fmt(g.close)+'</em> · '+days(g.close)+' days left · '+esc(g.agency)+'</span></li>').join("");
 }).catch(()=>{});
+const t5=document.getElementById("t5list");
+if(t5)fetch("feeds/_top5.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(f=>{const it=f.items||[];if(!it.length)return;
+  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="type.html?t='+encodeURIComponent(x.type.k)+'">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
+  document.getElementById("top5").hidden=false;}).catch(()=>{});
 if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
   const n=cs.filter(c=>c.start&&c.end>=today).sort((a,b)=>a.start<b.start?-1:1)[0];
   if(n)nc.textContent="Next: "+n.n+", "+fmt(n.start)+(n.end!==n.start?" to "+fmt(n.end):"")+".";
@@ -623,11 +650,32 @@ function risText(i){const c=i.c||{},pm=String(i.id).replace(/^pmid:/,""),L=["TY 
 /* rows shared by the news feeds */
 const STATUS_OPEN=["Recruiting","Enrolling by invitation"];
 const isOpen=i=>i.st?["RECRUITING","ENROLLING_BY_INVITATION"].includes(i.st):STATUS_OPEN.includes(String(i.meta||"").split(" · ")[1]);
+const TOPJ=new Set(["n engl j med","lancet","lancet oncol","lancet haematol","lancet child adolesc health","jama","jama oncol","jama pediatr","bmj","nature","science","cell","nat med","nat cancer","nat rev clin oncol","nat rev cancer","cancer cell","cancer discov","j clin oncol","ann oncol","blood","j natl cancer inst","clin cancer res","cancer res","leukemia","neuro oncol","acta neuropathol","sci transl med","ca cancer j clin","j hematol oncol","eur urol","j thorac oncol","gastroenterology","gut","haematologica","lancet gastroenterol hepatol","lancet respir med","nat genet","immunity","cancer"]);
+const isTop=i=>i.kind==="paper"&&TOPJ.has(String((i.c||{}).j||"").replace(/\./g,"").trim().toLowerCase());
+const freeUrl=i=>{const x=i.x||{};if(x.pmc&&(!x.emb||x.emb<=TODAY))return "https://pmc.ncbi.nlm.nih.gov/articles/"+x.pmc+"/";return x.oa||"";};
+const isPre=i=>((i.x||{}).pt||[]).includes("Preprint");
+const STUDY=[["Practice Guideline","Practice guideline"],["Guideline","Guideline"],["Meta-Analysis","Meta-analysis"],["Systematic Review","Systematic review"],["Randomized Controlled Trial","Randomized controlled trial"],["Clinical Trial, Phase III","Phase 3 trial"],["Clinical Trial, Phase II","Phase 2 trial"],["Clinical Trial, Phase I","Phase 1 trial"],["Clinical Trial","Clinical trial"],["Review","Review"],["Case Reports","Case report"]];
+function ptags(i){if(i.kind!=="paper"||!i.x)return "";const pt=i.x.pt||[],t=[];
+  if(pt.includes("Retracted Publication"))t.push('<em class="ptag warn">Retracted</em>');
+  else if(pt.includes("Retraction of Publication"))t.push('<em class="ptag warn">Retraction notice</em>');
+  else if(pt.includes("Expression of Concern"))t.push('<em class="ptag warn">Expression of concern</em>');
+  if(pt.includes("Preprint"))t.push('<em class="ptag">Preprint, not peer reviewed</em>');
+  else if(pt.some(p=>["Editorial","Comment","Letter","News"].includes(p)))t.push('<em class="ptag">Editorial or commentary</em>');
+  else if(pt.includes("Published Erratum"))t.push('<em class="ptag">Correction notice</em>');
+  else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">Peer-reviewed journal</em>');
+  const st=STUDY.find(([a])=>pt.includes(a));if(st)t.push('<em class="ptag">'+st[1]+'</em>');
+  if(isTop(i))t.push('<em class="ptag top">Top journal</em>');
+  return '<p class="ptags">'+t.join("")+'</p>';}
+function ftBtn(i){if(i.kind!=="paper")return "";const u=freeUrl(i),x=i.x||{};
+  if(u)return '<a class="ab" href="'+esc(u)+'" target="_blank" rel="noopener">Free full text</a>';
+  if(x.pmc&&x.emb)return '<span class="dl">Free full text from '+fmt(x.emb)+'</span>';return "";}
+function expRow(p){return '<li><b>'+esc(p.name)+'</b><span>'+esc(p.aff||"Affiliation not listed")+'</span><span>'+p.n+' papers in the past three years'+(p.senior?', '+p.senior+' as senior (last) author':'')+'</span><div class="acts"><a class="ab" href="'+esc(p.url)+'" target="_blank" rel="noopener">See their papers on PubMed</a>'+(p.orcid?'<a class="ab" href="https://orcid.org/'+esc(p.orcid)+'" target="_blank" rel="noopener">ORCID profile</a>':'')+'</div></li>';}
+function jumpFix(){const j=$("jump");if(!j)return;j.querySelectorAll("a").forEach(a=>{const t=document.querySelector(a.getAttribute("href"));a.hidden=!t||t.hidden;});}
 function itemRow(i,idx,extra,nw){
   const head=i.kind==="paper"?"Research paper · Added to PubMed "+fmt(i.date):i.kind==="fda"?"FDA approval"+(i.date?" · "+fmt(i.date):""):esc(i.label||"Trial update")+" · "+fmt(i.date);
   const src=SRCN[i.kind]||"";
   return '<div class="it" data-pt="'+esc(i.title)+'" data-pm="'+esc(head.replace(/&amp;/g,"&")+" | "+(i.meta||""))+'" data-pu="'+esc(i.url)+'"><a href="'+esc(i.url)+'" target="_blank" rel="noopener"><i>'+(nw?NEWTAG:"")+head+'</i><b>'+esc(i.title)+'</b><span>'+esc(i.kind==="fda"?String(i.meta||"").slice(0,280)+(String(i.meta||"").length>280?"…":""):(i.meta||""))+'</span>'+(extra||"")+'</a>'+
-    '<div class="acts">'+saveBtn({id:i.id,kind:i.kind,title:i.title,url:i.url,meta:i.kind==="fda"?"":(i.meta||""),date:i.date||"",src})+shareBtn(i.title,i.url,src)+
+    ptags(i)+'<div class="acts">'+ftBtn(i)+saveBtn({id:i.id,kind:i.kind,title:i.title,url:i.url,meta:i.kind==="fda"?"":(i.meta||""),date:i.date||"",src})+shareBtn(i.title,i.url,src)+
     (i.kind==="paper"?'<button type="button" data-cite="'+idx+'" aria-expanded="false">Cite</button>':'')+'</div>'+(i.kind==="paper"?'<div class="cite" id="cite'+idx+'" hidden></div>':'')+'</div>';}
 function bindCite(getItem){document.addEventListener("click",async e=>{
   const b=e.target.closest("[data-cite]");

@@ -42,6 +42,12 @@ ul{list-style:none;margin:0;padding:0}
 .gpanel li em{font-style:normal;font-weight:700;color:#ffc65c}
 .gpanel .pbtn{background:#fff;color:var(--navy);border-color:#fff}.gpanel .pbtn:hover{background:var(--navy);color:#fff}
 .gpanel .gcount{font-weight:700;color:#fff}
+.top5{margin:0 0 50px}.top5 ol{list-style:none;margin:0;padding:0;counter-reset:t5;border-top:1px solid var(--line)}
+.top5 li{counter-increment:t5;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
+.top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#00629b;font-weight:300}
+.top5 li i{display:block;font-style:normal;font-size:13px;line-height:18px;text-transform:uppercase;letter-spacing:.5px;color:#555;font-weight:700}
+.top5 li a{font-size:19px;line-height:27px}.top5 li span{display:block;font-size:14px;line-height:20px;margin-top:2px}
+html.dark .top5 li i{color:#c9d6df}
 @media(max-width:600px){.gpanel .gin{padding:24px 18px}.gpanel h2{font-size:30px;line-height:36px}}
 html.hc body,html.hc main,html.hc .mid,html.hc .alert,html.hc .cta,html.hc .half,html.hc .foot,html.hc .base,html.hc .qbar,html.hc .gray,html.hc .box{background:#fff!important}
 html.hc *:not(svg):not(path):not(rect){color:#000!important;border-color:#000!important;box-shadow:none!important;text-shadow:none!important}
@@ -240,6 +246,7 @@ h2.dir{margin-bottom:24px}
 <p>Open cancer research funding from the National Institutes of Health, the National Cancer Institute, the Department of Defense and other federal programs, checked every day on Grants.gov, plus major cancer research foundations. Listed by deadline, soonest first. <span class="gcount" id="gpCount"></span></p>
 <ul id="gpList"><li><a href="grants.html">See the open research grants and their deadlines</a></li></ul>
 <a class="pbtn" href="grants.html">See all research grants</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></section>
+<section class="top5" id="top5" aria-labelledby="t5h" hidden><h2 class="sec" id="t5h">Today's Top 5</h2><ol id="t5list"></ol><p class="src" id="t5src">Picked each morning from new FDA approvals, grant and conference deadlines, and new papers in leading journals.</p></section>
 <section class="cards" aria-labelledby="gs"><h2 class="sec" id="gs">Get Started</h2><div class="crow">
 <article><div class="cin"><h3>For Patients</h3><p>Plain-language summaries of each cancer type, definitions for medical words, and pages you can listen to or read in your own language.</p><a class="pbtn" href="patients.html">Information for patients</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
 <article><div class="cin"><h3>For Doctors and Clinicians</h3><p>Research grants, conference dates, NCI treatment summaries for health professionals, citations, trial filters and contacts for cancer centers and drug companies.</p><a class="pbtn" href="clinicians.html">Professional resources</a></div><div class="stripe"><i class="o"></i><i class="b"></i></div></article>
@@ -253,6 +260,7 @@ h2.dir{margin-bottom:24px}
 <a href="drugs.html">Drug Lookup<span>What a cancer drug is used for and its common side effects, from the FDA label.</span></a>
 <a href="fda.html">FDA Cancer Drug Approvals<span>New cancer drug approvals and new uses, newest first.</span></a>
 <a href="funded.html">NIH-Funded Projects<span>Who is funded in each field, by how much and by which institute.</span></a>
+<a href="experts.html">Expert Finder<span>The researchers publishing most on each cancer type, with their institutions.</span></a>
 <a href="mylist.html">My List<span>Everything you save, plus a weekly roundup for the cancer types you follow.</span></a>
 <a href="patients.html#questions">Questions to Ask Your Doctor<span>Pick questions, save them to your phone and bring them to your appointment.</span></a>
 </div></section>
@@ -528,6 +536,10 @@ if(gl)fetch("feeds/_grants.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promi
   document.getElementById("gpCount").textContent=open.length+" open now, "+n30+" closing in the next 30 days.";
   if(soon.length)gl.innerHTML=soon.slice(0,4).map(g=>'<li><a href="grants.html#g'+esc(g.id)+'">'+esc(g.title)+'</a><span><em>Closes '+fmt(g.close)+'</em> · '+days(g.close)+' days left · '+esc(g.agency)+'</span></li>').join("");
 }).catch(()=>{});
+const t5=document.getElementById("t5list");
+if(t5)fetch("feeds/_top5.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(f=>{const it=f.items||[];if(!it.length)return;
+  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="type.html?t='+encodeURIComponent(x.type.k)+'">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
+  document.getElementById("top5").hidden=false;}).catch(()=>{});
 if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
   const n=cs.filter(c=>c.start&&c.end>=today).sort((a,b)=>a.start<b.start?-1:1)[0];
   if(n)nc.textContent="Next: "+n.n+", "+fmt(n.start)+(n.end!==n.start?" to "+fmt(n.end):"")+".";

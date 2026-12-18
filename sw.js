@@ -1,7 +1,7 @@
 // Enclave offline helper: always tries the network first, and falls back to the last copy when offline.
 const C = "enclave-v1";
 const CORE = ["index.html", "type.html", "news.html", "grants.html", "conferences.html", "patients.html", "clinicians.html", "mylist.html",
-  "finder.html", "centers.html", "drugs.html", "fda.html", "funded.html", "data/types.json", "img/app-icon-192.png"];
+  "finder.html", "centers.html", "drugs.html", "fda.html", "funded.html", "experts.html", "data/types.json", "img/app-icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).catch(() => {})); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(self.clients.claim()); });
 self.addEventListener("fetch", e => {

@@ -66,7 +66,7 @@ def papers(t):
         cite = {"au": au[:6], "more": len(au) > 6, "j": d.get("source") or journal, "y": d.get("pubdate", ""), "v": d.get("volume", ""),
                 "i": d.get("issue", ""), "p": d.get("pages", ""), "doi": doi, "pmid": i}
         out.append({"id": "pmid:" + i, "kind": "paper", "title": d["title"].strip(), "url": f"https://pubmed.ncbi.nlm.nih.gov/{i}/",
-                    "date": added, "meta": (journal[:1].upper() + journal[1:]) + (" · " + d["pubdate"] if d.get("pubdate") else ""), "c": cite})
+                    "date": added, "meta": (journal[:1].upper() + journal[1:]) + (" · " + d["pubdate"] if d.get("pubdate") else ""), "c": cite, "x": _pinfo(d)})
     return out
 
 
@@ -646,9 +646,345 @@ def build_questions():
     json.dump({"source": "National Cancer Institute", "updated": _now(), "groups": groups}, open(os.path.join(FEEDS, "_questions.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     return sum(len(x["q"]) for x in groups)
 
-STEPS = [("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
+# ---------- paper details: publication type, retractions, free full text ----------
+PT_KEEP = {"Preprint", "Retracted Publication", "Retraction of Publication", "Review", "Systematic Review", "Meta-Analysis",
+           "Randomized Controlled Trial", "Clinical Trial", "Clinical Trial, Phase I", "Clinical Trial, Phase II", "Clinical Trial, Phase III",
+           "Clinical Trial, Phase IV", "Practice Guideline", "Guideline", "Editorial", "Comment", "Letter", "News", "Published Erratum",
+           "Case Reports", "Expression of Concern"}
+
+
+def _pinfo(d):
+    import re
+    x = {"pt": [p for p in d.get("pubtype", []) if p in PT_KEEP]}
+    for a in d.get("articleids", []):
+        if a.get("idtype") == "pmc" and a.get("value"):
+            x["pmc"] = a["value"]
+        if a.get("idtype") == "pmcid":
+            m = re.search(r"embargo-date:\s*(\d{4})/(\d{2})/(\d{2})", a.get("value", ""))
+            if m:
+                x["emb"] = "-".join(m.groups())
+    return x
+
+
+def build_paperinfo(budget=900):
+    """Refresh publication type, retraction and free-full-text details for every paper in the feeds."""
+    from concurrent.futures import ThreadPoolExecutor
+    t0 = time.time()
+    feeds = {}
+    for t in TYPES:
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if os.path.exists(path):
+            feeds[path] = json.load(open(path, encoding="utf-8"))
+    pmids = sorted({i["id"][5:] for f in feeds.values() for i in f.get("items", []) if i.get("kind") == "paper" and i["id"].startswith("pmid:")})
+    info = {}
+    for n in range(0, len(pmids), 200):
+        if time.time() - t0 > budget / 2:
+            break
+        try:
+            r = get(EUTILS + "esummary.fcgi", {"db": "pubmed", "id": ",".join(pmids[n:n + 200]), "retmode": "json", **NCBI}, pubmed=True).get("result", {})
+            for k, d in r.items():
+                if k != "uids" and isinstance(d, dict):
+                    info[k] = _pinfo(d)
+        except Exception as e:
+            print("paper details failed", n, e, file=sys.stderr)
+    # open-access copies of papers that are not in PubMed Central, from Unpaywall
+    cp = os.path.join(FEEDS, "_oa_cache.json")
+    cache = json.load(open(cp, encoding="utf-8")) if os.path.exists(cp) else {}
+    dois = set()
+    for f in feeds.values():
+        for i in f.get("items", []):
+            if i.get("kind") != "paper":
+                continue
+            doi = (i.get("c") or {}).get("doi", "").strip().lower()
+            x = info.get(i["id"][5:]) or i.get("x") or {}
+            if doi and not x.get("pmc"):
+                c = cache.get(doi)
+                if c is None or (not c.get("u") and _age_days(c.get("d", "")) > 30):
+                    dois.add(doi)
+
+    def oa(doi):
+        try:
+            r = json.loads(_fetch("https://api.unpaywall.org/v2/" + urllib.parse.quote(doi) + "?email=publisher@islandnewsmedia.com", timeout=20).decode("utf-8"))
+            loc = r.get("best_oa_location") or {}
+            u = loc.get("url_for_landing_page") or loc.get("url") or ""
+            return doi, {"d": _now()[:10], "u": u if r.get("is_oa") else "", "h": loc.get("host_type", "")}
+        except Exception as e:
+            code = getattr(e, "code", 0)
+            return doi, ({"d": _now()[:10], "u": ""} if code == 404 else None)
+    looked = 0
+    todo = sorted(dois)
+    with ThreadPoolExecutor(4) as ex:
+        for n in range(0, len(todo), 40):
+            if time.time() - t0 > budget:
+                break
+            for doi, c in ex.map(oa, todo[n:n + 40]):
+                if c is not None:
+                    cache[doi] = c
+                    looked += 1
+    json.dump(cache, open(cp, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    flagged = 0
+    for path, f in feeds.items():
+        for i in f.get("items", []):
+            if i.get("kind") != "paper":
+                continue
+            x = dict(info.get(i["id"][5:]) or i.get("x") or {"pt": []})
+            x.pop("oa", None)
+            doi = (i.get("c") or {}).get("doi", "").strip().lower()
+            if not x.get("pmc") and doi and (cache.get(doi) or {}).get("u"):
+                x["oa"] = cache[doi]["u"]
+            if "Retracted Publication" in x.get("pt", []):
+                flagged += 1
+            i["x"] = x
+        json.dump(f, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(info), looked, flagged
+
+
+# ---------- key numbers from NCI's SEER Cancer Stat Facts ----------
+SEER_MAP = [  # (type key pattern, Stat Facts page title pattern, figures cover a broader group)
+    (r"^acute-lymphoblastic-leukemia", r"^acute lymphocytic leukemia", False), (r"^acute-myeloid-leukemia", r"^acute myeloid leukemia", False),
+    (r"^anal-cancer$", r"^anal cancer", False), (r"^biliary-cancer$", r"gallbladder", True), (r"^bladder-cancer$", r"^bladder cancer", False),
+    (r"^bone-cancer", r"^bone and joint", True), (r"^brain-tumors$", r"^brain and other nervous system", False),
+    (r"^breast-cancer$", r"^(female )?breast cancer$", False), (r"^cervical-cancer$", r"^cervical cancer", False),
+    (r"^chronic-lymphocytic-leukemia", r"^chronic lymphocytic leukemia", False), (r"^chronic-myelogenous-leukemia", r"^chronic myeloid leukemia", False),
+    (r"^(colon|rectal)-cancer$", r"^colorectal cancer", True), (r"^endometrial-cancer$", r"^uterine cancer", True),
+    (r"^esophageal-cancer$", r"^esophageal cancer", False), (r"^follicular-lymphoma$", r"^follicular lymphoma", False),
+    (r"^(hepatocellular-carcinoma-hcc|intrahepatic-cholangiocarcinoma-icc)$", r"^liver and intrahepatic bile duct", True),
+    (r"^liver-cancer$", r"^liver and intrahepatic bile duct", False), (r"^hodgkin-lymphoma$", r"^hodgkin lymphoma", False),
+    (r"^kidney-cancer$", r"^kidney and renal pelvis", False), (r"^melanoma$", r"^melanoma of the skin", False),
+    (r"^mesothelioma$", r"^mesothelioma", False), (r"^mouth-oral-cavity-cancer$", r"^oral cavity and pharynx", True),
+    (r"^multiple-myeloma$", r"^myeloma", False), (r"^myelodysplastic", r"^myelodysplastic", False), (r"^mantle-cell-lymphoma$", r"^mantle cell", False),
+    (r"^marginal-zone-lymphoma$", r"^marginal zone", False), (r"^non-hodgkin-lymphoma$", r"^non-hodgkin lymphoma", False),
+    (r"^(non-small-cell-lung-cancer|small-cell-lung-cancer|egfr-mutant-lung-cancer)$", r"^lung and bronchus", True),
+    (r"^ovarian-cancer$", r"^ovarian cancer", False), (r"^pancreatic-cancer$", r"^pancreatic cancer", False),
+    (r"^penile-cancer$", r"^penile cancer", False), (r"^prostate-cancer$", r"^prostate cancer", False),
+    (r"^soft-tissue-sarcoma$", r"^soft tissue", False), (r"^stomach-gastric-cancer$", r"^stomach cancer", False),
+    (r"^testicular-cancer$", r"^testicular cancer", False), (r"^throat-laryngeal-cancer$", r"^laryn", False),
+    (r"^thyroid-cancer$", r"^thyroid cancer", False), (r"^vaginal-cancer$", r"^vaginal cancer", False), (r"^vulvar-cancer$", r"^vulvar cancer", False),
+    (r"^(childhood-)?(acute-lymphoblastic|acute-myeloid|.*leukemia)", r"^childhood leukemia", True)]
+SEER_FALLBACK = {"Prostate Cancer": "prost", "Female Breast Cancer": "breast", "Lung and Bronchus Cancer": "lungb", "Colorectal Cancer": "colorect",
+                 "Pancreatic Cancer": "pancreas", "Ovarian Cancer": "ovary", "Melanoma of the Skin": "melan", "Thyroid Cancer": "thyro",
+                 "Kidney and Renal Pelvis Cancer": "kidrp", "Bladder Cancer": "urinb", "Liver and Intrahepatic Bile Duct Cancer": "livibd",
+                 "Stomach Cancer": "stomach", "Esophageal Cancer": "esoph", "Brain and Other Nervous System Cancer": "brain",
+                 "Hodgkin Lymphoma": "hodg", "Non-Hodgkin Lymphoma": "nhl", "Myeloma": "mulmy", "Acute Myeloid Leukemia": "amyl",
+                 "Acute Lymphocytic Leukemia": "alyl", "Chronic Lymphocytic Leukemia": "clyl", "Chronic Myeloid Leukemia": "cmyl",
+                 "Cervical Cancer": "cervix", "Uterine Cancer": "corp", "Testicular Cancer": "testis", "Laryngeal Cancer": "laryn",
+                 "Oral Cavity and Pharynx Cancer": "oralcav", "Soft Tissue including Heart Cancer": "soft", "Bone and Joint Cancer": "bones",
+                 "Anal Cancer": "anus", "Vulvar Cancer": "vulva", "Vaginal Cancer": "vagina"}
+
+
+def _seer_page(url):
+    import re, html as H
+    txt = H.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", _fetch(url, timeout=40).decode("utf-8", "replace"), flags=re.S | re.I)))
+    txt = re.sub(r"\s+", " ", txt.replace("\xa0", " "))
+    f = {}
+    m = re.search(r"Estimated New Cases in (\d{4})\s*([\d,]{2,})", txt)
+    if m:
+        f["new"] = [m.group(1), m.group(2)]
+    m = re.search(r"% of All New Cancer Cases\s*([\d.]+%)", txt)
+    if m:
+        f["pnew"] = m.group(1)
+    m = re.search(r"Estimated Deaths in (\d{4})\s*([\d,]{2,})", txt)
+    if m:
+        f["deaths"] = [m.group(1), m.group(2)]
+    m = re.search(r"5-Year Relative Survival\s*([\d.]+%)\s*(\d{4}\s*[–-]\s*\d{4})?", txt)
+    if m:
+        f["surv"] = [m.group(1), (m.group(2) or "").replace(" ", "")]
+    m = re.search(r"\b(\d{2})\s*Median Age\s*At Diagnosis", txt, re.I) or re.search(r"Median Age\s*At Diagnosis\s*(\d{2})\b(?!\s*\d)(?!\s*[–-])", txt, re.I)
+    if m:
+        f["median"] = m.group(1)
+    m = re.search(r"The rate of new cases of [^.]{3,80}? was ([\d.]+) per 100,000 ([a-z ]{3,20}?) per year", txt)
+    if m:
+        f["rate"] = [m.group(1), m.group(2).strip()]
+    m = re.search(r"is most frequently diagnosed among ([^.]{5,80})\.", txt)
+    if m:
+        f["common"] = m.group(1).strip()
+    return f
+
+
+def build_seer():
+    import re, html as H
+    sp = os.path.join(FEEDS, "_seer.json")
+    old = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+    if old.get("fetched") and _age_days(old["fetched"]) < 30 and old.get("types"):
+        return len(old["types"])
+    pages = {}
+    try:
+        idx = _fetch("https://seer.cancer.gov/statfacts/", timeout=40).decode("utf-8", "replace")
+        for href, txt in re.findall(r'<a[^>]+href="([^"]*?(?:statfacts/)?html/[a-z0-9_]+\.html)"[^>]*>(.*?)</a>', idx, re.S | re.I):
+            name = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", txt))).strip()
+            if name and len(name) < 90:
+                url = urllib.parse.urljoin("https://seer.cancer.gov/statfacts/", href)
+                pages.setdefault(name, url)
+    except Exception as e:
+        print("SEER index failed", e, file=sys.stderr)
+    if len(pages) < 10:
+        pages = {n: "https://seer.cancer.gov/statfacts/html/" + s + ".html" for n, s in SEER_FALLBACK.items()}
+    stats, out = {}, {}
+    for t in TYPES:
+        for kp, tp, broader in SEER_MAP:
+            if not re.search(kp, t["k"]):
+                continue
+            name = next((n for n in pages if re.search(tp, n.lower())), None)
+            if not name:
+                break
+            if name not in stats:
+                try:
+                    stats[name] = _seer_page(pages[name])
+                except Exception as e:
+                    print("SEER page failed", name, e, file=sys.stderr)
+                    stats[name] = {}
+                time.sleep(0.5)
+            if stats[name]:
+                out[t["k"]] = dict(stats[name], name=name, url=pages[name], broader=broader)
+            break
+    print("SEER figures:", {n: sorted(v) for n, v in list(stats.items())[:6]})
+    json.dump({"fetched": _now(), "source": "NCI SEER Cancer Stat Facts", "types": out}, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(out)
+
+
+# ---------- expert finder: researchers publishing most on each cancer type (PubMed) ----------
+def build_experts(budget=900):
+    import re
+    import xml.etree.ElementTree as ET
+    d = os.path.join(FEEDS, "experts")
+    os.makedirs(d, exist_ok=True)
+    t0 = time.time()
+    done = 0
+    for t in TYPES:
+        path = os.path.join(d, t["k"] + ".json")
+        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 30:
+            continue
+        if time.time() - t0 > budget:
+            break
+        term = "(" + " OR ".join(f'"{p}"[tiab]' for p in t["q"]) + ")"
+        if t.get("ped"):
+            term += " AND " + PED
+        try:
+            s = get(EUTILS + "esearch.fcgi", {"db": "pubmed", "term": term + " AND journal article[pt] NOT preprint[pt] NOT retracted publication[pt]",
+                                              "datetype": "pdat", "reldate": 1095, "sort": "pub_date", "retmax": 250, "retmode": "json", **NCBI}, pubmed=True)
+            ids = s.get("esearchresult", {}).get("idlist", [])
+            total = int(s.get("esearchresult", {}).get("count", 0) or 0)
+            people = {}
+            if ids:
+                time.sleep(0.4)
+                req = urllib.request.Request(EUTILS + "efetch.fcgi", data=urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml", **NCBI}).encode(),
+                                             headers=UA)
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    root = ET.fromstring(r.read())
+                for art in root.iter("PubmedArticle"):
+                    pmid = art.findtext(".//PMID") or ""
+                    y = art.findtext(".//PubDate/Year") or (art.findtext(".//PubDate/MedlineDate") or "")[:4]
+                    auths = [a for a in art.findall(".//AuthorList/Author") if a.findtext("LastName")]
+                    for pos, a in enumerate(auths):
+                        last, fore = a.findtext("LastName").strip(), (a.findtext("ForeName") or a.findtext("Initials") or "").strip()
+                        if not fore:
+                            continue
+                        key = (last + " " + fore).lower()
+                        p = people.setdefault(key, {"last": last, "fore": fore, "init": (a.findtext("Initials") or "").strip(), "n": 0, "senior": 0,
+                                                    "first": 0, "y": "", "aff": "", "orcid": "", "pmids": []})
+                        p["n"] += 1
+                        p["pmids"].append(pmid)
+                        if pos == len(auths) - 1 and len(auths) > 1:
+                            p["senior"] += 1
+                        if pos == 0:
+                            p["first"] += 1
+                        aff = (a.findtext("AffiliationInfo/Affiliation") or "").strip()
+                        if aff and y >= p["y"]:
+                            aff = re.sub(r"\S+@\S+", "", re.sub(r"Electronic address:.*", "", aff)).strip(" .;,")
+                            p["aff"], p["y"] = aff.split(";")[0][:180], y
+                        for i in a.findall("Identifier"):
+                            if (i.get("Source") or "").upper() == "ORCID" and i.text:
+                                p["orcid"] = re.sub(r"^https?://orcid.org/", "", i.text.strip())
+            ranked = sorted(people.values(), key=lambda p: (p["n"], p["senior"]), reverse=True)
+            out = []
+            for p in ranked:
+                if p["n"] < 2 or len(out) >= 12:
+                    break
+                out.append({"name": p["fore"] + " " + p["last"], "n": p["n"], "senior": p["senior"], "aff": p["aff"], "orcid": p["orcid"],
+                            "url": "https://pubmed.ncbi.nlm.nih.gov/?term=" + urllib.parse.quote(f'{p["last"]} {p["init"] or p["fore"][:1]}[au] AND {term}')})
+            json.dump({"fetched": _now(), "type": t["n"], "papers": len(ids), "total": total, "years": 3, "items": out},
+                      open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            done += 1
+        except Exception as e:
+            print("experts failed", t["n"], e, file=sys.stderr)
+    return done
+
+
+# ---------- today's top five for the front page ----------
+TOP_JOURNALS = {"n engl j med", "lancet", "lancet oncol", "lancet haematol", "lancet child adolesc health", "jama", "jama oncol", "jama pediatr", "bmj",
+                "nature", "science", "cell", "nat med", "nat cancer", "nat rev clin oncol", "nat rev cancer", "cancer cell", "cancer discov",
+                "j clin oncol", "ann oncol", "blood", "j natl cancer inst", "clin cancer res", "cancer res", "leukemia", "neuro oncol",
+                "acta neuropathol", "sci transl med", "ca cancer j clin", "j hematol oncol", "eur urol", "j thorac oncol", "gastroenterology",
+                "gut", "haematologica", "lancet gastroenterol hepatol", "lancet respir med", "nat genet", "immunity", "cancer"}
+
+
+def _topj(i):
+    return (i.get("c") or {}).get("j", "").replace(".", "").strip().lower() in TOP_JOURNALS
+
+
+def build_top5():
+    today = datetime.now(timezone.utc).date()
+    iso = today.isoformat()
+    picks = []
+    fp = os.path.join(FEEDS, "_fda.json")
+    if os.path.exists(fp):
+        for i in json.load(open(fp, encoding="utf-8")).get("items", [])[:2]:
+            if i.get("date") and (today - datetime.strptime(i["date"], "%Y-%m-%d").date()).days <= 21:
+                picks.append({"kind": "fda", "label": "FDA approval", "title": i["title"], "url": i["url"], "date": i["date"]})
+    gp = os.path.join(FEEDS, "_grants.json")
+    if os.path.exists(gp):
+        g = [x for x in json.load(open(gp, encoding="utf-8")).get("items", []) if x.get("close") and x["close"] >= iso and x.get("status") == "posted"]
+        if g:
+            x = g[0]
+            picks.append({"kind": "grant", "label": "Grant deadline " + datetime.strptime(x["close"], "%Y-%m-%d").strftime("%b %-d"),
+                          "title": x["title"], "url": "grants.html", "date": x["close"]})
+    cp = os.path.join(ROOT, "data", "conferences.json")
+    if os.path.exists(cp):
+        evs = []
+        for c in json.load(open(cp, encoding="utf-8")):
+            for dl in c.get("dl", []) or []:
+                if dl.get("d", "")[:10] >= iso:
+                    evs.append((dl["d"][:10], "Deadline " + datetime.strptime(dl["d"][:10], "%Y-%m-%d").strftime("%b %-d"), dict(c, n=c.get("n", "") + ": " + dl.get("t", "abstract deadline").lower())))
+            if c.get("start", "")[:10] >= iso and len(c.get("start", "")) == 10:
+                evs.append((c["start"], "Meeting starts " + datetime.strptime(c["start"], "%Y-%m-%d").strftime("%b %-d"), c))
+        evs.sort(key=lambda e: e[0])
+        if evs and (datetime.strptime(evs[0][0], "%Y-%m-%d").date() - today).days <= 30:
+            d, lab, c = evs[0]
+            picks.append({"kind": "conference", "label": lab, "title": c.get("n", ""), "url": "conferences.html", "date": d})
+    seen, papers = set(), []
+    weight = {"Randomized Controlled Trial": 3, "Clinical Trial, Phase III": 3, "Meta-Analysis": 2, "Practice Guideline": 2, "Clinical Trial, Phase II": 1}
+    for t in TYPES:
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if not os.path.exists(path):
+            continue
+        for i in json.load(open(path, encoding="utf-8")).get("items", []):
+            if i.get("kind") != "paper" or i["id"] in seen or not _topj(i):
+                continue
+            x = i.get("x") or {}
+            if set(x.get("pt", [])) & {"Retracted Publication", "Preprint", "Editorial", "Comment", "Letter", "News", "Published Erratum"}:
+                continue
+            age = (today - datetime.strptime(i["date"], "%Y-%m-%d").date()).days
+            if age > 7:
+                continue
+            seen.add(i["id"])
+            score = max([weight.get(p, 0) for p in x.get("pt", [])] + [0]) * 2 - age
+            papers.append((score, i, t))
+    papers.sort(key=lambda z: (z[0], z[1]["date"]), reverse=True)
+    fda = [p for p in picks if p["kind"] == "fda"]
+    if len(fda) > 1 and len(papers) >= 2:
+        picks.remove(fda[1])
+    for score, i, t in papers:
+        if len(picks) >= 5:
+            break
+        picks.append({"kind": "paper", "label": "New in " + (i.get("c") or {}).get("j", "a top journal"), "title": i["title"], "url": i["url"],
+                      "date": i["date"], "type": {"k": t["k"], "n": t["n"]}})
+    json.dump({"updated": _now(), "items": picks[:5]}, open(os.path.join(FEEDS, "_top5.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return len(picks[:5])
+
+
+STEPS = [("Paper details (papers, open-access lookups, retracted)", "build_paperinfo"), ("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
          ("Plain-language summaries fetched", "build_patient"), ("NCI summaries matched", "build_pdq"),
-         ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Glossary terms, new lookups", "build_glossary"), ("News reader feeds", "build_rss")]
+         ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Key numbers (SEER) matched", "build_seer"), ("Expert lists built", "build_experts"), ("Today's top five", "build_top5"), ("Glossary terms, new lookups", "build_glossary"), ("News reader feeds", "build_rss")]
 
 
 def run_steps(only=None):
