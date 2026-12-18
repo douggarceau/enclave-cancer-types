@@ -1,90 +1,94 @@
 {
-"updated": "2026-12-18T03:45Z",
+"updated": "2026-12-18T09:23Z",
 "types": 151,
 "failed": 0,
 "retained": [],
 "stages": {
 "build_paperinfo": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:21Z",
 "result": [
-1143,
-0,
+1425,
+163,
 0
 ]
 },
 "build_pediatric": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:21Z",
 "result": 400
 },
 "build_grants": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:21Z",
 "result": [
 100,
 0
 ]
 },
 "build_pdq": {
-"completed": "2026-12-18T03:45Z",
-"result": 111
+"completed": "2026-12-18T09:21Z",
+"result": 117
 },
 "build_patient": {
-"completed": "2026-12-18T03:45Z",
-"result": 0
+"completed": "2026-12-18T09:22Z",
+"result": 47
 },
 "build_clinicians": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:22Z",
 "result": 0
 },
 "build_fda": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:22Z",
 "result": 213
 },
 "build_questions": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:22Z",
 "result": 42
 },
 "build_funded": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:22Z",
 "result": 0
 },
 "build_seer": {
-"completed": "2026-12-18T03:45Z",
-"result": 19
+"completed": "2026-12-18T09:22Z",
+"result": 55
 },
 "build_experts": {
-"completed": "2026-12-18T03:45Z",
-"result": 1,
+"completed": "2026-12-18T09:22Z",
+"result": 0,
 "pending": []
 },
 "build_top5": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:22Z",
 "result": 5
 },
 "build_glossary": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:23Z",
 "result": [
-991,
-0
+1023,
+228
 ]
 },
 "build_patient_index": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:23Z",
 "result": 151
 },
 "build_rss": {
-"completed": "2026-12-18T03:45Z",
+"completed": "2026-12-18T09:23Z",
 "result": 151
+},
+"diagnosis_pages": {
+"result": 151,
+"completed": "2026-12-18T09:23Z"
 }
 },
 "validation": {
-"checked": "2026-12-18T03:45:53+00:00",
+"checked": "2026-12-18T09:23:31+00:00",
 "checks": "passed",
 "counts": {
 "diagnoses": 151,
-"nciTopics": 111,
-"seerCohorts": 19,
-"paper": 1344,
-"trial": 3083,
+"nciTopics": 117,
+"seerCohorts": 55,
+"paper": 1597,
+"trial": 3025,
 "rss": 154,
 "fdaNotices": 213
 }
