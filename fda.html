@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#00629b">
+<meta name="theme-color" content="#1f3a68">
 <link rel="apple-touch-icon" href="img/app-icon-192.png">
 <link rel="icon" type="image/png" href="img/app-icon-192.png">
 <meta name="apple-mobile-web-app-title" content="Enclave">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/600.css">
 <style>
-:root{color-scheme:light;--blue:#00629b;--navy:#003354;--ink:#4d4d4f;--gray:#eeefef;--line:rgba(145,148,150,.7);--logo:#63676b}
+:root{color-scheme:light;--blue:#1f3a68;--navy:#14213d;--ink:#4d4d4f;--gray:#eeefef;--line:rgba(145,148,150,.7);--logo:#63676b}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:#fff;color:var(--ink);font:16px/24px Arial,"Helvetica Neue",Helvetica,sans-serif;overflow-x:clip}
 a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
@@ -28,29 +28,29 @@ ul{list-style:none;margin:0;padding:0}
 <style>
 .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:#fff;color:var(--navy);padding:8px 14px;font-weight:700;border:3px solid var(--blue)}
 .skip:focus{left:8px}
-:focus-visible{outline:3px solid #f9a21b;outline-offset:2px}
+:focus-visible{outline:3px solid #5b6b7f;outline-offset:2px}
 .gpanel{background:var(--navy);color:#fff;margin:0 0 50px;position:relative}
 .gpanel .gin{padding:32px 40px 36px}
 .gpanel h2{font-size:38px;line-height:44px;font-weight:400;letter-spacing:.57px;margin:0 0 12px;color:#fff}
-.gpanel h2::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#ffa300}
+.gpanel h2::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#5b6b7f}
 .gpanel p{margin:0 0 16px;max-width:900px}
 .gpanel ul{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid rgba(255,255,255,.35)}
 .gpanel li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.35)}
 .gpanel li a{color:#fff;font-size:18px;line-height:26px;text-decoration:underline}
-.gpanel li span{display:block;font-size:14px;line-height:20px;color:#e6eef3;margin-top:2px}
-.gpanel li em{font-style:normal;font-weight:700;color:#ffc65c}
+.gpanel li span{display:block;font-size:14px;line-height:20px;color:#e9e4d8;margin-top:2px}
+.gpanel li em{font-style:normal;font-weight:700;color:#efe6d2}
 .gpanel .pbtn{background:#fff;color:var(--navy);border-color:#fff}.gpanel .pbtn:hover{background:var(--navy);color:#fff}
 .gpanel .gcount{font-weight:700;color:#fff}
-.toEn{position:fixed;top:12px;right:12px;z-index:9998;background:#ffa300;color:#1a1a1a!important;font:700 17px/22px "Source Sans 3",Arial,sans-serif;padding:10px 18px;border-radius:6px;box-shadow:0 0 0 3px #fff,0 4px 18px rgba(0,0,0,.35);text-decoration:none!important}
-.toEn:hover,.toEn:focus{background:#fff;color:#003354!important;outline:3px solid #ffa300}
+.toEn{position:fixed;top:12px;right:12px;z-index:9998;background:#14213d;color:#efe6d2!important;font:700 17px/22px "Source Sans 3",Arial,sans-serif;padding:10px 18px;border-radius:6px;box-shadow:0 0 0 3px #efe6d2,0 4px 18px rgba(0,0,0,.35);text-decoration:none!important}
+.toEn:hover,.toEn:focus{background:#efe6d2;color:#14213d!important;outline:3px solid #14213d}
 .fbm{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
-.fbb{background:#fff;color:#1a1a1a;max-width:460px;width:100%;padding:28px 28px 24px;border-top:6px solid #00629b;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.fbb{background:#fff;color:#1a1a1a;max-width:460px;width:100%;padding:28px 28px 24px;border-top:6px solid #1f3a68;box-shadow:0 10px 40px rgba(0,0,0,.35)}
 .fbb p{font-size:20px;line-height:28px;margin:0 0 20px}.fbacts{display:flex;gap:12px}
-.fbacts button{font:700 16px/20px inherit;padding:12px 28px;border:2px solid #00629b;background:#fff;color:#00629b;cursor:pointer;border-radius:4px}
-.fbacts button[data-a="no"]{background:#00629b;color:#fff}
+.fbacts button{font:700 16px/20px inherit;padding:12px 28px;border:2px solid #1f3a68;background:#fff;color:#1f3a68;cursor:pointer;border-radius:4px}
+.fbacts button[data-a="no"]{background:#1f3a68;color:#fff}
 .top5{margin:0 0 50px}.top5 ol{list-style:none;margin:0;padding:0;counter-reset:t5;border-top:1px solid var(--line)}
 .top5 li{counter-increment:t5;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
-.top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#00629b;font-weight:300}
+.top5 li::before{content:counter(t5);position:absolute;left:0;top:12px;font-size:34px;line-height:40px;color:#1f3a68;font-weight:300}
 .top5 li i{display:block;font-style:normal;font-size:13px;line-height:18px;text-transform:uppercase;letter-spacing:.5px;color:#555;font-weight:700}
 .top5 li a{font-size:19px;line-height:27px}.top5 li span{display:block;font-size:14px;line-height:20px;margin-top:2px}
 html.dark .top5 li i{color:#c9d6df}
@@ -68,18 +68,18 @@ html.hc input,html.hc select,html.hc textarea{background:#fff!important;border:2
 html.hc .menu li{border-color:#fff!important}
 html.dark body,html.dark main,html.dark .mid,html.dark .alert,html.dark .cta,html.dark .half,html.dark .foot,html.dark .base,html.dark .qbar,html.dark .cite,html.dark .sigbox,html.dark .pmenu,html.dark .gpop,html.dark .appbox,html.dark .shr{background:#15181b!important}
 html.dark *:not(svg):not(path):not(rect){color:#e3e6e8!important;border-color:#3b4046!important;box-shadow:none!important}
-html.dark a,html.dark .acts button,html.dark .acts a.ab,html.dark .readin button,html.dark .pmenu button,html.dark .sigbox summary,html.dark .lmore,html.dark .more button{color:#8cc8f0!important;background:transparent!important}
-html.dark .util,html.dark .menu,html.dark .gpanel,html.dark .qlinks a.main{background:#0b2233!important}
+html.dark a,html.dark .acts button,html.dark .acts a.ab,html.dark .readin button,html.dark .pmenu button,html.dark .sigbox summary,html.dark .lmore,html.dark .more button{color:#a9bfdc!important;background:transparent!important}
+html.dark .util,html.dark .menu,html.dark .gpanel,html.dark .qlinks a.main{background:#0e1729!important}
 html.dark .util *,html.dark .menu *,html.dark .gpanel *{color:#fff!important}
-html.dark .util a.pill{background:#e3e6e8!important;color:#0b2233!important}
+html.dark .util a.pill{background:#e3e6e8!important;color:#0e1729!important}
 html.dark .hero h1{background:rgba(21,24,27,.92)!important}
 html.dark input,html.dark select,html.dark textarea{background:#1f2328!important}
-html.dark .pbtn{background:#0d5f8f!important;color:#fff!important;border-color:#0d5f8f!important}
+html.dark .pbtn{background:#2a4a7f!important;color:#fff!important;border-color:#2a4a7f!important}
 html.dark img{filter:brightness(.85)}
-html.dark .share svg,html.dark .quick svg{fill:#8cc8f0!important}
-html.dark .letters button.on{background:#0d5f8f!important}
-html.dark .newtag{background:#ffa300!important;color:#111!important}
-.newtag{display:inline-block;font-style:normal;font-weight:700;background:#ffa300;color:#1a1a1a;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px;vertical-align:1px}
+html.dark .share svg,html.dark .quick svg{fill:#a9bfdc!important}
+html.dark .letters button.on{background:#2a4a7f!important}
+html.dark .newtag{background:#5b6b7f!important;color:#111!important}
+.newtag{display:inline-block;font-style:normal;font-weight:700;background:#5b6b7f;color:#1a1a1a;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px;vertical-align:1px}
 .util button.ub{background:none;border:0;color:#fff;font-size:14px;line-height:22px;margin-left:41px;cursor:pointer;padding:0;font-family:inherit}
 @media(max-width:600px){.util button.ub{margin-left:20px}}
 .appbox{position:fixed;z-index:60;right:16px;top:60px;max-width:min(420px,calc(100vw - 32px));background:#fff;border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.22);padding:20px 22px;font-size:16px;line-height:24px}
@@ -136,7 +136,7 @@ html.dark .newtag{background:#ffa300!important;color:#111!important}
 </style>
 <header class="mid"><div class="wrap">
 <a class="logo" href="index.html" id="top" aria-label="Enclave home">
-<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#00629b"/><rect x="24" y="6" width="28" height="12" fill="#40b2e0"/><rect x="24" y="24" width="22" height="12" fill="#f9a21b"/><rect x="24" y="42" width="28" height="12" fill="#00629b"/></svg>
+<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#1f3a68"/><rect x="24" y="6" width="28" height="12" fill="#8a9bb0"/><rect x="24" y="24" width="22" height="12" fill="#5b6b7f"/><rect x="24" y="42" width="28" height="12" fill="#1f3a68"/></svg>
 <span><b>Enclave</b><i>Cancer Resources</i></span>
 </a>
 <form class="hsearch" id="hform" role="search" action="index.html" method="get"><input id="hq" name="q" type="search" placeholder="Search" aria-label="Search cancer types"><button type="submit" aria-label="Search"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24"><path fill="#333" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg></button></form>
@@ -208,15 +208,16 @@ h1{font-size:44px;line-height:52px;font-weight:400;margin:0 0 50px;color:var(--i
 .hero img{display:block;width:100%;height:auto;aspect-ratio:2.543;object-fit:cover}
 .hero .tbox{position:absolute;left:0;bottom:0;max-width:calc(100% - 24px)}
 .hero h1{background:rgba(255,255,255,.9);color:var(--navy);font-size:44px;line-height:52px;font-weight:400;margin:0;padding:12px 29px 12px 40px}
-.stripe{position:relative;height:16px;background:#41b6e6}
+.stripe{position:relative;height:16px;background:#8a9bb0}
 .stripe i{position:absolute;top:0;bottom:0}
-.stripe .o{left:20.9%;width:19.5%;background:#ffa300;clip-path:polygon(10px 0,100% 0,100% 100%,0 100%)}
+.stripe .o{left:20.9%;width:19.5%;background:#5b6b7f;clip-path:polygon(10px 0,100% 0,100% 100%,0 100%)}
 .stripe .b{left:40.4%;width:38.2%;background:var(--blue)}
+.stripe{height:6px!important;background:var(--navy)!important}.stripe i{display:none!important}
 .tages{margin:0 0 24px;font-size:16px}
 .pbtn{display:inline-flex;align-items:center;background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:6px;padding:12px 20px;font-size:16px;line-height:24px;font-weight:700;text-transform:uppercase}
 .pbtn:hover{background:#fff;color:var(--blue);text-decoration:none}
 h2.sec{font-size:38px;line-height:44px;font-weight:400;letter-spacing:.57px;margin:50px 0 24px;color:var(--ink)}
-h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#ffa300}
+h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;background:#5b6b7f}
 .fbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-bottom:.5px solid #666;padding-bottom:12px}
 .fbar p{margin:0;font-size:14px}
 .fbar label{font-weight:700;display:flex;align-items:center;gap:12px}
@@ -240,27 +241,27 @@ h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;ba
 #plearn li{margin:0 0 8px}
 .ptags{margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .ptag{display:inline-block;font-style:normal;font-size:12px;line-height:18px;padding:0 7px;border:1px solid #8a8a8a;border-radius:4px;color:#333;background:#fff}
-.ptag.top{border-color:#00629b;color:#00629b;font-weight:700}
+.ptag.top{border-color:#1f3a68;color:#1f3a68;font-weight:700}
 .ptag.warn{background:#1a1a1a;border-color:#1a1a1a;color:#fff;font-weight:700}
 .ptag.warn::before{content:"\26A0\FE0E  "}
 .pfil{display:flex;flex-wrap:wrap;gap:8px 24px;margin:8px 0 0}
 .jump{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 6px;font-size:16px;line-height:24px}.jump span{font-weight:700}
 .kn{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:8px 0 4px}
-.kn div{border:.5px solid var(--line);border-top:4px solid #00629b;padding:12px 14px}
-.kn b{display:block;font-size:26px;line-height:32px;font-weight:400;color:#00629b}.kn span{display:block;font-size:14px;line-height:20px}
+.kn div{border:.5px solid var(--line);border-top:4px solid #1f3a68;padding:12px 14px}
+.kn b{display:block;font-size:26px;line-height:32px;font-weight:400;color:#1f3a68}.kn span{display:block;font-size:14px;line-height:20px}
 .exl{list-style:none;margin:8px 0 0;padding:0;counter-reset:ex}
 .exl li{border-bottom:1px solid var(--line);padding:14px 0 14px 44px;position:relative;counter-increment:ex}
-.exl li::before{content:counter(ex);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#00629b;color:#fff;text-align:center;font:700 15px/30px inherit}
+.exl li::before{content:counter(ex);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#1f3a68;color:#fff;text-align:center;font:700 15px/30px inherit}
 .exl b{font-size:19px;line-height:26px;font-weight:400;color:#1a1a1a}.exl span{display:block;font-size:15px;line-height:22px}
 .exl .acts{padding:6px 0 0}
-html.dark .ptag{background:#0b2233;color:#fff;border-color:#9fb3c2}html.dark .kn b{color:#7cc4ff}
+html.dark .ptag{background:#0e1729;color:#fff;border-color:#9fb3c2}html.dark .kn b{color:#a9bfdc}
 html.hc .ptag{background:#fff!important;color:#000!important;border-color:#000!important}html.hc .ptag.warn{background:#000!important;color:#fff!important}
-.newtag{display:inline-block;font-style:normal;font-weight:700;background:#ffa300;color:#1a1a1a;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px}
+.newtag{display:inline-block;font-style:normal;font-weight:700;background:#14213d;color:#fff;border-radius:4px;padding:0 7px;margin-right:8px;font-size:12px;line-height:18px}
 
 .feed .it{border-bottom:1px solid var(--line)}
 .feed .it>a{border-bottom:0;padding-bottom:10px}
 .feed .it>p{margin:0 0 10px;font-size:16px;line-height:24px}
-.feed i em.soon{display:inline-block;font-style:normal;background:#ffa300;color:#1a1a1a;border-radius:4px;padding:0 8px;margin-right:8px}
+.feed i em.soon{display:inline-block;font-style:normal;background:#5b6b7f;color:#1a1a1a;border-radius:4px;padding:0 8px;margin-right:8px}
 .feed i em.fc{display:inline-block;font-style:normal;border:1px solid var(--blue);color:var(--blue);border-radius:4px;padding:0 8px;margin-right:8px}
 .acts{display:flex;flex-wrap:wrap;gap:8px 10px;padding:0 0 18px}
 .acts button,.acts a.ab{font-size:14px;line-height:20px;border:1px solid var(--blue);color:var(--blue);background:#fff;border-radius:6px;padding:5px 12px;cursor:pointer;text-decoration:none}
@@ -292,7 +293,7 @@ html.hc .ptag{background:#fff!important;color:#000!important;border-color:#000!i
 .qlinks a{display:block;border:.5px solid var(--line);padding:18px 20px;color:var(--blue);font-size:20px;line-height:26px}
 .qlinks a span{display:block;font-size:14px;line-height:20px;color:var(--ink);margin-top:6px}
 .qlinks a:hover{text-decoration:none;background:var(--gray)}
-.qlinks a.main{background:var(--navy);color:#fff}.qlinks a.main span{color:#e6eef3}.qlinks a.main:hover{background:#002640}
+.qlinks a.main{background:var(--navy);color:#fff}.qlinks a.main span{color:#e9e4d8}.qlinks a.main:hover{background:#002640}
 .blist{margin:0 0 20px;padding-left:22px}.blist li{margin:0 0 10px}
 .feed .it .sub{display:block;font-size:14px;line-height:20px;color:#505357;margin-top:2px}
 .dl{font-size:14px;line-height:20px;color:var(--ink);margin:-4px 0 10px}
@@ -409,12 +410,11 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <li><a href="index.html#types">Cancer Types A to Z</a></li>
 <li><a href="#disclaimer">Medical Disclaimer</a></li>
 <li><a href="mailto:publisher@islandnewsmedia.com">Contact the Publisher</a></li>
-<li><a href="mailto:publisher@islandnewsmedia.com?subject=Enclave%20demo%20video&amp;body=Please%20send%20me%20the%20link%20to%20the%20Enclave%20demo%20video.%0A%0AName%3A%0AOrganization%3A">Request the Demo Video</a></li>
 </ul></div>
 </div></div>
 <div class="base"><div class="wrap">
 <div><a class="logo" href="index.html" aria-label="Enclave home">
-<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#00629b"/><rect x="24" y="6" width="28" height="12" fill="#40b2e0"/><rect x="24" y="24" width="22" height="12" fill="#f9a21b"/><rect x="24" y="42" width="28" height="12" fill="#00629b"/></svg>
+<svg viewBox="0 0 60 60" aria-hidden="true"><rect x="8" y="6" width="14" height="48" fill="#1f3a68"/><rect x="24" y="6" width="28" height="12" fill="#8a9bb0"/><rect x="24" y="24" width="22" height="12" fill="#5b6b7f"/><rect x="24" y="42" width="28" height="12" fill="#1f3a68"/></svg>
 <span><b>Enclave</b><i>Cancer Resources</i></span></a>
 <p>Island News Media</p>
 <p style="margin-top:0">Contact the Publisher:<br><a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a></p></div>
