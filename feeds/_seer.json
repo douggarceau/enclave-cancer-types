@@ -1,0 +1,560 @@
+{
+"fetched": "2026-12-18T01:01Z",
+"source": "NCI SEER Cancer Stat Facts",
+"types": {
+"acute-lymphoblastic-leukemia-all": {
+"new": [
+"2026",
+"6,250"
+],
+"pnew": "0.3%",
+"deaths": [
+"2026",
+"1,600"
+],
+"surv": [
+"73.2%",
+"2016–2022"
+],
+"median": "18",
+"rate": [
+"1.9",
+"men and women"
+],
+"name": "Acute Lymphocytic Leukemia (ALL)",
+"url": "https://seer.cancer.gov/statfacts/html/alyl.html",
+"broader": false
+},
+"acute-myeloid-leukemia-aml": {
+"new": [
+"2026",
+"22,720"
+],
+"pnew": "1.1%",
+"deaths": [
+"2026",
+"11,500"
+],
+"surv": [
+"33.4%",
+"2016–2022"
+],
+"median": "70",
+"rate": [
+"4.4",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Acute Myeloid Leukemia (AML)",
+"url": "https://seer.cancer.gov/statfacts/html/amyl.html",
+"broader": false
+},
+"bone-cancer-osteosarcoma": {
+"new": [
+"2026",
+"4,110"
+],
+"pnew": "0.2%",
+"deaths": [
+"2026",
+"2,210"
+],
+"surv": [
+"68.7%",
+"2016–2022"
+],
+"median": "48",
+"rate": [
+"1.1",
+"men and women"
+],
+"name": "Bone and Joint",
+"url": "https://seer.cancer.gov/statfacts/html/bones.html",
+"broader": true
+},
+"brain-tumors": {
+"new": [
+"2026",
+"24,740"
+],
+"pnew": "1.2%",
+"deaths": [
+"2026",
+"18,350"
+],
+"surv": [
+"32.9%",
+"2016–2022"
+],
+"median": "61",
+"rate": [
+"6.1",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Brain and Other Nervous System",
+"url": "https://seer.cancer.gov/statfacts/html/brain.html",
+"broader": false
+},
+"childhood-acute-lymphoblastic-leukemia-all": {
+"surv": [
+"86.7%",
+"2016–2022"
+],
+"rate": [
+"4.9",
+"children"
+],
+"common": "children aged 1–4",
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"childhood-acute-myeloid-leukemia-aml": {
+"surv": [
+"86.7%",
+"2016–2022"
+],
+"rate": [
+"4.9",
+"children"
+],
+"common": "children aged 1–4",
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"childhood-chronic-myeloid-leukemia-cml": {
+"surv": [
+"86.7%",
+"2016–2022"
+],
+"rate": [
+"4.9",
+"children"
+],
+"common": "children aged 1–4",
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"chronic-lymphocytic-leukemia-cll": {
+"surv": [
+"89.6%",
+"2016–2022"
+],
+"median": "69",
+"rate": [
+"4.6",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL)",
+"url": "https://seer.cancer.gov/statfacts/html/cllsll.html",
+"broader": false
+},
+"chronic-myelogenous-leukemia-cml": {
+"new": [
+"2026",
+"9,650"
+],
+"pnew": "0.5%",
+"deaths": [
+"2026",
+"1,170"
+],
+"surv": [
+"71.1%",
+"2016–2022"
+],
+"median": "67",
+"rate": [
+"2.1",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Chronic Myeloid Leukemia (CML)",
+"url": "https://seer.cancer.gov/statfacts/html/cmyl.html",
+"broader": false
+},
+"egfr-mutant-lung-cancer": {
+"new": [
+"2026",
+"229,410"
+],
+"pnew": "10.8%",
+"deaths": [
+"2026",
+"124,990"
+],
+"surv": [
+"29.5%",
+"2016–2022"
+],
+"median": "71",
+"rate": [
+"47.2",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Lung and Bronchus",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true
+},
+"follicular-lymphoma": {
+"surv": [
+"88.9%",
+"2016–2022"
+],
+"median": "64",
+"rate": [
+"2.4",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Follicular Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/follicular.html",
+"broader": false
+},
+"hepatocellular-carcinoma-hcc": {
+"new": [
+"2026",
+"42,340"
+],
+"pnew": "2.0%",
+"deaths": [
+"2026",
+"30,980"
+],
+"surv": [
+"21.9%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"9.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Liver and Intrahepatic Bile Duct",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": true
+},
+"hodgkin-lymphoma": {
+"new": [
+"2026",
+"8,920"
+],
+"pnew": "0.4%",
+"deaths": [
+"2026",
+"1,100"
+],
+"surv": [
+"89.3%",
+"2016–2022"
+],
+"median": "38",
+"rate": [
+"2.5",
+"men and women"
+],
+"common": "people aged 20–34",
+"name": "Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/hodg.html",
+"broader": false
+},
+"intrahepatic-cholangiocarcinoma-icc": {
+"new": [
+"2026",
+"42,340"
+],
+"pnew": "2.0%",
+"deaths": [
+"2026",
+"30,980"
+],
+"surv": [
+"21.9%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"9.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Liver and Intrahepatic Bile Duct",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": true
+},
+"juvenile-myelomonocytic-leukemia-jmml": {
+"surv": [
+"86.7%",
+"2016–2022"
+],
+"rate": [
+"4.9",
+"children"
+],
+"common": "children aged 1–4",
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"kidney-cancer": {
+"new": [
+"2026",
+"80,450"
+],
+"pnew": "3.8%",
+"deaths": [
+"2026",
+"15,160"
+],
+"surv": [
+"79.2%",
+"2016–2022"
+],
+"median": "65",
+"rate": [
+"18.0",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Kidney and Renal Pelvis",
+"url": "https://seer.cancer.gov/statfacts/html/kidrp.html",
+"broader": false
+},
+"liver-cancer": {
+"new": [
+"2026",
+"42,340"
+],
+"pnew": "2.0%",
+"deaths": [
+"2026",
+"30,980"
+],
+"surv": [
+"21.9%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"9.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Liver and Intrahepatic Bile Duct",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": false
+},
+"melanoma": {
+"new": [
+"2026",
+"112,000"
+],
+"pnew": "5.3%",
+"deaths": [
+"2026",
+"8,510"
+],
+"surv": [
+"94.7%",
+"2016–2022"
+],
+"median": "67",
+"rate": [
+"22.3",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Melanoma of the Skin",
+"url": "https://seer.cancer.gov/statfacts/html/melan.html",
+"broader": false
+},
+"mouth-oral-cavity-cancer": {
+"new": [
+"2026",
+"60,480"
+],
+"pnew": "2.9%",
+"deaths": [
+"2026",
+"13,150"
+],
+"surv": [
+"69.9%",
+"2016–2022"
+],
+"median": "65",
+"rate": [
+"11.7",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Oral Cavity and Pharynx",
+"url": "https://seer.cancer.gov/statfacts/html/oralcav.html",
+"broader": true
+},
+"multiple-myeloma": {
+"new": [
+"2026",
+"36,000"
+],
+"pnew": "1.7%",
+"deaths": [
+"2026",
+"10,850"
+],
+"surv": [
+"63.7%",
+"2016–2022"
+],
+"median": "69",
+"rate": [
+"7.4",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Myeloma",
+"url": "https://seer.cancer.gov/statfacts/html/mulmy.html",
+"broader": false
+},
+"non-hodgkin-lymphoma": {
+"new": [
+"2026",
+"79,320"
+],
+"pnew": "3.8%",
+"deaths": [
+"2026",
+"19,970"
+],
+"surv": [
+"74.3%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"18.7",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Non-Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+"broader": false
+},
+"non-small-cell-lung-cancer": {
+"new": [
+"2026",
+"229,410"
+],
+"pnew": "10.8%",
+"deaths": [
+"2026",
+"124,990"
+],
+"surv": [
+"29.5%",
+"2016–2022"
+],
+"median": "71",
+"rate": [
+"47.2",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Lung and Bronchus",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true
+},
+"relapsed-childhood-acute-lymphoblastic-leukemia-all": {
+"surv": [
+"86.7%",
+"2016–2022"
+],
+"rate": [
+"4.9",
+"children"
+],
+"common": "children aged 1–4",
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"small-cell-lung-cancer": {
+"new": [
+"2026",
+"229,410"
+],
+"pnew": "10.8%",
+"deaths": [
+"2026",
+"124,990"
+],
+"surv": [
+"29.5%",
+"2016–2022"
+],
+"median": "71",
+"rate": [
+"47.2",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Lung and Bronchus",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true
+},
+"soft-tissue-sarcoma": {
+"new": [
+"2026",
+"13,910"
+],
+"pnew": "0.7%",
+"deaths": [
+"2026",
+"5,400"
+],
+"surv": [
+"65.7%",
+"2016–2022"
+],
+"median": "63",
+"rate": [
+"3.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Soft Tissue including Heart",
+"url": "https://seer.cancer.gov/statfacts/html/soft.html",
+"broader": false
+},
+"throat-laryngeal-cancer": {
+"new": [
+"2026",
+"12,290"
+],
+"pnew": "0.6%",
+"deaths": [
+"2026",
+"3,960"
+],
+"surv": [
+"62.5%",
+"2016–2022"
+],
+"median": "67",
+"rate": [
+"2.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Larynx",
+"url": "https://seer.cancer.gov/statfacts/html/laryn.html",
+"broader": false
+}
+}
+}
