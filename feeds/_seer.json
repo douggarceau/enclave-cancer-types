@@ -1,5 +1,6 @@
 {
-"fetched": "2026-12-18T01:01Z",
+"fetched": "2026-12-18T01:12Z",
+"v": 2,
 "source": "NCI SEER Cancer Stat Facts",
 "types": {
 "acute-lymphoblastic-leukemia-all": {
@@ -49,6 +50,54 @@
 "url": "https://seer.cancer.gov/statfacts/html/amyl.html",
 "broader": false
 },
+"anal-cancer": {
+"new": [
+"2026",
+"11,270"
+],
+"pnew": "0.5%",
+"deaths": [
+"2026",
+"1,700"
+],
+"surv": [
+"70.9%",
+"2016–2022"
+],
+"median": "65",
+"rate": [
+"2.0",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Anus",
+"url": "https://seer.cancer.gov/statfacts/html/anus.html",
+"broader": false
+},
+"bladder-cancer": {
+"new": [
+"2026",
+"84,530"
+],
+"pnew": "4.0%",
+"deaths": [
+"2026",
+"17,870"
+],
+"surv": [
+"79.1%",
+"2016–2022"
+],
+"median": "73",
+"rate": [
+"17.9",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Bladder",
+"url": "https://seer.cancer.gov/statfacts/html/urinb.html",
+"broader": false
+},
 "bone-cancer-osteosarcoma": {
 "new": [
 "2026",
@@ -96,6 +145,54 @@
 "url": "https://seer.cancer.gov/statfacts/html/brain.html",
 "broader": false
 },
+"breast-cancer": {
+"new": [
+"2026",
+"321,910"
+],
+"pnew": "15.2%",
+"deaths": [
+"2026",
+"42,140"
+],
+"surv": [
+"91.9%",
+"2016–2022"
+],
+"median": "64",
+"rate": [
+"132.5",
+"women"
+],
+"common": "women aged 65–74",
+"name": "Breast (Female)",
+"url": "https://seer.cancer.gov/statfacts/html/breast.html",
+"broader": false
+},
+"cervical-cancer": {
+"new": [
+"2026",
+"13,490"
+],
+"pnew": "0.6%",
+"deaths": [
+"2026",
+"4,200"
+],
+"surv": [
+"68.8%",
+"2016–2022"
+],
+"median": "50",
+"rate": [
+"7.7",
+"women"
+],
+"common": "women aged 35–44",
+"name": "Cervix Uteri",
+"url": "https://seer.cancer.gov/statfacts/html/cervix.html",
+"broader": false
+},
 "childhood-acute-lymphoblastic-leukemia-all": {
 "surv": [
 "86.7%",
@@ -124,6 +221,62 @@
 "url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
 "broader": true
 },
+"childhood-anaplastic-astrocytoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-astrocytoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-atypical-teratoid-rhabdoid-tumor-atrt": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-choroid-plexus-tumor": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
 "childhood-chronic-myeloid-leukemia-cml": {
 "surv": [
 "86.7%",
@@ -136,6 +289,244 @@
 "common": "children aged 1–4",
 "name": "Childhood Leukemia (Ages 0–19)",
 "url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true
+},
+"childhood-craniopharyngioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-diffuse-intrinsic-pontine-glioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-ependymoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-ganglioglioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-germ-cell-tumor-of-the-brain": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-germinoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-gliomatosis-cerebri": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-low-grade-gliomas": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-medulloblastoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-oligodendroglioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-optic-nerve-glioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-pheochromocytoma-and-paraganglioma-tumors": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-pilocytic-astrocytoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-pleomorphic-xanthoastrocytoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-tectal-glioma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true
+},
+"childhood-thalamic-and-hypothalamic-astrocytoma": {
+"surv": [
+"74.5%",
+"2016–2022"
+],
+"rate": [
+"2.7",
+"children"
+],
+"common": "children aged 5–9",
+"name": "Childhood Brain and Other Nervous System (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
 "broader": true
 },
 "chronic-lymphocytic-leukemia-cll": {
@@ -177,6 +568,30 @@
 "url": "https://seer.cancer.gov/statfacts/html/cmyl.html",
 "broader": false
 },
+"colon-cancer": {
+"new": [
+"2026",
+"158,850"
+],
+"pnew": "7.5%",
+"deaths": [
+"2026",
+"55,230"
+],
+"surv": [
+"65.4%",
+"2016–2022"
+],
+"median": "66",
+"rate": [
+"37.6",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Colon and Rectum",
+"url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+"broader": true
+},
 "egfr-mutant-lung-cancer": {
 "new": [
 "2026",
@@ -200,6 +615,54 @@
 "name": "Lung and Bronchus",
 "url": "https://seer.cancer.gov/statfacts/html/lungb.html",
 "broader": true
+},
+"endometrial-cancer": {
+"new": [
+"2026",
+"68,270"
+],
+"pnew": "3.2%",
+"deaths": [
+"2026",
+"14,450"
+],
+"surv": [
+"80.9%",
+"2016–2022"
+],
+"median": "64",
+"rate": [
+"28.7",
+"women"
+],
+"common": "women aged 55–64",
+"name": "Uterus",
+"url": "https://seer.cancer.gov/statfacts/html/corp.html",
+"broader": true
+},
+"esophageal-cancer": {
+"new": [
+"2026",
+"22,530"
+],
+"pnew": "1.1%",
+"deaths": [
+"2026",
+"16,290"
+],
+"surv": [
+"22.2%",
+"2016–2022"
+],
+"median": "69",
+"rate": [
+"4.2",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Esophagus",
+"url": "https://seer.cancer.gov/statfacts/html/esoph.html",
+"broader": false
 },
 "follicular-lymphoma": {
 "surv": [
@@ -470,6 +933,102 @@
 "url": "https://seer.cancer.gov/statfacts/html/lungb.html",
 "broader": true
 },
+"ovarian-cancer": {
+"new": [
+"2026",
+"21,010"
+],
+"pnew": "1.0%",
+"deaths": [
+"2026",
+"12,450"
+],
+"surv": [
+"52.0%",
+"2016–2022"
+],
+"median": "63",
+"rate": [
+"10.4",
+"women"
+],
+"common": "women aged 55–64",
+"name": "Ovary",
+"url": "https://seer.cancer.gov/statfacts/html/ovary.html",
+"broader": false
+},
+"pancreatic-cancer": {
+"new": [
+"2026",
+"67,530"
+],
+"pnew": "3.2%",
+"deaths": [
+"2026",
+"52,740"
+],
+"surv": [
+"13.7%",
+"2016–2022"
+],
+"median": "71",
+"rate": [
+"13.9",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Pancreas",
+"url": "https://seer.cancer.gov/statfacts/html/pancreas.html",
+"broader": false
+},
+"prostate-cancer": {
+"new": [
+"2026",
+"333,830"
+],
+"pnew": "15.8%",
+"deaths": [
+"2026",
+"36,320"
+],
+"surv": [
+"98.2%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"123.2",
+"men"
+],
+"common": "men aged 65–74",
+"name": "Prostate",
+"url": "https://seer.cancer.gov/statfacts/html/prost.html",
+"broader": false
+},
+"rectal-cancer": {
+"new": [
+"2026",
+"158,850"
+],
+"pnew": "7.5%",
+"deaths": [
+"2026",
+"55,230"
+],
+"surv": [
+"65.4%",
+"2016–2022"
+],
+"median": "66",
+"rate": [
+"37.6",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Colon and Rectum",
+"url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+"broader": true
+},
 "relapsed-childhood-acute-lymphoblastic-leukemia-all": {
 "surv": [
 "86.7%",
@@ -532,6 +1091,54 @@
 "url": "https://seer.cancer.gov/statfacts/html/soft.html",
 "broader": false
 },
+"stomach-gastric-cancer": {
+"new": [
+"2026",
+"31,510"
+],
+"pnew": "1.5%",
+"deaths": [
+"2026",
+"10,740"
+],
+"surv": [
+"39.8%",
+"2016–2022"
+],
+"median": "68",
+"rate": [
+"7.5",
+"men and women"
+],
+"common": "people aged 65–74",
+"name": "Stomach",
+"url": "https://seer.cancer.gov/statfacts/html/stomach.html",
+"broader": false
+},
+"testicular-cancer": {
+"new": [
+"2026",
+"9,810"
+],
+"pnew": "0.5%",
+"deaths": [
+"2026",
+"630"
+],
+"surv": [
+"94.6%",
+"2016–2022"
+],
+"median": "33",
+"rate": [
+"6.1",
+"men"
+],
+"common": "men aged 20 to 34",
+"name": "Testis",
+"url": "https://seer.cancer.gov/statfacts/html/testis.html",
+"broader": false
+},
 "throat-laryngeal-cancer": {
 "new": [
 "2026",
@@ -554,6 +1161,54 @@
 "common": "people aged 65–74",
 "name": "Larynx",
 "url": "https://seer.cancer.gov/statfacts/html/laryn.html",
+"broader": false
+},
+"thyroid-cancer": {
+"new": [
+"2026",
+"45,240"
+],
+"pnew": "2.1%",
+"deaths": [
+"2026",
+"2,320"
+],
+"surv": [
+"98.3%",
+"2016–2022"
+],
+"median": "51",
+"rate": [
+"13.7",
+"men and women"
+],
+"common": "people aged 55–64",
+"name": "Thyroid",
+"url": "https://seer.cancer.gov/statfacts/html/thyro.html",
+"broader": false
+},
+"vulvar-cancer": {
+"new": [
+"2026",
+"7,130"
+],
+"pnew": "0.3%",
+"deaths": [
+"2026",
+"1,750"
+],
+"surv": [
+"69.7%",
+"2016–2022"
+],
+"median": "70",
+"rate": [
+"2.6",
+"women"
+],
+"common": "women aged 65–74",
+"name": "Vulva",
+"url": "https://seer.cancer.gov/statfacts/html/vulva.html",
 "broader": false
 }
 }
