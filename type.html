@@ -772,18 +772,20 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
     const isQ=x=>!x.startsWith("• ")&&x.length<90&&/\?$/.test(x);
     const split=a=>a.flatMap(x=>{const q=x.match(/^([^?•]{5,90}\?)(?=[A-Z0-9“"(])(.+)$/);return q?[q[1],q[2]]:[x];});
     const body=a0=>{const a=split(a0);let h="",inl=false;a.forEach(x=>{const li=x.startsWith("• ");if(li&&!inl){h+='<ul class="blist">';inl=true;}if(!li&&inl){h+="</ul>";inl=false;}h+=isQ(x)?'<h3 class="psub">'+esc(x)+'</h3>':para(x);});return h+(inl?"</ul>":"");};
-    if(m&&m.summary&&m.summary.length){
-      $("psum").innerHTML=(m.broader?'<p class="tnote">From the MedlinePlus topic '+esc(m.title)+', which covers a broader group that includes '+esc(T.n)+'.</p>':'')+body(m.summary);
-      src.push("MedlinePlus, National Library of Medicine ("+m.title+")");
+    const core=T.n.replace(/\s*\([^)]*\)/g,"").replace(/^(Rare |Relapsed )?Childhood /,"").toLowerCase().split(" ")[0];
+    const exact=!!(m&&m.title&&!m.broader&&m.title.toLowerCase().includes(core));
+    const gen=p.gen&&p.gen.paras&&p.gen.paras.length?p.gen:null;
+    const mlpHtml=()=>(exact?'':'<p class="tnote">From the related MedlinePlus topic '+esc(m.title)+', which covers a broader group that includes '+esc(T.n)+'.</p>')+body(m.summary);
+    if(gen&&!exact){
+      $("psum").innerHTML=body(gen.paras);src.push("MedlinePlus Genetics, National Library of Medicine ("+gen.title+")");
+      if(m&&m.summary&&m.summary.length){$("pgen").innerHTML='<h3 class="psub">Related Topic: '+esc(m.title)+'</h3>'+body(m.summary);src.push("MedlinePlus, National Library of Medicine ("+m.title+")");}
+    }else if(m&&m.summary&&m.summary.length){
+      $("psum").innerHTML=mlpHtml();src.push("MedlinePlus, National Library of Medicine ("+m.title+")");
     }else $("psum").innerHTML="";
     if(p.pdq&&p.pdq.secs&&p.pdq.secs.length){
       $("pkp").innerHTML='<h3 class="psub">Key Points from the National Cancer Institute</h3><p>From the patient summary '+ext(p.pdq.url,p.pdq.t)+':</p>'+
         p.pdq.secs.map(s=>(s.h?'<h4 class="psub2">'+esc(s.h)+'</h4>':'')+'<ul class="blist">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>').join("");
       src.push("National Cancer Institute PDQ patient summary");
-    }
-    if(p.gen&&p.gen.paras&&p.gen.paras.length&&(!m||!m.summary||m.broader)){
-      $("pgen").innerHTML='<h3 class="psub">'+esc(p.gen.title)+'</h3>'+body(p.gen.paras);
-      src.push("MedlinePlus Genetics, National Library of Medicine");
     }
     if(!$("psum").innerHTML&&!$("pkp").innerHTML&&!$("pgen").innerHTML)$("psum").innerHTML='<p>A plain-language summary for this cancer type is not available yet. The links below lead to trusted information.</p>';
     const LL=[];
