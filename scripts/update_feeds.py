@@ -1016,9 +1016,10 @@ def build_seer():
 
 # ---------- expert finder: researchers publishing most on each cancer type (PubMed) ----------
 def _expert_pubmed_records(ids):
-    """Fetch the full sample or leave the prior dated author list untouched."""
+    """Reconcile by PMID. Only requested and returned articles enter the sample."""
     import xml.etree.ElementTree as ET
 
+    found = {}
     def request(batch, post):
         time.sleep(0.4)
         payload = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(batch), "retmode": "xml", **NCBI})
@@ -1028,26 +1029,32 @@ def _expert_pubmed_records(ids):
         _last[0] = time.time()
         with urllib.request.urlopen(req, timeout=90) as response:
             root = ET.fromstring(response.read())
-        records = list(root.iter("PubmedArticle"))
-        actual = [item.findtext("MedlineCitation/PMID") for item in records]
-        if len(records) != len(batch) or set(actual) != set(batch):
-            raise ValueError("Incomplete PubMed author sample")
-        return records
+        wanted = set(batch)
+        for article in root.iter("PubmedArticle"):
+            pmid = article.findtext("MedlineCitation/PMID")
+            if pmid in wanted:
+                found[pmid] = article
 
-    try:
-        return request(ids, True)
-    except Exception as error:
-        print("Retrying PubMed author sample in batches:", type(error).__name__, file=sys.stderr)
-    time.sleep(3)
-    out = []
-    for start in range(0, len(ids), 50):
-        batch = ids[start:start+50]
+    def attempt(batch, post):
         try:
-            out.extend(request(batch, False))
-        except Exception:
-            time.sleep(5)
-            out.extend(request(batch, True))
-    return out
+            request(batch, post)
+        except Exception as error:
+            print("PubMed author lookup:", type(error).__name__, file=sys.stderr)
+            time.sleep(3)
+
+    ids = list(dict.fromkeys(ids))
+    attempt(ids, True)
+    missing = [pmid for pmid in ids if pmid not in found]
+    for start in range(0, len(missing), 50):
+        batch = missing[start:start+50]
+        attempt(batch, False)
+        retry = [pmid for pmid in batch if pmid not in found]
+        if retry:
+            attempt(retry, True)
+    # Never overwrite a good list with a substantially truncated response.
+    if not found or len(found) * 100 < len(ids) * 98:
+        raise ValueError("PubMed returned fewer than 98 percent of requested article IDs")
+    return [found[pmid] for pmid in ids if pmid in found]
 
 
 def build_experts(budget=1500):
@@ -1080,8 +1087,9 @@ def build_experts(budget=1500):
             ids = s["esearchresult"]["idlist"]
             total = int(s.get("esearchresult", {}).get("count", 0) or 0)
             people = {}
-            if ids:
-                for art in _expert_pubmed_records(ids):
+            records = _expert_pubmed_records(ids) if ids else []
+            if records:
+                for art in records:
                     pmid = art.findtext(".//PMID") or ""
                     y = art.findtext(".//PubDate/Year") or (art.findtext(".//PubDate/MedlineDate") or "")[:4]
                     auths = [a for a in art.findall(".//AuthorList/Author") if a.findtext("LastName")]
@@ -1119,7 +1127,7 @@ def build_experts(budget=1500):
                 out.append({"name": p["fore"] + " " + p["last"], "n": p["n"], "senior": p["senior"], "aff": p["aff"], "orcid": p["orcid"] or "",
                             "url": "https://pubmed.ncbi.nlm.nih.gov/?term=" + urllib.parse.quote(f'{p["last"]} {p["init"] or p["fore"][:1]}[au] AND {term}')})
             with open(path, "w", encoding="utf-8") as stream:
-                json.dump({"fetched": _now(), "v": 3, "type": t["n"], "papers": len(ids), "total": total, "years": 3, "items": out},
+                json.dump({"fetched": _now(), "v": 3, "type": t["n"], "papers": len(records), "requested": len(ids), "total": total, "years": 3, "items": out},
                           stream, ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:

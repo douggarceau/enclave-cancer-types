@@ -60,6 +60,17 @@ class ResearchTests(unittest.TestCase):
             self.assertEqual([r.findtext("MedlineCitation/PMID") for r in records], ids)
             self.assertEqual(sizes, [50,50,23])
 
+    def test_author_sample_counts_only_returned_ids(self):
+        import io
+        ids = [str(i) for i in range(100)]
+        def server(req, timeout):
+            rows = ids[1:] + ["1", "222"]
+            records = "".join("<PubmedArticle><MedlineCitation><PMID>"+x+"</PMID></MedlineCitation></PubmedArticle>" for x in rows)
+            return io.BytesIO(("<PubmedArticleSet>"+records+"</PubmedArticleSet>").encode())
+        with patch.object(feeds.urllib.request,"urlopen",side_effect=server), patch.object(feeds.time,"sleep"):
+            records = feeds._expert_pubmed_records(ids)
+            self.assertEqual([r.findtext("MedlineCitation/PMID") for r in records], ids[1:])
+
     def test_partial_author_sample_preserves_previous_file(self):
         import io, contextlib
         with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()), tempfile.TemporaryDirectory() as d, patch.object(feeds, "FEEDS", d), patch.object(feeds, "TYPES", [self.s]), patch.object(feeds.time, "sleep"), patch.object(feeds, "get", return_value={"esearchresult":{"idlist":["1","2"],"count":2}}), patch.object(feeds.urllib.request,"urlopen",side_effect=lambda *a,**kw: io.BytesIO(b"<PubmedArticleSet/>")):
