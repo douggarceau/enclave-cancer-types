@@ -395,6 +395,30 @@ def build_grants(budget=900):
 
 
 # ---------- plain-language summaries for patients (MedlinePlus) ----------
+PATIENT_VER = 2
+BROADER = [(r"astrocytoma|glioma|glioblastoma|ependymoma|medulloblastoma|craniopharyngioma|choroid plexus|ganglioglioma|germinoma|oligodendroglioma|xanthoastrocytoma|neuroectodermal|pineoblastoma|teratoid|dysembryoplastic|gliomatosis", "childhood brain tumors", "brain"),
+           (r"sarcoma|adamantinoma|desmoid|fibrous histiocytoma|nerve sheath|neurofibrosarcoma", "soft tissue sarcoma", "sarcoma"),
+           (r"lymphoma", "non-hodgkin lymphoma", "lymphoma"), (r"hepatoblastoma", "liver cancer", "liver"),
+           (r"bone marrow failure|dyskeratosis|shwachman", "bone marrow diseases", "marrow"),
+           (r"biliary", "bile duct cancer", "bile"), (r"thrombocytopenia", "platelet disorders", "platelet"),
+           (r"polycythemia", "polycythemia vera", "polycythemia"), (r"histiocytosis|lymphohistiocytosis", "histiocytosis", "histiocytosis"),
+           (r"mastocytosis", "mastocytosis", "mastocytosis"), (r"thym", "thymus cancer", "thym"), (r"egfr|lung", "lung cancer", "lung"),
+           (r"nasopharyngeal", "head and neck cancer", "head and neck"), (r"neuroendocrine|carcinoid", "neuroendocrine tumors", "neuroendocrine|carcinoid"),
+           (r"carney triad", "gastrointestinal stromal tumors", "stromal")]
+
+
+def _mlp_search(term, ok):
+    import xml.etree.ElementTree as ET
+    x = _fetch("https://wsearch.nlm.nih.gov/ws/query?" + urllib.parse.urlencode({"db": "healthTopics", "term": term, "retmax": 5}), timeout=30)
+    for doc in ET.fromstring(x).iter("document"):
+        f = {c.get("name"): (c.text or "") for c in doc.findall("content")}
+        title = " ".join(_strip(f.get("title", "")))
+        summ = _strip(f.get("FullSummary", ""))
+        if summ and ok(title, summ, f):
+            return {"title": title, "url": doc.get("url", ""), "summary": summ[:40]}
+    return None
+
+
 def build_patient(budget=600):
     import re
     import xml.etree.ElementTree as ET
@@ -404,25 +428,25 @@ def build_patient(budget=600):
     done = 0
     for t in TYPES:
         path = os.path.join(d, t["k"] + ".json")
-        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 30:
-            continue
+        if os.path.exists(path):
+            old = json.load(open(path, encoding="utf-8"))
+            if _age_days(old.get("fetched", "")) < 30 and (old.get("mlp") or PATIENT_VER <= old.get("v", 0)):
+                continue
         if time.time() - t0 > budget:
             break
         q = re.sub(r"\s*\([^)]*\)", "", t["n"]).replace("Rare ", "").replace("Relapsed ", "").strip()
         try:
-            x = _fetch("https://wsearch.nlm.nih.gov/ws/query?" + urllib.parse.urlencode({"db": "healthTopics", "term": q, "retmax": 3}), timeout=30)
-            root = ET.fromstring(x)
-            res = None
             qw = {w for w in re.findall(r"[a-z]+", q.lower()) if len(w) > 3 and w not in ("childhood", "cancer", "tumors", "tumor", "adult")}
-            for doc in root.iter("document"):
-                f = {c.get("name"): (c.text or "") for c in doc.findall("content")}
-                title = " ".join(_strip(f.get("title", "")))
-                summ = _strip(f.get("FullSummary", ""))
-                blob = (title + " " + " ".join(summ) + " " + " ".join(_strip(f.get("altTitle", "")))).lower()
-                if summ and (not qw or any(w in blob for w in qw)):
-                    res = {"title": title, "url": doc.get("url", ""), "summary": summ[:40]}
-                    break
-            json.dump({"fetched": _now(), "type": t["n"], "mlp": res}, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            res = _mlp_search(q, lambda title, summ, f: not qw or any(w in (title + " " + " ".join(summ) + " " + " ".join(_strip(f.get("altTitle", "")))).lower() for w in qw))
+            if not res:
+                for pat, term, must in BROADER:
+                    if re.search(pat, t["n"].lower()):
+                        time.sleep(0.8)
+                        res = _mlp_search(term, lambda title, summ, f, must=must: re.search(must, title.lower()) is not None)
+                        if res:
+                            res["broader"] = True
+                        break
+            json.dump({"fetched": _now(), "v": PATIENT_VER, "type": t["n"], "mlp": res}, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:
             print("patient summary failed", t["n"], e, file=sys.stderr)
@@ -558,17 +582,27 @@ def build_funded(budget=900):
     done = 0
     for t in TYPES:
         path = os.path.join(d, t["k"] + ".json")
-        if os.path.exists(path) and _age_days(json.load(open(path, encoding="utf-8")).get("fetched", "")) < 7:
-            continue
+        if os.path.exists(path):
+            old = json.load(open(path, encoding="utf-8"))
+            if _age_days(old.get("fetched", "")) < 7 and old.get("v", 0) >= 2:
+                continue
         if time.time() - t0 > budget:
             break
-        body = {"criteria": {"advanced_text_search": {"operator": "and", "search_field": "projecttitle,terms", "search_text": t["q"][0]},
-                             "fiscal_years": [fy, fy - 1], "include_active_projects": True, "exclude_subprojects": True},
-                "include_fields": ["ApplId", "ProjectNum", "ProjectTitle", "Organization", "PrincipalInvestigators", "FiscalYear", "AwardAmount",
-                                   "AgencyIcAdmin", "ProjectStartDate", "ProjectEndDate"],
-                "offset": 0, "limit": 25, "sort_field": "award_amount", "sort_order": "desc"}
+        def q(field):
+            body = {"criteria": {"advanced_text_search": {"operator": "and", "search_field": field, "search_text": t["q"][0]},
+                                 "fiscal_years": [fy, fy - 1], "include_active_projects": True, "exclude_subprojects": True},
+                    "include_fields": ["ApplId", "ProjectNum", "ProjectTitle", "Organization", "PrincipalInvestigators", "FiscalYear", "AwardAmount",
+                                       "AgencyIcAdmin", "ProjectStartDate", "ProjectEndDate"],
+                    "offset": 0, "limit": 25, "sort_field": "award_amount", "sort_order": "desc"}
+            return json.loads(_fetch("https://api.reporter.nih.gov/v2/projects/search", json.dumps(body).encode(), timeout=60).decode("utf-8"))
         try:
-            r = json.loads(_fetch("https://api.reporter.nih.gov/v2/projects/search", json.dumps(body).encode(), timeout=60).decode("utf-8"))
+            r = q("projecttitle")
+            if len(r.get("results") or []) < 10:
+                time.sleep(1.1)
+                r2 = q("projecttitle,abstracttext")
+                seen = {p.get("appl_id") for p in r.get("results") or []}
+                r["results"] = (r.get("results") or []) + [p for p in (r2.get("results") or []) if p.get("appl_id") not in seen][:25 - len(seen)]
+                r["meta"] = r2.get("meta") or r.get("meta")
             out = []
             for p in r.get("results", []) or []:
                 org = p.get("organization") or {}
@@ -579,7 +613,7 @@ def build_funded(budget=900):
                             "fy": p.get("fiscal_year"), "amount": p.get("award_amount"), "ic": ic.get("name") or ic.get("abbreviation") or "",
                             "start": (p.get("project_start_date") or "")[:10], "end": (p.get("project_end_date") or "")[:10],
                             "url": "https://reporter.nih.gov/project-details/" + str(p.get("appl_id", ""))})
-            json.dump({"fetched": _now(), "type": t["n"], "total": (r.get("meta") or {}).get("total", len(out)), "items": out},
+            json.dump({"fetched": _now(), "v": 2, "type": t["n"], "total": (r.get("meta") or {}).get("total", len(out)), "items": out},
                       open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:

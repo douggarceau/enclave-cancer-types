@@ -718,7 +718,7 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
       $("psum").innerHTML=paras(first);
       $("pmore").innerHTML=paras(rest)+(ptl?'<p><b>Read more from the National Cancer Institute:</b></p><ul class="blist">'+ptl+'</ul>':"")+'<p><a href="'+esc(m.url)+'" target="_blank" rel="noopener">Read "'+esc(m.title)+'" on MedlinePlus</a></p>';
       $("pmoreBtn").hidden=false;
-      $("psrc").textContent="Plain-language summary from MedlinePlus, National Library of Medicine: "+m.title+".";
+      $("psrc").textContent="Plain-language summary from MedlinePlus, National Library of Medicine: "+m.title+(m.broader?", a broader topic that includes "+T.n:"")+".";
     }else{
       $("psum").innerHTML=(ptl?'<p>Plain-language information for this cancer type:</p><ul class="blist">'+ptl+'</ul>':'')+'<p><a href="'+esc(T.info.url)+'" target="_blank" rel="noopener">'+esc(T.info.label)+'</a></p>';
     }
