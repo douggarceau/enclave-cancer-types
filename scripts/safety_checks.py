@@ -140,6 +140,10 @@ def run(types, root=ROOT):
               c.age_days(links_state[link["u"]]["lastOk"]) <= 14, "Resource link not checked recently: " + link["u"])
         check(not c.advice_phrases(link["t"] + " " + link.get("note", "")), "Advice wording in a resource link")
         counts["resourceLinks"] += 1
+    for site in read("feeds/original/sites.json")["items"]:
+        up = (links_state.get(site["url"]) or {}).get("lastUp", "")
+        check(c.age_days(up) is not None and c.age_days(up) <= 14, "Facility link not answering: " + site["url"])
+        counts["facilityLinks"] += 1
     for path in (root / "feeds" / "rss").glob("*.xml"):
         for title in re.findall(r"<item><title>(.*?)</title>", path.read_text(encoding="utf8")):
             check(pms.notice_kind(title) != "retracted", "Retracted article in news reader feed " + path.name)

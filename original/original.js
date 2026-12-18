@@ -204,7 +204,10 @@ async function setupDirectory(){
   for(const s of data.items){s.types=new Set([s.kind]);s.search=fold([s.name,s.city,s.region,s.country,s.source].join(' '));sites.push(s)}
   sites.sort((a,b)=>fold(a.name).localeCompare(fold(b.name),'en',{ignorePunctuation:true}));
   $('dCountry').append(...[...new Set(sites.map(s=>s.country))].sort().map(c=>new Option(c,c)));
-  for(const id of ['dCountry','dKind','dQuery'])$(id).addEventListener('input',()=>{directorySize=12;kind=$('dKind').value;directory()});
+  const refilter=()=>{directorySize=12;kind=$('dKind').value;directory()};
+  // Dropdowns answer on change (every browser) as well as input; the search box on every keystroke.
+  for(const id of ['dCountry','dKind'])for(const ev of ['change','input'])$(id).addEventListener(ev,refilter);
+  $('dQuery').addEventListener('input',refilter);
   $('dMore').onclick=()=>{directorySize+=30;directory()};
   $('dReset').onclick=()=>{kind=$('dQuery').value=$('dCountry').value=$('dKind').value='';directorySize=12;directory()};
   directory()

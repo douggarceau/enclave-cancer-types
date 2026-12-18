@@ -1528,14 +1528,27 @@ def _resource_doc():
     return json.load(open(os.path.join(ROOT, "data", "resources.json"), encoding="utf-8"))
 
 
-def build_resources(budget=420):
-    """Check every resource link. A link is published only while it answers with its page."""
+def _facility_urls():
+    directory = json.load(open(os.path.join(ROOT, "data", "directory.json"), encoding="utf-8"))
+    return {c["url"] for c in directory.get("centers", []) + directory.get("intl", []) if c.get("url", "").startswith("https://")}
+
+
+def _base_host(url):
+    h = urllib.parse.urlsplit(url).hostname or ""
+    return h[4:] if h.startswith("www.") else h
+
+
+def build_resources(budget=480):
+    """Check every resource and facility link. A resource link is published only while it answers
+    with its page; a facility link only while its site answers and the page has not disappeared
+    (some hospital sites refuse automated checks but serve people, so a refusal still counts as up)."""
     from concurrent.futures import ThreadPoolExecutor
     path = os.path.join(FEEDS, "_links.json")
     state = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
     urls = {l["u"] for g in _resource_doc()["groups"] for l in g["links"]}
     urls |= {l["u"] for links in _type_links().values() for l in links}
-    urls = sorted(u for u in urls if urllib.parse.urlsplit(u).scheme == "https" and urllib.parse.urlsplit(u).hostname in RESOURCE_HOSTS)
+    urls = {u for u in urls if urllib.parse.urlsplit(u).scheme == "https" and urllib.parse.urlsplit(u).hostname in RESOURCE_HOSTS}
+    urls = sorted(urls | _facility_urls())
     t0 = time.time()
 
     def probe(url):
@@ -1566,10 +1579,17 @@ def build_resources(budget=420):
             if good:
                 rec["lastOk"] = now
                 ok += 1
+            gone_home = bool(final) and _base_host(final) != _base_host(url) and fin.path in ("", "/")
+            if (200 <= code < 400 or code in (401, 403, 405, 429)) and not gone_home:
+                rec["lastUp"] = now
             state[url] = rec
     state = {u: state[u] for u in urls if u in state}
     patient.save(path, state)
     return len(urls), ok
+
+
+def _facility_up(state, url):
+    return _age_days((state.get(url) or {}).get("lastUp", "")) <= LINK_OK_DAYS
 
 
 def _link_ok(state, url):
@@ -1709,6 +1729,10 @@ def build_original():
         sites.append({"name": c["n"], "city": c.get("city", ""), "region": "", "country": c.get("country", ""),
                       "kind": "Pediatric program" if c.get("ped") else "Care & research", "source": "International cancer center", "url": c["url"]})
     sites = [x for x in sites if controls.link_allowed(x["url"]) or x["url"].startswith("https://")]
+    # Only facilities whose sites answered the daily link check in the last 14 days.
+    links_path = os.path.join(FEEDS, "_links.json")
+    link_state = json.load(open(links_path, encoding="utf-8")) if os.path.exists(links_path) else {}
+    sites = [x for x in sites if _facility_up(link_state, x["url"])]
     updated = max(stamps) if stamps else _now()
     patient.save(os.path.join(out_dir, "topics.json"), {"registry": reg.version, "groups": groups})
     with open(os.path.join(out_dir, "latest.json"), "w", encoding="utf-8") as f:

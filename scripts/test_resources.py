@@ -44,5 +44,16 @@ class Resources(unittest.TestCase):
         self.assertTrue(u._link_ok({}, "https://clinicaltrials.gov/search?cond=Prostate%20Cancer"))
 
 
+    def test_facility_links_publish_only_while_their_sites_answer(self):
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        old = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%dT%H:%MZ")
+        self.assertTrue(u._facility_up({"https://x.org/": {"lastUp": now}}, "https://x.org/"))
+        self.assertFalse(u._facility_up({"https://x.org/": {"lastUp": old, "code": 404}}, "https://x.org/"))
+        self.assertFalse(u._facility_up({}, "https://never-checked.org/"))
+        self.assertEqual(u._base_host("https://www.avl.nl/en"), "avl.nl")
+        for url in u._facility_urls():
+            self.assertTrue(url.startswith("https://"), url)
+
+
 if __name__ == "__main__":
     unittest.main()
