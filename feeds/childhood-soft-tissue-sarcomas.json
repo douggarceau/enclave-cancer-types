@@ -1,8 +1,85 @@
 {
 "name": "Childhood Soft Tissue Sarcomas",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT08004009",
+"kind": "trial",
+"title": "Autologous Drug-Regulatable Chimeric Antigen Receptor T Cells In Adolescents And Adults With B7-H3- Expressing Solid Tumors.",
+"url": "https://clinicaltrials.gov/study/NCT08004009",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT08004009 · Not yet recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
+},
+{
+"id": "nct:NCT02650401",
+"kind": "trial",
+"title": "Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options",
+"url": "https://clinicaltrials.gov/study/NCT02650401",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Canada|Ontario",
+"China|Shanghai Municipality",
+"China|",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Hong Kong|",
+"Italy|Lombardy",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "18 Years",
+"meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+}
+},
 {
 "id": "nct:NCT04094610",
 "kind": "trial",
@@ -284,54 +361,6 @@
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
-}
-},
-{
-"id": "nct:NCT06541262",
-"kind": "trial",
-"title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06541262",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Wisconsin",
-"Canada|Quebec"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"condition:liposarcoma",
-"mesh:Liposarcoma",
-"mesh:Rhabdomyosarcoma"
 ]
 }
 },
@@ -929,35 +958,6 @@
 "title:soft tissue sarcoma",
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
-}
-},
-{
-"id": "nct:NCT07355855",
-"kind": "trial",
-"title": "A Clinical Study on the Efficacy and Safety of All-trans Retinoic Acid Combined With VAC Regimen in the Treatment of Intermediate-to-high-risk Rhabdomyosarcoma",
-"url": "https://clinicaltrials.gov/study/NCT07355855",
-"date": "2026-11-27",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "14 Years",
-"maxAge": "60 Years",
-"meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"title:rhabdomyosarcoma",
-"condition:rhabdomyosarcoma",
-"mesh:Rhabdomyosarcoma"
 ]
 }
 },

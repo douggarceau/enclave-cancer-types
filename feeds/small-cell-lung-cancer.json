@@ -1,6 +1,6 @@
 {
 "name": "Small Cell Lung Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
 {
@@ -46,6 +46,64 @@
 "evidence": [
 "title:small-cell lung cancer",
 "keyword:small-cell lung cancer",
+"title:verified diagnosis pattern"
+]
+}
+},
+{
+"id": "nct:NCT08002371",
+"kind": "trial",
+"title": "Does High-dose Radiotherapy Prolong Survival in Limited-stage Small-cell Lung Cancer?",
+"url": "https://clinicaltrials.gov/study/NCT08002371",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Norway|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08002371 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"condition:small cell lung cancer",
+"title:verified diagnosis pattern"
+]
+}
+},
+{
+"id": "nct:NCT07136285",
+"kind": "trial",
+"title": "Olvi-Vec Combined With Platinum Plus Etoposide Therapy in Patients With Late Phase SCLC",
+"url": "https://clinicaltrials.gov/study/NCT07136285",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07136285 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:sclc",
+"condition:sclc",
 "title:verified diagnosis pattern"
 ]
 }
@@ -1327,42 +1385,6 @@
 }
 },
 {
-"id": "nct:NCT07707895",
-"kind": "trial",
-"title": "DAREON®-36: A Study to Test Obrixtamig in Combination With ZL-1310 in People With Advanced Small Cell Lung Cancer or Other Neuroendocrine Cancers",
-"url": "https://clinicaltrials.gov/study/NCT07707895",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Kentucky",
-"Australia|",
-"Belgium|",
-"Germany|",
-"Japan|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07707895 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:small cell lung cancer",
-"condition:small cell lung cancer",
-"mesh:Small Cell Lung Carcinoma",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
 "id": "nct:NCT07476287",
 "kind": "trial",
 "title": "Symbiotic-Lung-14: A Study to Learn About the Study Medicine Called PF08634404 in Combination With Chemotherapy in Adult Participants With Transformed Small Cell Lung Cancer",
@@ -1426,79 +1448,6 @@
 "condition:small cell lung cancer",
 "condition:small cell lung cancer",
 "condition:sclc"
-]
-}
-},
-{
-"id": "nct:NCT07472517",
-"kind": "trial",
-"title": "DAREON ® -Lung-1: A Study in People With Advanced Small Cell Lung Cancer to Compare Obrixtamig Plus Atezolizumab, Carboplatin, and Etoposide Treatment With Standard Chemoimmunotherapy",
-"url": "https://clinicaltrials.gov/study/NCT07472517",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Georgia",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|North Carolina",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"Argentina|",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Austria|",
-"Belgium|",
-"Brazil|",
-"Chile|",
-"China|",
-"Estonia|",
-"Finland|",
-"France|",
-"Georgia|",
-"Germany|",
-"Greece|",
-"Hong Kong|",
-"Hungary|",
-"Italy|",
-"Japan|",
-"Malaysia|",
-"Moldova|",
-"Netherlands|",
-"New Zealand|",
-"Norway|",
-"Poland|",
-"Portugal|",
-"Romania|",
-"Singapore|",
-"South Korea|",
-"Spain|",
-"Sweden|",
-"Taiwan|",
-"Thailand|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07472517 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:small cell lung cancer",
-"condition:small cell lung cancer",
-"condition:sclc",
-"condition:small cell lung cancer"
 ]
 }
 },

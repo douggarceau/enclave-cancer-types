@@ -1,8 +1,35 @@
 {
 "name": "Thymoma/Thymic Malignancies",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT06885697",
+"kind": "trial",
+"title": "Anti-Mesothelin TNaive/SCM hYP218 (TNhYP218) CAR T Cells in Participants With Mesothelin-Expressing Solid Tumors Including Mesothelioma",
+"url": "https://clinicaltrials.gov/study/NCT06885697",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thymoma"
+]
+}
+},
 {
 "id": "pmid:43202335",
 "kind": "paper",
@@ -652,33 +679,6 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:thymoma"
-]
-}
-},
-{
-"id": "nct:NCT06885697",
-"kind": "trial",
-"title": "Anti-Mesothelin TNaive/SCM hYP218 (TNhYP218) CAR T Cells in Participants With Mesothelin-Expressing Solid Tumors Including Mesothelioma",
-"url": "https://clinicaltrials.gov/study/NCT06885697",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C3411",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Thymoma"
 ]
 }
 },

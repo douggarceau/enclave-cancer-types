@@ -1,8 +1,36 @@
 {
 "name": "Lynch Syndrome",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT08002527",
+"kind": "trial",
+"title": "Morbidity of Hysterectomy Project",
+"url": "https://clinicaltrials.gov/study/NCT08002527",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"Italy|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08002527 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"condition:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+]
+}
+},
 {
 "id": "pmid:43205392",
 "kind": "paper",

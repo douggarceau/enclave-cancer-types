@@ -1,14 +1,82 @@
 {
 "name": "Throat (Laryngeal) Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43208984",
+"kind": "paper",
+"title": "Impact of Government Monopoly Alcohol Shop Systems on Alcohol-Related Cancers in High-Income Countries.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208984/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Drug and alcohol review · 2027 Jan",
+"c": {
+"au": [
+"Dunt D",
+"Jiang H",
+"Room R"
+],
+"more": false,
+"j": "Drug Alcohol Rev",
+"y": "2027 Jan",
+"v": "46",
+"i": "1",
+"p": "",
+"doi": "10.1111/dar.70315",
+"pmid": "43208984"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C4855",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:laryngeal cancer"
+]
+}
+},
+{
+"id": "nct:NCT08003788",
+"kind": "trial",
+"title": "Mediterranean Diet to Improve Gut Microbiome in Recurrent or Metastatic Head and Neck Squamous Cell Cancer Patients Receiving Systemic Therapy",
+"url": "https://clinicaltrials.gov/study/NCT08003788",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08003788 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+]
+}
+},
 {
 "id": "nct:NCT07156227",
 "kind": "trial",
 "title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
 "url": "https://clinicaltrials.gov/study/NCT07156227",
-"date": "2026-12-17",
+"date": "2026-12-18",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -29,6 +97,62 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:laryngeal cancer",
+"mesh:Laryngeal Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06589804",
+"kind": "trial",
+"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
+"url": "https://clinicaltrials.gov/study/NCT06589804",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Vermont",
+"United States|Virginia",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
 "mesh:Laryngeal Neoplasms"
 ]
 }
@@ -799,33 +923,6 @@
 }
 },
 {
-"id": "nct:NCT00494182",
-"kind": "trial",
-"title": "Sorafenib in Combination With Carboplatin and Paclitaxel in Treating Participants With Metastatic or Recurrent Head and Neck Squamous Cell Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00494182",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"condition:carcinoma of the larynx"
-]
-}
-},
-{
 "id": "pmid:43151946",
 "kind": "paper",
 "title": "PD-1 Knockdown Inhibits Proliferation, Invasion, and Metastasis and Induces Apoptosis of Laryngeal Cancer Cells by Suppressing the PI3K/AKT Signaling Pathway.",
@@ -867,33 +964,6 @@
 "evidence": [
 "title:laryngeal cancer",
 "keyword:laryngeal cancer"
-]
-}
-},
-{
-"id": "nct:NCT07552558",
-"kind": "trial",
-"title": "Ficerafusp Alfa, Pembrolizumab, and Stereotactic Body Radiotherapy (SBRT) for Head and Neck Squamous Cell Carcinoma (HNSCC)",
-"url": "https://clinicaltrials.gov/study/NCT07552558",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Missouri"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07552558 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Laryngeal Neoplasms"
 ]
 }
 },
@@ -1098,63 +1168,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:throat cancer"
-]
-}
-},
-{
-"id": "nct:NCT06589804",
-"kind": "trial",
-"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
-"url": "https://clinicaltrials.gov/study/NCT06589804",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Vermont",
-"United States|Virginia",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Laryngeal Neoplasms"
 ]
 }
 },

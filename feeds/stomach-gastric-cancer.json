@@ -1,8 +1,100 @@
 {
 "name": "Stomach (Gastric) Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43209136",
+"kind": "paper",
+"title": "[Corrigendum] MicroRNA‑4284 promotes gastric cancer tumorigenicity by targeting ten‑eleven translocation 1.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209136/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Molecular medicine reports · 2027 Feb",
+"c": {
+"au": [
+"Li Y",
+"Shen Z",
+"Jiang H",
+"Lai Z",
+"Wang Z",
+"Jiang K"
+],
+"more": true,
+"j": "Mol Med Rep",
+"y": "2027 Feb",
+"v": "35",
+"i": "2",
+"p": "",
+"doi": "10.3892/mmr.2026.14102",
+"pmid": "43209136"
+},
+"x": {
+"pt": [
+"Published Erratum"
+],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.3892/mmr.2026.14102"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"keyword:gastric cancer"
+]
+}
+},
+{
+"id": "pmid:43209130",
+"kind": "paper",
+"title": "Unveiling the role of competing endogenous RNA networks in gastric cancer: A focus on non‑coding RNA‑mediated regulatory mechanisms (Review).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209130/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Molecular medicine reports · 2027 Feb",
+"c": {
+"au": [
+"Li Y",
+"Qu H",
+"Zhou P",
+"Xia J"
+],
+"more": false,
+"j": "Mol Med Rep",
+"y": "2027 Feb",
+"v": "35",
+"i": "2",
+"p": "",
+"doi": "10.3892/mmr.2026.14105",
+"pmid": "43209130"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.3892/mmr.2026.14105"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"keyword:gastric cancer"
+]
+}
+},
 {
 "id": "pmid:43208274",
 "kind": "paper",
@@ -50,6 +142,313 @@
 }
 },
 {
+"id": "nct:NCT08003346",
+"kind": "trial",
+"title": "Real-World Study of Satricabtagene Autoleucel Injection for Advanced Gastric Cance",
+"url": "https://clinicaltrials.gov/study/NCT08003346",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08003346 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer"
+]
+}
+},
+{
+"id": "nct:NCT08002436",
+"kind": "trial",
+"title": "An Observational Study of Adaptive Radiotherapy for Improving Prognosis in Patients With Advanced Gastric Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08002436",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"China|Hubei"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT08002436 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT07749326",
+"kind": "trial",
+"title": "Malignant Gastric Outlet Obstruction Study With Stomach Partitioning (GO-PART)",
+"url": "https://clinicaltrials.gov/study/NCT07749326",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"South Korea|Gyeongsangnam-do"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "20 Years",
+"maxAge": "85 Years",
+"meta": "NCT07749326 · Study recruiting · Age range: 20 Years to 85 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT07705334",
+"kind": "trial",
+"title": "A Study of SHY-ONC6, a Novel Proteasome Inhibitor, in Adults With Advanced or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07705334",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06885697",
+"kind": "trial",
+"title": "Anti-Mesothelin TNaive/SCM hYP218 (TNhYP218) CAR T Cells in Participants With Mesothelin-Expressing Solid Tumors Including Mesothelioma",
+"url": "https://clinicaltrials.gov/study/NCT06885697",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06710756",
+"kind": "trial",
+"title": "Lead-212 PSV359 Therapy for Patients With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06710756",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New York",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Texas",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT06710756 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06663319",
+"kind": "trial",
+"title": "A Study of JNJ-89402638 for Metastatic Colorectal and Gastric Cancers",
+"url": "https://clinicaltrials.gov/study/NCT06663319",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Colorado",
+"United States|Florida",
+"United States|Indiana",
+"United States|Michigan",
+"United States|Washington",
+"South Korea|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06663319 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancers"
+]
+}
+},
+{
+"id": "nct:NCT05094336",
+"kind": "trial",
+"title": "A Study of Anvumetostat in Participants With Advanced MTAP-null Solid Tumors (MTAPESTRY 101)",
+"url": "https://clinicaltrials.gov/study/NCT05094336",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Indiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Virginia",
+"Australia|New South Wales",
+"Australia|Victoria",
+"Austria|",
+"Belgium|",
+"Canada|Alberta",
+"Canada|Ontario",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Shanghai Municipality",
+"France|",
+"Germany|",
+"Hong Kong|",
+"Japan|Aichi-ken",
+"Japan|Chiba",
+"Japan|Tokyo",
+"South Korea|",
+"Switzerland|",
+"Taiwan|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT05094336 · Completed · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT03505320",
+"kind": "trial",
+"title": "A Study of Zolbetuximab (IMAB362) in Adults With Gastric Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03505320",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|New York",
+"France|New Aquitaine",
+"France|",
+"Italy|",
+"Japan|",
+"South Korea|",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03505320 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+]
+}
+},
+{
 "id": "nct:NCT06293898",
 "kind": "trial",
 "title": "Open Label Study to Evaluate BL-M07D1 in HER2 Expressing Malignant Solid Tumors",
@@ -86,83 +485,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT05152147",
-"kind": "trial",
-"title": "A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and Esophageal Cancers",
-"url": "https://clinicaltrials.gov/study/NCT05152147",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Argentina|",
-"Australia|",
-"Belgium|",
-"Brazil|",
-"Canada|",
-"Chile|Region Metropolitan",
-"Chile|Santiago Metropolitan",
-"Chile|",
-"China|",
-"Estonia|",
-"France|Gironde",
-"France|",
-"Georgia|",
-"Germany|Hesse",
-"Greece|",
-"Guatemala|",
-"India|",
-"Ireland|",
-"Italy|",
-"Japan|Chiba",
-"Japan|Gihu",
-"Japan|Gunma",
-"Japan|Hyôgo",
-"Japan|Ibaraki",
-"Japan|Kagawa-ken",
-"Japan|Kanagawa",
-"Japan|Kumamoto",
-"Japan|Kyoto-shi",
-"Japan|Miyagi",
-"Japan|Okayama-ken",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|",
-"Malaysia|",
-"Mexico|",
-"Netherlands|",
-"Poland|",
-"Portugal|",
-"Romania|",
-"Serbia|",
-"Singapore|",
-"South Africa|",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"Ukraine|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05152147 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Stomach Neoplasms"
 ]
 }
@@ -271,78 +593,6 @@
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT06346197",
-"kind": "trial",
-"title": "Combination of Immune Checkpoint in Locally Advanced or Metastatic MSI/dMMR Esogastric Adenocarcinomas",
-"url": "https://clinicaltrials.gov/study/NCT06346197",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06346197 · Suspended · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT05144854",
-"kind": "trial",
-"title": "A Study to Evaluate the Efficacy and Safety of ONO-4538 in Combination With Ipilimumab and Chemotherapy in Chemotherapy-naïve Participants With HER2-negative Unresectable Advanced or Recurrent Gastric Cancer (Including Esophagogastric Junction Cancer)",
-"url": "https://clinicaltrials.gov/study/NCT05144854",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Japan|Chiba",
-"Japan|Kanagawa",
-"Japan|Miyagi",
-"Japan|Osaka",
-"Japan|Saitama",
-"Japan|Shizuoka",
-"Japan|Tokyo",
-"South Korea|Gangwon-do",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeongsangbuk-do",
-"South Korea|Gyeongsangnam-do",
-"South Korea|Jeollabuk-do",
-"South Korea|Jeollanam-do",
-"South Korea|North Chungcheong",
-"South Korea|",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "",
-"meta": "NCT05144854 · Active, not recruiting · Age range: 20 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
 ]
@@ -543,34 +793,6 @@
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT00342654",
-"kind": "trial",
-"title": "Nutrition Intervention Trials in Linxian Follow-up Study",
-"url": "https://clinicaltrials.gov/study/NCT00342654",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT00342654 · Completed · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
 "mesh:Stomach Neoplasms"
 ]
 }
@@ -859,76 +1081,6 @@
 }
 },
 {
-"id": "nct:NCT06995898",
-"kind": "trial",
-"title": "The Vanguard Study: Testing a New Way to Screen for Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06995898",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Hawaii",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "45 Years",
-"maxAge": "75 Years",
-"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric carcinoma",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT06826079",
-"kind": "trial",
-"title": "Safety and Efficacy Study of Sorbitol With Neoadjuvant Chemotherapy Combined With Tirellizumab (PD-1 Inhibitor) in Patients With Locally Advanced Gastric Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06826079",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Hubei"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT06826079 · Study recruiting · Age range: 18 Years to 70 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
 "id": "nct:NCT05489211",
 "kind": "trial",
 "title": "Study of Dato-DXd as Monotherapy and in Combination With Anti-cancer Agents in Patients With Advanced Solid Tumours (TROPION-PanTumor03)",
@@ -964,90 +1116,6 @@
 "minAge": "18 Years",
 "maxAge": "130 Years",
 "meta": "NCT05489211 · Study recruiting · Age range: 18 Years to 130 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT04214119",
-"kind": "trial",
-"title": "EsophaCap for the Detection of Early Esophageal Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT04214119",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04214119 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT07801027",
-"kind": "trial",
-"title": "A Trial of Pembrolizumab With Chemotherapy or Chemoradiotherapy in Participants From India With Different Types of Cancer (MK-3475-G44/KEYNOTE-G44)",
-"url": "https://clinicaltrials.gov/study/NCT07801027",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"India|Haryana"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07801027 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Stomach Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT07670312",
-"kind": "trial",
-"title": "Evaluation of XYA02 in Patients With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07670312",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Australia|Victoria",
-"Australia|Western Australia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07670312 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.0",
 "ncit": "C4911",

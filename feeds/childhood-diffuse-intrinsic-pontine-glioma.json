@@ -1,8 +1,87 @@
 {
 "name": "Childhood Diffuse Intrinsic Pontine Glioma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT08002969",
+"kind": "trial",
+"title": "Genetically Engineered Cells (EGFR/IL13Rα2 Pooled-CAR T Cells) for the Treatment of Pediatric and Young Adult Patients With Newly Diagnosed, Relapsed, or Refractory Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08002969",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "",
+"meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma"
+]
+}
+},
+{
+"id": "pmid:43193770",
+"kind": "paper",
+"title": "Salvage boron neutron capture therapy combined with bevacizumab versus conventional therapies for recurrent diffuse intrinsic pontine glioma: a retrospective comparative cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43193770/",
+"date": "2026-12-15",
+"pediatricQuery": true,
+"meta": "Journal of neuro-oncology · 2026 Dec 15",
+"c": {
+"au": [
+"Liao HR",
+"Lin KH",
+"Lee YY",
+"Lin CF",
+"Chang FC",
+"Wu CC"
+],
+"more": true,
+"j": "J Neurooncol",
+"y": "2026 Dec 15",
+"v": "180",
+"i": "3",
+"p": "",
+"doi": "10.1007/s11060-026-05911-x",
+"pmid": "43193770"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.21203/rs.3.rs-11724895/v1"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"keyword:diffuse intrinsic pontine glioma",
+"keyword:dipg",
+"keyword:diffuse midline glioma"
+]
+}
+},
 {
 "id": "pmid:43191175",
 "kind": "paper",

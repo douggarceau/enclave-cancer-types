@@ -1,8 +1,52 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43209118",
+"kind": "paper",
+"title": "3D-Printed Tricalcium Phosphate Scaffold Modified with pH-Responsive Composite Hydrogel Loaded with LDH@PDA for Synergistic Photothermal Antitumor and Osteogenic Differentiation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209118/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "ACS biomaterials science & engineering · 2026 Dec 18",
+"c": {
+"au": [
+"He Y",
+"Liu Y",
+"Li R",
+"Qin Y",
+"Huang M",
+"Li J"
+],
+"more": true,
+"j": "ACS Biomater Sci Eng",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1021/acsbiomaterials.6c01832",
+"pmid": "43209118"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"keyword:osteosarcoma"
+]
+}
+},
 {
 "id": "pmid:43208248",
 "kind": "paper",
@@ -655,49 +699,6 @@
 }
 },
 {
-"id": "nct:NCT04851119",
-"kind": "trial",
-"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04851119",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Osteosarcoma"
-]
-}
-},
-{
 "id": "pmid:43179378",
 "kind": "paper",
 "title": "A Tumorigenesis Model of Osteosarcoma and Neuroblastoma Derived from Human iPSC-Derived Cranial Neural Crest Cells.",
@@ -941,11 +942,14 @@
 "pmid": "43131762"
 },
 "x": {
-"pt": [],
+"pt": [
+"Clinical Trial, Phase I",
+"Clinical Trial, Phase II"
+],
 "ev": {
-"g": "Research article",
+"g": "Early-phase or non-randomized trial",
 "l": [
-"Study type not yet indexed by PubMed."
+"Small or without a randomized comparison."
 ]
 },
 "oa": "https://doi.org/10.1016/j.ejca.2026.118205"
@@ -956,7 +960,9 @@
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
-"keyword:osteosarcoma"
+"keyword:osteosarcoma",
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
 ]
 }
 },
@@ -1286,52 +1292,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT04616560",
-"kind": "trial",
-"title": "Trastuzumab Deruxtecan (DS-8201a) for the Treatment of Recurrent or Refractory Osteosarcoma, Wilms Tumor, and Desmoplastic Small Round Cell Tumor",
-"url": "https://clinicaltrials.gov/study/NCT04616560",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "39 Years",
-"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"title:osteosarcoma",
-"condition:osteosarcoma",
-"condition:osteosarcoma",
-"mesh:Osteosarcoma"
 ]
 }
 },

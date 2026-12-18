@@ -1,8 +1,114 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43209007",
+"kind": "paper",
+"title": "Prognostic Significance of Extrathyroidal Extension in Medullary Thyroid Carcinoma: A Systematic Review and Meta-Analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209007/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Clinical endocrinology · 2026 Dec 18",
+"c": {
+"au": [
+"Yang S",
+"Shen K",
+"Liu Y",
+"Guo Z",
+"Xu X"
+],
+"more": false,
+"j": "Clin Endocrinol (Oxf)",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1111/cen.70243",
+"pmid": "43209007"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma"
+]
+}
+},
+{
+"id": "nct:NCT06931743",
+"kind": "trial",
+"title": "The Application of Electrical Stimulation in Postoperative Pain Management of Thyroid Surgery",
+"url": "https://clinicaltrials.gov/study/NCT06931743",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|Changning District",
+"China|Huangpu District",
+"China|Yangpu District"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06931743 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid carcinoma",
+"mesh:Thyroid Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06007924",
+"kind": "trial",
+"title": "A Study of Avutometinib and Defactinib in People With Thyroid Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06007924",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New Jersey",
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06007924 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+]
+}
+},
 {
 "id": "pmid:43203500",
 "kind": "paper",
@@ -452,33 +558,6 @@
 }
 },
 {
-"id": "nct:NCT02839655",
-"kind": "trial",
-"title": "Prospective Study Assessing Thyroidectomy Using Robot",
-"url": "https://clinicaltrials.gov/study/NCT02839655",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"France|Val de Marne"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02839655 · Terminated · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "specific-mention",
-"evidence": [
-"condition:thyroid cancer"
-]
-}
-},
-{
 "id": "nct:NCT01837745",
 "kind": "trial",
 "title": "Differentiated Thyroid Cancer: is There a Need for Radioiodine Ablation in Low Risk Patients?",
@@ -609,37 +688,6 @@
 "evidence": [
 "title:thyroid carcinoma",
 "condition:thyroid carcinoma",
-"mesh:Thyroid Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT06207188",
-"kind": "trial",
-"title": "Identification and Differentiation of Thyroid Nodules by Acoustic Imaging and Viscoelastic Parameters",
-"url": "https://clinicaltrials.gov/study/NCT06207188",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Arizona",
-"United States|Florida",
-"United States|Minnesota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "",
-"meta": "NCT06207188 · Completed · Age range: 8 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "specific-mention",
-"evidence": [
-"condition:thyroid gland carcinoma",
 "mesh:Thyroid Neoplasms"
 ]
 }
@@ -1171,34 +1219,6 @@
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Thyroid Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT05126706",
-"kind": "trial",
-"title": "Digital Lifestyle Management for Weight Loss Control After Thyroidectomy in Thyroid Cancer Patients",
-"url": "https://clinicaltrials.gov/study/NCT05126706",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "19 Years",
-"maxAge": "70 Years",
-"meta": "NCT05126706 · Study recruiting · Age range: 19 Years to 70 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "specific-mention",
-"evidence": [
-"title:thyroid cancer",
 "mesh:Thyroid Neoplasms"
 ]
 }

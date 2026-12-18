@@ -1,6 +1,6 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
 {
@@ -45,6 +45,44 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:merkel cell carcinoma"
+]
+}
+},
+{
+"id": "nct:NCT03271372",
+"kind": "trial",
+"title": "Adjuvant Avelumab in Merkel Cell Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03271372",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|New York",
+"United States|North Carolina",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03271372 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell cancer",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"condition:merkel cell carcinoma"
 ]
 }
 },

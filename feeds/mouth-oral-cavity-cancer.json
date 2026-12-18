@@ -1,8 +1,54 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43209140",
+"kind": "paper",
+"title": "Ferroptosis in oral cancer: Molecular mechanisms and therapeutic translation (Review).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209140/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Molecular medicine reports · 2027 Feb",
+"c": {
+"au": [
+"Xu Z",
+"Mei J",
+"Li Y",
+"Cai K",
+"Xie S",
+"Li J"
+],
+"more": false,
+"j": "Mol Med Rep",
+"y": "2027 Feb",
+"v": "35",
+"i": "2",
+"p": "",
+"doi": "10.3892/mmr.2026.14099",
+"pmid": "43209140"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.3892/mmr.2026.14099"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer"
+]
+}
+},
 {
 "id": "pmid:43207595",
 "kind": "paper",
@@ -44,6 +90,119 @@
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer"
+]
+}
+},
+{
+"id": "nct:NCT08003788",
+"kind": "trial",
+"title": "Mediterranean Diet to Improve Gut Microbiome in Recurrent or Metastatic Head and Neck Squamous Cell Cancer Patients Receiving Systemic Therapy",
+"url": "https://clinicaltrials.gov/study/NCT08003788",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08003788 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT07156227",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07156227",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Kentucky",
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06589804",
+"kind": "trial",
+"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
+"url": "https://clinicaltrials.gov/study/NCT06589804",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Vermont",
+"United States|Virginia",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
 ]
 }
 },
@@ -178,36 +337,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:oral cancer",
-"mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT07156227",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07156227",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Kentucky",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"condition:oral cavity cancer",
 "mesh:Mouth Neoplasms"
 ]
 }
@@ -370,9 +499,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -381,7 +510,8 @@
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
-"title:oral cavity cancer"
+"title:oral cavity cancer",
+"mesh:Mouth Neoplasms"
 ]
 }
 },
@@ -772,60 +902,6 @@
 "evidence": [
 "condition:oral cancer",
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT00540774",
-"kind": "trial",
-"title": "Optical Sensor for Photodynamic Detection of Oral Pathology",
-"url": "https://clinicaltrials.gov/study/NCT00540774",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT00540774 · Completed · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT00494182",
-"kind": "trial",
-"title": "Sorafenib in Combination With Carboplatin and Paclitaxel in Treating Participants With Metastatic or Recurrent Head and Neck Squamous Cell Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00494182",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00494182 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"condition:carcinoma of the oral cavity"
 ]
 }
 },
@@ -1221,63 +1297,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06736379 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT06589804",
-"kind": "trial",
-"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
-"url": "https://clinicaltrials.gov/study/NCT06589804",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Vermont",
-"United States|Virginia",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.0",
 "ncit": "C8990",

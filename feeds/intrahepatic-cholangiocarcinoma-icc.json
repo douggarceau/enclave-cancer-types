@@ -1,8 +1,37 @@
 {
 "name": "Intrahepatic Cholangiocarcinoma (ICC)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT07780838",
+"kind": "trial",
+"title": "Alternating Chemo-immunotherapy and FGFR Inhibitor for FGFR-positive Biliary or Cholangiocarcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07780838",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07780838 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+]
+}
+},
 {
 "id": "pmid:43199065",
 "kind": "paper",
@@ -472,35 +501,6 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:intrahepatic cholangiocarcinoma"
-]
-}
-},
-{
-"id": "nct:NCT07780838",
-"kind": "trial",
-"title": "Alternating Chemo-immunotherapy and FGFR Inhibitor for FGFR-positive Biliary or Cholangiocarcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07780838",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07780838 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C35417",
-"rule": "specific-mention",
-"evidence": [
-"condition:intrahepatic cholangiocarcinoma",
-"condition:intrahepatic cholangiocarcinoma",
-"mesh:Cholangiocarcinoma"
 ]
 }
 },

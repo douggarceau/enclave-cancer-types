@@ -1,8 +1,57 @@
 {
 "name": "Childhood Wilms Tumor",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT02650401",
+"kind": "trial",
+"title": "Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options",
+"url": "https://clinicaltrials.gov/study/NCT02650401",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Canada|Ontario",
+"China|Shanghai Municipality",
+"China|",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Hong Kong|",
+"Italy|Lombardy",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "18 Years",
+"meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Wilms Tumor"
+]
+}
+},
 {
 "id": "nct:NCT03698994",
 "kind": "trial",
@@ -682,81 +731,6 @@
 }
 },
 {
-"id": "nct:NCT04320888",
-"kind": "trial",
-"title": "Selpercatinib for the Treatment of Advanced Solid Tumors, Lymphomas, or Histiocytic Disorders With Activating RET Gene Alterations, a Pediatric MATCH Treatment Trial",
-"url": "https://clinicaltrials.gov/study/NCT04320888",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|Western Australia",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C27730",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Wilms Tumor"
-]
-}
-},
-{
 "id": "nct:NCT04284774",
 "kind": "trial",
 "title": "Tipifarnib for the Treatment of Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With HRAS Gene Alterations, a Pediatric MATCH Treatment Trial",
@@ -832,10 +806,10 @@
 }
 },
 {
-"id": "nct:NCT04195555",
+"id": "nct:NCT03213652",
 "kind": "trial",
-"title": "Ivosidenib in Treating Patients With Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With IDH1 Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT04195555",
+"title": "Ensartinib in Treating Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With ALK or ROS1 Genomic Alterations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03213652",
 "date": "2026-11-24",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
@@ -851,7 +825,6 @@
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
-"United States|Hawaii",
 "United States|Idaho",
 "United States|Illinois",
 "United States|Indiana",
@@ -867,7 +840,6 @@
 "United States|Missouri",
 "United States|Nebraska",
 "United States|Nevada",
-"United States|New Hampshire",
 "United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
@@ -876,7 +848,6 @@
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|Rhode Island",
 "United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
@@ -888,6 +859,7 @@
 "United States|West Virginia",
 "United States|Wisconsin",
 "Australia|Western Australia",
+"Canada|Quebec",
 "Puerto Rico|"
 ],
 "ageGroups": [
@@ -896,7 +868,7 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
 "v": "0.11.0",
 "ncit": "C27730",
@@ -976,16 +948,17 @@
 }
 },
 {
-"id": "nct:NCT02867592",
+"id": "nct:NCT03155620",
 "kind": "trial",
-"title": "Cabozantinib-S-Malate in Treating Younger Patients With Recurrent, Refractory, or Newly Diagnosed Sarcomas, Wilms Tumor, or Other Rare Tumors",
-"url": "https://clinicaltrials.gov/study/NCT02867592",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Pediatric Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphomas, or Histiocytic Disorders (The Pediatric MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03155620",
 "date": "2026-11-24",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
 "loc": [
 "United States|Alabama",
 "United States|Alaska",
+"United States|Arizona",
 "United States|Arkansas",
 "United States|California",
 "United States|Colorado",
@@ -1018,27 +991,33 @@
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
+"United States|Rhode Island",
 "United States|South Carolina",
+"United States|South Dakota",
 "United States|Tennessee",
 "United States|Texas",
+"United States|Utah",
 "United States|Vermont",
 "United States|Virginia",
 "United States|Washington",
-"United States|Wisconsin"
+"United States|West Virginia",
+"United States|Wisconsin",
+"Australia|Western Australia",
+"Canada|Quebec",
+"Puerto Rico|"
 ],
 "ageGroups": [
 "CHILD",
 "ADULT"
 ],
-"minAge": "2 Years",
-"maxAge": "30 Years",
-"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03155620 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
 "v": "0.11.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
-"title:wilms tumor",
 "mesh:Wilms Tumor"
 ]
 }

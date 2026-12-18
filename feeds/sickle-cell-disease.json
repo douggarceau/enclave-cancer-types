@@ -1,6 +1,6 @@
 {
 "name": "Sickle Cell Disease",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
 {
@@ -41,6 +41,91 @@
 "rule": "specific-mention",
 "evidence": [
 "title:sickle cell disease"
+]
+}
+},
+{
+"id": "nct:NCT08001851",
+"kind": "trial",
+"title": "Etavopivat Program for Children and Adults With Sickle Cell Disease",
+"url": "https://clinicaltrials.gov/study/NCT08001851",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "AVAILABLE",
+"loc": [],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT08001851 · Available · Age range: check registry",
+"cls": {
+"v": "0.11.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"title:sickle cell disease",
+"condition:sickle cell disease",
+"mesh:Anemia, Sickle Cell"
+]
+}
+},
+{
+"id": "nct:NCT06464458",
+"kind": "trial",
+"title": "Optimizing the Management of Sickle Cell Patients on Hydroxyurea: The Value of Therapeutic Pharmacological Monitoring",
+"url": "https://clinicaltrials.gov/study/NCT06464458",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "35 Years",
+"meta": "NCT06464458 · Completed · Age range: 2 Years to 35 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"condition:sickle cell disease",
+"mesh:Anemia, Sickle Cell"
+]
+}
+},
+{
+"id": "nct:NCT01633021",
+"kind": "trial",
+"title": "Developing the Family Map: Looking at Communal Coping",
+"url": "https://clinicaltrials.gov/study/NCT01633021",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland",
+"United States|Ohio",
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT01633021 · Completed · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Anemia, Sickle Cell"
 ]
 }
 },
@@ -546,35 +631,6 @@
 "minAge": "2 Years",
 "maxAge": "99 Years",
 "meta": "NCT06944067 · Study recruiting · Age range: 2 Years to 99 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C34383",
-"rule": "specific-mention",
-"evidence": [
-"title:sickle cell disease",
-"condition:sickle cell disease",
-"mesh:Anemia, Sickle Cell"
-]
-}
-},
-{
-"id": "nct:NCT04610866",
-"kind": "trial",
-"title": "Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Long-term Mitapivat Dosing in Subjects With Stable Sickle Cell Disease: An Extension of a Phase I Pilot Study of Mitapivat",
-"url": "https://clinicaltrials.gov/study/NCT04610866",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT04610866 · Active, not recruiting · Age range: 18 Years to 70 Years",
 "cls": {
 "v": "0.11.0",
 "ncit": "C34383",

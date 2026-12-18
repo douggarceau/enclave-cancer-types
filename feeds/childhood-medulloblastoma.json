@@ -1,8 +1,129 @@
 {
 "name": "Childhood Medulloblastoma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43208850",
+"kind": "paper",
+"title": "Multi-omics characterization of one-carbon metabolism reveals proliferation-associated programs and prognostic stratification in group 4 medulloblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208850/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Epigenomics · 2026 Dec 18",
+"c": {
+"au": [
+"Feng Z",
+"Deng K",
+"Wang D",
+"Miyauchi T",
+"Su Y",
+"Chen X"
+],
+"more": true,
+"j": "Epigenomics",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "1-17",
+"doi": "10.1080/17501911.2026.2777078",
+"pmid": "43208850"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+]
+}
+},
+{
+"id": "nct:NCT08002813",
+"kind": "trial",
+"title": "Medulloblastoma Online Video-based Exercise (MOVE)",
+"url": "https://clinicaltrials.gov/study/NCT08002813",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "18 Years",
+"meta": "NCT08002813 · Not yet recruiting · Age range: 3 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+]
+}
+},
+{
+"id": "nct:NCT02650401",
+"kind": "trial",
+"title": "Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options",
+"url": "https://clinicaltrials.gov/study/NCT02650401",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Canada|Ontario",
+"China|Shanghai Municipality",
+"China|",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Hong Kong|",
+"Italy|Lombardy",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "18 Years",
+"meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Medulloblastoma"
+]
+}
+},
 {
 "id": "nct:NCT07954778",
 "kind": "trial",
@@ -974,35 +1095,6 @@
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Medulloblastoma"
-]
-}
-},
-{
-"id": "nct:NCT00840047",
-"kind": "trial",
-"title": "Methionine PET/CT Studies In Patients With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00840047",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT00840047 · Active, not recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"condition:medulloblastoma",
 "mesh:Medulloblastoma"
 ]
 }

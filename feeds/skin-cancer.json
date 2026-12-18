@@ -1,8 +1,182 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT07156227",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07156227",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Kentucky",
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"condition:cutaneous squamous cell carcinoma"
+]
+}
+},
+{
+"id": "nct:NCT07042295",
+"kind": "trial",
+"title": "Treatment With Amivantamab and Hyaluronidase or Cetuximab for Advanced Skin Cancer in People With a Weakened Immune System",
+"url": "https://clinicaltrials.gov/study/NCT07042295",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Michigan",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Washington",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07042295 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancer"
+]
+}
+},
+{
+"id": "nct:NCT06384924",
+"kind": "trial",
+"title": "Raman Spectroscopy and Skin Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06384924",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06384924 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancer",
+"condition:skin cancer",
+"condition:basal cell carcinoma",
+"mesh:Skin Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06060613",
+"kind": "trial",
+"title": "Safety and Efficacy of OBX-115 in Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06060613",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Florida",
+"United States|Kentucky",
+"United States|Missouri",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|Texas",
+"Australia|New South Wales"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06060613 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Skin Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT04362722",
+"kind": "trial",
+"title": "Intratumoral Administration of Daromun in Non-melanoma Skin Cancer Patients",
+"url": "https://clinicaltrials.gov/study/NCT04362722",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Germany|Tübingen",
+"Germany|",
+"Poland|",
+"Switzerland|Switzerland",
+"Switzerland|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT04362722 · Completed · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancer"
+]
+}
+},
 {
 "id": "pmid:43206078",
 "kind": "paper",
@@ -504,35 +678,6 @@
 }
 },
 {
-"id": "nct:NCT07156227",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-Cancer Drug, Camonsertib, to Radiation Therapy for Recurrent Head and Neck Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07156227",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Kentucky",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"condition:cutaneous squamous cell carcinoma"
-]
-}
-},
-{
 "id": "nct:NCT05896839",
 "kind": "trial",
 "title": "Immunotherapy in Combination With Prednisone and Sirolimus for Kidney Transplant Recipients With Unresectable or Metastatic Skin Cancer",
@@ -568,34 +713,6 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:basal cell carcinoma"
-]
-}
-},
-{
-"id": "nct:NCT05843994",
-"kind": "trial",
-"title": "Artificial Intelligence Patient App for RDEB SCCs",
-"url": "https://clinicaltrials.gov/study/NCT05843994",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT05843994 · Active, not recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Skin Neoplasms"
 ]
 }
 },
@@ -668,82 +785,6 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:skin cancer"
-]
-}
-},
-{
-"id": "nct:NCT07891949",
-"kind": "trial",
-"title": "Plasmonic PhotoThermal Therapy (PPTT) With Glucose-Coated Gold Nanoparticles (TSK-001) in Patients With Nodular Basal Cell Carcinoma (nBCC)",
-"url": "https://clinicaltrials.gov/study/NCT07891949",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"New Zealand|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07891949 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:basal cell carcinoma"
-]
-}
-},
-{
-"id": "nct:NCT07042295",
-"kind": "trial",
-"title": "Treatment With Amivantamab and Hyaluronidase or Cetuximab for Advanced Skin Cancer in People With a Weakened Immune System",
-"url": "https://clinicaltrials.gov/study/NCT07042295",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Michigan",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07042295 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:skin cancer"
 ]
 }
 },

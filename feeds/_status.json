@@ -1,65 +1,65 @@
 {
-"updated": "2026-12-18T12:32Z",
+"updated": "2026-12-18T17:45Z",
 "types": 151,
 "failed": 0,
 "retained": [],
-"raw": 5793,
+"raw": 5797,
 "classification": {
-"accept": 4215,
-"reject": 440,
-"quarantine": 4,
+"accept": 4238,
+"reject": 436,
+"quarantine": 5,
 "invalid": 0
 },
 "stages": {
 "build_paperinfo": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": [
-1441,
-0,
+1465,
+21,
 0
 ]
 },
 "build_pediatric": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": 400
 },
 "build_grants": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": [
 100,
 0
 ]
 },
 "build_pdq": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": 117
 },
 "build_patient": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": 0
 },
 "build_clinicians": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": 0
 },
 "build_fda": {
-"completed": "2026-12-18T12:29Z",
+"completed": "2026-12-18T17:42Z",
 "result": 213
 },
 "build_questions": {
-"completed": "2026-12-18T12:30Z",
+"completed": "2026-12-18T17:42Z",
 "result": 42
 },
 "build_funded": {
-"completed": "2026-12-18T12:30Z",
+"completed": "2026-12-18T17:42Z",
 "result": 0
 },
 "build_seer": {
-"completed": "2026-12-18T12:30Z",
+"completed": "2026-12-18T17:42Z",
 "result": 55
 },
 "build_experts": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:44Z",
 "result": 0,
 "pending": [
 "childhood-adrenal-tumors",
@@ -99,55 +99,55 @@
 ]
 },
 "build_top5": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:44Z",
 "result": 5
 },
 "build_glossary": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:45Z",
 "result": [
-1030,
-0
+1044,
+106
 ]
 },
 "build_patient_index": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:45Z",
 "result": 151
 },
 "build_rss": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:45Z",
 "result": 151
 },
 "registry": {
-"completed": "2026-12-18T12:32Z",
+"completed": "2026-12-18T17:45Z",
 "result": {
 "rebuilt": false,
 "version": "0.11.0"
 }
 },
 "original": {
-"result": 3196,
-"completed": "2026-12-18T12:32Z"
+"result": 3234,
+"completed": "2026-12-18T17:45Z"
 },
 "sitemap": {
 "result": 3,
-"completed": "2026-12-18T12:32Z"
+"completed": "2026-12-18T17:45Z"
 }
 },
 "validation": {
-"checked": "2026-12-18T12:32:03+00:00",
+"checked": "2026-12-18T17:45:03+00:00",
 "checks": "passed",
 "counts": {
 "diagnoses": 151,
 "nciTopics": 117,
 "seerCohorts": 55,
-"paper": 1619,
-"trial": 2596,
+"trial": 2591,
+"paper": 1647,
 "rss": 154,
 "fdaNotices": 213,
 "registryVerified": 148,
 "registryQuarantined": 3,
-"classified": 4215,
-"quarantined": 4,
+"classified": 4238,
+"quarantined": 5,
 "pagesChecked": 3
 },
 "stale": []

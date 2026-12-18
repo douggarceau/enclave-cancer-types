@@ -1,8 +1,35 @@
 {
 "name": "Juvenile Myelomonocytic Leukemia (JMML)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT05656248",
+"kind": "trial",
+"title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
+"url": "https://clinicaltrials.gov/study/NCT05656248",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Tennessee"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "21 Years",
+"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C9233",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myelomonocytic, Juvenile"
+]
+}
+},
 {
 "id": "pmid:43185815",
 "kind": "paper",
@@ -217,33 +244,6 @@
 "condition:juvenile myelomonocytic leukemia",
 "condition:jmml",
 "condition:JMML",
-"mesh:Leukemia, Myelomonocytic, Juvenile"
-]
-}
-},
-{
-"id": "nct:NCT05656248",
-"kind": "trial",
-"title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT05656248",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "21 Years",
-"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C9233",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Leukemia, Myelomonocytic, Juvenile"
 ]
 }

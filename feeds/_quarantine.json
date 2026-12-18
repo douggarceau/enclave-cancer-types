@@ -1,8 +1,19 @@
 {
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
 "items": [
+{
+"dx": "melanoma",
+"id": "nct:NCT04362722",
+"title": "Intratumoral Administration of Daromun in Non-melanoma Skin Cancer Patients",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"title:melanoma (prefixed by non-)"
+],
+"date": "2026-12-18"
+},
 {
 "dx": "childhood-thyroid-carcinoma",
 "id": "pmid:43141018",

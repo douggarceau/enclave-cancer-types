@@ -1,8 +1,614 @@
 {
 "name": "Bladder Cancer",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43209126",
+"kind": "paper",
+"title": "Akkermansia muciniphila‑immune checkpoint axis in genitourinary cancers: From molecular crosstalk to therapeutic potentiation (Review).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43209126/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Molecular medicine reports · 2027 Feb",
+"c": {
+"au": [
+"Yang Y",
+"Zhang N",
+"Wang D",
+"Li X"
+],
+"more": false,
+"j": "Mol Med Rep",
+"y": "2027 Feb",
+"v": "35",
+"i": "2",
+"p": "",
+"doi": "10.3892/mmr.2026.14104",
+"pmid": "43209126"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.3892/mmr.2026.14104"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"keyword:bladder cancer"
+]
+}
+},
+{
+"id": "nct:NCT08001968",
+"kind": "trial",
+"title": "Single Immediate Intravesical Gemcitabine Versus Epirubicin After Transurethral Resection of Primary Bladder Tumor",
+"url": "https://clinicaltrials.gov/study/NCT08001968",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Turkey (Türkiye)|Kocaeli"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08001968 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:urothelial carcinoma of the bladder"
+]
+}
+},
+{
+"id": "nct:NCT07784387",
+"kind": "trial",
+"title": "A Study to Characterize High-Risk Non-Muscle-Invasive Bladder Cancer Participants in Portugal",
+"url": "https://clinicaltrials.gov/study/NCT07784387",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Portugal|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07784387 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT07735793",
+"kind": "trial",
+"title": "A Real-world Study in Participants With High-risk Non-Muscle-Invasive Bladder Cancer After Bacillus Calmette-Guérin Therapy in Korea",
+"url": "https://clinicaltrials.gov/study/NCT07735793",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07735793 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT07309445",
+"kind": "trial",
+"title": "A Study to Assess Real-World Use and Outcomes of TAR-200 for Participants With Non-Muscle Invasive Bladder Cancer (NMIBC) in the United States",
+"url": "https://clinicaltrials.gov/study/NCT07309445",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|New York",
+"United States|North Carolina",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07309445 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
+},
+{
+"id": "nct:NCT06940648",
+"kind": "trial",
+"title": "Virtuoso Improving Anatomic Bladder Lesion Excision (VIABLE) Trial",
+"url": "https://clinicaltrials.gov/study/NCT06940648",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Florida",
+"United States|Texas",
+"Hong Kong|Hong Kong"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "22 Years",
+"maxAge": "",
+"meta": "NCT06940648 · Enrolling by invitation · Age range: 22 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT06919965",
+"kind": "trial",
+"title": "A Study to Evaluate TAR-210 Versus Intravesical Chemotherapy Treatment in Participants With High Risk Non-Muscle-Invasive Bladder Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06919965",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Louisiana",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|New Jersey",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"Argentina|",
+"Belgium|",
+"Brazil|",
+"China|",
+"France|",
+"Germany|",
+"Greece|",
+"Israel|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"South Korea|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06919965 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
+},
+{
+"id": "nct:NCT06319820",
+"kind": "trial",
+"title": "A Study to Evaluate TAR-210 Versus Single Agent Intravesical Cancer Treatment in Participants With Bladder Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06319820",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Germany|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06319820 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
+},
+{
+"id": "nct:NCT05714202",
+"kind": "trial",
+"title": "A Study of TAR-200 in Combination With Cetrelimab or TAR-200 Alone Versus Intravesical Bacillus Calmette-Guérin (BCG) in Participants With BCG-naïve High-risk Non-muscle Invasive Bladder Cancer (HR-NMIBC)",
+"url": "https://clinicaltrials.gov/study/NCT05714202",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Virginia",
+"United States|Washington",
+"Argentina|",
+"Australia|",
+"Belgium|",
+"Brazil|",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|",
+"China|",
+"Czechia|",
+"France|",
+"Germany|",
+"India|",
+"Italy|",
+"Japan|",
+"Mexico|",
+"Netherlands|",
+"Poland|",
+"Portugal|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05714202 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT05316155",
+"kind": "trial",
+"title": "Study of Erdafitinib Intravesical Delivery System for Localized Bladder Cancer",
+"url": "https://clinicaltrials.gov/study/NCT05316155",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"Canada|British Columbia",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Germany|",
+"Israel|",
+"Japan|",
+"Netherlands|",
+"South Korea|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05316155 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+]
+}
+},
+{
+"id": "nct:NCT04658862",
+"kind": "trial",
+"title": "A Study of TAR-200 in Combination With Cetrelimab Versus Concurrent Chemoradiotherapy in Participants With Muscle-invasive Bladder Cancer (MIBC) of the Bladder",
+"url": "https://clinicaltrials.gov/study/NCT04658862",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Michigan",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"Argentina|",
+"Australia|",
+"Austria|",
+"Belgium|",
+"Brazil|",
+"Canada|Quebec",
+"Canada|",
+"China|",
+"Czechia|",
+"France|",
+"Germany|",
+"Greece|",
+"Hungary|",
+"India|",
+"Italy|",
+"Japan|",
+"Mexico|",
+"Poland|",
+"Portugal|",
+"Russia|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"Turkey (Türkiye)|",
+"Ukraine|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04658862 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT04640623",
+"kind": "trial",
+"title": "A Study of TAR-200 in Combination With Cetrelimab, TAR-200 Alone, or Cetrelimab Alone in Participants With Non-Muscle Invasive Bladder Cancer (NMIBC) Unresponsive to Intravesical Bacillus Calmette-Guérin Who Are Ineligible for or Elected Not to Undergo Radical Cystectomy",
+"url": "https://clinicaltrials.gov/study/NCT04640623",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Illinois",
+"United States|Kansas",
+"United States|Michigan",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"Australia|",
+"Belgium|",
+"Canada|British Columbia",
+"Canada|Ontario",
+"Canada|Quebec",
+"France|",
+"Germany|",
+"Greece|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Portugal|",
+"Russia|",
+"South Korea|",
+"Spain|",
+"Ukraine|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04640623 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT03682068",
+"kind": "trial",
+"title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03682068",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Michigan",
+"United States|Montana",
+"United States|New York",
+"United States|Tennessee",
+"United States|Texas",
+"Argentina|",
+"Australia|",
+"Brazil|",
+"Bulgaria|",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|",
+"Czechia|",
+"Hungary|",
+"India|",
+"Israel|",
+"Italy|",
+"Japan|",
+"Philippines|",
+"Poland|",
+"Russia|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"Thailand|",
+"Turkey (Türkiye)|",
+"Vietnam|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT03682068 · Active, not recruiting · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+]
+}
+},
 {
 "id": "pmid:43206531",
 "kind": "paper",
@@ -256,35 +862,6 @@
 }
 },
 {
-"id": "nct:NCT07997899",
-"kind": "trial",
-"title": "Feasability of Photodynamic Diagnosis in Bladder Cancer Patients With Sub-one-hour Instillation Time of Hexvix®",
-"url": "https://clinicaltrials.gov/study/NCT07997899",
-"date": "2026-12-16",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07997899 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"title:bladder cancer",
-"condition:bladder cancer",
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
 "id": "nct:NCT07984171",
 "kind": "trial",
 "title": "Clinical Trial of Cretostimogene Grenadenorepvec in Patients With NMIBC",
@@ -467,37 +1044,6 @@
 }
 },
 {
-"id": "nct:NCT01710293",
-"kind": "trial",
-"title": "Intervention Protocol for Automated Point-of-Care Surveillance of Outpatient Delays in Cancer Diagnosis",
-"url": "https://clinicaltrials.gov/study/NCT01710293",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "WITHDRAWN",
-"loc": [
-"United States|Illinois",
-"United States|Minnesota",
-"United States|Texas",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "21 Years",
-"maxAge": "",
-"meta": "NCT01710293 · Withdrawn · Age range: 21 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"condition:bladder cancer",
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
 "id": "nct:NCT07475806",
 "kind": "trial",
 "title": "A Study to Find Out if Enfortumab Vedotin Given With Pembrolizumab Helps People With Muscle-invasive Bladder Cancer Keep Their Bladder",
@@ -590,156 +1136,6 @@
 "evidence": [
 "condition:bladder cancer",
 "mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT03474107",
-"kind": "trial",
-"title": "A Study to Evaluate Enfortumab Vedotin Versus (vs) Chemotherapy in Subjects With Previously Treated Locally Advanced or Metastatic Urothelial Cancer (EV-301)",
-"url": "https://clinicaltrials.gov/study/NCT03474107",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kentucky",
-"United States|Massachusetts",
-"United States|Nebraska",
-"United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Texas",
-"United States|Washington",
-"United States|Wisconsin",
-"Argentina|",
-"Australia|",
-"Austria|",
-"Belgium|",
-"Canada|",
-"Denmark|",
-"France|",
-"Germany|",
-"Italy|",
-"Japan|Aomori",
-"Japan|Chiba",
-"Japan|Hokkaido",
-"Japan|Ibaraki",
-"Japan|Iwate",
-"Japan|Kagawa-ken",
-"Japan|Kanagawa",
-"Japan|Miyagi",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|Yamaguchi",
-"Japan|",
-"Netherlands|",
-"Portugal|",
-"Russia|",
-"South Korea|",
-"Spain|",
-"Switzerland|",
-"Taiwan|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03474107 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"condition:bladder cancer",
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT03244384",
-"kind": "trial",
-"title": "Testing MK-3475 (Pembrolizumab) After Surgery for Localized Muscle-Invasive Bladder Cancer and Locally Advanced Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03244384",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Guam|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03244384 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"title:bladder cancer"
 ]
 }
 },
@@ -1078,134 +1474,6 @@
 }
 },
 {
-"id": "nct:NCT07974850",
-"kind": "trial",
-"title": "Validation of VI-RADS Score of Multiparametric MRI as a Reliable Tool to Guide Decisions Regarding Second Look Transurethral Resection of Bladder Tumor (TURBT)",
-"url": "https://clinicaltrials.gov/study/NCT07974850",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Egypt|Cairo Governorate"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07974850 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT07421700",
-"kind": "trial",
-"title": "Symbiotic-GU-06: A Study to Learn About PF-08634404 Alone or In Combination With Enfortumab Vedotin in Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07421700",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"China|Beijing Municipality",
-"China|Hunan",
-"China|Jiangsu",
-"China|Tianjin Municipality",
-"China|Zhejiang",
-"Japan|Tokyo",
-"Japan|",
-"Netherlands|North Holland",
-"Puerto Rico|",
-"Spain|Barcelona [barcelona]",
-"Spain|Cantabria",
-"Spain|Catalunya [cataluña]",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07421700 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT07090499",
-"kind": "trial",
-"title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07090499",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Massachusetts",
-"United States|Tennessee",
-"United States|Texas",
-"Canada|Ontario",
-"Canada|Quebec",
-"Puerto Rico|Puerto RICO",
-"Spain|Barcelona [barcelona]",
-"Spain|Madrid",
-"Spain|Madrid, Comunidad de",
-"United Kingdom|MANCHESTER",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"condition:bladder cancer",
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
 "id": "nct:NCT06995898",
 "kind": "trial",
 "title": "The Vanguard Study: Testing a New Way to Screen for Cancer",
@@ -1242,35 +1510,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:bladder carcinoma",
-"mesh:Urinary Bladder Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT06630416",
-"kind": "trial",
-"title": "Pemetrexed Response in Relation to Tumor Alterations of Gene Status for the Treatment of Patients With Metastatic Urothelial Bladder Cancer and Other Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06630416",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06630416 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"title:bladder cancer",
-"condition:bladder cancer",
 "mesh:Urinary Bladder Neoplasms"
 ]
 }

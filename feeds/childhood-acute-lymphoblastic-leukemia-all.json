@@ -1,8 +1,98 @@
 {
 "name": "Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT06395103",
+"kind": "trial",
+"title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+"url": "https://clinicaltrials.gov/study/NCT06395103",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Dakota",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Utah",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Belgium|Oost-Vlaanderen",
+"Brazil|Rio Grande do Sul",
+"Brazil|São Paulo",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Biobio",
+"Chile|Region M. de Santiago",
+"Chile|Valparaiso",
+"Colombia|Antioquia",
+"Colombia|Atlántico",
+"Colombia|Departamento de Córdoba",
+"Czechia|Brno-mesto",
+"Czechia|Praha 5",
+"Denmark|Capital Region",
+"France|Aquitaine",
+"France|Auvergne-Rhône-Alpes",
+"France|Loire-Atlantique",
+"France|Provence-Alpes-Côte d'Azur Region",
+"France|Île-de-France Region",
+"Germany|Baden-Wurttemberg",
+"Germany|North Rhine-Westphalia",
+"Germany|",
+"Greece|Attica",
+"Hungary|",
+"Israel|",
+"Italy|Lombardy",
+"Italy|Roma",
+"Italy|",
+"Netherlands|",
+"Slovakia|Bratislava Region",
+"South Korea|",
+"Spain|Barcelona",
+"Spain|Madrid, Comunidad de",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Sweden|Västra Götaland County",
+"Taiwan|",
+"Turkey (Türkiye)|İzmir",
+"Turkey (Türkiye)|",
+"United Kingdom|England",
+"United Kingdom|London, City of",
+"United Kingdom|Surrey",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "25 Years",
+"meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia"
+]
+}
+},
 {
 "id": "nct:NCT06795126",
 "kind": "trial",
@@ -792,64 +882,6 @@
 }
 },
 {
-"id": "nct:NCT03876769",
-"kind": "trial",
-"title": "Study of Efficacy and Safety of Tisagenlecleucel in HR B-ALL EOC MRD Positive Patients",
-"url": "https://clinicaltrials.gov/study/NCT03876769",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Utah",
-"United States|Wisconsin",
-"Belgium|",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|RM",
-"Netherlands|",
-"Norway|",
-"Spain|Barcelona",
-"Sweden|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT03876769 · Active, not recruiting · Age range: 1 Year to 25 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia"
-]
-}
-},
-{
 "id": "nct:NCT00923442",
 "kind": "trial",
 "title": "Biology Studies of Hematologic Cancers",
@@ -1553,34 +1585,6 @@
 "evidence": [
 "condition:acute lymphoblastic leukemia (all)",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
-}
-},
-{
-"id": "nct:NCT07513129",
-"kind": "trial",
-"title": "Venetoclax, Dexamethasone, Bortezomib, and Daratumumab For The Treatment Of Adolescent And Young Adults With Relapsed Or Refractory T-Cell Acute Lymphoblastic Leukemia And T-cell Acute Lymphoblastic Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT07513129",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "30 Years",
-"meta": "NCT07513129 · Study recruiting · Age range: 12 Years to 30 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia"
 ]
 }
 }

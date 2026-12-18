@@ -1,8 +1,42 @@
 {
 "name": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT07447076",
+"kind": "trial",
+"title": "Study of Novel Therapies for Young People With Recurrent/Progressive Atypical Teratoid Rhabdoid Tumor (ATRT)",
+"url": "https://clinicaltrials.gov/study/NCT07447076",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Missouri",
+"United States|Washington"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "39 Years",
+"meta": "NCT07447076 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C68634",
+"rule": "specific-mention",
+"evidence": [
+"title:atypical teratoid rhabdoid tumor",
+"title:ATRT",
+"condition:atypical teratoid/rhabdoid tumor",
+"condition:atypical teratoid/rhabdoid tumor"
+]
+}
+},
 {
 "id": "nct:NCT05835687",
 "kind": "trial",
@@ -99,39 +133,6 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:atypical teratoid rhabdoid tumor"
-]
-}
-},
-{
-"id": "nct:NCT07447076",
-"kind": "trial",
-"title": "Study of Novel Therapies for Young People With Recurrent/Progressive Atypical Teratoid Rhabdoid Tumor (ATRT)",
-"url": "https://clinicaltrials.gov/study/NCT07447076",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT07447076 · Study recruiting · Age range: 1 Year to 39 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C68634",
-"rule": "specific-mention",
-"evidence": [
-"title:atypical teratoid rhabdoid tumor",
-"title:ATRT",
-"condition:atypical teratoid/rhabdoid tumor",
-"condition:atypical teratoid/rhabdoid tumor"
 ]
 }
 },

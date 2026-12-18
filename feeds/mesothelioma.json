@@ -1,6 +1,6 @@
 {
 "name": "Mesothelioma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
 {
@@ -49,11 +49,40 @@
 }
 },
 {
-"id": "nct:NCT05642195",
+"id": "nct:NCT07705334",
 "kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-17",
+"title": "A Study of SHY-ONC6, a Novel Proteasome Inhibitor, in Adults With Advanced or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07705334",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
+},
+{
+"id": "nct:NCT06885697",
+"kind": "trial",
+"title": "Anti-Mesothelin TNaive/SCM hYP218 (TNhYP218) CAR T Cells in Participants With Mesothelin-Expressing Solid Tumors Including Mesothelioma",
+"url": "https://clinicaltrials.gov/study/NCT06885697",
+"date": "2026-12-18",
 "label": "Trial update",
 "st": "SUSPENDED",
 "loc": [
@@ -65,14 +94,54 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
 "v": "0.11.0",
 "ncit": "C4456",
 "rule": "specific-mention",
 "evidence": [
-"condition:pleural mesothelioma",
-"mesh:Mesothelioma, Malignant"
+"title:mesothelioma",
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+]
+}
+},
+{
+"id": "nct:NCT06710756",
+"kind": "trial",
+"title": "Lead-212 PSV359 Therapy for Patients With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06710756",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New York",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Texas",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT06710756 · Study recruiting · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma",
+"mesh:Mesothelioma"
 ]
 }
 },
@@ -81,7 +150,7 @@
 "kind": "trial",
 "title": "Chemotherapy With or Without Immunotherapy for Peritoneal Mesothelioma",
 "url": "https://clinicaltrials.gov/study/NCT05001880",
-"date": "2026-12-17",
+"date": "2026-12-18",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -109,6 +178,61 @@
 "evidence": [
 "title:mesothelioma",
 "condition:malignant mesothelioma"
+]
+}
+},
+{
+"id": "nct:NCT04024917",
+"kind": "trial",
+"title": "Impact of Cardiac Coherence on Anxiety in Patients Operated on for a Peritoneal Carcinosis",
+"url": "https://clinicaltrials.gov/study/NCT04024917",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"France|Hérault"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04024917 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma"
+]
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-17",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
 ]
 }
 },
@@ -661,39 +785,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant pleural mesothelioma",
-"mesh:Mesothelioma, Malignant"
-]
-}
-},
-{
-"id": "nct:NCT04491942",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04491942",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Wisconsin",
-"Canada|Ontario"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Mesothelioma, Malignant"
 ]
 }
@@ -1433,35 +1524,6 @@
 }
 },
 {
-"id": "nct:NCT07892300",
-"kind": "trial",
-"title": "Implantable Microdevices for in Situ Evaluation of Drug Responses in Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07892300",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07892300 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:mesothelioma",
-"condition:mesothelioma",
-"mesh:Mesothelioma"
-]
-}
-},
-{
 "id": "pmid:43045489",
 "kind": "paper",
 "title": "Cell-block rapid multiplex molecular pathology with noncontact antibody mixing for malignant pleural mesothelioma.",
@@ -1505,38 +1567,6 @@
 "title:malignant pleural mesothelioma",
 "mesh:Mesothelioma",
 "mesh:Mesothelioma, Malignant"
-]
-}
-},
-{
-"id": "nct:NCT06444815",
-"kind": "trial",
-"title": "A Study of VET3-TGI in Patients With Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06444815",
-"date": "2026-11-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:mesothelioma",
-"mesh:Mesothelioma"
 ]
 }
 }

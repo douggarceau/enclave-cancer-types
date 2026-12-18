@@ -1,6 +1,6 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
 {
@@ -47,6 +47,190 @@
 "rule": "specific-mention",
 "evidence": [
 "title:gliomas"
+]
+}
+},
+{
+"id": "nct:NCT08002969",
+"kind": "trial",
+"title": "Genetically Engineered Cells (EGFR/IL13Rα2 Pooled-CAR T Cells) for the Treatment of Pediatric and Young Adult Patients With Newly Diagnosed, Relapsed, or Refractory Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08002969",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "",
+"meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"condition:glioma",
+"condition:glioma",
+"condition:glioma"
+]
+}
+},
+{
+"id": "nct:NCT07990099",
+"kind": "trial",
+"title": "Sedation During Awake Craniotomy Using Remimazolam: Efficacy in a Delicate Procedure",
+"url": "https://clinicaltrials.gov/study/NCT07990099",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07990099 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:brain tumor",
+"condition:glioma"
+]
+}
+},
+{
+"id": "nct:NCT06860594",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-Cancer Drug, Triapine, to the Usual Radiation Therapy for Recurrent Glioblastoma or Astrocytoma",
+"url": "https://clinicaltrials.gov/study/NCT06860594",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Utah",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06860594 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma",
+"condition:glioma"
+]
+}
+},
+{
+"id": "nct:NCT06389591",
+"kind": "trial",
+"title": "RNA-Lipid Particle (RNA-LP) Vaccines for Recurrent Adult Glioblastoma (GBM)",
+"url": "https://clinicaltrials.gov/study/NCT06389591",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT06389591 · Active, not recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT05428852",
+"kind": "trial",
+"title": "Keto-Brain:Investigating the Use of Ketogenic Diets in Brain Metastases",
+"url": "https://clinicaltrials.gov/study/NCT05428852",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05428852 · Suspended · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+]
+}
+},
+{
+"id": "nct:NCT05393492",
+"kind": "trial",
+"title": "Regulating Emotions and Behaviors After Brain Injury",
+"url": "https://clinicaltrials.gov/study/NCT05393492",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05393492 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:brain tumor",
+"mesh:Brain Neoplasms"
 ]
 }
 },
@@ -234,61 +418,6 @@
 "title:gliomas",
 "condition:brain tumor",
 "mesh:Brain Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT05047913",
-"kind": "trial",
-"title": "Comprehensive Evaluation of Tumor Oxygenation, Metabolism and Blood Supply of High Grade Glioma and Cervical Cancers Using Dynamic FAZA PET and Multiparametric MR",
-"url": "https://clinicaltrials.gov/study/NCT05047913",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "WITHDRAWN",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05047913 · Withdrawn · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:glioma",
-"condition:brain tumor",
-"mesh:Brain Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT01200134",
-"kind": "trial",
-"title": "HYPONCO - Hypoxia in Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01200134",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01200134 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:brain tumors",
-"condition:glioma"
 ]
 }
 },
@@ -706,82 +835,6 @@
 "evidence": [
 "condition:glioma",
 "mesh:Brain Neoplasms"
-]
-}
-},
-{
-"id": "nct:NCT04166409",
-"kind": "trial",
-"title": "A Study of the Drugs Selumetinib vs. Carboplatin and Vincristine in Patients With Low-Grade Glioma",
-"url": "https://clinicaltrials.gov/study/NCT04166409",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Canada|British Columbia",
-"Canada|Newfoundland and Labrador",
-"Canada|Nova Scotia",
-"Canada|Quebec",
-"Canada|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "21 Years",
-"meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:glioma",
-"condition:glioma",
-"condition:glioma",
-"condition:glioma"
 ]
 }
 },

@@ -1,8 +1,158 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT08003385",
+"kind": "trial",
+"title": "Ponatinib Maintenance Dosing After CD19 CAR T-Cell Consolidation in Newly Diagnosed BCR::ABL1-Positive ALL",
+"url": "https://clinicaltrials.gov/study/NCT08003385",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"China|Shanghai Municipality"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08003385 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia (all)",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
+},
+{
+"id": "nct:NCT06551584",
+"kind": "trial",
+"title": "Trial for Patients w/ Advanced Hematologic Malignancies Undergoing Allogeneic HCT",
+"url": "https://clinicaltrials.gov/study/NCT06551584",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT06551584 · Study recruiting · Age range: 18 Years to 70 Years · Registered condition: Acute Lymphoid Leukemia",
+"matchedCondition": "Acute Lymphoid Leukemia",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+]
+}
+},
+{
+"id": "nct:NCT06395103",
+"kind": "trial",
+"title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+"url": "https://clinicaltrials.gov/study/NCT06395103",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Dakota",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Utah",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Belgium|Oost-Vlaanderen",
+"Brazil|Rio Grande do Sul",
+"Brazil|São Paulo",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Biobio",
+"Chile|Region M. de Santiago",
+"Chile|Valparaiso",
+"Colombia|Antioquia",
+"Colombia|Atlántico",
+"Colombia|Departamento de Córdoba",
+"Czechia|Brno-mesto",
+"Czechia|Praha 5",
+"Denmark|Capital Region",
+"France|Aquitaine",
+"France|Auvergne-Rhône-Alpes",
+"France|Loire-Atlantique",
+"France|Provence-Alpes-Côte d'Azur Region",
+"France|Île-de-France Region",
+"Germany|Baden-Wurttemberg",
+"Germany|North Rhine-Westphalia",
+"Germany|",
+"Greece|Attica",
+"Hungary|",
+"Israel|",
+"Italy|Lombardy",
+"Italy|Roma",
+"Italy|",
+"Netherlands|",
+"Slovakia|Bratislava Region",
+"South Korea|",
+"Spain|Barcelona",
+"Spain|Madrid, Comunidad de",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Sweden|Västra Götaland County",
+"Taiwan|",
+"Turkey (Türkiye)|İzmir",
+"Turkey (Türkiye)|",
+"United Kingdom|England",
+"United Kingdom|London, City of",
+"United Kingdom|Surrey",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "25 Years",
+"meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years · Registered condition: B-cell Acute Lymphoblastic Leukemia",
+"matchedCondition": "B-cell Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+]
+}
+},
 {
 "id": "pmid:43206511",
 "kind": "paper",
@@ -254,33 +404,6 @@
 }
 },
 {
-"id": "nct:NCT07996768",
-"kind": "trial",
-"title": "A Multicentric Phase I/IIA Dual-targeted CD19/22 Chimeric Antigen Receptor (CAR)T-cell Therapy Clinical Trial in Adult Patients With Relapsed/Refractory CD19-positive B-cell Acute Lymphoblastic Leukemia.",
-"url": "https://clinicaltrials.gov/study/NCT07996768",
-"date": "2026-12-16",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT07996768 · Not yet recruiting · Age range: 18 Years to 70 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
 "id": "nct:NCT07328503",
 "kind": "trial",
 "title": "CD22 CAR T-cells to Extend Remission Following Commercial CD19 CAR T-cells in Children, Adolescents, and Adults With Relapsed/Refractory B-cell Acute Lymphoblastic Leukemia",
@@ -396,101 +519,6 @@
 }
 },
 {
-"id": "nct:NCT03589326",
-"kind": "trial",
-"title": "A Study of Ponatinib Versus Imatinib in Adults With Acute Lymphoblastic Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT03589326",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Georgia",
-"United States|Indiana",
-"United States|Kansas",
-"United States|Maryland",
-"United States|New Jersey",
-"United States|New York",
-"United States|Oregon",
-"United States|Texas",
-"Argentina|",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Austria|State of Vienna",
-"Austria|Upper Austria",
-"Austria|",
-"Brazil|Estado de Bahia",
-"Brazil|Paraná",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"Brazil|",
-"Bulgaria|Sofia",
-"Canada|British Columbia",
-"Canada|Ontario",
-"Canada|Quebec",
-"China|Henan",
-"China|Jiangsu",
-"China|Jilin",
-"China|Zhejiang",
-"China|",
-"Finland|",
-"France|Auvergne-Rhône-Alpes",
-"France|Midi-pyrenees",
-"France|Pays de la Loire Region",
-"France|Île-de-France Region",
-"Greece|Attica",
-"Greece|Ipsiladou 45-47",
-"Greece|Rio",
-"Italy|Forli-cesena",
-"Italy|Liguria",
-"Italy|Monza E Brianza",
-"Italy|Reggio Nella Emilia",
-"Italy|Venezia",
-"Italy|",
-"Japan|Chiba",
-"Japan|Fukushima",
-"Japan|Hokkaido",
-"Japan|Kanagawa",
-"Japan|Okayama-ken",
-"Mexico|Nuevo León",
-"Poland|Lesser Poland Voivodeship",
-"Poland|Lower Silesian Voivodeship",
-"Poland|Pomeranian Voivodeship",
-"Poland|Warmian-Masurian Voivodeship",
-"Russia|Moscow CITY",
-"Russia|Sverdlovsk Oblast",
-"Russia|",
-"South Korea|Gyeonggi-do",
-"South Korea|Gyeongsangbuk-do",
-"South Korea|Jeollabuk-do",
-"South Korea|",
-"Spain|Catalonia",
-"Spain|",
-"Taiwan|Hualien",
-"Taiwan|Taichung CITY",
-"Taiwan|Tainan CITY",
-"Turkey (Türkiye)|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03589326 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
 "id": "pmid:43193494",
 "kind": "paper",
 "title": "Dasatinib and inotuzumab ozogamicin for adults with newly diagnosed Philadelphia-chromosome positive acute lymphoblastic leukemia.",
@@ -534,6 +562,7 @@
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
 ]
 }
@@ -783,34 +812,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
-"id": "nct:NCT02345915",
-"kind": "trial",
-"title": "Evaluation of Adverse Long-term Effects in Young Adult Survivors of Acute Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT02345915",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "30 Years",
-"meta": "NCT02345915 · Completed · Age range: 18 Years to 30 Years · Registered condition: Acute Lymphoid Leukemia",
-"matchedCondition": "Acute Lymphoid Leukemia",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
 ]
@@ -1334,39 +1335,6 @@
 }
 },
 {
-"id": "nct:NCT06533748",
-"kind": "trial",
-"title": "Therapy for Newly Diagnosed Patients With B-Cell Precursor Acute Lymphoblastic Leukemia and Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06533748",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|North Carolina",
-"United States|Oklahoma",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "18 Years",
-"meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
 "id": "nct:NCT06289673",
 "kind": "trial",
 "title": "Identification of Necessary Information for Treatment Induction in Newly Diagnosed Acute Lymphoblastic Leukemia/Lymphoma",
@@ -1396,146 +1364,6 @@
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
-"id": "nct:NCT07155226",
-"kind": "trial",
-"title": "Study of AZD3632 Monotherapy or in Combination With Anticancer Agents in Participants With Advanced Haematologic Malignancies With KMT2Ar, NPM1m, or Other Genotypes Associated With HOX Overexpression",
-"url": "https://clinicaltrials.gov/study/NCT07155226",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Texas",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"Germany|",
-"Italy|",
-"Japan|",
-"South Korea|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older · Registered condition: Acute Lymphoblastic Leukaemia",
-"matchedCondition": "Acute Lymphoblastic Leukaemia",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
-"id": "nct:NCT06863259",
-"kind": "trial",
-"title": "Study of Inotuzumab Ozogamicin, Venetoclax, and Dexamethasone for Relapsed B-cell ALL",
-"url": "https://clinicaltrials.gov/study/NCT06863259",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years · Registered condition: B-cell Acute Lymphoblastic Leukemia",
-"matchedCondition": "B-cell Acute Lymphoblastic Leukemia",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia",
-"title:verified diagnosis pattern"
-]
-}
-},
-{
-"id": "nct:NCT01351545",
-"kind": "trial",
-"title": "A Multicenter Access and Distribution Protocol for Unlicensed Cryopreserved Cord Blood Units (CBUs)",
-"url": "https://clinicaltrials.gov/study/NCT01351545",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01351545 · Study recruiting · Age range: check registry · Registered condition: Acute Lymphoblastic Leukemia (ALL)",
-"matchedCondition": "Acute Lymphoblastic Leukemia (ALL)",
-"cls": {
-"v": "0.11.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia (all)",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
 ]

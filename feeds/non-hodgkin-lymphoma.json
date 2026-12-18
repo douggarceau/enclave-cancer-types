@@ -1,8 +1,52 @@
 {
 "name": "Non-Hodgkin Lymphoma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "pmid:43208836",
+"kind": "paper",
+"title": "Secondary cardiac follicular lymphoma with biventricular infiltration and coronary encasement: a multimodality imaging case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208836/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "European heart journal. Case reports · 2026 Dec",
+"c": {
+"au": [
+"Magnanini B",
+"Stankowski K",
+"Pontone G"
+],
+"more": false,
+"j": "Eur Heart J Case Rep",
+"y": "2026 Dec",
+"v": "10",
+"i": "12",
+"p": "ytag920",
+"doi": "10.1093/ehjcr/ytag920",
+"pmid": "43208836"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13881427",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:follicular lymphoma"
+]
+}
+},
 {
 "id": "pmid:43207569",
 "kind": "paper",
@@ -45,6 +89,188 @@
 "evidence": [
 "title:follicular lymphoma",
 "keyword:non-hodgkin lymphoma"
+]
+}
+},
+{
+"id": "nct:NCT07519772",
+"kind": "trial",
+"title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
+"url": "https://clinicaltrials.gov/study/NCT07519772",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Nebraska",
+"United States|Ohio",
+"United States|Tennessee",
+"Argentina|Buenos Aires",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Brazil|Paraná",
+"Brazil|Rio Grande do Norte",
+"Brazil|São Paulo",
+"Brazil|",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Region M. de Santiago",
+"China|Beijing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Henan",
+"China|Shanghai Municipality",
+"France|Alpes-Maritimes",
+"France|Puy-de-Dome",
+"France|Île-de-France Region",
+"Germany|Bavaria",
+"Germany|Hesse",
+"Germany|North Rhine-Westphalia",
+"Israel|",
+"Italy|Milano",
+"Italy|Napoli",
+"Italy|Piedmont",
+"Italy|",
+"Poland|Lesser Poland Voivodeship",
+"Poland|Masovian Voivodeship",
+"Poland|Silesian Voivodeship",
+"South Korea|",
+"Spain|Barcelona",
+"Spain|Malaga",
+"Spain|",
+"Turkey (Türkiye)|",
+"United Kingdom|Devon",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"mesh:Lymphoma, Follicular"
+]
+}
+},
+{
+"id": "nct:NCT06191887",
+"kind": "trial",
+"title": "B-Cell Activating Factor Receptor (BAFFR)-Based Chimeric Antigen Receptor T-Cells With Fludarabine and Cyclophosphamide Lymphodepletion for the Treatment of Relapsed or Refractory B-cell Hematologic Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT06191887",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06191887 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma",
+"condition:follicular lymphoma",
+"condition:mantle cell lymphoma",
+"condition:marginal zone lymphoma"
+]
+}
+},
+{
+"id": "nct:NCT05784441",
+"kind": "trial",
+"title": "A Study of JNJ-90009530 in Relapsed or Refractory B-Cell Non-Hodgkin Lymphoma (r/r B-NHL)",
+"url": "https://clinicaltrials.gov/study/NCT05784441",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Minnesota",
+"United States|New Jersey",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Texas",
+"Australia|",
+"Israel|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05784441 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma"
+]
+}
+},
+{
+"id": "nct:NCT05421663",
+"kind": "trial",
+"title": "A Study of JNJ-90014496 in Participants With B-Cell Non-Hodgkin Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT05421663",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|New Jersey",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"Australia|",
+"Canada|Ontario",
+"Denmark|",
+"Netherlands|",
+"South Korea|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05421663 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma"
 ]
 }
 },
@@ -519,76 +745,6 @@
 }
 },
 {
-"id": "nct:NCT07519772",
-"kind": "trial",
-"title": "A Clinical Study of MK-1045 in People With Non-Hodgkin Lymphoma (MK-1045-008)",
-"url": "https://clinicaltrials.gov/study/NCT07519772",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Ohio",
-"United States|Tennessee",
-"Argentina|Buenos Aires",
-"Argentina|Santa Fe Province",
-"Argentina|",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Brazil|Paraná",
-"Brazil|Rio Grande do Norte",
-"Brazil|São Paulo",
-"Brazil|",
-"Canada|Ontario",
-"Canada|Quebec",
-"Chile|Region M. de Santiago",
-"China|Beijing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Henan",
-"China|Shanghai Municipality",
-"France|Alpes-Maritimes",
-"France|Puy-de-Dome",
-"France|Île-de-France Region",
-"Germany|Bavaria",
-"Germany|Hesse",
-"Germany|North Rhine-Westphalia",
-"Israel|",
-"Italy|Milano",
-"Italy|Napoli",
-"Italy|Piedmont",
-"Italy|",
-"Poland|Lesser Poland Voivodeship",
-"Poland|Masovian Voivodeship",
-"Poland|Silesian Voivodeship",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Malaga",
-"Spain|",
-"Turkey (Türkiye)|",
-"United Kingdom|Devon",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"title:non-hodgkin lymphoma",
-"mesh:Lymphoma, Follicular"
-]
-}
-},
-{
 "id": "nct:NCT06970496",
 "kind": "trial",
 "title": "A Clinical Trial of B019 Injection in Patients With Relapsed or Refractory B-cell Non-Hodgkin's Lymphoma.",
@@ -1056,47 +1212,21 @@
 }
 },
 {
-"id": "nct:NCT06090539",
+"id": "nct:NCT06015880",
 "kind": "trial",
-"title": "A Study to Assess BMS-986458 Alone and in Combination With Anti-lymphoma Agents in Participants With Non-Hodgkin Lymphomas",
-"url": "https://clinicaltrials.gov/study/NCT06090539",
+"title": "Testing the Combination of Anti-cancer Drugs Mosunetuzumab, Polatuzumab Vedotin, and Lenalidomide for the Treatment of Relapsed/Refractory Diffuse Large B-Cell Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT06015880",
 "date": "2026-12-10",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Arizona",
 "United States|California",
 "United States|Florida",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|New York",
-"China|Beijing Municipality",
-"China|Guangdong",
-"China|Jiangxi",
-"France|Aquitaine",
-"France|Nord",
-"France|Paris",
-"France|Val-de-Marne",
-"France|",
-"Germany|North Rhine-Westphalia",
-"Germany|Saarland",
-"Germany|Saxony",
-"Germany|",
-"Japan|Tokyo",
-"Japan|Yamanashi",
-"Japan|",
-"Netherlands|Limburg",
-"Netherlands|North Holland",
-"Netherlands|",
-"South Korea|Seoul-teukbyeolsi [Seoul]",
-"Spain|Andalusia",
-"Spain|Barcelona [Barcelona]",
-"Spain|Madrid, Comunidad de",
-"Spain|Navarre",
-"Spain|",
-"Switzerland|Canton Ticino",
-"Switzerland|",
-"United Kingdom|Lancashire"
+"United States|Illinois",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Virginia"
 ],
 "ageGroups": [
 "ADULT",
@@ -1104,35 +1234,7 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06090539 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"title:non-hodgkin lymphomas",
-"condition:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "nct:NCT03223610",
-"kind": "trial",
-"title": "Venetoclax, Ibrutinib, Prednisone, Obinutuzumab, and Revlimid (ViPOR) in Relapsed/Refractory B-cell Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT03223610",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT03223610 · Study recruiting · Age range: 18 Years to 120 Years",
+"meta": "NCT06015880 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.0",
 "ncit": "C7704",

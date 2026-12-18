@@ -1,6 +1,57 @@
 {
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "items": [
+{
+"id": "pmid:43208850",
+"kind": "paper",
+"title": "Multi-omics characterization of one-carbon metabolism reveals proliferation-associated programs and prognostic stratification in group 4 medulloblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43208850/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Epigenomics · 2026 Dec 18",
+"c": {
+"au": [
+"Feng Z",
+"Deng K",
+"Wang D",
+"Miyauchi T",
+"Su Y",
+"Chen X"
+],
+"more": true,
+"j": "Epigenomics",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "1-17",
+"doi": "10.1080/17501911.2026.2777078",
+"pmid": "43208850"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+]
+},
+"types": [
+{
+"k": "childhood-medulloblastoma",
+"n": "Childhood Medulloblastoma"
+}
+]
+},
 {
 "id": "pmid:43207752",
 "kind": "paper",
@@ -161,6 +212,563 @@
 {
 "k": "childhood-pheochromocytoma-and-paraganglioma-tumors",
 "n": "Childhood Pheochromocytoma and Paraganglioma Tumors"
+}
+]
+},
+{
+"id": "nct:NCT08004009",
+"kind": "trial",
+"title": "Autologous Drug-Regulatable Chimeric Antigen Receptor T Cells In Adolescents And Adults With B7-H3- Expressing Solid Tumors.",
+"url": "https://clinicaltrials.gov/study/NCT08004009",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT08004009 · Not yet recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+]
+},
+"types": [
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "nct:NCT08002969",
+"kind": "trial",
+"title": "Genetically Engineered Cells (EGFR/IL13Rα2 Pooled-CAR T Cells) for the Treatment of Pediatric and Young Adult Patients With Newly Diagnosed, Relapsed, or Refractory Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08002969",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "",
+"meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma",
+"condition:diffuse intrinsic pontine glioma",
+"condition:diffuse midline glioma"
+]
+},
+"types": [
+{
+"k": "childhood-diffuse-intrinsic-pontine-glioma",
+"n": "Childhood Diffuse Intrinsic Pontine Glioma"
+},
+{
+"k": "childhood-ependymoma",
+"n": "Childhood Ependymoma"
+}
+]
+},
+{
+"id": "nct:NCT08002813",
+"kind": "trial",
+"title": "Medulloblastoma Online Video-based Exercise (MOVE)",
+"url": "https://clinicaltrials.gov/study/NCT08002813",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "18 Years",
+"meta": "NCT08002813 · Not yet recruiting · Age range: 3 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+]
+},
+"types": [
+{
+"k": "childhood-medulloblastoma",
+"n": "Childhood Medulloblastoma"
+}
+]
+},
+{
+"id": "nct:NCT07980141",
+"kind": "trial",
+"title": "GnRH Agonist and Vitamin D to Improve Fertility in Women After Chemotherapy for Acute Myeloid Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT07980141",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Zhejiang"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "39 Years",
+"meta": "NCT07980141 · Not yet recruiting · Age range: 15 Years to 39 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+]
+},
+"types": [
+{
+"k": "childhood-acute-myeloid-leukemia-aml",
+"n": "Childhood Acute Myeloid Leukemia (AML)"
+}
+]
+},
+{
+"id": "nct:NCT07447076",
+"kind": "trial",
+"title": "Study of Novel Therapies for Young People With Recurrent/Progressive Atypical Teratoid Rhabdoid Tumor (ATRT)",
+"url": "https://clinicaltrials.gov/study/NCT07447076",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Missouri",
+"United States|Washington"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "39 Years",
+"meta": "NCT07447076 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C68634",
+"rule": "specific-mention",
+"evidence": [
+"title:atypical teratoid rhabdoid tumor",
+"title:ATRT",
+"condition:atypical teratoid/rhabdoid tumor",
+"condition:atypical teratoid/rhabdoid tumor"
+]
+},
+"types": [
+{
+"k": "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
+"n": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)"
+}
+]
+},
+{
+"id": "nct:NCT07437963",
+"kind": "trial",
+"title": "Testing the Addition of Iberdomide to Therapy in People With Neuroblastoma That Has Come Back, Not Responded to Treatment, or Gotten Worse",
+"url": "https://clinicaltrials.gov/study/NCT07437963",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Maine",
+"United States|Michigan",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|Ohio",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "30 Years",
+"meta": "NCT07437963 · Study recruiting · Age range: 1 Year to 30 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+]
+},
+"types": [
+{
+"k": "childhood-neuroblastoma",
+"n": "Childhood Neuroblastoma"
+}
+]
+},
+{
+"id": "nct:NCT07354074",
+"kind": "trial",
+"title": "Study to Determine the Efficacy and Safety of Asciminib in Pediatric Patients With Ph+ CML-CP",
+"url": "https://clinicaltrials.gov/study/NCT07354074",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|New Jersey",
+"United States|New York",
+"United States|Ohio",
+"United States|Texas",
+"United States|Washington",
+"Australia|Queensland",
+"Australia|South Australia",
+"Brazil|Rio de Janeiro",
+"Brazil|São Paulo",
+"Canada|Alberta",
+"Canada|Quebec",
+"China|Henan",
+"China|",
+"France|",
+"Germany|Hesse",
+"Germany|",
+"Hungary|Hajdu Bihar Megye",
+"Italy|PD",
+"Italy|RM",
+"Japan|Kanagawa",
+"Japan|Saitama",
+"Japan|",
+"Mexico|Nuevo León",
+"Netherlands|Utrecht",
+"Poland|",
+"Singapore|",
+"South Korea|Seoul",
+"South Korea|",
+"Spain|",
+"Thailand|",
+"Turkey (Türkiye)|Nilufer",
+"Vietnam|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "18 Years",
+"meta": "NCT07354074 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C7320",
+"rule": "specific-mention",
+"evidence": [
+"title:CML",
+"condition:chronic myelogenous leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+]
+},
+"types": [
+{
+"k": "childhood-chronic-myeloid-leukemia-cml",
+"n": "Childhood Chronic Myeloid Leukemia (CML)"
+}
+]
+},
+{
+"id": "nct:NCT06395103",
+"kind": "trial",
+"title": "Substudy 01A: Zilovertamab Vedotin in Pediatric and Young Adult Participants With Hematologic Malignancies or Solid Tumors (MK-9999-01A/LIGHTBEAM-U01)",
+"url": "https://clinicaltrials.gov/study/NCT06395103",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Dakota",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Utah",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Belgium|Oost-Vlaanderen",
+"Brazil|Rio Grande do Sul",
+"Brazil|São Paulo",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Biobio",
+"Chile|Region M. de Santiago",
+"Chile|Valparaiso",
+"Colombia|Antioquia",
+"Colombia|Atlántico",
+"Colombia|Departamento de Córdoba",
+"Czechia|Brno-mesto",
+"Czechia|Praha 5",
+"Denmark|Capital Region",
+"France|Aquitaine",
+"France|Auvergne-Rhône-Alpes",
+"France|Loire-Atlantique",
+"France|Provence-Alpes-Côte d'Azur Region",
+"France|Île-de-France Region",
+"Germany|Baden-Wurttemberg",
+"Germany|North Rhine-Westphalia",
+"Germany|",
+"Greece|Attica",
+"Hungary|",
+"Israel|",
+"Italy|Lombardy",
+"Italy|Roma",
+"Italy|",
+"Netherlands|",
+"Slovakia|Bratislava Region",
+"South Korea|",
+"Spain|Barcelona",
+"Spain|Madrid, Comunidad de",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Sweden|Västra Götaland County",
+"Taiwan|",
+"Turkey (Türkiye)|İzmir",
+"Turkey (Türkiye)|",
+"United Kingdom|England",
+"United Kingdom|London, City of",
+"United Kingdom|Surrey",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "25 Years",
+"meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia"
+]
+},
+"types": [
+{
+"k": "childhood-acute-lymphoblastic-leukemia-all",
+"n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
+},
+{
+"k": "childhood-burkitt-lymphoma",
+"n": "Childhood Burkitt Lymphoma"
+},
+{
+"k": "childhood-diffuse-large-b-cell-lymphoma",
+"n": "Childhood Diffuse Large B-cell Lymphoma"
+},
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+},
+{
+"k": "childhood-neuroblastoma",
+"n": "Childhood Neuroblastoma"
+}
+]
+},
+{
+"id": "nct:NCT05870995",
+"kind": "trial",
+"title": "Chemotherapy CLAGE-Ven Sequential With Reduced Intensity Conditioning for Refractory Acute Myelodi Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT05870995",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|Shanghai Municipality",
+"China|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "65 Years",
+"meta": "NCT05870995 · Completed · Age range: 16 Years to 65 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+]
+},
+"types": [
+{
+"k": "childhood-acute-myeloid-leukemia-aml",
+"n": "Childhood Acute Myeloid Leukemia (AML)"
+}
+]
+},
+{
+"id": "nct:NCT05656248",
+"kind": "trial",
+"title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
+"url": "https://clinicaltrials.gov/study/NCT05656248",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Tennessee"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "21 Years",
+"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+]
+},
+"types": [
+{
+"k": "childhood-acute-myeloid-leukemia-aml",
+"n": "Childhood Acute Myeloid Leukemia (AML)"
+},
+{
+"k": "childhood-myelodysplastic-syndrome-mds",
+"n": "Childhood Myelodysplastic Syndrome (MDS)"
+},
+{
+"k": "juvenile-myelomonocytic-leukemia-jmml",
+"n": "Juvenile Myelomonocytic Leukemia (JMML)"
+}
+]
+},
+{
+"id": "nct:NCT02650401",
+"kind": "trial",
+"title": "Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options",
+"url": "https://clinicaltrials.gov/study/NCT02650401",
+"date": "2026-12-18",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Canada|Ontario",
+"China|Shanghai Municipality",
+"China|",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Hong Kong|",
+"Italy|Lombardy",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "18 Years",
+"meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma, Ewing"
+]
+},
+"types": [
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+},
+{
+"k": "childhood-medulloblastoma",
+"n": "Childhood Medulloblastoma"
+},
+{
+"k": "childhood-neuroblastoma",
+"n": "Childhood Neuroblastoma"
+},
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+},
+{
+"k": "childhood-wilms-tumor",
+"n": "Childhood Wilms Tumor"
 }
 ]
 },
@@ -1682,6 +2290,62 @@
 ]
 },
 {
+"id": "pmid:43194943",
+"kind": "paper",
+"title": "Hyperuricemia in patients with hypopituitarism: clinical characteristics and associated factors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43194943/",
+"date": "2026-12-16",
+"pediatricQuery": true,
+"meta": "Frontiers in endocrinology · 2026",
+"c": {
+"au": [
+"Ni Y",
+"Liu X",
+"He K",
+"Fan L",
+"Xiang B",
+"Li Y"
+],
+"more": true,
+"j": "Front Endocrinol (Lausanne)",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "1999969",
+"doi": "10.3389/fendo.2026.1999969",
+"pmid": "43194943"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13869615",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C7816",
+"rule": "abstract-mention",
+"evidence": [
+"abstract:craniopharyngioma",
+"abstract:craniopharyngiomas"
+]
+},
+"types": [
+{
+"k": "childhood-craniopharyngioma",
+"n": "Childhood Craniopharyngioma"
+},
+{
+"k": "childhood-germ-cell-tumors",
+"n": "Childhood Germ Cell Tumors"
+}
+]
+},
+{
 "id": "pmid:43194511",
 "kind": "paper",
 "title": "The family of CNS-BCOR tumors comprises two molecularly related but clinically distinct tumor types: BCOR-ITD and BCOR-FUS.",
@@ -2617,6 +3281,113 @@
 {
 "k": "childhood-anaplastic-large-cell-lymphoma",
 "n": "Childhood Anaplastic Large Cell Lymphoma"
+}
+]
+},
+{
+"id": "pmid:43193952",
+"kind": "paper",
+"title": "Exploratory associations of KIR2DS4/HLA-A immunogenetic profiles with nasopharyngeal carcinoma susceptibility and pretreatment plasma EBV DNA phenotypes.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43193952/",
+"date": "2026-12-15",
+"pediatricQuery": true,
+"meta": "BMC cancer · 2026 Sep 24",
+"c": {
+"au": [
+"Ye J",
+"Jiang X",
+"Ma H",
+"Huang H",
+"Gao T",
+"Zhang B"
+],
+"more": true,
+"j": "BMC Cancer",
+"y": "2026 Sep 24",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12885-026-17013-y",
+"pmid": "43193952"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13875871",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C190276",
+"rule": "specific-mention",
+"evidence": [
+"title:nasopharyngeal carcinoma",
+"keyword:nasopharyngeal carcinoma",
+"mesh:Nasopharyngeal Carcinoma"
+]
+},
+"types": [
+{
+"k": "childhood-nasopharyngeal-carcinoma",
+"n": "Childhood Nasopharyngeal Carcinoma"
+}
+]
+},
+{
+"id": "pmid:43193770",
+"kind": "paper",
+"title": "Salvage boron neutron capture therapy combined with bevacizumab versus conventional therapies for recurrent diffuse intrinsic pontine glioma: a retrospective comparative cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43193770/",
+"date": "2026-12-15",
+"pediatricQuery": true,
+"meta": "Journal of neuro-oncology · 2026 Dec 15",
+"c": {
+"au": [
+"Liao HR",
+"Lin KH",
+"Lee YY",
+"Lin CF",
+"Chang FC",
+"Wu CC"
+],
+"more": true,
+"j": "J Neurooncol",
+"y": "2026 Dec 15",
+"v": "180",
+"i": "3",
+"p": "",
+"doi": "10.1007/s11060-026-05911-x",
+"pmid": "43193770"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.21203/rs.3.rs-11724895/v1"
+},
+"cls": {
+"v": "0.11.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine glioma",
+"keyword:diffuse intrinsic pontine glioma",
+"keyword:dipg",
+"keyword:diffuse midline glioma"
+]
+},
+"types": [
+{
+"k": "childhood-diffuse-intrinsic-pontine-glioma",
+"n": "Childhood Diffuse Intrinsic Pontine Glioma"
 }
 ]
 },
@@ -4699,17 +5470,13 @@
 "meta": "NCT03876769 · Active, not recruiting · Age range: 1 Year to 25 Years",
 "cls": {
 "v": "0.11.0",
-"ncit": "C3168",
+"ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
-"condition:acute lymphoblastic leukemia"
+"mesh:Burkitt Lymphoma"
 ]
 },
 "types": [
-{
-"k": "childhood-acute-lymphoblastic-leukemia-all",
-"n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-},
 {
 "k": "childhood-burkitt-lymphoma",
 "n": "Childhood Burkitt Lymphoma"
@@ -5982,52 +6749,6 @@
 ]
 },
 {
-"id": "nct:NCT07437963",
-"kind": "trial",
-"title": "Testing the Addition of Iberdomide to Therapy in People With Neuroblastoma That Has Come Back, Not Responded to Treatment, or Gotten Worse",
-"url": "https://clinicaltrials.gov/study/NCT07437963",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Illinois",
-"United States|Maine",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|South Carolina",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "30 Years",
-"meta": "NCT07437963 · Study recruiting · Age range: 1 Year to 30 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"title:neuroblastoma",
-"condition:neuroblastoma",
-"condition:neuroblastoma",
-"mesh:Neuroblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-neuroblastoma",
-"n": "Childhood Neuroblastoma"
-}
-]
-},
-{
 "id": "nct:NCT07297667",
 "kind": "trial",
 "title": "GCAR1, Chimeric Antigen Receptor (CAR) T-CELL Therapy for Relapsed/Refractory GPNMB-Expressing Solid Tumours",
@@ -6299,10 +7020,6 @@
 {
 "k": "childhood-rhabdomyosarcoma",
 "n": "Childhood Rhabdomyosarcoma"
-},
-{
-"k": "childhood-soft-tissue-sarcomas",
-"n": "Childhood Soft Tissue Sarcomas"
 }
 ]
 },
@@ -6732,16 +7449,8 @@
 "n": "Childhood Melanoma"
 },
 {
-"k": "childhood-neuroblastoma",
-"n": "Childhood Neuroblastoma"
-},
-{
 "k": "childhood-non-hodgkin-lymphoma-nhl",
 "n": "Childhood Non-Hodgkin Lymphoma (NHL)"
-},
-{
-"k": "childhood-osteosarcoma",
-"n": "Childhood Osteosarcoma"
 },
 {
 "k": "childhood-wilms-tumor",
@@ -11284,10 +11993,6 @@
 "n": "Childhood Ewing Sarcoma"
 },
 {
-"k": "childhood-osteosarcoma",
-"n": "Childhood Osteosarcoma"
-},
-{
 "k": "childhood-rhabdomyosarcoma",
 "n": "Childhood Rhabdomyosarcoma"
 }
@@ -14926,44 +15631,6 @@
 ]
 },
 {
-"id": "nct:NCT07513129",
-"kind": "trial",
-"title": "Venetoclax, Dexamethasone, Bortezomib, and Daratumumab For The Treatment Of Adolescent And Young Adults With Relapsed Or Refractory T-Cell Acute Lymphoblastic Leukemia And T-cell Acute Lymphoblastic Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT07513129",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "30 Years",
-"meta": "NCT07513129 · Study recruiting · Age range: 12 Years to 30 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia"
-]
-},
-"types": [
-{
-"k": "childhood-acute-lymphoblastic-leukemia-all",
-"n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-},
-{
-"k": "childhood-lymphoblastic-lymphoma",
-"n": "Childhood Lymphoblastic Lymphoma"
-}
-]
-},
-{
 "id": "nct:NCT06865664",
 "kind": "trial",
 "title": "FGFR4 Chimeric Antigen Receptor (CAR) T Cells in Children and Young Adults With Recurrent or Refractory Rhabdomyosarcoma",
@@ -17478,16 +18145,8 @@
 "n": "Childhood Chronic Myeloid Leukemia (CML)"
 },
 {
-"k": "childhood-non-hodgkin-lymphoma-nhl",
-"n": "Childhood Non-Hodgkin Lymphoma (NHL)"
-},
-{
 "k": "juvenile-myelomonocytic-leukemia-jmml",
 "n": "Juvenile Myelomonocytic Leukemia (JMML)"
-},
-{
-"k": "rare-childhood-non-hodgkin-lymphomas",
-"n": "Rare Childhood Non-Hodgkin Lymphomas"
 }
 ]
 },
@@ -18898,10 +19557,6 @@
 {
 "k": "childhood-astrocytoma",
 "n": "Childhood Astrocytoma"
-},
-{
-"k": "childhood-ependymoma",
-"n": "Childhood Ependymoma"
 }
 ]
 },
@@ -19098,10 +19753,6 @@
 "n": "Childhood Chondrosarcoma"
 },
 {
-"k": "childhood-ewing-sarcoma",
-"n": "Childhood Ewing Sarcoma"
-},
-{
 "k": "childhood-fibrosarcoma",
 "n": "Childhood Fibrosarcoma"
 },
@@ -19120,10 +19771,6 @@
 {
 "k": "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
 "n": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)"
-},
-{
-"k": "childhood-rhabdomyosarcoma",
-"n": "Childhood Rhabdomyosarcoma"
 },
 {
 "k": "childhood-synovial-sarcoma",
@@ -19574,705 +20221,6 @@
 {
 "k": "diamond-blackfan-anemia-dba",
 "n": "Diamond-Blackfan Anemia (DBA)"
-}
-]
-},
-{
-"id": "pmid:43126495",
-"kind": "paper",
-"title": "Ewing sarcoma in newborns and infants in the first year of life: a comprehensive review of the literature.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43126495/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Expert review of anticancer therapy · 2026 Dec 10",
-"c": {
-"au": [
-"Fiumana G",
-"Manzitti C",
-"Parisi F",
-"Conte M",
-"Sorrentino S",
-"Battaglia T"
-],
-"more": true,
-"j": "Expert Rev Anticancer Ther",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "1-14",
-"doi": "10.1080/14737140.2026.2774004",
-"pmid": "43126495"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C189002",
-"rule": "specific-mention",
-"evidence": [
-"title:ewing sarcoma",
-"keyword:ewing sarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-ewing-sarcoma",
-"n": "Childhood Ewing Sarcoma"
-},
-{
-"k": "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
-"n": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma"
-}
-]
-},
-{
-"id": "pmid:43123915",
-"kind": "paper",
-"title": "Body composition changes in childhood Hodgkin lymphoma: a new prognostic marker?",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43123915/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Journal of the National Cancer Institute · 2026 Dec 2",
-"c": {
-"au": [
-"Davies PSW",
-"Murphy-Alford AJ"
-],
-"more": false,
-"j": "J Natl Cancer Inst",
-"y": "2026 Dec 2",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/jnci/djag437",
-"pmid": "43123915"
-},
-"x": {
-"pt": [
-"Editorial",
-"Comment"
-],
-"ev": {
-"g": "Commentary or letter",
-"l": [
-"Opinion or brief report."
-]
-},
-"oa": "https://doi.org/10.1093/jnci/djag437"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7714",
-"rule": "specific-mention",
-"evidence": [
-"title:childhood hodgkin lymphoma",
-"title:verified diagnosis pattern"
-]
-},
-"types": [
-{
-"k": "childhood-hodgkin-lymphoma",
-"n": "Childhood Hodgkin Lymphoma"
-}
-]
-},
-{
-"id": "pmid:43123604",
-"kind": "paper",
-"title": "Clinical characteristics and prognosis analysis of pediatric adrenocortical carcinoma: a multicenter retrospective cohort in China.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43123604/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "European journal of endocrinology · 2026 Dec 1",
-"c": {
-"au": [
-"Lin Y",
-"Mao J",
-"Wu Y",
-"Wang S",
-"Huang D",
-"Zhang X"
-],
-"more": true,
-"j": "Eur J Endocrinol",
-"y": "2026 Dec 1",
-"v": "195",
-"i": "6",
-"p": "802-811",
-"doi": "10.1093/ejendo/lvag224",
-"pmid": "43123604"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2859",
-"rule": "specific-mention",
-"evidence": [
-"title:adrenocortical carcinoma",
-"title:adrenocortical carcinoma",
-"keyword:adrenocortical carcinoma",
-"keyword:adrenocortical carcinoma"
-]
-},
-"types": [
-{
-"k": "childhood-adrenal-tumors",
-"n": "Childhood Adrenal Tumors"
-},
-{
-"k": "childhood-adrenocortical-carcinoma",
-"n": "Childhood Adrenocortical Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43122750",
-"kind": "paper",
-"title": "Sequential High-Dose Chemotherapy and Reduced Craniospinal Irradiation for Newly Diagnosed High-Risk Medulloblastoma in Children Younger Than 5 Years Old: Retrospective Experience From SFCE.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122750/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Pediatric blood & cancer · 2026 Dec 2",
-"c": {
-"au": [
-"Oozeerally J",
-"Dufour C",
-"Faure-Conter C",
-"Cardine A",
-"De Carli E",
-"Merlin AS"
-],
-"more": true,
-"j": "Pediatr Blood Cancer",
-"y": "2026 Dec 2",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/1545-5017.70874",
-"pmid": "43122750"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1002/1545-5017.70874"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"title:medulloblastoma",
-"keyword:medulloblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-medulloblastoma",
-"n": "Childhood Medulloblastoma"
-}
-]
-},
-{
-"id": "pmid:43122718",
-"kind": "paper",
-"title": "Lineage Switch From B-Cell Acute Lymphoblastic Leukemia to T-Cell Lymphoblastic Lymphoma After CAR-T Cell Therapy in a Pediatric Patient With ZMYM2::FGFR1 Rearrangement.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122718/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Pediatric blood & cancer · 2026 Dec 2",
-"c": {
-"au": [
-"Du Y",
-"An K",
-"Tang Y",
-"Li B"
-],
-"more": false,
-"j": "Pediatr Blood Cancer",
-"y": "2026 Dec 2",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/1545-5017.70824",
-"pmid": "43122718"
-},
-"x": {
-"pt": [
-"Letter"
-],
-"ev": {
-"g": "Commentary or letter",
-"l": [
-"Opinion or brief report."
-]
-},
-"oa": "https://doi.org/10.1002/1545-5017.70824"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9124",
-"rule": "specific-mention",
-"evidence": [
-"title:lymphoblastic lymphoma"
-]
-},
-"types": [
-{
-"k": "childhood-lymphoblastic-lymphoma",
-"n": "Childhood Lymphoblastic Lymphoma"
-}
-]
-},
-{
-"id": "pmid:43122563",
-"kind": "paper",
-"title": "Signaling granules formed by oncogenic NTRK2 fusion proteins sequester and activate proteins that regulate multiple cellular processes to drive oncogenic activity.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122563/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Cell cycle (Georgetown, Tex.) · 2026 Dec",
-"c": {
-"au": [
-"Yang W",
-"Whisenant TC",
-"Donoghue DJ"
-],
-"more": false,
-"j": "Cell Cycle",
-"y": "2026 Dec",
-"v": "25",
-"i": "1",
-"p": "2769536",
-"doi": "10.1080/15384101.2026.2769536",
-"pmid": "43122563"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13832581",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C124275",
-"rule": "specific-mention",
-"evidence": [
-"keyword:astrocytoma",
-"keyword:pilocytic astrocytoma"
-]
-},
-"types": [
-{
-"k": "childhood-astrocytoma",
-"n": "Childhood Astrocytoma"
-},
-{
-"k": "childhood-pilocytic-astrocytoma",
-"n": "Childhood Pilocytic Astrocytoma"
-},
-{
-"k": "childhood-soft-tissue-sarcomas",
-"n": "Childhood Soft Tissue Sarcomas"
-}
-]
-},
-{
-"id": "pmid:43122437",
-"kind": "paper",
-"title": "IDENTIFICATION OF CLINICALLY RELEVANT GENE VARIANTS IN BRAIN TUMOR TISSUE BY CANCER HOTSPOT PANEL.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122437/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Experimental oncology · 2026 Dec 1",
-"c": {
-"au": [
-"Kovalevska L",
-"Kalman S",
-"Sushnova A",
-"Tomiak M",
-"Gulkowskyi R",
-"Malysheva O"
-],
-"more": true,
-"j": "Exp Oncol",
-"y": "2026 Dec 1",
-"v": "48",
-"i": "3",
-"p": "246-251",
-"doi": "10.15407/exp-oncology.2026.03.246",
-"pmid": "43122437"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.15407/exp-oncology.2026.03.246"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C124275",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:astrocytoma"
-]
-},
-"types": [
-{
-"k": "childhood-astrocytoma",
-"n": "Childhood Astrocytoma"
-},
-{
-"k": "childhood-medulloblastoma",
-"n": "Childhood Medulloblastoma"
-}
-]
-},
-{
-"id": "pmid:43121424",
-"kind": "paper",
-"title": "Case Report: Brucella melitensis-associated HLH in a child.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43121424/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Cai J",
-"Peng Y",
-"Wang Z",
-"Wang H",
-"Huang G",
-"Wang Y"
-],
-"more": true,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "2013247",
-"doi": "10.3389/fimmu.2026.2013247",
-"pmid": "43121424"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13820030",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C34792",
-"rule": "specific-mention",
-"evidence": [
-"title:HLH",
-"keyword:hemophagocytic lymphohistiocytosis",
-"mesh:Lymphohistiocytosis, Hemophagocytic"
-]
-},
-"types": [
-{
-"k": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
-"n": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)"
-}
-]
-},
-{
-"id": "pmid:43121422",
-"kind": "paper",
-"title": "Association of recombinant human growth hormone replacement with improved arterial oxygenation in patients with hepatopulmonary syndrome secondary to hypopituitarism: a retrospective case series.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43121422/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Wang X",
-"Liu H",
-"Ma H",
-"Nie M",
-"Han Q",
-"Mao J"
-],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1977951",
-"doi": "10.3389/fendo.2026.1977951",
-"pmid": "43121422"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13820036",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7816",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:craniopharyngioma"
-]
-},
-"types": [
-{
-"k": "childhood-craniopharyngioma",
-"n": "Childhood Craniopharyngioma"
-},
-{
-"k": "childhood-germ-cell-tumors",
-"n": "Childhood Germ Cell Tumors"
-}
-]
-},
-{
-"id": "pmid:43121190",
-"kind": "paper",
-"title": "Severe Retinopathy Secondary to Aplastic Anemia with Profound Anemia and Thrombocytopenia in an Adolescent Girl.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43121190/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "The Journal of the Association of Physicians of India · 2026 Nov 1",
-"c": {
-"au": [
-"Agrawal PK",
-"Panda SK",
-"Prakash G",
-"Gupta G"
-],
-"more": false,
-"j": "J Assoc Physicians India",
-"y": "2026 Nov 1",
-"v": "74",
-"i": "11",
-"p": "80-81",
-"doi": "10.59556/japi.74.1762",
-"pmid": "43121190"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "specific-mention",
-"evidence": [
-"title:aplastic anemia"
-]
-},
-"types": [
-{
-"k": "childhood-aplastic-anemia",
-"n": "Childhood Aplastic Anemia"
-}
-]
-},
-{
-"id": "pmid:43120997",
-"kind": "paper",
-"title": "What is the potential gonadotoxicity risk of intraarterial chemotherapy for retinoblastoma?",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43120997/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Ophthalmic genetics · 2026 Dec 1",
-"c": {
-"au": [
-"Cruz-Abrams O",
-"Casson A",
-"Dodds Rojas R",
-"Koenig LR",
-"Dunkel IJ",
-"Francis JH"
-],
-"more": true,
-"j": "Ophthalmic Genet",
-"y": "2026 Dec 1",
-"v": "",
-"i": "",
-"p": "1-3",
-"doi": "10.1080/13816810.2026.2772376",
-"pmid": "43120997"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7541",
-"rule": "specific-mention",
-"evidence": [
-"title:retinoblastoma",
-"keyword:retinoblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-retinoblastoma",
-"n": "Childhood Retinoblastoma"
-}
-]
-},
-{
-"id": "nct:NCT07602777",
-"kind": "trial",
-"title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
-"url": "https://clinicaltrials.gov/study/NCT07602777",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|North Carolina",
-"United States|Texas",
-"United States|Utah",
-"United States|Washington",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|",
-"Israel|",
-"Japan|",
-"United Kingdom|Greater Manchester",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07602777 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-soft-tissue-sarcomas",
-"n": "Childhood Soft Tissue Sarcomas"
-}
-]
-},
-{
-"id": "nct:NCT07354074",
-"kind": "trial",
-"title": "Study to Determine the Efficacy and Safety of Asciminib in Pediatric Patients With Ph+ CML-CP",
-"url": "https://clinicaltrials.gov/study/NCT07354074",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|Texas",
-"United States|Washington",
-"Australia|Queensland",
-"Australia|South Australia",
-"Brazil|Rio de Janeiro",
-"Brazil|São Paulo",
-"Canada|Alberta",
-"Canada|Quebec",
-"China|Henan",
-"China|",
-"France|",
-"Germany|Hesse",
-"Germany|",
-"Hungary|Hajdu Bihar Megye",
-"Italy|PD",
-"Italy|RM",
-"Japan|Kanagawa",
-"Japan|Saitama",
-"Japan|",
-"Netherlands|Utrecht",
-"Poland|",
-"Singapore|",
-"South Korea|Seoul",
-"South Korea|",
-"Spain|",
-"Thailand|",
-"Vietnam|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "18 Years",
-"meta": "NCT07354074 · Study recruiting · Age range: 1 Year to 18 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "specific-mention",
-"evidence": [
-"title:CML",
-"condition:chronic myelogenous leukemia",
-"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
-},
-"types": [
-{
-"k": "childhood-chronic-myeloid-leukemia-cml",
-"n": "Childhood Chronic Myeloid Leukemia (CML)"
 }
 ]
 }

@@ -1,8 +1,38 @@
 {
 "name": "Childhood Ependymoma",
-"updated": "2026-12-18T12:29Z",
+"updated": "2026-12-18T17:42Z",
 "registry": "0.11.0",
 "items": [
+{
+"id": "nct:NCT08002969",
+"kind": "trial",
+"title": "Genetically Engineered Cells (EGFR/IL13Rα2 Pooled-CAR T Cells) for the Treatment of Pediatric and Young Adult Patients With Newly Diagnosed, Relapsed, or Refractory Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08002969",
+"date": "2026-12-18",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "",
+"meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"condition:childhood ependymoma",
+"condition:ependymoma",
+"mesh:Ependymoma"
+]
+}
+},
 {
 "id": "pmid:43194511",
 "kind": "paper",
@@ -406,34 +436,6 @@
 "rule": "abstract-mention",
 "evidence": [
 "abstract:ependymoma"
-]
-}
-},
-{
-"id": "nct:NCT07891286",
-"kind": "trial",
-"title": "Mirdametinib to Reduce the Size of Large/Giant Congenital Melanocytic Nevi in Children, Adolescents and Young Adults",
-"url": "https://clinicaltrials.gov/study/NCT07891286",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "40 Years",
-"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"condition:ependymoma",
-"mesh:Ependymoma"
 ]
 }
 },
