@@ -1,108 +1,6 @@
 {
-"updated": "2026-12-18T17:42Z",
+"updated": "2026-12-18T18:14Z",
 "items": [
-{
-"id": "pmid:43208850",
-"kind": "paper",
-"title": "Multi-omics characterization of one-carbon metabolism reveals proliferation-associated programs and prognostic stratification in group 4 medulloblastoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43208850/",
-"date": "2026-12-18",
-"pediatricQuery": true,
-"meta": "Epigenomics · 2026 Dec 18",
-"c": {
-"au": [
-"Feng Z",
-"Deng K",
-"Wang D",
-"Miyauchi T",
-"Su Y",
-"Chen X"
-],
-"more": true,
-"j": "Epigenomics",
-"y": "2026 Dec 18",
-"v": "",
-"i": "",
-"p": "1-17",
-"doi": "10.1080/17501911.2026.2777078",
-"pmid": "43208850"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"title:medulloblastoma",
-"keyword:medulloblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-medulloblastoma",
-"n": "Childhood Medulloblastoma"
-}
-]
-},
-{
-"id": "pmid:43207752",
-"kind": "paper",
-"title": "Genetic heterogeneity and postoperative recurrence in pediatric bilateral adrenocortical nodular disease: a single-center series of 9 cases among 14 cases with ACTH-independent Cushing's syndrome.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43207752/",
-"date": "2026-12-18",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Ni X",
-"Meng X",
-"Li L",
-"Ding Y",
-"Wei L",
-"Qin M"
-],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1987411",
-"doi": "10.3389/fendo.2026.1987411",
-"pmid": "43207752"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877415",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9325",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:adrenocortical carcinoma"
-]
-},
-"types": [
-{
-"k": "childhood-adrenocortical-carcinoma",
-"n": "Childhood Adrenocortical Carcinoma"
-}
-]
-},
 {
 "id": "pmid:43207293",
 "kind": "paper",
@@ -141,13 +39,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
@@ -189,12 +88,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "keyword:neuroendocrine tumor"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
@@ -235,12 +135,13 @@
 "maxAge": "",
 "meta": "NCT08004009 · Not yet recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7715",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -269,7 +170,7 @@
 "maxAge": "",
 "meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94764",
 "rule": "specific-mention",
 "evidence": [
@@ -277,7 +178,8 @@
 "condition:diffuse midline glioma",
 "condition:diffuse intrinsic pontine glioma",
 "condition:diffuse midline glioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -307,14 +209,15 @@
 "maxAge": "18 Years",
 "meta": "NCT08002813 · Not yet recruiting · Age range: 3 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -342,14 +245,15 @@
 "maxAge": "39 Years",
 "meta": "NCT07980141 · Not yet recruiting · Age range: 15 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -381,7 +285,7 @@
 "maxAge": "39 Years",
 "meta": "NCT07447076 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68634",
 "rule": "specific-mention",
 "evidence": [
@@ -389,7 +293,8 @@
 "title:ATRT",
 "condition:atypical teratoid/rhabdoid tumor",
 "condition:atypical teratoid/rhabdoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -428,7 +333,7 @@
 "maxAge": "30 Years",
 "meta": "NCT07437963 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
@@ -436,7 +341,8 @@
 "condition:neuroblastoma",
 "condition:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -497,14 +403,15 @@
 "maxAge": "18 Years",
 "meta": "NCT07354074 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:CML",
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -595,12 +502,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -646,12 +554,13 @@
 "maxAge": "65 Years",
 "meta": "NCT05870995 · Completed · Age range: 16 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -679,12 +588,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -742,12 +652,13 @@
 "maxAge": "18 Years",
 "meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -809,14 +720,15 @@
 "oa": "https://doi.org/10.1007/s00277-026-07174-y"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "title:ITP",
 "keyword:immune thrombocytopenia",
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -861,12 +773,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "keyword:immune thrombocytopenia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -912,13 +825,14 @@
 "oa": "https://doi.org/10.1016/j.ctarc.2026.101594"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "title:anaplastic large-cell lymphoma",
 "keyword:anaplastic large-cell lymphoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -966,13 +880,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma"
-]
+],
+"age": "keyword:infant"
 },
 "types": [
 {
@@ -1016,14 +931,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Infant"
 },
 "types": [
 {
@@ -1068,14 +984,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "title:non-hodgkin lymphoma",
 "keyword:NHL"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -1085,57 +1002,6 @@
 {
 "k": "rare-childhood-non-hodgkin-lymphomas",
 "n": "Rare Childhood Non-Hodgkin Lymphomas"
-}
-]
-},
-{
-"id": "pmid:43201079",
-"kind": "paper",
-"title": "Outcomes of solid organ transplantation in adolescents and adults with inborn errors of immunity: a bicentre cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43201079/",
-"date": "2026-12-17",
-"pediatricQuery": true,
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Díaz-Luna MM",
-"Garcia-Bustos V",
-"Ballester MC",
-"Moral PM",
-"Jover AS",
-"Cartagena MNB"
-],
-"more": true,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "2045510",
-"doi": "10.3389/fimmu.2026.2045510",
-"pmid": "43201079"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13873712",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C26788",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic granulomatous disease"
-]
-},
-"types": [
-{
-"k": "chronic-granulomatous-disease-cgd",
-"n": "Chronic Granulomatous Disease (CGD)"
 }
 ]
 },
@@ -1176,14 +1042,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7816",
 "rule": "specific-mention",
 "evidence": [
 "title:craniopharyngioma",
 "keyword:craniopharyngioma",
 "mesh:Craniopharyngioma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -1228,12 +1095,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute myeloid leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -1262,14 +1130,15 @@
 "maxAge": "",
 "meta": "NCT07999888 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1302,14 +1171,15 @@
 "maxAge": "65 Years",
 "meta": "NCT07999615 · Not yet recruiting · Age range: 16 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C190276",
 "rule": "specific-mention",
 "evidence": [
 "title:nasopharyngeal carcinoma",
 "condition:nasopharyngeal carcinoma",
 "mesh:Nasopharyngeal Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1337,12 +1207,13 @@
 "maxAge": "21 Years",
 "meta": "NCT07954778 · Not yet recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1373,13 +1244,14 @@
 "maxAge": "8 Years",
 "meta": "NCT06795126 · Completed · Age range: 2 Years to 8 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1411,12 +1283,13 @@
 "maxAge": "26 Years",
 "meta": "NCT06712875 · Study recruiting · Age range: 1 Year to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1486,12 +1359,13 @@
 "maxAge": "365 Days",
 "meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1566,7 +1440,7 @@
 "maxAge": "40 Years",
 "meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
@@ -1574,7 +1448,8 @@
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1641,12 +1516,13 @@
 "maxAge": "25 Years",
 "meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large-Cell, Anaplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -1660,58 +1536,6 @@
 {
 "k": "childhood-soft-tissue-sarcomas",
 "n": "Childhood Soft Tissue Sarcomas"
-}
-]
-},
-{
-"id": "pmid:43199554",
-"kind": "paper",
-"title": "Temporal trends and spatial patterns of leukemia subtypes in Asia, 1990-2021: a global burden of disease study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199554/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Annals of hematology · 2026 Sep 28",
-"c": {
-"au": [
-"Jiang N",
-"Yao R",
-"Zhou H",
-"Yan W",
-"Liu W",
-"Dai X"
-],
-"more": true,
-"j": "Ann Hematol",
-"y": "2026 Sep 28",
-"v": "106",
-"i": "1",
-"p": "",
-"doi": "10.1007/s00277-026-07232-5",
-"pmid": "43199554"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877725",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia",
-"abstract:CML"
-]
-},
-"types": [
-{
-"k": "childhood-chronic-myeloid-leukemia-cml",
-"n": "Childhood Chronic Myeloid Leukemia (CML)"
 }
 ]
 },
@@ -1749,12 +1573,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -1799,12 +1624,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -1849,73 +1675,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
-},
-"types": [
-{
-"k": "childhood-acute-lymphoblastic-leukemia-all",
-"n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-}
-]
-},
-{
-"id": "pmid:43197991",
-"kind": "paper",
-"title": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43197991/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Blood advances · 2026 Dec 16",
-"c": {
-"au": [
-"Kurtz KJ",
-"Ma E",
-"Chi YY",
-"Malvar J",
-"Tan YJ",
-"Schafer E"
 ],
-"more": true,
-"j": "Blood Adv",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/bloodadvances.2026021573",
-"pmid": "43197991"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/bloodadvances.2026021573"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute lymphoblastic leukemia",
-"abstract:acute lymphoblastic leukemia"
-]
+"age": "title:pediatric"
 },
 "types": [
 {
 "k": "childhood-acute-lymphoblastic-leukemia-all",
 "n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-},
-{
-"k": "childhood-acute-myeloid-leukemia-aml",
-"n": "Childhood Acute Myeloid Leukemia (AML)"
 }
 ]
 },
@@ -1958,13 +1729,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124275",
 "rule": "specific-mention",
 "evidence": [
 "keyword:astrocytoma",
 "keyword:pilocytic astrocytoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -2013,12 +1785,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -2064,12 +1837,13 @@
 "oa": "https://doi.org/10.23736/s0026-4806.26.09951-9"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -2114,13 +1888,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid-type fibromatosis",
 "keyword:desmoid-type fibromatosis"
-]
+],
+"age": "keyword:pediatric"
 },
 "types": [
 {
@@ -2167,12 +1942,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "keyword:desmoid tumor"
-]
+],
+"age": "title:adolescent"
 },
 "types": [
 {
@@ -2224,12 +2000,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2859",
 "rule": "specific-mention",
 "evidence": [
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:girls"
 },
 "types": [
 {
@@ -2274,125 +2051,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
 "k": "childhood-osteosarcoma",
 "n": "Childhood Osteosarcoma"
-}
-]
-},
-{
-"id": "pmid:43194943",
-"kind": "paper",
-"title": "Hyperuricemia in patients with hypopituitarism: clinical characteristics and associated factors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194943/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Ni Y",
-"Liu X",
-"He K",
-"Fan L",
-"Xiang B",
-"Li Y"
-],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1999969",
-"doi": "10.3389/fendo.2026.1999969",
-"pmid": "43194943"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13869615",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7816",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:craniopharyngioma",
-"abstract:craniopharyngiomas"
-]
-},
-"types": [
-{
-"k": "childhood-craniopharyngioma",
-"n": "Childhood Craniopharyngioma"
-},
-{
-"k": "childhood-germ-cell-tumors",
-"n": "Childhood Germ Cell Tumors"
-}
-]
-},
-{
-"id": "pmid:43194511",
-"kind": "paper",
-"title": "The family of CNS-BCOR tumors comprises two molecularly related but clinically distinct tumor types: BCOR-ITD and BCOR-FUS.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194511/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Neuro-oncology · 2026 Dec 15",
-"c": {
-"au": [
-"Gojo J",
-"Federico A",
-"Bruckner K",
-"Bernaudo F",
-"Geisemeyer N",
-"Schmitt-Hoffner F"
-],
-"more": true,
-"j": "Neuro Oncol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/neuonc/noag320",
-"pmid": "43194511"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/neuonc/noag320"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ependymoma"
-]
-},
-"types": [
-{
-"k": "childhood-ependymoma",
-"n": "Childhood Ependymoma"
 }
 ]
 },
@@ -2432,13 +2103,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "keyword:hepatoblastoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -2483,18 +2155,16 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C6432",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
 "evidence": [
-"abstract:multiple endocrine neoplasia"
-]
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma"
+],
+"age": "title:children"
 },
 "types": [
-{
-"k": "childhood-multiple-endocrine-neoplasia-men",
-"n": "Childhood Multiple Endocrine Neoplasia (MEN)"
-},
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
@@ -2539,13 +2209,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "keyword:pediatrics"
 },
 "types": [
 {
@@ -2591,13 +2262,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -2624,12 +2296,13 @@
 "maxAge": "",
 "meta": "NCT07996781 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2656,13 +2329,14 @@
 "maxAge": "7 Years",
 "meta": "NCT07780123 · Study recruiting · Age range: 2 Years to 7 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2695,14 +2369,15 @@
 "maxAge": "65 Years",
 "meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2745,7 +2420,7 @@
 "maxAge": "17 Years",
 "meta": "NCT07194850 · Study recruiting · Age range: 12 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
@@ -2753,7 +2428,8 @@
 "title:ITP",
 "condition:immune thrombocytopenia",
 "condition:ITP"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2782,13 +2458,14 @@
 "maxAge": "99 Years",
 "meta": "NCT06544629 · Active, not recruiting · Age range: up to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "condition:hepatocellular carcinoma",
 "mesh:Carcinoma, Hepatocellular"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2871,13 +2548,14 @@
 "maxAge": "46 Years",
 "meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2911,7 +2589,7 @@
 "maxAge": "",
 "meta": "NCT06057948 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
@@ -2919,7 +2597,8 @@
 "condition:neuroblastoma",
 "condition:neuroblastoma",
 "condition:neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -2957,7 +2636,7 @@
 "maxAge": "40 Years",
 "meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
@@ -2965,7 +2644,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "condition:osteosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3004,7 +2684,7 @@
 "maxAge": "18 Years",
 "meta": "NCT05477589 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -3012,7 +2692,8 @@
 "condition:acute myeloid leukemia (aml)",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3079,12 +2760,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3171,14 +2853,15 @@
 "maxAge": "17 Years",
 "meta": "NCT03591510 · Active, not recruiting · Age range: 3 Months to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:AML",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3206,13 +2889,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing tumor",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3269,13 +2953,14 @@
 "maxAge": "21 Years",
 "meta": "NCT00006455 · Completed · Age range: 0 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "title:anaplastic large cell lymphoma",
 "mesh:Lymphoma, Large-Cell, Anaplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -3321,14 +3006,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C190276",
 "rule": "specific-mention",
 "evidence": [
 "title:nasopharyngeal carcinoma",
 "keyword:nasopharyngeal carcinoma",
 "mesh:Nasopharyngeal Carcinoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -3374,15 +3060,16 @@
 "oa": "https://doi.org/10.21203/rs.3.rs-11724895/v1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94764",
 "rule": "specific-mention",
 "evidence": [
 "title:diffuse intrinsic pontine glioma",
 "keyword:diffuse intrinsic pontine glioma",
 "keyword:dipg",
-"keyword:diffuse midline glioma"
-]
+"keyword:DIPG"
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -3428,69 +3115,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia",
 "keyword:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
 "k": "relapsed-childhood-acute-lymphoblastic-leukemia-all",
 "n": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)"
-}
-]
-},
-{
-"id": "pmid:43192627",
-"kind": "paper",
-"title": "Myxoid Spitz nevus: A case report and review of the literature.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43192627/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia · 2026 Dec 15",
-"c": {
-"au": [
-"López-Solache L",
-"Blanco-Bellas M",
-"Ojea-Varona S",
-"Monteagudo Sánchez B",
-"Martínez-Campayo N"
-],
-"more": false,
-"j": "Rev Esp Patol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "100910",
-"doi": "10.1016/j.patol.2026.100910",
-"pmid": "43192627"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-},
-"types": [
-{
-"k": "childhood-melanoma",
-"n": "Childhood Melanoma"
 }
 ]
 },
@@ -3531,14 +3168,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -3584,13 +3222,14 @@
 "oa": "https://doi.org/10.1093/jncics/pkag139"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia",
 "keyword:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -3635,67 +3274,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "keyword:neuroblastoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
 "k": "childhood-neuroblastoma",
 "n": "Childhood Neuroblastoma"
-}
-]
-},
-{
-"id": "pmid:43191479",
-"kind": "paper",
-"title": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191479/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Pediatric blood & cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Prior D",
-"Yang J",
-"Nuño MM",
-"Shaikh F",
-"Frazier AL",
-"Pashankar F"
-],
-"more": false,
-"j": "Pediatr Blood Cancer",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/1545-5017.70940",
-"pmid": "43191479"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pediatric germ cell tumors"
-]
-},
-"types": [
-{
-"k": "childhood-germ-cell-tumors",
-"n": "Childhood Germ Cell Tumors"
 }
 ]
 },
@@ -3734,12 +3324,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -3785,12 +3376,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "title:wilms tumor"
-]
+],
+"age": "title:adolescent"
 },
 "types": [
 {
@@ -3833,12 +3425,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -3886,13 +3479,14 @@
 "oa": "https://doi.org/10.1002/1545-5017.70921"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -3937,13 +3531,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:childhood"
 },
 "types": [
 {
@@ -3988,13 +3583,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
 "title:langerhans cell histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -4037,14 +3633,15 @@
 "oa": "https://doi.org/10.1097/mop.0000000000001649"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94764",
 "rule": "specific-mention",
 "evidence": [
 "title:diffuse midline glioma",
 "keyword:diffuse intrinsic pontine glioma",
 "keyword:diffuse midline glioma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -4089,13 +3686,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -4140,13 +3738,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -4187,12 +3786,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "keyword:malignant peripheral nerve sheath tumor"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -4237,13 +3837,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -4288,12 +3889,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "keyword:adolescent"
 },
 "types": [
 {
@@ -4341,12 +3943,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "keyword:ewing sarcoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -4398,14 +4001,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -4451,71 +4055,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "title:anaplastic large cell lymphoma",
 "keyword:anaplastic large cell lymphoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
 "k": "childhood-anaplastic-large-cell-lymphoma",
 "n": "Childhood Anaplastic Large Cell Lymphoma"
-}
-]
-},
-{
-"id": "pmid:43189709",
-"kind": "paper",
-"title": "Antithymocyte globulin for immune-mediated poor graft function after hematopoietic cell transplantation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43189709/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Blood cell therapy · 2026 Nov 25",
-"c": {
-"au": [
-"Mouri N",
-"Sakamoto K",
-"Okura E",
-"Maruyama Y",
-"Furui Y",
-"Saito S"
-],
-"more": true,
-"j": "Blood Cell Ther",
-"y": "2026 Nov 25",
-"v": "9",
-"i": "4",
-"p": "168-172",
-"doi": "10.31547/bct-2026-031",
-"pmid": "43189709"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13865608",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
-},
-"types": [
-{
-"k": "childhood-aplastic-anemia",
-"n": "Childhood Aplastic Anemia"
 }
 ]
 },
@@ -4556,12 +4108,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -4604,14 +4157,15 @@
 "maxAge": "79 Years",
 "meta": "NCT07961343 · Not yet recruiting · Age range: up to 79 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "condition:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4640,13 +4194,14 @@
 "maxAge": "80 Years",
 "meta": "NCT07116356 · Completed · Age range: 4 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4687,14 +4242,15 @@
 "maxAge": "",
 "meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4731,14 +4287,15 @@
 "maxAge": "99 Years",
 "meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure",
 "condition:fanconi anemia",
 "mesh:Fanconi Anemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4784,14 +4341,15 @@
 "maxAge": "21 Years",
 "meta": "NCT06540963 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "condition:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4823,7 +4381,7 @@
 "maxAge": "25 Years",
 "meta": "NCT06430788 · Study recruiting · Age range: 0 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -4831,7 +4389,8 @@
 "condition:aplastic anemia",
 "mesh:Bone Marrow Failure Disorders",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4864,12 +4423,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -4965,14 +4525,15 @@
 "maxAge": "30 Years",
 "meta": "NCT06172296 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "condition:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5004,13 +4565,14 @@
 "maxAge": "55 Years",
 "meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5089,7 +4651,7 @@
 "maxAge": "22 Years",
 "meta": "NCT05828069 · Study recruiting · Age range: 180 Days to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
@@ -5097,7 +4659,8 @@
 "condition:langerhans cell histiocytosis",
 "condition:langerhans cell histiocytosis",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5182,14 +4745,15 @@
 "maxAge": "60 Years",
 "meta": "NCT05675410 · Study recruiting · Age range: 5 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5223,13 +4787,14 @@
 "maxAge": "25 Years",
 "meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5271,14 +4836,15 @@
 "maxAge": "",
 "meta": "NCT04388839 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5310,7 +4876,7 @@
 "maxAge": "50 Years",
 "meta": "NCT04232085 · Study recruiting · Age range: 4 Months to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -5318,7 +4884,8 @@
 "condition:bone marrow failure",
 "condition:fanconi anemia",
 "condition:dyskeratosis congenita"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5400,13 +4967,14 @@
 "maxAge": "21 Years",
 "meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124275",
 "rule": "specific-mention",
 "evidence": [
 "condition:astrocytoma",
 "condition:astrocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5469,12 +5037,13 @@
 "maxAge": "25 Years",
 "meta": "NCT03876769 · Active, not recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5503,12 +5072,13 @@
 "maxAge": "100 Years",
 "meta": "NCT03854318 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5537,13 +5107,14 @@
 "maxAge": "120 Years",
 "meta": "NCT03827343 · Active, not recruiting · Age range: 1 Month to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "condition:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5571,14 +5142,15 @@
 "maxAge": "55 Years",
 "meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure",
 "mesh:Anemia, Diamond-Blackfan",
 "mesh:Dyskeratosis Congenita"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5622,14 +5194,15 @@
 "maxAge": "45 Years",
 "meta": "NCT01852370 · Enrolling by invitation · Age range: 5 Years to 45 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic granulomatous disease",
 "condition:CGD",
 "mesh:Granulomatous Disease, Chronic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5659,14 +5232,15 @@
 "meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older · Registered condition: Optic Glioma",
 "matchedCondition": "Optic Glioma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4537",
 "rule": "specific-mention",
 "evidence": [
 "condition:optic glioma",
 "mesh:Optic Nerve Glioma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5703,13 +5277,14 @@
 "maxAge": "120 Years",
 "meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5750,7 +5325,7 @@
 "maxAge": "100 Years",
 "meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -5758,7 +5333,8 @@
 "condition:diamond blackfan anemia",
 "condition:dyskeratosis congenita",
 "condition:fanconi anemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5807,7 +5383,7 @@
 "maxAge": "70 Years",
 "meta": "NCT00005927 · Completed · Age range: 3 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2859",
 "rule": "specific-mention",
 "evidence": [
@@ -5815,7 +5391,8 @@
 "condition:adrenal gland neoplasm",
 "mesh:Adrenal Gland Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5844,12 +5421,13 @@
 "maxAge": "",
 "meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5878,7 +5456,7 @@
 "maxAge": "98 Years",
 "meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
@@ -5886,7 +5464,8 @@
 "condition:thyroid cancer",
 "condition:thyroid cancer",
 "condition:thyroid cancer"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -5933,13 +5512,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "keyword:immune thrombocytopenia",
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
-]
+],
+"age": "mesh:Infant"
 },
 "types": [
 {
@@ -5987,182 +5567,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "keyword:hepatoblastoma",
 "mesh:Hepatoblastoma"
-]
+],
+"age": "mesh:Child, Preschool"
 },
 "types": [
 {
 "k": "childhood-hepatoblastoma",
 "n": "Childhood Hepatoblastoma"
-}
-]
-},
-{
-"id": "pmid:43188087",
-"kind": "paper",
-"title": "Clinical and genetic characteristics of pediatric hereditary thrombotic thrombocytopenic purpura: a case series of two novel ADAMTS13 variants and one previously reported variant.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188087/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "BMC pediatrics · 2026 Sep 21",
-"c": {
-"au": [
-"Wan Y",
-"Guo X",
-"Tian R",
-"Mao Q",
-"Tan M"
-],
-"more": false,
-"j": "BMC Pediatr",
-"y": "2026 Sep 21",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12887-026-07704-7",
-"pmid": "43188087"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13871698",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3446",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:immune thrombocytopenia"
-]
-},
-"types": [
-{
-"k": "childhood-immune-thrombocytopenia-itp",
-"n": "Childhood Immune Thrombocytopenia (ITP)"
-}
-]
-},
-{
-"id": "pmid:43188055",
-"kind": "paper",
-"title": "Neuroradiological spectrum of sarcoma intracranial metastases: a single center study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188055/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "BMC cancer · 2026 Sep 23",
-"c": {
-"au": [
-"Librizzi G",
-"Murtas F",
-"Chiusole B",
-"Tortorelli I",
-"Valeggia S",
-"Vizzaccaro S"
-],
-"more": true,
-"j": "BMC Cancer",
-"y": "2026 Sep 23",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12885-026-17009-8",
-"pmid": "43188055"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13866351",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C189027",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chondrosarcoma",
-"abstract:chondrosarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-chondrosarcoma",
-"n": "Childhood Chondrosarcoma"
-},
-{
-"k": "childhood-leiomyosarcoma",
-"n": "Childhood Leiomyosarcoma"
-}
-]
-},
-{
-"id": "pmid:43188000",
-"kind": "paper",
-"title": "The circulating blood proteome of childhood acute leukemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188000/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "Clinical proteomics · 2026 Dec 11",
-"c": {
-"au": [
-"Enblad AP",
-"Globisch MA",
-"Gogishvili D",
-"Tuononen TJ",
-"Krali O",
-"Lundmark A"
-],
-"more": true,
-"j": "Clin Proteomics",
-"y": "2026 Dec 11",
-"v": "23",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12014-026-09656-7",
-"pmid": "43188000"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13866486",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute lymphoblastic leukemia"
-]
-},
-"types": [
-{
-"k": "childhood-acute-lymphoblastic-leukemia-all",
-"n": "Childhood Acute Lymphoblastic Leukemia (ALL)"
-},
-{
-"k": "childhood-acute-myeloid-leukemia-aml",
-"n": "Childhood Acute Myeloid Leukemia (AML)"
 }
 ]
 },
@@ -6204,13 +5622,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "keyword:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -6258,13 +5677,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
 "title:langerhans cell histiocytosis",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -6310,13 +5730,14 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026020783"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "title:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "title:juvenile"
 },
 "types": [
 {
@@ -6361,14 +5782,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid-type fibromatosis",
 "keyword:aggressive fibromatosis",
 "keyword:desmoid-type fibromatosis"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -6414,13 +5836,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "keyword:pediatric low-grade glioma"
-]
+],
+"age": "mesh:Infant"
 },
 "types": [
 {
@@ -6466,7 +5889,7 @@
 "oa": "https://doi.org/10.21203/rs.3.rs-10871843/v1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
@@ -6474,7 +5897,8 @@
 "keyword:schwannoma",
 "keyword:schwannoma",
 "mesh:Neurilemmoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -6516,13 +5940,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcomas",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -6570,67 +5995,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8093",
 "rule": "specific-mention",
 "evidence": [
 "title:leiomyosarcoma",
 "keyword:leiomyosarcoma"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
 "k": "childhood-leiomyosarcoma",
 "n": "Childhood Leiomyosarcoma"
-}
-]
-},
-{
-"id": "pmid:43182376",
-"kind": "paper",
-"title": "Beyond mevalonic aciduria: Intermediate-spectrum MVK p.Val8Met disease in a preterm infant.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43182376/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "The journal of allergy and clinical immunology. Global · 2027 Jan",
-"c": {
-"au": [
-"Al-Kateb FA",
-"Mushiba A",
-"Shakra QA",
-"Adi G"
-],
-"more": false,
-"j": "J Allergy Clin Immunol Glob",
-"y": "2027 Jan",
-"v": "6",
-"i": "1",
-"p": "100818",
-"doi": "10.1016/j.jacig.2026.100818",
-"pmid": "43182376"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13863949",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C34792",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:hemophagocytic lymphohistiocytosis"
-]
-},
-"types": [
-{
-"k": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
-"n": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)"
 }
 ]
 },
@@ -6652,14 +6029,15 @@
 "maxAge": "",
 "meta": "NCT07992972 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6688,12 +6066,13 @@
 "maxAge": "",
 "meta": "NCT07814872 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6727,7 +6106,7 @@
 "maxAge": "",
 "meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
@@ -6735,7 +6114,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6770,13 +6150,14 @@
 "maxAge": "",
 "meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6813,13 +6194,14 @@
 "maxAge": "17 Years",
 "meta": "NCT07286292 · Study recruiting · Age range: 12 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124275",
 "rule": "specific-mention",
 "evidence": [
 "title:astrocytoma",
 "condition:astrocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6852,13 +6234,14 @@
 "maxAge": "120 Years",
 "meta": "NCT07019155 · Study recruiting · Age range: 1 Month to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6902,7 +6285,7 @@
 "maxAge": "21 Years",
 "meta": "NCT07012044 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -6910,7 +6293,8 @@
 "condition:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "condition:acute myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6937,12 +6321,13 @@
 "maxAge": "17 Years",
 "meta": "NCT06560879 · Enrolling by invitation · Age range: 6 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -6992,13 +6377,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7045,12 +6431,13 @@
 "maxAge": "",
 "meta": "NCT06207188 · Completed · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7077,12 +6464,13 @@
 "maxAge": "12 Years",
 "meta": "NCT06050850 · Study recruiting · Age range: 2 Years to 12 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7114,12 +6502,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68634",
 "rule": "specific-mention",
 "evidence": [
 "condition:atypical teratoid/rhabdoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7160,7 +6549,7 @@
 "maxAge": "90 Years",
 "meta": "NCT05687149 · Study recruiting · Age range: 8 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -7168,7 +6557,8 @@
 "condition:fanconi anemia",
 "condition:inherited bone marrow failure syndrome",
 "mesh:Fanconi Anemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7242,14 +6632,15 @@
 "maxAge": "21 Years",
 "meta": "NCT05382338 · Suspended · Age range: 4 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:childhood medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7287,12 +6678,13 @@
 "maxAge": "",
 "meta": "NCT05130866 · Terminated · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningiomas"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7361,13 +6753,14 @@
 "maxAge": "",
 "meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroendocrine tumor",
 "condition:neuroendocrine tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7419,13 +6812,14 @@
 "maxAge": "30 Years",
 "meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid tumors",
 "condition:desmoid fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7482,13 +6876,14 @@
 "maxAge": "",
 "meta": "NCT04248569 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "condition:hepatocellular carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7517,14 +6912,15 @@
 "maxAge": "75 Years",
 "meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7561,14 +6957,15 @@
 "maxAge": "75 Years",
 "meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7605,7 +7002,7 @@
 "maxAge": "80 Years",
 "meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
@@ -7613,7 +7010,8 @@
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7662,7 +7060,7 @@
 "maxAge": "",
 "meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
@@ -7670,7 +7068,8 @@
 "condition:ewing sarcoma",
 "condition:ewing sarcoma",
 "condition:ewing sarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7702,14 +7101,15 @@
 "maxAge": "21 Years",
 "meta": "NCT02125786 · Active, not recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7738,7 +7138,7 @@
 "maxAge": "80 Years",
 "meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -7746,7 +7146,8 @@
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7782,12 +7183,13 @@
 "maxAge": "25 Years",
 "meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -7839,25 +7241,19 @@
 "oa": "https://doi.org/10.1002/ajmg.a.70369"
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C213351",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7705",
+"rule": "specific-mention",
 "evidence": [
-"abstract:hepatoblastoma"
-]
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+],
+"age": "title:neonate"
 },
 "types": [
 {
-"k": "childhood-hepatoblastoma",
-"n": "Childhood Hepatoblastoma"
-},
-{
 "k": "childhood-rhabdomyosarcoma",
 "n": "Childhood Rhabdomyosarcoma"
-},
-{
-"k": "childhood-wilms-tumor",
-"n": "Childhood Wilms Tumor"
 }
 ]
 },
@@ -7897,14 +7293,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -7948,12 +7345,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "abstract:14-year-old"
 },
 "types": [
 {
@@ -7999,12 +7397,13 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026021493"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute myeloid leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -8048,13 +7447,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "title:wilms tumor",
 "keyword:wilms tumor"
-]
+],
+"age": "abstract:13-year-old"
 },
 "types": [
 {
@@ -8100,13 +7500,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -8154,12 +7555,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C62505",
 "rule": "specific-mention",
 "evidence": [
 "keyword:fanconi anemia"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -8205,13 +7607,14 @@
 "oa": "https://doi.org/10.1016/j.jtct.2026.12.009"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:adolescents"
 },
 "types": [
 {
@@ -8252,14 +7655,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -8304,12 +7708,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer"
-]
+],
+"age": "title:childhood"
 },
 "types": [
 {
@@ -8354,12 +7759,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -8405,13 +7811,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -8455,18 +7862,16 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C124275",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
 "evidence": [
-"abstract:astrocytoma"
-]
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+],
+"age": "title:pediatric"
 },
 "types": [
-{
-"k": "childhood-astrocytoma",
-"n": "Childhood Astrocytoma"
-},
 {
 "k": "childhood-medulloblastoma",
 "n": "Childhood Medulloblastoma"
@@ -8510,7 +7915,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
@@ -8518,7 +7923,8 @@
 "keyword:immune thrombocytopenia",
 "keyword:ITP",
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -8566,14 +7972,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -8621,7 +8028,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
@@ -8629,7 +8036,8 @@
 "keyword:wilms tumor",
 "keyword:nephroblastoma",
 "mesh:Wilms Tumor"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
@@ -8675,68 +8083,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thyroid cancer"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43174337",
-"kind": "paper",
-"title": "(18)F-FDG PET/CT Pitfall: Ollier Disease Mimicking Disseminated Bone Metastases in a Patient with High-Grade Glioma and an Intrathoracic Chordoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43174337/",
-"date": "2026-12-12",
-"pediatricQuery": true,
-"meta": "Diagnostics (Basel, Switzerland) · 2026 Nov 24",
-"c": {
-"au": [
-"Dautov T",
-"Toleuov D",
-"Suttibayeva A",
-"Aimagambetova Z",
-"Gabbassova A",
-"Medetova G"
-],
-"more": true,
-"j": "Diagnostics (Basel)",
-"y": "2026 Nov 24",
-"v": "16",
-"i": "23",
-"p": "",
-"doi": "10.3390/diagnostics16233942",
-"pmid": "43174337"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13858754",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C189027",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chondrosarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-chondrosarcoma",
-"n": "Childhood Chondrosarcoma"
 }
 ]
 },
@@ -8778,13 +8136,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
 "title:langerhans cell histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -8830,14 +8189,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7816",
 "rule": "specific-mention",
 "evidence": [
 "title:craniopharyngioma",
 "keyword:craniopharyngioma",
 "mesh:Craniopharyngioma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -8884,13 +8244,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -8936,13 +8297,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -8985,12 +8347,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -9034,68 +8397,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
 "k": "childhood-acute-myeloid-leukemia-aml",
 "n": "Childhood Acute Myeloid Leukemia (AML)"
-}
-]
-},
-{
-"id": "pmid:43171200",
-"kind": "paper",
-"title": "Treatment of neutropenia: cytokines and beyond.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171200/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
-"c": {
-"au": [
-"Fioredda F",
-"Dufour C"
-],
-"more": false,
-"j": "Hematology Am Soc Hematol Educ Program",
-"y": "2026 Dec 11",
-"v": "2026",
-"i": "1",
-"p": "518-523",
-"doi": "10.1182/hematology.2026000805",
-"pmid": "43171200"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13852795",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:congenital neutropenia",
-"abstract:congenital neutropenia"
-]
-},
-"types": [
-{
-"k": "childhood-white-blood-cell-disorders",
-"n": "Childhood White Blood Cell Disorders"
 }
 ]
 },
@@ -9134,123 +8449,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
 "k": "childhood-acute-myeloid-leukemia-aml",
 "n": "Childhood Acute Myeloid Leukemia (AML)"
-}
-]
-},
-{
-"id": "pmid:43171093",
-"kind": "paper",
-"title": "Live Birth Rates After Oncologic Immunotherapy in Girls and Women Aged 15 to 49 Years.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171093/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "JAMA network open · 2026 Dec 1",
-"c": {
-"au": [
-"Benseler A",
-"Nguyen L",
-"Liu N",
-"Look Hong NJ",
-"Vicus D",
-"Covens A"
-],
-"more": true,
-"j": "JAMA Netw Open",
-"y": "2026 Dec 1",
-"v": "9",
-"i": "12",
-"p": "e2648547",
-"doi": "10.1001/jamanetworkopen.2026.48547",
-"pmid": "43171093"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13863027",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-},
-"types": [
-{
-"k": "childhood-melanoma",
-"n": "Childhood Melanoma"
-}
-]
-},
-{
-"id": "pmid:43170793",
-"kind": "paper",
-"title": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170793/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Blood · 2026 Dec 11",
-"c": {
-"au": [
-"Churpek JE",
-"Elghetany MT",
-"Niemeyer CM",
-"Pittaluga S",
-"Siebert R",
-"Calvo KR"
-],
-"more": true,
-"j": "Blood",
-"y": "2026 Dec 11",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/blood.2026036599",
-"pmid": "43170793"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/blood.2026036599"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9233",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:juvenile myelomonocytic leukemia",
-"abstract:jmml",
-"abstract:JMML"
-]
-},
-"types": [
-{
-"k": "juvenile-myelomonocytic-leukemia-jmml",
-"n": "Juvenile Myelomonocytic Leukemia (JMML)"
 }
 ]
 },
@@ -9288,13 +8500,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -9336,13 +8549,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
@@ -9388,13 +8602,14 @@
 "oa": "https://doi.org/10.1080/03007995.2026.2774527"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -9443,72 +8658,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
 "k": "childhood-rhabdomyosarcoma",
 "n": "Childhood Rhabdomyosarcoma"
-}
-]
-},
-{
-"id": "pmid:43169930",
-"kind": "paper",
-"title": "Presumed glioneuronal heterotopia mimicking an anterior skull base tumor in an adolescent: A case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169930/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Radiology case reports · 2027 Jan-Feb",
-"c": {
-"au": [
-"Sudo D",
-"Okuda T",
-"Shimono T",
-"Nakao T",
-"Tanaka K",
-"Yoshioka H"
-],
-"more": true,
-"j": "Radiol Case Rep",
-"y": "2027 Jan-Feb",
-"v": "22",
-"i": "1-2",
-"p": "72-78",
-"doi": "10.1016/j.radcr.2026.11.031",
-"pmid": "43169930"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13854354",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8264",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:meningioma"
-]
-},
-"types": [
-{
-"k": "childhood-meningioma",
-"n": "Childhood Meningioma"
 }
 ]
 },
@@ -9549,12 +8712,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8093",
 "rule": "specific-mention",
 "evidence": [
 "keyword:leiomyosarcoma"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
@@ -9606,13 +8770,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "keyword:hemophagocytic lymphohistiocytosis"
-]
+],
+"age": "abstract:17-year-old"
 },
 "types": [
 {
@@ -9658,12 +8823,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric ependymoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -9709,13 +8875,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -9761,13 +8928,14 @@
 "oa": "https://doi.org/10.47391/jpma.30797"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "keyword:anaplastic large cell lymphoma",
 "mesh:Lymphoma, Large-Cell, Anaplastic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -9811,14 +8979,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7816",
 "rule": "specific-mention",
 "evidence": [
 "title:craniopharyngioma",
 "title:pediatric craniopharyngioma",
 "keyword:craniopharyngioma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -9888,12 +9057,13 @@
 "maxAge": "",
 "meta": "NCT06056297 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Shwachman-Diamond Syndrome"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -9926,12 +9096,13 @@
 "maxAge": "120 Years",
 "meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -9965,13 +9136,14 @@
 "maxAge": "30 Years",
 "meta": "NCT05194397 · Active, not recruiting · Age range: 10 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68744",
 "rule": "specific-mention",
 "evidence": [
 "condition:myelodysplastic syndromes",
 "mesh:Myelodysplastic Syndromes"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -9999,7 +9171,7 @@
 "maxAge": "21 Years",
 "meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6215",
 "rule": "specific-mention",
 "evidence": [
@@ -10007,7 +9179,8 @@
 "condition:childhood anaplastic astrocytoma",
 "condition:childhood anaplastic astrocytoma",
 "condition:childhood anaplastic astrocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10099,12 +9272,13 @@
 "maxAge": "30 Years",
 "meta": "NCT03834961 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "condition:fibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10133,13 +9307,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10238,7 +9413,7 @@
 "maxAge": "40 Years",
 "meta": "NCT02567435 · Active, not recruiting · Age range: up to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
@@ -10246,7 +9421,8 @@
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10285,14 +9461,15 @@
 "maxAge": "",
 "meta": "NCT02537548 · Active, not recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27406",
 "rule": "specific-mention",
 "evidence": [
 "title:seminoma",
 "condition:seminoma",
 "condition:seminoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10321,13 +9498,14 @@
 "maxAge": "",
 "meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "condition:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10366,14 +9544,15 @@
 "maxAge": "120 Years",
 "meta": "NCT00104676 · Completed · Age range: 16 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumors",
 "condition:germ cell tumor",
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -10422,12 +9601,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "title:immune thrombocytopenia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -10473,68 +9653,18 @@
 "oa": "https://doi.org/10.1007/s12098-026-06594-y"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic granulomatous disease"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
 "k": "chronic-granulomatous-disease-cgd",
 "n": "Chronic Granulomatous Disease (CGD)"
-}
-]
-},
-{
-"id": "pmid:43167232",
-"kind": "paper",
-"title": "Growth Differentiation Factor 15 (GDF15) Tumor Expression as a Potential Prognostic Biomarker in Pediatric Brain and Solid Tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43167232/",
-"date": "2026-12-10",
-"pediatricQuery": true,
-"meta": "Pediatric blood & cancer · 2026 Dec 10",
-"c": {
-"au": [
-"Marlowe E",
-"Belsky J",
-"Carter A",
-"Ronsley R",
-"Ferguson MJ",
-"Runco DV"
-],
-"more": false,
-"j": "Pediatr Blood Cancer",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/1545-5017.70892",
-"pmid": "43167232"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1002/1545-5017.70892"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C189002",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ewing sarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-ewing-sarcoma",
-"n": "Childhood Ewing Sarcoma"
 }
 ]
 },
@@ -10573,12 +9703,13 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026022128"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "title:immune thrombocytopenia"
-]
+],
+"age": "title:adolescents"
 },
 "types": [
 {
@@ -10624,12 +9755,13 @@
 "oa": "https://doi.org/10.1016/j.pep.2026.107057"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -10677,13 +9809,14 @@
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.003"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian tumor",
 "keyword:ovarian tumor"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -10729,12 +9862,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "title:burkitt lymphoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -10780,12 +9914,13 @@
 "oa": "https://doi.org/10.1172/jci198345"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -10832,19 +9967,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9233",
+"rule": "specific-mention",
 "evidence": [
-"abstract:chronic myeloid leukemia",
-"abstract:CML"
-]
+"title:juvenile myelomonocytic leukemia",
+"title:jmml",
+"title:JMML",
+"keyword:jmml"
+],
+"age": "mesh:Child"
 },
 "types": [
-{
-"k": "childhood-chronic-myeloid-leukemia-cml",
-"n": "Childhood Chronic Myeloid Leukemia (CML)"
-},
 {
 "k": "juvenile-myelomonocytic-leukemia-jmml",
 "n": "Juvenile Myelomonocytic Leukemia (JMML)"
@@ -10887,14 +10021,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -10938,13 +10073,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
 "title:langerhans cell histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -10990,13 +10126,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "mesh:Carcinoma, Hepatocellular"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -11044,22 +10181,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
 "k": "childhood-ewing-sarcoma",
 "n": "Childhood Ewing Sarcoma"
-},
-{
-"k": "childhood-osteosarcoma",
-"n": "Childhood Osteosarcoma"
 }
 ]
 },
@@ -11100,13 +10234,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7816",
 "rule": "specific-mention",
 "evidence": [
 "title:craniopharyngioma",
 "keyword:craniopharyngioma"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
@@ -11152,7 +10287,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
@@ -11160,7 +10295,8 @@
 "keyword:immune thrombocytopenia",
 "keyword:ITP",
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -11203,13 +10339,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "keyword:anaplastic large cell lymphoma",
 "mesh:Lymphoma, Large-Cell, Anaplastic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -11261,14 +10398,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "title:teenage"
 },
 "types": [
 {
@@ -11313,13 +10451,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -11364,13 +10503,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "title:adolescents"
 },
 "types": [
 {
@@ -11415,13 +10555,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -11466,13 +10607,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C190276",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric nasopharyngeal carcinoma",
 "keyword:pediatric nasopharyngeal carcinoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -11499,13 +10641,14 @@
 "maxAge": "",
 "meta": "NCT07468357 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11533,7 +10676,7 @@
 "maxAge": "60 Years",
 "meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
@@ -11541,7 +10684,8 @@
 "condition:chronic granulomatous disease",
 "condition:CGD",
 "mesh:Granulomatous Disease, Chronic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11569,13 +10713,14 @@
 "maxAge": "9 Years",
 "meta": "NCT06074666 · Study recruiting · Age range: 3 Years to 9 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11626,7 +10771,7 @@
 "maxAge": "39 Years",
 "meta": "NCT05009992 · Study recruiting · Age range: 2 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94764",
 "rule": "specific-mention",
 "evidence": [
@@ -11634,7 +10779,8 @@
 "condition:diffuse intrinsic pontine glioma",
 "condition:diffuse midline glioma",
 "condition:diffuse intrinsic pontine glioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11705,12 +10851,13 @@
 "maxAge": "",
 "meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian cancer"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11769,12 +10916,13 @@
 "maxAge": "",
 "meta": "NCT04314401 · Active, not recruiting · Age range: 13 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11804,13 +10952,14 @@
 "maxAge": "120 Years",
 "meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant peripheral nerve sheath tumor",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11843,14 +10992,15 @@
 "maxAge": "",
 "meta": "NCT04074135 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroendocrine tumors",
 "condition:neuroendocrine tumors",
 "condition:neuroendocrine tumors"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11883,7 +11033,7 @@
 "maxAge": "65 Years",
 "meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
@@ -11891,7 +11041,8 @@
 "title:CGD",
 "condition:chronic granulomatous disease",
 "mesh:Granulomatous Disease, Chronic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11934,7 +11085,7 @@
 "maxAge": "",
 "meta": "NCT03141684 · Active, not recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
@@ -11942,7 +11093,8 @@
 "condition:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -11979,13 +11131,14 @@
 "maxAge": "30 Years",
 "meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -12018,13 +11171,14 @@
 "maxAge": "65 Years",
 "meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic granulomatous disease",
 "condition:chronic granulomatous disease"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -12117,12 +11271,13 @@
 "maxAge": "25 Years",
 "meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "condition:desmoid fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -12163,12 +11318,13 @@
 "maxAge": "",
 "meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -12200,13 +11356,14 @@
 "maxAge": "21 Years",
 "meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94764",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse intrinsic pontine glioma",
 "mesh:Diffuse Intrinsic Pontine Glioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -12247,120 +11404,18 @@
 "maxAge": "99 Years",
 "meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43161766",
-"kind": "paper",
-"title": "Colonoscopy in the diagnosis and treatment of secondary intussusception.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161766/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "BMC pediatrics · 2026 Sep 19",
-"c": {
-"au": [
-"Hou J",
-"Cao F",
-"Cui M",
-"Wang Y",
-"Liu W",
-"Feng W"
-],
-"more": true,
-"j": "BMC Pediatr",
-"y": "2026 Sep 19",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12887-026-07636-2",
-"pmid": "43161766"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13853860",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9095",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:burkitt lymphoma"
-]
-},
-"types": [
-{
-"k": "childhood-burkitt-lymphoma",
-"n": "Childhood Burkitt Lymphoma"
-}
-]
-},
-{
-"id": "pmid:43161692",
-"kind": "paper",
-"title": "Co-production of ESBL and OXA-48 in 3 of 67 isolates, with a unique NDM-1/OXA-48 co-producing strain from a pediatric ALL patient: a case series.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161692/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Journal of medical case reports · 2026 Sep 20",
-"c": {
-"au": [
-"Roshani M",
-"Taheri M",
-"Goodarzi A",
-"Yosefimashouf R",
-"Shokoohizadeh L"
-],
-"more": false,
-"j": "J Med Case Rep",
-"y": "2026 Sep 20",
-"v": "20",
-"i": "1",
-"p": "",
-"doi": "10.1186/s13256-026-06605-8",
-"pmid": "43161692"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13849733",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia"
-]
-},
-"types": [
-{
-"k": "childhood-chronic-myeloid-leukemia-cml",
-"n": "Childhood Chronic Myeloid Leukemia (CML)"
 }
 ]
 },
@@ -12400,14 +11455,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "keyword:hepatoblastoma",
 "mesh:Hepatoblastoma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -12453,129 +11509,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C124275",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C202299",
+"rule": "specific-mention",
 "evidence": [
-"abstract:astrocytoma",
-"abstract:pilocytic astrocytoma"
-]
+"title:low grade glioma",
+"keyword:low-grade glioma"
+],
+"age": "mesh:Infant"
 },
 "types": [
-{
-"k": "childhood-astrocytoma",
-"n": "Childhood Astrocytoma"
-},
 {
 "k": "childhood-low-grade-gliomas",
 "n": "Childhood Low-Grade Gliomas"
-},
-{
-"k": "childhood-pilocytic-astrocytoma",
-"n": "Childhood Pilocytic Astrocytoma"
-}
-]
-},
-{
-"id": "pmid:43161055",
-"kind": "paper",
-"title": "Towards early diagnosis of childhood suprasellar brain tumours through improved growth monitoring: a cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161055/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Archives of disease in childhood · 2026 Dec 9",
-"c": {
-"au": [
-"van Roessel IMAA",
-"van Dommelen P",
-"Bakker B",
-"de Graaf JP",
-"Hokken-Koelega ACS",
-"Renes JS"
-],
-"more": true,
-"j": "Arch Dis Child",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1136/archdischild-2026-331384",
-"pmid": "43161055"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7816",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:craniopharyngioma"
-]
-},
-"types": [
-{
-"k": "childhood-craniopharyngioma",
-"n": "Childhood Craniopharyngioma"
-},
-{
-"k": "childhood-low-grade-gliomas",
-"n": "Childhood Low-Grade Gliomas"
-}
-]
-},
-{
-"id": "pmid:43160500",
-"kind": "paper",
-"title": "Challenging Multidisciplinary Management of Clear Cell Sarcoma in a Child with Presumed Solitary Kidney().",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43160500/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Urology · 2026 Dec 9",
-"c": {
-"au": [
-"Zhang TR",
-"Ramakrishnan VM",
-"Thaker H"
-],
-"more": false,
-"j": "Urology",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.urology.2026.11.026",
-"pmid": "43160500"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C27730",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:wilms tumor"
-]
-},
-"types": [
-{
-"k": "childhood-wilms-tumor",
-"n": "Childhood Wilms Tumor"
 }
 ]
 },
@@ -12616,68 +11562,19 @@
 "oa": "https://doi.org/10.1016/j.ejca.2026.118221"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer"
-]
+],
+"age": "title:childhood"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43159338",
-"kind": "paper",
-"title": "Epidermoid Cyst Arising in an Intra-abdominal Cryptorchid Testis: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159338/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Urologia internationalis · 2026 Dec 9",
-"c": {
-"au": [
-"Cuquemelle J",
-"Franquet Q",
-"Fiard G",
-"Abba J",
-"Terrier N",
-"Sarrazin C"
-],
-"more": false,
-"j": "Urol Int",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1159/uin/aewag076",
-"pmid": "43159338"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors"
-]
-},
-"types": [
-{
-"k": "childhood-germ-cell-tumors",
-"n": "Childhood Germ Cell Tumors"
 }
 ]
 },
@@ -12717,12 +11614,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "title:ITP"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -12769,73 +11667,18 @@
 "oa": "https://doi.org/10.1007/s40272-026-00790-1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
 "k": "childhood-retinoblastoma",
 "n": "Childhood Retinoblastoma"
-}
-]
-},
-{
-"id": "pmid:43159007",
-"kind": "paper",
-"title": "Fertility Preservation in Women with Non-Malignant Hematologic Disorders: Current Strategies and Clinical Considerations.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159007/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Reproductive sciences (Thousand Oaks, Calif.) · 2026 Dec 9",
-"c": {
-"au": [
-"Sacinti KG",
-"Penack O",
-"Sadat R",
-"Arat M",
-"Sonmezer M"
-],
-"more": false,
-"j": "Reprod Sci",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s43032-026-02278-2",
-"pmid": "43159007"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C94810",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure",
-"abstract:aplastic anemia"
-]
-},
-"types": [
-{
-"k": "bone-marrow-failure-in-children",
-"n": "Bone Marrow Failure in Children"
-},
-{
-"k": "childhood-aplastic-anemia",
-"n": "Childhood Aplastic Anemia"
 }
 ]
 },
@@ -12873,14 +11716,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "keyword:pediatric"
 },
 "types": [
 {
@@ -12931,12 +11775,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
@@ -12982,13 +11827,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -13033,12 +11879,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:carcinoid tumor"
-]
+],
+"age": "title:adolescent"
 },
 "types": [
 {
@@ -13086,13 +11933,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric meningiomas",
 "keyword:meningioma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -13135,12 +11983,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pediatric germ cell tumor"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
@@ -13185,12 +12034,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7715",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pediatric soft tissue sarcoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -13236,13 +12086,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -13289,12 +12140,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "keyword:germ cell tumor"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -13339,13 +12191,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:16-year-old"
 },
 "types": [
 {
@@ -13388,13 +12241,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "title:child"
 },
 "types": [
 {
@@ -13430,12 +12284,13 @@
 "maxAge": "39 Years",
 "meta": "NCT07226453 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13475,7 +12330,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07110246 · Study recruiting · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
@@ -13483,7 +12338,8 @@
 "condition:low-grade glioma",
 "condition:low grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13512,12 +12368,13 @@
 "maxAge": "100 Years",
 "meta": "NCT06749366 · Study recruiting · Age range: 2 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189027",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Chondrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13548,14 +12405,15 @@
 "maxAge": "18 Years",
 "meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13592,14 +12450,15 @@
 "maxAge": "18 Years",
 "meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13635,13 +12494,14 @@
 "maxAge": "18 Years",
 "meta": "NCT05929976 · Study recruiting · Age range: 3 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13674,7 +12534,7 @@
 "maxAge": "",
 "meta": "NCT05355051 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -13682,7 +12542,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13711,12 +12572,13 @@
 "maxAge": "100 Years",
 "meta": "NCT04969926 · Study recruiting · Age range: 6 Months to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "condition:multiple endocrine neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13744,13 +12606,14 @@
 "maxAge": "21 Years",
 "meta": "NCT02566395 · Completed · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -13804,12 +12667,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -13852,13 +12716,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -13903,13 +12768,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia"
-]
+],
+"age": "title:adolescents"
 },
 "types": [
 {
@@ -13955,12 +12821,13 @@
 "oa": "https://doi.org/10.1200/jco-26-01066"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -14010,12 +12877,13 @@
 "oa": "https://doi.org/10.1002/uog.70407"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "keyword:ovarian neoplasms"
-]
+],
+"age": "title:infants"
 },
 "types": [
 {
@@ -14057,13 +12925,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -14106,74 +12975,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hemolytic disease of the fetus and newborn",
 "keyword:hemolytic disease of the fetus and newborn"
-]
+],
+"age": "title:newborn"
 },
 "types": [
 {
 "k": "hemolytic-disease-of-the-newborn",
 "n": "Hemolytic Disease of the Newborn"
-}
-]
-},
-{
-"id": "pmid:43151023",
-"kind": "paper",
-"title": "Applications, technical progress, and clinical outcomes of indocyanine green-guided near-infrared fluorescence in pediatric urological surgery: a comprehensive review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43151023/",
-"date": "2026-12-08",
-"pediatricQuery": true,
-"meta": "Frontiers in pediatrics · 2026",
-"c": {
-"au": [
-"Wang Z",
-"Fang Z",
-"Dai S",
-"Yan X",
-"Zhang L"
-],
-"more": false,
-"j": "Front Pediatr",
-"y": "2026",
-"v": "14",
-"i": "",
-"p": "2035717",
-"doi": "10.3389/fped.2026.2035717",
-"pmid": "43151023"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13841422",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6586",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:malignant rhabdoid tumor"
-]
-},
-"types": [
-{
-"k": "childhood-malignant-rhabdoid-tumor-mrt",
-"n": "Childhood Malignant Rhabdoid Tumor (MRT)"
-},
-{
-"k": "childhood-wilms-tumor",
-"n": "Childhood Wilms Tumor"
 }
 ]
 },
@@ -14215,7 +13029,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
@@ -14223,7 +13037,8 @@
 "keyword:melanoma",
 "keyword:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -14270,13 +13085,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "title:pheochromocytomas",
 "keyword:pheochromocytoma"
-]
+],
+"age": "title:adolescent"
 },
 "types": [
 {
@@ -14324,14 +13140,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic granulomatous disease",
 "keyword:chronic granulomatous disease",
 "mesh:Granulomatous Disease, Chronic"
-]
+],
+"age": "mesh:Infant"
 },
 "types": [
 {
@@ -14360,13 +13177,14 @@
 "maxAge": "",
 "meta": "NCT07969494 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14403,13 +13221,14 @@
 "maxAge": "",
 "meta": "NCT07884474 · Study recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14453,13 +13272,14 @@
 "maxAge": "",
 "meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14499,12 +13319,13 @@
 "maxAge": "39 Years",
 "meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14537,13 +13358,14 @@
 "maxAge": "",
 "meta": "NCT05770544 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14572,7 +13394,7 @@
 "maxAge": "99 Years",
 "meta": "NCT05012111 · Study recruiting · Age range: 2 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -14580,7 +13402,8 @@
 "condition:aplastic anemia",
 "condition:inherited bone marrow failure syndromes",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14613,14 +13436,15 @@
 "maxAge": "",
 "meta": "NCT04936529 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "condition:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14689,12 +13513,13 @@
 "maxAge": "",
 "meta": "NCT03452774 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5136",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Glioblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14735,14 +13560,15 @@
 "maxAge": "",
 "meta": "NCT03361436 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "title:liposarcoma",
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14771,13 +13597,14 @@
 "maxAge": "",
 "meta": "NCT02211768 · Completed · Age range: 10 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14844,12 +13671,13 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14906,12 +13734,13 @@
 "maxAge": "99 Years",
 "meta": "NCT00060541 · Study recruiting · Age range: 4 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9234",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Spinal Cord Neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -14956,12 +13785,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "keyword:hemophagocytic lymphohistiocytosis"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -15008,12 +13838,13 @@
 "oa": "https://doi.org/10.1111/cup.70269"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "keyword:acute myeloid leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -15058,12 +13889,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -15110,67 +13942,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "mesh:Infant, Newborn"
 },
 "types": [
 {
 "k": "hemolytic-disease-of-the-newborn",
 "n": "Hemolytic Disease of the Newborn"
-}
-]
-},
-{
-"id": "pmid:43147789",
-"kind": "paper",
-"title": "Glucagon-like peptide-1 receptor agonists in pediatric healthcare.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43147789/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "Journal of cardiovascular pharmacology · 2026 Nov 19",
-"c": {
-"au": [
-"Jacob J",
-"Amin G",
-"Singla M",
-"Monafo AM",
-"Booz GW",
-"Biondi-Zoccai G"
-],
-"more": false,
-"j": "J Cardiovasc Pharmacol",
-"y": "2026 Nov 19",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/FJC.0000000000001905",
-"pmid": "43147789"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6432",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:multiple endocrine neoplasia"
-]
-},
-"types": [
-{
-"k": "childhood-multiple-endocrine-neoplasia-men",
-"n": "Childhood Multiple Endocrine Neoplasia (MEN)"
 }
 ]
 },
@@ -15210,13 +13993,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "keyword:thyroid cancer"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -15258,14 +14042,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "title:wilms tumor",
 "keyword:wilms tumor",
 "mesh:Wilms Tumor"
-]
+],
+"age": "mesh:Child, Preschool"
 },
 "types": [
 {
@@ -15310,70 +14095,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43147001",
-"kind": "paper",
-"title": "Energy flux regulates cell death induced by California serogroup orthobunyaviruses.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43147001/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "Journal of virology · 2026 Dec 7",
-"c": {
-"au": [
-"Francomacaro LM",
-"Matey H",
-"Beauchemin KS",
-"Evans AB",
-"Supattapone S"
-],
-"more": false,
-"j": "J Virol",
-"y": "2026 Dec 7",
-"v": "",
-"i": "",
-"p": "e0145226",
-"doi": "10.1128/jvi.01452-26",
-"pmid": "43147001"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1128/jvi.01452-26"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C124270",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:neuroblastoma",
-"abstract:neuroblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-neuroblastoma",
-"n": "Childhood Neuroblastoma"
 }
 ]
 },
@@ -15416,12 +14151,13 @@
 "oa": "https://doi.org/10.4103/ijpm.ijpm_725_26"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Wilms Tumor"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -15469,79 +14205,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C8088",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
 "evidence": [
-"abstract:fibrosarcoma",
-"abstract:fibrosarcoma",
-"abstract:fibrosarcoma"
-]
+"title:pediatric soft-tissue sarcoma",
+"keyword:pediatric soft tissue sarcoma"
+],
+"age": "title:pediatric"
 },
 "types": [
-{
-"k": "childhood-fibrosarcoma",
-"n": "Childhood Fibrosarcoma"
-},
 {
 "k": "childhood-soft-tissue-sarcomas",
 "n": "Childhood Soft Tissue Sarcomas"
-}
-]
-},
-{
-"id": "pmid:43145999",
-"kind": "paper",
-"title": "Survival trends of children with sarcomas over four decades: An observational study in Osaka.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43145999/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "JNCI cancer spectrum · 2026 Dec 4",
-"c": {
-"au": [
-"Kishimoto K",
-"Nakata K",
-"Kato MS",
-"Ikawa T",
-"Kudo H",
-"Iwaki Y"
-],
-"more": true,
-"j": "JNCI Cancer Spectr",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/jncics/pkag136",
-"pmid": "43145999"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/jncics/pkag136"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6585",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:osteosarcoma",
-"abstract:osteosarcoma"
-]
-},
-"types": [
-{
-"k": "childhood-osteosarcoma",
-"n": "Childhood Osteosarcoma"
-},
-{
-"k": "childhood-rhabdomyosarcoma",
-"n": "Childhood Rhabdomyosarcoma"
 }
 ]
 },
@@ -15579,14 +14255,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "keyword:hemophagocytic lymphohistiocytosis",
 "keyword:HLH"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -15615,13 +14292,14 @@
 "maxAge": "",
 "meta": "NCT07977710 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5053",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular tumor",
 "condition:testicular cancer"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15649,14 +14327,15 @@
 "maxAge": "39 Years",
 "meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15694,13 +14373,14 @@
 "maxAge": "",
 "meta": "NCT06357754 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15733,12 +14413,13 @@
 "maxAge": "80 Years",
 "meta": "NCT06083883 · Study recruiting · Age range: 16 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15794,7 +14475,7 @@
 "maxAge": "21 Years",
 "meta": "NCT05849662 · Study recruiting · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -15802,7 +14483,8 @@
 "condition:jmml",
 "condition:jcml",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15832,13 +14514,14 @@
 "maxAge": "100 Years",
 "meta": "NCT03340506 · Study recruiting · Age range: 9 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15877,7 +14560,7 @@
 "maxAge": "",
 "meta": "NCT02425904 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
@@ -15885,7 +14568,8 @@
 "title:LCH",
 "condition:langerhans cell histiocytosis",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15914,12 +14598,13 @@
 "maxAge": "100 Years",
 "meta": "NCT01905826 · Study recruiting · Age range: 2 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68744",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Myelodysplastic Syndromes"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15956,13 +14641,14 @@
 "maxAge": "",
 "meta": "NCT00900198 · Study recruiting · Age range: 2 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68744",
 "rule": "specific-mention",
 "evidence": [
 "condition:myelodysplastic syndrome",
 "mesh:Myelodysplastic Syndromes"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -15991,12 +14677,13 @@
 "maxAge": "75 Years",
 "meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -16054,12 +14741,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "keyword:hepatoblastoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -16105,72 +14793,19 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "mesh:Hepatoblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
 "k": "childhood-hepatoblastoma",
 "n": "Childhood Hepatoblastoma"
-}
-]
-},
-{
-"id": "pmid:43144855",
-"kind": "paper",
-"title": "[Analysis of the epidemiological characteristics and treatment of wounds in pediatric patients with hematologic malignancies].",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43144855/",
-"date": "2026-12-06",
-"pediatricQuery": true,
-"meta": "Zhonghua shao shang yu chuang mian xiu fu za zhi · 2026 Nov 20",
-"c": {
-"au": [
-"Zhu H",
-"Liu ZY",
-"Guo CL",
-"Chen K"
-],
-"more": false,
-"j": "Zhonghua Shao Shang Yu Chuang Mian Xiu Fu Za Zhi",
-"y": "2026 Nov 20",
-"v": "42",
-"i": "11",
-"p": "1086-1094",
-"doi": "10.3760/cma.j.cn501225-20250623-00278",
-"pmid": "43144855"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13844659",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma",
-"abstract:non-hodgkin lymphoma"
-]
-},
-"types": [
-{
-"k": "childhood-non-hodgkin-lymphoma-nhl",
-"n": "Childhood Non-Hodgkin Lymphoma (NHL)"
-},
-{
-"k": "rare-childhood-non-hodgkin-lymphomas",
-"n": "Rare Childhood Non-Hodgkin Lymphomas"
 }
 ]
 },
@@ -16213,13 +14848,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "title:schwannoma",
 "keyword:schwannoma"
-]
+],
+"age": "abstract:15-year-old"
 },
 "types": [
 {
@@ -16265,13 +14901,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma"
-]
+],
+"age": "abstract:boy"
 },
 "types": [
 {
@@ -16319,13 +14956,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric burkitt lymphoma",
 "keyword:burkitt lymphoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -16335,10 +14973,6 @@
 {
 "k": "childhood-non-hodgkin-lymphoma-nhl",
 "n": "Childhood Non-Hodgkin Lymphoma (NHL)"
-},
-{
-"k": "rare-childhood-non-hodgkin-lymphomas",
-"n": "Rare Childhood Non-Hodgkin Lymphomas"
 }
 ]
 },
@@ -16378,67 +15012,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma"
-]
+],
+"age": "title:infants"
 },
 "types": [
 {
 "k": "childhood-neuroblastoma",
 "n": "Childhood Neuroblastoma"
-}
-]
-},
-{
-"id": "pmid:43143142",
-"kind": "paper",
-"title": "Time-driven activity-based cost analysis of examination under anesthesia with or without retinal laser in pediatric retina.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43143142/",
-"date": "2026-12-05",
-"pediatricQuery": true,
-"meta": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus · 2026 Dec 5",
-"c": {
-"au": [
-"Chaaya C",
-"Hoffman SE",
-"Pandiri S",
-"Fazal O",
-"Antonietti M",
-"Meshkin RS"
-],
-"more": true,
-"j": "J AAPOS",
-"y": "2026 Dec 5",
-"v": "",
-"i": "",
-"p": "105371",
-"doi": "10.1016/j.jaapos.2026.105371",
-"pmid": "43143142"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7541",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:retinoblastoma"
-]
-},
-"types": [
-{
-"k": "childhood-retinoblastoma",
-"n": "Childhood Retinoblastoma"
 }
 ]
 },
@@ -16477,7 +15062,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
@@ -16485,64 +15070,13 @@
 "title:thyroid carcinoma",
 "keyword:thyroid carcinoma",
 "keyword:thyroid cancer"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43142231",
-"kind": "paper",
-"title": "Exploring the safety of endometriosis therapies: an updated review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43142231/",
-"date": "2026-12-05",
-"pediatricQuery": true,
-"meta": "Expert opinion on drug safety · 2026 Dec 10",
-"c": {
-"au": [
-"Giola F",
-"Piccini M",
-"Berlanda N",
-"Vignali MAM",
-"Bandini V"
-],
-"more": false,
-"j": "Expert Opin Drug Saf",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "1-16",
-"doi": "10.1080/14740338.2026.2774689",
-"pmid": "43142231"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1080/14740338.2026.2774689"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8264",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:meningioma"
-]
-},
-"types": [
-{
-"k": "childhood-meningioma",
-"n": "Childhood Meningioma"
 }
 ]
 },
@@ -16583,13 +15117,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -16633,7 +15168,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -16641,7 +15176,8 @@
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:adolescent"
 },
 "types": [
 {
@@ -16687,13 +15223,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
-]
+],
+"age": "abstract:child"
 },
 "types": [
 {
@@ -16738,12 +15275,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "keyword:bone marrow failure"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -16789,14 +15327,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -16844,14 +15383,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -16896,12 +15436,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -16947,13 +15488,14 @@
 "oa": "https://doi.org/10.1016/j.anpede.2026.504392"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "keyword:polycythemia"
-]
+],
+"age": "title:neonatology"
 },
 "types": [
 {
@@ -16996,13 +15538,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -17042,71 +15585,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
 "k": "childhood-meningioma",
 "n": "Childhood Meningioma"
-}
-]
-},
-{
-"id": "pmid:43139177",
-"kind": "paper",
-"title": "Combined Hematopoietic Stem Cell Transplantation and Solid Organ Transplantation: Clinical Indications and Course, Immunologic Principles, and Future Directions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43139177/",
-"date": "2026-12-04",
-"pediatricQuery": true,
-"meta": "Transplantation and cellular therapy · 2026 Dec 4",
-"c": {
-"au": [
-"AlJohani NI",
-"Dada A",
-"Zabani N",
-"Mawardi M",
-"Shihata N",
-"Toor AA"
-],
-"more": true,
-"j": "Transplant Cell Ther",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.jtct.2026.11.060",
-"pmid": "43139177"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
-},
-"types": [
-{
-"k": "childhood-aplastic-anemia",
-"n": "Childhood Aplastic Anemia"
 }
 ]
 },
@@ -17148,14 +15640,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma",
 "mesh:Neuroblastoma"
-]
+],
+"age": "mesh:Infant"
 },
 "types": [
 {
@@ -17198,70 +15691,20 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
 "k": "childhood-meningioma",
 "n": "Childhood Meningioma"
-}
-]
-},
-{
-"id": "pmid:43137909",
-"kind": "paper",
-"title": "Clinical characteristics, germline predisposition, and outcomes of subsequent malignant neoplasms in childhood cancer survivors: a multicenter retrospective cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43137909/",
-"date": "2026-12-04",
-"pediatricQuery": true,
-"meta": "World journal of pediatrics : WJP · 2026 Dec 4",
-"c": {
-"au": [
-"Han YL",
-"Li H",
-"Wang LZ",
-"Mai HR",
-"Li HJ",
-"Liu CZ"
-],
-"more": true,
-"j": "World J Pediatr",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s12519-026-01118-2",
-"pmid": "43137909"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9160",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute myeloid leukemia",
-"abstract:acute myeloid leukemia"
-]
-},
-"types": [
-{
-"k": "childhood-acute-myeloid-leukemia-aml",
-"n": "Childhood Acute Myeloid Leukemia (AML)"
 }
 ]
 },
@@ -17303,14 +15746,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -17355,14 +15799,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188931",
 "rule": "specific-mention",
 "evidence": [
 "title:dysembryoplastic neuroepithelial tumors",
 "keyword:dysembryoplastic neuroepithelial tumors",
 "title:verified diagnosis pattern"
-]
+],
+"age": "keyword:pediatric"
 },
 "types": [
 {
@@ -17410,12 +15855,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -17465,12 +15911,13 @@
 "oa": "https://doi.org/10.1093/neuonc/noag293"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pediatric low-grade glioma"
-]
+],
+"age": "keyword:pediatric"
 },
 "types": [
 {
@@ -17518,12 +15965,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -17569,14 +16017,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -17619,13 +16068,14 @@
 "maxAge": "18 Years",
 "meta": "NCT07549321 · Study recruiting · Age range: 18 Months to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "condition:neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17654,14 +16104,15 @@
 "maxAge": "",
 "meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114483",
 "rule": "specific-mention",
 "evidence": [
 "condition:langerhans cell histiocytosis",
 "condition:LCH",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17719,7 +16170,7 @@
 "maxAge": "",
 "meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2859",
 "rule": "specific-mention",
 "evidence": [
@@ -17727,7 +16178,8 @@
 "condition:adrenal cortical carcinoma",
 "condition:adrenal cortical carcinoma",
 "condition:adrenal cortical carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17759,14 +16211,15 @@
 "maxAge": "25 Years",
 "meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "condition:bone marrow failure",
 "mesh:Bone Marrow Failure Disorders"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17814,14 +16267,15 @@
 "maxAge": "21 Years",
 "meta": "NCT06448013 · Study recruiting · Age range: 3 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17853,14 +16307,15 @@
 "maxAge": "",
 "meta": "NCT06284486 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:AML",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17888,12 +16343,13 @@
 "maxAge": "60 Years",
 "meta": "NCT06034561 · Study recruiting · Age range: 16 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17922,12 +16378,13 @@
 "maxAge": "",
 "meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17960,13 +16417,14 @@
 "maxAge": "",
 "meta": "NCT05770102 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -17995,13 +16453,14 @@
 "maxAge": "",
 "meta": "NCT05770037 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C5636",
 "rule": "specific-mention",
 "evidence": [
 "condition:anaplastic large cell lymphoma",
 "mesh:Lymphoma, Large-Cell, Anaplastic"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18054,7 +16513,7 @@
 "maxAge": "30 Years",
 "meta": "NCT05533775 · Study recruiting · Age range: 6 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
@@ -18062,7 +16521,8 @@
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18095,14 +16555,15 @@
 "maxAge": "",
 "meta": "NCT05360160 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18130,14 +16591,15 @@
 "maxAge": "21 Years",
 "meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "condition:CML",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18170,13 +16632,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03622788 · Active, not recruiting · Age range: 12 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18204,13 +16667,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7816",
 "rule": "specific-mention",
 "evidence": [
 "condition:craniopharyngioma",
 "mesh:Craniopharyngioma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -18262,14 +16726,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningiomas",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -18318,13 +16783,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -18370,13 +16836,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "keyword:neuroblastoma"
-]
+],
+"age": "abstract:childhood"
 },
 "types": [
 {
@@ -18422,14 +16889,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "title:wilms tumor",
 "keyword:wilms tumor",
 "mesh:Wilms Tumor"
-]
+],
+"age": "abstract:pediatric"
 },
 "types": [
 {
@@ -18474,18 +16942,16 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C27406",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9234",
+"rule": "specific-mention",
 "evidence": [
-"abstract:germinoma"
-]
+"keyword:intramedullary tumor",
+"mesh:Spinal Cord Neoplasms"
+],
+"age": "mesh:Child"
 },
 "types": [
-{
-"k": "childhood-germinoma",
-"n": "Childhood Germinoma"
-},
 {
 "k": "childhood-spinal-cord-tumor",
 "n": "Childhood Spinal Cord Tumor"
@@ -18526,71 +16992,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118827",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thyroid cancer"
-]
+],
+"age": "title:adolescence"
 },
 "types": [
 {
 "k": "childhood-thyroid-carcinoma",
 "n": "Childhood Thyroid Carcinoma"
-}
-]
-},
-{
-"id": "pmid:43130551",
-"kind": "paper",
-"title": "2009 Pandemic A/H1N1 Influenza Vaccination in Pregnancy and Autoimmune Outcomes in Offspring: A Retrospective Cohort Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43130551/",
-"date": "2026-12-03",
-"pediatricQuery": true,
-"meta": "American journal of epidemiology · 2026 Dec 3",
-"c": {
-"au": [
-"Killam S",
-"Fell DB",
-"Hawken S",
-"Thampi N",
-"Corsi DJ",
-"Yoo S"
-],
-"more": true,
-"j": "Am J Epidemiol",
-"y": "2026 Dec 3",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/aje/kwag309",
-"pmid": "43130551"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/aje/kwag309"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3446",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:immune thrombocytopenia",
-"abstract:ITP",
-"abstract:ITP",
-"abstract:ITP"
-]
-},
-"types": [
-{
-"k": "childhood-immune-thrombocytopenia-itp",
-"n": "Childhood Immune Thrombocytopenia (ITP)"
 }
 ]
 },
@@ -18627,14 +17040,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric meningiomas",
 "keyword:pediatric meningiomas",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -18680,13 +17094,14 @@
 "oa": "https://doi.org/10.4274/jcrpe.galenos.2026.2026-7-13"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C62505",
 "rule": "specific-mention",
 "evidence": [
 "title:fanconi anemia",
 "keyword:fanconi anemia"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -18732,13 +17147,14 @@
 "oa": "https://doi.org/10.1590/0100-6991e-2026003725"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "mesh:Hepatoblastoma"
-]
+],
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -18783,16 +17199,19 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice",
+"about": "37800011"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia",
 "keyword:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -18836,71 +17255,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic myeloid leukemia"
-]
+],
+"age": "abstract:infant"
 },
 "types": [
 {
 "k": "childhood-chronic-myeloid-leukemia-cml",
 "n": "Childhood Chronic Myeloid Leukemia (CML)"
-}
-]
-},
-{
-"id": "pmid:43129422",
-"kind": "paper",
-"title": "Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43129422/",
-"date": "2026-12-03",
-"pediatricQuery": true,
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Del Baldo G",
-"Carai A",
-"Mastronuzzi A"
-],
-"more": false,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1980506",
-"doi": "10.3389/fimmu.2026.1980506",
-"pmid": "43129422"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13824775",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ependymoma"
-]
-},
-"types": [
-{
-"k": "childhood-ependymoma",
-"n": "Childhood Ependymoma"
-},
-{
-"k": "childhood-medulloblastoma",
-"n": "Childhood Medulloblastoma"
 }
 ]
 },
@@ -18940,13 +17306,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
 "title:immune thrombocytopenia",
 "keyword:immune thrombocytopenia"
-]
+],
+"age": "title:children"
 },
 "types": [
 {
@@ -18988,12 +17355,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C27730",
 "rule": "specific-mention",
 "evidence": [
 "keyword:wilms tumor"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
@@ -19039,7 +17407,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -19047,7 +17415,8 @@
 "keyword:bone marrow failure",
 "keyword:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -19097,7 +17466,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -19105,7 +17474,8 @@
 "keyword:aplastic anemia",
 "keyword:bone marrow failure",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
@@ -19156,18 +17526,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
-"ncit": "C189027",
-"rule": "abstract-mention",
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8264",
+"rule": "specific-mention",
 "evidence": [
-"abstract:chondrosarcoma"
-]
+"keyword:meningioma"
+],
+"age": "title:adolescent"
 },
 "types": [
-{
-"k": "childhood-chondrosarcoma",
-"n": "Childhood Chondrosarcoma"
-},
 {
 "k": "childhood-meningioma",
 "n": "Childhood Meningioma"
@@ -19211,14 +17578,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hemolytic disease of the fetus and newborn",
 "keyword:hemolytic disease of the fetus and newborn",
 "keyword:hdfn"
-]
+],
+"age": "title:newborn"
 },
 "types": [
 {
@@ -19266,21 +17634,18 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "keyword:burkitt lymphoma"
-]
+],
+"age": "title:pediatric"
 },
 "types": [
 {
 "k": "childhood-burkitt-lymphoma",
 "n": "Childhood Burkitt Lymphoma"
-},
-{
-"k": "childhood-lymphoblastic-lymphoma",
-"n": "Childhood Lymphoblastic Lymphoma"
 }
 ]
 },
@@ -19321,13 +17686,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C213351",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatoblastoma",
 "keyword:hepatoblastoma"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -19373,7 +17739,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
@@ -19381,16 +17747,13 @@
 "keyword:shwachman-diamond syndrome",
 "keyword:inherited bone marrow failure syndrome",
 "mesh:Shwachman-Diamond Syndrome"
-]
+],
+"age": "mesh:Adolescent"
 },
 "types": [
 {
 "k": "bone-marrow-failure-in-children",
 "n": "Bone Marrow Failure in Children"
-},
-{
-"k": "childhood-myelodysplastic-syndrome-mds",
-"n": "Childhood Myelodysplastic Syndrome (MDS)"
 },
 {
 "k": "shwachman-diamond-syndrome-sds",
@@ -19437,14 +17800,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma",
 "mesh:Carcinoma, Hepatocellular"
-]
+],
+"age": "abstract:adolescents"
 },
 "types": [
 {
@@ -19473,14 +17837,15 @@
 "maxAge": "",
 "meta": "NCT07972419 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hdfn",
 "condition:hemolytic disease of the fetus and newborn",
 "condition:hdfn"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19509,14 +17874,15 @@
 "maxAge": "65 Years",
 "meta": "NCT07971678 · Not yet recruiting · Age range: 10 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood chronic myeloid leukemia, bcr-abl1 positive",
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19544,14 +17910,15 @@
 "maxAge": "40 Years",
 "meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124275",
 "rule": "specific-mention",
 "evidence": [
 "condition:astrocytoma",
 "mesh:Astrocytoma",
 "mesh:Astrocytoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19578,13 +17945,14 @@
 "maxAge": "",
 "meta": "NCT07868081 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19612,12 +17980,13 @@
 "maxAge": "21 Years",
 "meta": "NCT07390539 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C68634",
 "rule": "specific-mention",
 "evidence": [
 "condition:atypical teratoid/rhabdoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19660,13 +18029,14 @@
 "maxAge": "30 Years",
 "meta": "NCT07085338 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C124270",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroblastoma",
 "condition:neuroblastoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19694,13 +18064,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06779487 · Study recruiting · Age range: 5 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19731,13 +18102,14 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19803,12 +18175,13 @@
 "maxAge": "18 Years",
 "meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114833",
 "rule": "specific-mention",
 "evidence": [
 "condition:primitive neuroectodermal tumor"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19845,13 +18218,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06213636 · Study recruiting · Age range: 2 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19937,12 +18311,13 @@
 "maxAge": "",
 "meta": "NCT05503797 · Study recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7955",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Carcinoma, Hepatocellular"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -19989,14 +18364,15 @@
 "maxAge": "30 Years",
 "meta": "NCT05071209 · Active, not recruiting · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C189002",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -20052,12 +18428,13 @@
 "maxAge": "",
 "meta": "NCT03604198 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -20087,14 +18464,15 @@
 "maxAge": "",
 "meta": "NCT02143830 · Study recruiting · Age range: 3 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "title:fanconi anemia",
 "condition:fanconi anemia",
 "mesh:Fanconi Anemia"
-]
+],
+"age": "registry age group:CHILD"
 },
 "types": [
 {
@@ -20150,14 +18528,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C34792",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "keyword:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "abstract:children"
 },
 "types": [
 {
@@ -20204,14 +18583,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C94810",
 "rule": "specific-mention",
 "evidence": [
 "title:diamond-blackfan anemia",
 "keyword:diamond-blackfan anemia",
 "mesh:Anemia, Diamond-Blackfan"
-]
+],
+"age": "mesh:Infant, Newborn"
 },
 "types": [
 {
@@ -20221,6 +18601,1841 @@
 {
 "k": "diamond-blackfan-anemia-dba",
 "n": "Diamond-Blackfan Anemia (DBA)"
+}
+]
+},
+{
+"id": "pmid:43126495",
+"kind": "paper",
+"title": "Ewing sarcoma in newborns and infants in the first year of life: a comprehensive review of the literature.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43126495/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Expert review of anticancer therapy · 2026 Dec 10",
+"c": {
+"au": [
+"Fiumana G",
+"Manzitti C",
+"Parisi F",
+"Conte M",
+"Sorrentino S",
+"Battaglia T"
+],
+"more": true,
+"j": "Expert Rev Anticancer Ther",
+"y": "2026 Dec 10",
+"v": "",
+"i": "",
+"p": "1-14",
+"doi": "10.1080/14737140.2026.2774004",
+"pmid": "43126495"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"title:ewing sarcoma",
+"keyword:ewing sarcoma"
+],
+"age": "title:newborns"
+},
+"types": [
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+},
+{
+"k": "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
+"n": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma"
+}
+]
+},
+{
+"id": "pmid:43123915",
+"kind": "paper",
+"title": "Body composition changes in childhood Hodgkin lymphoma: a new prognostic marker?",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43123915/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Journal of the National Cancer Institute · 2026 Dec 2",
+"c": {
+"au": [
+"Davies PSW",
+"Murphy-Alford AJ"
+],
+"more": false,
+"j": "J Natl Cancer Inst",
+"y": "2026 Dec 2",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1093/jnci/djag437",
+"pmid": "43123915"
+},
+"x": {
+"pt": [
+"Editorial",
+"Comment"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
+"oa": "https://doi.org/10.1093/jnci/djag437"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:childhood hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "title:childhood"
+},
+"types": [
+{
+"k": "childhood-hodgkin-lymphoma",
+"n": "Childhood Hodgkin Lymphoma"
+}
+]
+},
+{
+"id": "pmid:43123604",
+"kind": "paper",
+"title": "Clinical characteristics and prognosis analysis of pediatric adrenocortical carcinoma: a multicenter retrospective cohort in China.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43123604/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "European journal of endocrinology · 2026 Dec 1",
+"c": {
+"au": [
+"Lin Y",
+"Mao J",
+"Wu Y",
+"Wang S",
+"Huang D",
+"Zhang X"
+],
+"more": true,
+"j": "Eur J Endocrinol",
+"y": "2026 Dec 1",
+"v": "195",
+"i": "6",
+"p": "802-811",
+"doi": "10.1093/ejendo/lvag224",
+"pmid": "43123604"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2859",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
+"title:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma"
+],
+"age": "mesh:Adolescent"
+},
+"types": [
+{
+"k": "childhood-adrenal-tumors",
+"n": "Childhood Adrenal Tumors"
+},
+{
+"k": "childhood-adrenocortical-carcinoma",
+"n": "Childhood Adrenocortical Carcinoma"
+}
+]
+},
+{
+"id": "pmid:43122750",
+"kind": "paper",
+"title": "Sequential High-Dose Chemotherapy and Reduced Craniospinal Irradiation for Newly Diagnosed High-Risk Medulloblastoma in Children Younger Than 5 Years Old: Retrospective Experience From SFCE.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43122750/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Pediatric blood & cancer · 2026 Dec 2",
+"c": {
+"au": [
+"Oozeerally J",
+"Dufour C",
+"Faure-Conter C",
+"Cardine A",
+"De Carli E",
+"Merlin AS"
+],
+"more": true,
+"j": "Pediatr Blood Cancer",
+"y": "2026 Dec 2",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/1545-5017.70874",
+"pmid": "43122750"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1002/1545-5017.70874"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+],
+"age": "title:children"
+},
+"types": [
+{
+"k": "childhood-medulloblastoma",
+"n": "Childhood Medulloblastoma"
+}
+]
+},
+{
+"id": "pmid:43122718",
+"kind": "paper",
+"title": "Lineage Switch From B-Cell Acute Lymphoblastic Leukemia to T-Cell Lymphoblastic Lymphoma After CAR-T Cell Therapy in a Pediatric Patient With ZMYM2::FGFR1 Rearrangement.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43122718/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Pediatric blood & cancer · 2026 Dec 2",
+"c": {
+"au": [
+"Du Y",
+"An K",
+"Tang Y",
+"Li B"
+],
+"more": false,
+"j": "Pediatr Blood Cancer",
+"y": "2026 Dec 2",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/1545-5017.70824",
+"pmid": "43122718"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+},
+"oa": "https://doi.org/10.1002/1545-5017.70824"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9124",
+"rule": "specific-mention",
+"evidence": [
+"title:lymphoblastic lymphoma"
+],
+"age": "title:pediatric"
+},
+"types": [
+{
+"k": "childhood-lymphoblastic-lymphoma",
+"n": "Childhood Lymphoblastic Lymphoma"
+}
+]
+},
+{
+"id": "pmid:43122563",
+"kind": "paper",
+"title": "Signaling granules formed by oncogenic NTRK2 fusion proteins sequester and activate proteins that regulate multiple cellular processes to drive oncogenic activity.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43122563/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Cell cycle (Georgetown, Tex.) · 2026 Dec",
+"c": {
+"au": [
+"Yang W",
+"Whisenant TC",
+"Donoghue DJ"
+],
+"more": false,
+"j": "Cell Cycle",
+"y": "2026 Dec",
+"v": "25",
+"i": "1",
+"p": "2769536",
+"doi": "10.1080/15384101.2026.2769536",
+"pmid": "43122563"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13832581",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"keyword:astrocytoma",
+"keyword:pilocytic astrocytoma"
+],
+"age": "keyword:pediatric"
+},
+"types": [
+{
+"k": "childhood-astrocytoma",
+"n": "Childhood Astrocytoma"
+},
+{
+"k": "childhood-pilocytic-astrocytoma",
+"n": "Childhood Pilocytic Astrocytoma"
+},
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "pmid:43121424",
+"kind": "paper",
+"title": "Case Report: Brucella melitensis-associated HLH in a child.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43121424/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Frontiers in immunology · 2026",
+"c": {
+"au": [
+"Cai J",
+"Peng Y",
+"Wang Z",
+"Wang H",
+"Huang G",
+"Wang Y"
+],
+"more": true,
+"j": "Front Immunol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2013247",
+"doi": "10.3389/fimmu.2026.2013247",
+"pmid": "43121424"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13820030",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:HLH",
+"keyword:hemophagocytic lymphohistiocytosis",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+],
+"age": "mesh:Child"
+},
+"types": [
+{
+"k": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
+"n": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)"
+}
+]
+},
+{
+"id": "pmid:43121190",
+"kind": "paper",
+"title": "Severe Retinopathy Secondary to Aplastic Anemia with Profound Anemia and Thrombocytopenia in an Adolescent Girl.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43121190/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "The Journal of the Association of Physicians of India · 2026 Nov 1",
+"c": {
+"au": [
+"Agrawal PK",
+"Panda SK",
+"Prakash G",
+"Gupta G"
+],
+"more": false,
+"j": "J Assoc Physicians India",
+"y": "2026 Nov 1",
+"v": "74",
+"i": "11",
+"p": "80-81",
+"doi": "10.59556/japi.74.1762",
+"pmid": "43121190"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"title:aplastic anemia"
+],
+"age": "title:adolescent"
+},
+"types": [
+{
+"k": "childhood-aplastic-anemia",
+"n": "Childhood Aplastic Anemia"
+}
+]
+},
+{
+"id": "pmid:43120997",
+"kind": "paper",
+"title": "What is the potential gonadotoxicity risk of intraarterial chemotherapy for retinoblastoma?",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43120997/",
+"date": "2026-12-02",
+"pediatricQuery": true,
+"meta": "Ophthalmic genetics · 2026 Dec 1",
+"c": {
+"au": [
+"Cruz-Abrams O",
+"Casson A",
+"Dodds Rojas R",
+"Koenig LR",
+"Dunkel IJ",
+"Francis JH"
+],
+"more": true,
+"j": "Ophthalmic Genet",
+"y": "2026 Dec 1",
+"v": "",
+"i": "",
+"p": "1-3",
+"doi": "10.1080/13816810.2026.2772376",
+"pmid": "43120997"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"keyword:retinoblastoma"
+],
+"age": "abstract:children"
+},
+"types": [
+{
+"k": "childhood-retinoblastoma",
+"n": "Childhood Retinoblastoma"
+}
+]
+},
+{
+"id": "nct:NCT07602777",
+"kind": "trial",
+"title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
+"url": "https://clinicaltrials.gov/study/NCT07602777",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|North Carolina",
+"United States|Texas",
+"United States|Utah",
+"United States|Washington",
+"Canada|Ontario",
+"Canada|Quebec",
+"France|",
+"Israel|",
+"Japan|",
+"United Kingdom|Greater Manchester",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07602777 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "nct:NCT07215910",
+"kind": "trial",
+"title": "Testing Addition of an Anti-cancer Drug, Vorasidenib to Temozolomide, After Radiation for Advanced Brain Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07215910",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT07215910 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-astrocytoma",
+"n": "Childhood Astrocytoma"
+}
+]
+},
+{
+"id": "nct:NCT07129317",
+"kind": "trial",
+"title": "Pediatric Radiation Therapy Registry",
+"url": "https://clinicaltrials.gov/study/NCT07129317",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "26 Years",
+"meta": "NCT07129317 · Study recruiting · Age range: 0 Years to 26 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "nct:NCT06796543",
+"kind": "trial",
+"title": "Targeted Oligometastatic Radiation in Pediatric and Young Adult Patients With Soft Tissue and Bone Sarcoma",
+"url": "https://clinicaltrials.gov/study/NCT06796543",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland",
+"United States|Minnesota"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "39 Years",
+"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"condition:ewing sarcoma",
+"mesh:Sarcoma, Ewing"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+},
+{
+"k": "childhood-rhabdomyosarcoma",
+"n": "Childhood Rhabdomyosarcoma"
+},
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "nct:NCT06709495",
+"kind": "trial",
+"title": "Phase 1/2 Trial to Evaluate the Safety and Efficacy of PEEL-224 in Combination With Vincristine and Temozolomide in Adolescents and Young Adults With Relapsed or Refractory Sarcomas",
+"url": "https://clinicaltrials.gov/study/NCT06709495",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Massachusetts",
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "49 Years",
+"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma, Ewing"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+},
+{
+"k": "childhood-osteosarcoma",
+"n": "Childhood Osteosarcoma"
+},
+{
+"k": "childhood-rhabdomyosarcoma",
+"n": "Childhood Rhabdomyosarcoma"
+},
+{
+"k": "childhood-soft-tissue-sarcomas",
+"n": "Childhood Soft Tissue Sarcomas"
+}
+]
+},
+{
+"id": "nct:NCT06640582",
+"kind": "trial",
+"title": "TIL Therapy Combined With Pembrolizumab for Advanced Brain Cancer Including Gliomas and Meningiomas",
+"url": "https://clinicaltrials.gov/study/NCT06640582",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "90 Years",
+"meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-glioblastoma-multiforme",
+"n": "Childhood Glioblastoma Multiforme"
+},
+{
+"k": "childhood-meningioma",
+"n": "Childhood Meningioma"
+}
+]
+},
+{
+"id": "nct:NCT06420063",
+"kind": "trial",
+"title": "Sequential CAR-T Cells Targeting CD33/CD123 in Patients With Acute Myelocytic Leukemia AML",
+"url": "https://clinicaltrials.gov/study/NCT06420063",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Years",
+"maxAge": "90 Years",
+"meta": "NCT06420063 · Study recruiting · Age range: 6 Years to 90 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"condition:AML",
+"condition:AML"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-acute-myeloid-leukemia-aml",
+"n": "Childhood Acute Myeloid Leukemia (AML)"
+}
+]
+},
+{
+"id": "nct:NCT05757310",
+"kind": "trial",
+"title": "A Reduced-Intensity Conditioning Regimen (Cyclophosphamide, Pentostatin, Anti-thymocyte Globulin) Followed by Haploidentical Hematopoietic Stem Cell Transplant for the Treatment of Patients With Refractory or Recurrent Severe Aplastic Anemia",
+"url": "https://clinicaltrials.gov/study/NCT05757310",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "75 Years",
+"meta": "NCT05757310 · Study recruiting · Age range: up to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C94810",
+"rule": "specific-mention",
+"evidence": [
+"title:aplastic anemia",
+"condition:aplastic anemia",
+"condition:aplastic anemia",
+"mesh:Anemia, Aplastic"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "bone-marrow-failure-in-children",
+"n": "Bone Marrow Failure in Children"
+},
+{
+"k": "childhood-aplastic-anemia",
+"n": "Childhood Aplastic Anemia"
+}
+]
+},
+{
+"id": "nct:NCT05023018",
+"kind": "trial",
+"title": "NEO100 and High-Grade Meningioma",
+"url": "https://clinicaltrials.gov/study/NCT05023018",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Massachusetts",
+"United States|Texas"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT05023018 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"title:meningioma",
+"condition:meningioma"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-meningioma",
+"n": "Childhood Meningioma"
+}
+]
+},
+{
+"id": "nct:NCT04968990",
+"kind": "trial",
+"title": "Treatment of Newly Diagnosed Patient's With Wilm's Tumor Requiring Abdominal Radiation Delivered With Proton Beam Irradiation",
+"url": "https://clinicaltrials.gov/study/NCT04968990",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Tennessee"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT04968990 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-wilms-tumor",
+"n": "Childhood Wilms Tumor"
+}
+]
+},
+{
+"id": "nct:NCT03128359",
+"kind": "trial",
+"title": "High Dose Cyclophosphamide, Tacrolimus, and Mycophenolate Mofetil in Preventing Graft Versus Host Disease in Patients With Hematological Malignancies Undergoing Myeloablative or Reduced Intensity Donor Stem Cell Transplant",
+"url": "https://clinicaltrials.gov/study/NCT03128359",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "75 Years",
+"meta": "NCT03128359 · Completed · Age range: 5 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7320",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic myelogenous leukemia",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-chronic-myeloid-leukemia-cml",
+"n": "Childhood Chronic Myeloid Leukemia (CML)"
+},
+{
+"k": "childhood-diffuse-large-b-cell-lymphoma",
+"n": "Childhood Diffuse Large B-cell Lymphoma"
+}
+]
+},
+{
+"id": "pmid:43120063",
+"kind": "paper",
+"title": "Disruption of the ALCAM-CD6 signaling axis restores NK cell-mediated cytotoxicity in ATRX-deleted neuroblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43120063/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Cellular & molecular immunology · 2026 Dec 2",
+"c": {
+"au": [
+"Rados M",
+"Wernig-Zorc S",
+"Bozsaky E",
+"Prakash C",
+"Abele M",
+"Buri MC"
+],
+"more": true,
+"j": "Cell Mol Immunol",
+"y": "2026 Dec 2",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1038/s41423-026-01476-x",
+"pmid": "43120063"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1038/s41423-026-01476-x"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "keyword:pediatric"
+},
+"types": [
+{
+"k": "childhood-neuroblastoma",
+"n": "Childhood Neuroblastoma"
+}
+]
+},
+{
+"id": "pmid:43119970",
+"kind": "paper",
+"title": "Cell surface proteomics of patient-derived malignant rhabdoid tumor organoids identifies ROBO1 as CAR T cell target for pediatric solid tumors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43119970/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Nature communications · 2026 Oct 31",
+"c": {
+"au": [
+"Buhl JL",
+"Koelewijn J",
+"Op 't Hoog C",
+"Yang L",
+"De Munter S",
+"Cruz VM"
+],
+"more": true,
+"j": "Nat Commun",
+"y": "2026 Oct 31",
+"v": "17",
+"i": "1",
+"p": "",
+"doi": "10.1038/s41467-026-79142-z",
+"pmid": "43119970"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13824455",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C6586",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant rhabdoid tumor"
+],
+"age": "mesh:Child"
+},
+"types": [
+{
+"k": "childhood-malignant-rhabdoid-tumor-mrt",
+"n": "Childhood Malignant Rhabdoid Tumor (MRT)"
+}
+]
+},
+{
+"id": "pmid:43119374",
+"kind": "paper",
+"title": "[Clinicopathological and molecular pathological features of primary renal Ewing sarcoma in children].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43119374/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Zhonghua bing li xue za zhi = Chinese journal of pathology · 2026 Dec 8",
+"c": {
+"au": [
+"Amuti G",
+"Wang JW",
+"He LJ",
+"Fu LB",
+"Deng ZJ",
+"Yang BF"
+],
+"more": true,
+"j": "Zhonghua Bing Li Xue Za Zhi",
+"y": "2026 Dec 8",
+"v": "55",
+"i": "12",
+"p": "1184-1188",
+"doi": "10.3760/cma.j.cn112151-20260416-00278",
+"pmid": "43119374"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"title:ewing sarcoma",
+"mesh:Sarcoma, Ewing"
+],
+"age": "mesh:Adolescent"
+},
+"types": [
+{
+"k": "childhood-ewing-sarcoma",
+"n": "Childhood Ewing Sarcoma"
+}
+]
+},
+{
+"id": "pmid:43119370",
+"kind": "paper",
+"title": "[Parosteal osteosarcoma: a clinicopathological and prognostic analysis of 31 cases].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43119370/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Zhonghua bing li xue za zhi = Chinese journal of pathology · 2026 Dec 8",
+"c": {
+"au": [
+"Shi JL",
+"Sun KK"
+],
+"more": false,
+"j": "Zhonghua Bing Li Xue Za Zhi",
+"y": "2026 Dec 8",
+"v": "55",
+"i": "12",
+"p": "1161-1166",
+"doi": "10.3760/cma.j.cn112151-20260326-00209",
+"pmid": "43119370"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "mesh:Adolescent"
+},
+"types": [
+{
+"k": "childhood-osteosarcoma",
+"n": "Childhood Osteosarcoma"
+}
+]
+},
+{
+"id": "pmid:43119015",
+"kind": "paper",
+"title": "Uveitis in a Neonate Post-BRAF and MEK Inhibition for Refractory Langerhans Cell Histiocytosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43119015/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Pediatrics · 2026 Dec 2",
+"c": {
+"au": [
+"Nguyen T",
+"Jeng M",
+"Or CMC",
+"Mosher N",
+"Wong W",
+"Goodman L"
+],
+"more": true,
+"j": "Pediatrics",
+"y": "2026 Dec 2",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1542/peds.2025-072816",
+"pmid": "43119015"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"title:langerhans cell histiocytosis"
+],
+"age": "title:neonate"
+},
+"types": [
+{
+"k": "childhood-langerhans-cell-histiocytosis-lch",
+"n": "Childhood Langerhans Cell Histiocytosis (LCH)"
+}
+]
+},
+{
+"id": "pmid:43117569",
+"kind": "paper",
+"title": "A girl with X-linked granulomatous disease due to CYBB skewed inactivation experienced successful haploidentical hematopoietic progenitor cell transplantation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43117569/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Biomedica : revista del Instituto Nacional de Salud · 2026 Oct 16",
+"c": {
+"au": [
+"Staines-Boone AT",
+"Cova-Guzmán TL",
+"Luna-Pacheco R",
+"Cortés-Flores DC",
+"González-Villarreal MG",
+"Salazar-Gálvez Y"
+],
+"more": true,
+"j": "Biomedica",
+"y": "2026 Oct 16",
+"v": "46",
+"i": "4",
+"p": "530-541",
+"doi": "10.7705/biomedica.8155",
+"pmid": "43117569"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13781386",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Granulomatous Disease, Chronic"
+],
+"age": "title:girl"
+},
+"types": [
+{
+"k": "chronic-granulomatous-disease-cgd",
+"n": "Chronic Granulomatous Disease (CGD)"
+}
+]
+},
+{
+"id": "pmid:43117483",
+"kind": "paper",
+"title": "Proceedings of the 2025 Society for Hematopathology/European Association for Haematopathology Workshop-Session 2: Infant acute myeloid leukemia including Down syndrome-related myeloid neoplasms.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43117483/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Journal of hematopathology · 2026 Dec 1",
+"c": {
+"au": [
+"Simonitsch-Klupp I",
+"Hitzler JK",
+"Kovach AE",
+"Lorsbach RB"
+],
+"more": false,
+"j": "J Hematop",
+"y": "2026 Dec 1",
+"v": "19",
+"i": "1",
+"p": "",
+"doi": "10.1007/s12308-026-00735-0",
+"pmid": "43117483"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13823909",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "mesh:Infant"
+},
+"types": [
+{
+"k": "childhood-acute-myeloid-leukemia-aml",
+"n": "Childhood Acute Myeloid Leukemia (AML)"
+}
+]
+},
+{
+"id": "pmid:43117307",
+"kind": "paper",
+"title": "Restoration of Rb Tumor Suppressor Function in Retinoblastoma with Intravitreal GPC2-Targeted RB1 mRNA Lipid Nanoparticles.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43117307/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "ACS nano · 2026 Dec 15",
+"c": {
+"au": [
+"Grothusen GP",
+"Said H",
+"McDaid KS",
+"Cresswell-Clay E",
+"Franks JL",
+"Matlaga S"
+],
+"more": true,
+"j": "ACS Nano",
+"y": "2026 Dec 15",
+"v": "20",
+"i": "49",
+"p": "33694-33710",
+"doi": "10.1021/acsnano.6c05619",
+"pmid": "43117307"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13879767",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"keyword:retinoblastoma",
+"mesh:Retinoblastoma"
+],
+"age": "abstract:pediatric"
+},
+"types": [
+{
+"k": "childhood-retinoblastoma",
+"n": "Childhood Retinoblastoma"
+}
+]
+},
+{
+"id": "pmid:43116226",
+"kind": "paper",
+"title": "Adolescent massive delayed intratumoral hemorrhage in a long-standing pilocytic astrocytoma: A case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43116226/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Surgical neurology international · 2026",
+"c": {
+"au": [
+"Hamzah A",
+"Alzahrani Z",
+"Adil M",
+"Homoud M"
+],
+"more": false,
+"j": "Surg Neurol Int",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "121",
+"doi": "10.25259/SNI_1062_2025",
+"pmid": "43116226"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13819074",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"title:pilocytic astrocytoma",
+"keyword:astrocytoma",
+"keyword:pilocytic astrocytoma"
+],
+"age": "title:adolescent"
+},
+"types": [
+{
+"k": "childhood-astrocytoma",
+"n": "Childhood Astrocytoma"
+},
+{
+"k": "childhood-pilocytic-astrocytoma",
+"n": "Childhood Pilocytic Astrocytoma"
+}
+]
+},
+{
+"id": "pmid:43116218",
+"kind": "paper",
+"title": "Isolated spinal pilomyxoid astrocytoma without brain involvement: Case report and literature review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43116218/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Surgical neurology international · 2026",
+"c": {
+"au": [
+"Hadj Taieb MA",
+"Hadhri MM",
+"Trifa A",
+"Darmoul M"
+],
+"more": false,
+"j": "Surg Neurol Int",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "352",
+"doi": "10.25259/SNI_29_2026",
+"pmid": "43116218"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13819085",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"title:astrocytoma",
+"keyword:astrocytoma"
+],
+"age": "keyword:pediatric"
+},
+"types": [
+{
+"k": "childhood-astrocytoma",
+"n": "Childhood Astrocytoma"
+}
+]
+},
+{
+"id": "pmid:43115611",
+"kind": "paper",
+"title": "Hyperferritinemia and Beyond: Biochemical Insights from a Case Series of Secondary Hemophagocytic lymphohistiocytosis (HLH).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43115611/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "EJIFCC · 2026 Nov",
+"c": {
+"au": [
+"Kamarajan LP",
+"Kumar S",
+"Ravikirti",
+"Prasad J",
+"Mahto M"
+],
+"more": false,
+"j": "EJIFCC",
+"y": "2026 Nov",
+"v": "37",
+"i": "5",
+"p": "951-959",
+"doi": "",
+"pmid": "43115611"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13817909",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C34792",
+"rule": "specific-mention",
+"evidence": [
+"title:hemophagocytic lymphohistiocytosis",
+"title:HLH",
+"keyword:hemophagocytic lymphohistiocytosis"
+],
+"age": "abstract:adolescent"
+},
+"types": [
+{
+"k": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
+"n": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)"
+}
+]
+},
+{
+"id": "pmid:43115469",
+"kind": "paper",
+"title": "Extensive vascular remodeling without widespread blood-brain barrier disruption in a murine model of ZFTA-RELA ependymoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43115469/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Neuro-oncology pediatrics · 2026 Oct",
+"c": {
+"au": [
+"Reel SM",
+"Langhnoja J",
+"Mochizuki AY",
+"Kundu IG",
+"Toro N",
+"Tron Esqueda L"
+],
+"more": true,
+"j": "Neurooncol Pediatr",
+"y": "2026 Oct",
+"v": "2",
+"i": "4",
+"p": "wuag063",
+"doi": "10.1093/neuped/wuag063",
+"pmid": "43115469"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13817487",
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"title:ependymoma",
+"keyword:ependymoma"
+],
+"age": "abstract:pediatric"
+},
+"types": [
+{
+"k": "childhood-ependymoma",
+"n": "Childhood Ependymoma"
+}
+]
+},
+{
+"id": "pmid:43115062",
+"kind": "paper",
+"title": "Brain-targeted polymeric nanomedicine of multitarget inhibitor SRX3305 for medulloblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43115062/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Journal of controlled release : official journal of the Controlled Release Society · 2027 Jan",
+"c": {
+"au": [
+"Patil T",
+"Ramanathan R",
+"Sheth Z",
+"Chittipolu A",
+"Mahto S",
+"Ghanwatkar Y"
+],
+"more": true,
+"j": "J Control Release",
+"y": "2027 Jan",
+"v": "401",
+"i": "",
+"p": "115591",
+"doi": "10.1016/j.jconrel.2026.115591",
+"pmid": "43115062"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+],
+"age": "abstract:pediatric"
+},
+"types": [
+{
+"k": "childhood-medulloblastoma",
+"n": "Childhood Medulloblastoma"
+}
+]
+},
+{
+"id": "pmid:43114661",
+"kind": "paper",
+"title": "Applications and Performance of Artificial Intelligence Across the Retinoblastoma Care Pathway: A Systematic Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43114661/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "Current eye research · 2026 Nov 30",
+"c": {
+"au": [
+"Rahimi S",
+"Ziafati M",
+"Ghafoury R",
+"Sadeghi S",
+"Nicknam A",
+"Jalalifar S"
+],
+"more": true,
+"j": "Curr Eye Res",
+"y": "2026 Nov 30",
+"v": "",
+"i": "",
+"p": "1-17",
+"doi": "10.1080/02713683.2026.2765589",
+"pmid": "43114661"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"keyword:retinoblastoma"
+],
+"age": "abstract:childhood"
+},
+"types": [
+{
+"k": "childhood-retinoblastoma",
+"n": "Childhood Retinoblastoma"
+}
+]
+},
+{
+"id": "pmid:43114431",
+"kind": "paper",
+"title": "Solid pseudopapillary neoplasm of the pancreas in children.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43114431/",
+"date": "2026-12-01",
+"pediatricQuery": true,
+"meta": "World journal of surgical oncology · 2026 Sep 9",
+"c": {
+"au": [
+"Zhao Z",
+"Xi HW"
+],
+"more": false,
+"j": "World J Surg Oncol",
+"y": "2026 Sep 9",
+"v": "24",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12957-026-04573-3",
+"pmid": "43114431"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13818411",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3305",
+"rule": "specific-mention",
+"evidence": [
+"title:solid pseudopapillary neoplasm",
+"keyword:solid pseudopapillary neoplasm"
+],
+"age": "mesh:Adolescent"
+},
+"types": [
+{
+"k": "childhood-pancreatic-tumors",
+"n": "Childhood Pancreatic Tumors"
+}
+]
+},
+{
+"id": "nct:NCT07967115",
+"kind": "trial",
+"title": "Global Physician Survey on Hepatocellular Carcinoma: Real-World Care, Outcomes, and Practice.",
+"url": "https://clinicaltrials.gov/study/NCT07967115",
+"date": "2026-12-01",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"United States|North Carolina"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07967115 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-hepatocellular-carcinoma",
+"n": "Childhood Hepatocellular Carcinoma"
+}
+]
+},
+{
+"id": "nct:NCT06357377",
+"kind": "trial",
+"title": "A Study of the Safety, Dosing, and Delivery of NEO100 in Patients With Pediatric Brain Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06357377",
+"date": "2026-12-01",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "18 Years",
+"meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years · Registered condition: Choroid Plexus Carcinoma, Childhood",
+"matchedCondition": "Choroid Plexus Carcinoma, Childhood",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3473",
+"rule": "specific-mention",
+"evidence": [
+"condition:choroid plexus carcinoma",
+"title:verified diagnosis pattern"
+],
+"age": "registry age group:CHILD"
+},
+"types": [
+{
+"k": "childhood-choroid-plexus-tumor",
+"n": "Childhood Choroid Plexus Tumor"
+},
+{
+"k": "childhood-spinal-cord-tumor",
+"n": "Childhood Spinal Cord Tumor"
 }
 ]
 }

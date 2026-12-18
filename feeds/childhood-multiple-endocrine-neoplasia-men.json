@@ -1,7 +1,7 @@
 {
 "name": "Childhood Multiple Endocrine Neoplasia (MEN)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207183",
@@ -36,56 +36,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "keyword:multiple endocrine neoplasia"
-]
-}
-},
-{
-"id": "pmid:43194433",
-"kind": "paper",
-"title": "Recognizing Cancer Predisposition Syndromes in Children With Thyroid Carcinoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194433/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Journal of paediatrics and child health · 2026 Dec 15",
-"c": {
-"au": [
-"Rangel MA",
-"Ferreira S",
-"Costa C",
-"Silva RS",
-"Castro-Correia C",
-"Faria MT"
 ],
-"more": true,
-"j": "J Paediatr Child Health",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1111/jpc.70671",
-"pmid": "43194433"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6432",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:multiple endocrine neoplasia"
-]
+"age": "abstract:childhood"
 }
 },
 {
@@ -108,56 +65,13 @@
 "maxAge": "100 Years",
 "meta": "NCT04969926 · Study recruiting · Age range: 6 Months to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "condition:multiple endocrine neoplasia"
-]
-}
-},
-{
-"id": "pmid:43147789",
-"kind": "paper",
-"title": "Glucagon-like peptide-1 receptor agonists in pediatric healthcare.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43147789/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "Journal of cardiovascular pharmacology · 2026 Nov 19",
-"c": {
-"au": [
-"Jacob J",
-"Amin G",
-"Singla M",
-"Monafo AM",
-"Booz GW",
-"Biondi-Zoccai G"
 ],
-"more": false,
-"j": "J Cardiovasc Pharmacol",
-"y": "2026 Nov 19",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/FJC.0000000000001905",
-"pmid": "43147789"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6432",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:multiple endocrine neoplasia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -180,12 +94,13 @@
 "maxAge": "",
 "meta": "NCT01793168 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Multiple Endocrine Neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -208,14 +123,15 @@
 "maxAge": "",
 "meta": "NCT03048279 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "title:multiple endocrine neoplasia syndromes",
 "condition:multiple endocrine neoplasia syndromes",
 "mesh:Multiple Endocrine Neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -238,12 +154,13 @@
 "maxAge": "",
 "meta": "NCT06573723 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Multiple Endocrine Neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -267,13 +184,14 @@
 "maxAge": "",
 "meta": "NCT06790251 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "title:multiple endocrine neoplasia",
 "condition:multiple endocrine neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -296,12 +214,13 @@
 "maxAge": "",
 "meta": "NCT03966612 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "title:multiple endocrine neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -324,14 +243,15 @@
 "maxAge": "",
 "meta": "NCT03348501 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6432",
 "rule": "specific-mention",
 "evidence": [
 "title:multiple endocrine neoplasia",
 "condition:multiple endocrine neoplasia",
 "mesh:Multiple Endocrine Neoplasia"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

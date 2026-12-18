@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "seedVersion": "1.1.0",
- "version": "0.11.0",
- "previousVersion": "0.10.0",
- "built": "2026-12-18T11:41Z",
+ "seedVersion": "1.2.0",
+ "version": "0.11.1",
+ "previousVersion": "0.11.0",
+ "built": "2026-12-18T18:11Z",
  "groups": [
   {
    "id": "brain",
@@ -88,80 +88,7 @@
   "partial": 11,
   "quarantined": 3
  },
- "changedSinceLastBuild": [
-  "acute-lymphoblastic-leukemia-all",
-  "acute-myeloid-leukemia-aml",
-  "breast-cancer",
-  "childhood-acute-lymphoblastic-leukemia-all",
-  "childhood-acute-myeloid-leukemia-aml",
-  "childhood-adrenal-tumors",
-  "childhood-alveolar-soft-part-sarcoma-asps",
-  "childhood-anaplastic-astrocytoma",
-  "childhood-anaplastic-large-cell-lymphoma",
-  "childhood-angiosarcoma",
-  "childhood-astrocytoma",
-  "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
-  "childhood-burkitt-lymphoma",
-  "childhood-carcinoid-tumors",
-  "childhood-chondrosarcoma",
-  "childhood-chronic-myeloid-leukemia-cml",
-  "childhood-craniopharyngioma",
-  "childhood-desmoid-tumors",
-  "childhood-diffuse-large-b-cell-lymphoma",
-  "childhood-dysembryoplastic-neuroepithelial-tumor",
-  "childhood-ependymoma",
-  "childhood-ewing-sarcoma",
-  "childhood-fibrosarcoma",
-  "childhood-ganglioglioma",
-  "childhood-germ-cell-tumors",
-  "childhood-glioblastoma-multiforme",
-  "childhood-gliomatosis-cerebri",
-  "childhood-hepatoblastoma",
-  "childhood-hepatocellular-carcinoma",
-  "childhood-hodgkin-lymphoma",
-  "childhood-immune-thrombocytopenia-itp",
-  "childhood-langerhans-cell-histiocytosis-lch",
-  "childhood-leiomyosarcoma",
-  "childhood-liposarcoma",
-  "childhood-low-grade-gliomas",
-  "childhood-lymphoblastic-lymphoma",
-  "childhood-malignant-fibrous-histiocytoma-mfh",
-  "childhood-malignant-rhabdoid-tumor-mrt",
-  "childhood-medulloblastoma",
-  "childhood-melanoma",
-  "childhood-meningioma",
-  "childhood-myelodysplastic-syndrome-mds",
-  "childhood-nasopharyngeal-carcinoma",
-  "childhood-neuroblastoma",
-  "childhood-neuroendocrine-tumors-nets",
-  "childhood-oligodendroglioma",
-  "childhood-osteosarcoma",
-  "childhood-ovarian-tumors",
-  "childhood-pancreatic-tumors",
-  "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma",
-  "childhood-pheochromocytoma-and-paraganglioma-tumors",
-  "childhood-pilocytic-astrocytoma",
-  "childhood-pleomorphic-xanthoastrocytoma",
-  "childhood-rhabdomyosarcoma",
-  "childhood-schwannoma",
-  "childhood-soft-tissue-sarcomas",
-  "childhood-synovial-sarcoma",
-  "childhood-testicular-tumors",
-  "childhood-thyroid-carcinoma",
-  "childhood-wilms-tumor",
-  "chronic-lymphocytic-leukemia-cll",
-  "fanconi-anemia",
-  "hodgkin-lymphoma",
-  "intrahepatic-cholangiocarcinoma-icc",
-  "mesothelioma",
-  "non-small-cell-lung-cancer",
-  "ovarian-cancer",
-  "relapsed-childhood-acute-lymphoblastic-leukemia-all",
-  "salivary-gland-cancer",
-  "small-cell-lung-cancer",
-  "stomach-gastric-cancer",
-  "systemic-mastocytosis"
- ],
+ "changedSinceLastBuild": [],
  "diagnoses": [
   {
    "key": "acute-lymphoblastic-leukemia-all",
@@ -1148,7 +1075,9 @@
     "Breast Cancer",
     "breast carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "TNBC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3514,7 +3443,9 @@
     "DIPG",
     "diffuse midline glioma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "DIPG"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3603,7 +3534,9 @@
     "Childhood Diffuse Large B-cell Lymphoma",
     "Diffuse Large B-cell Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "DLBCL"
+   ],
    "narrowerThan": [
     "childhood-non-hodgkin-lymphoma-nhl"
    ],
@@ -4471,7 +4404,9 @@
     "Glioblastoma Multiforme",
     "glioblastoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "GBM"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -9928,7 +9863,9 @@
     "esophageal squamous cell carcinoma",
     "esophageal adenocarcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "ESCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -11340,7 +11277,9 @@
     "renal cancer",
     "renal carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "RCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -11766,7 +11705,9 @@
    "synonyms": [
     "Marginal Zone Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "MZL"
+   ],
    "narrowerThan": [
     "non-hodgkin-lymphoma"
    ],
@@ -12076,7 +12017,9 @@
     "malignant pleural mesothelioma",
     "pleural mesothelioma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "MPM"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -12203,7 +12146,9 @@
     "oral cavity cancer",
     "oral cancer"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "OSCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -12664,7 +12609,9 @@
    "synonyms": [
     "Non-Hodgkin Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "NHL"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "hodgkin-lymphoma"
@@ -12746,9 +12693,12 @@
    "population": "adult",
    "specificity": "disease",
    "synonyms": [
-    "Non-Small Cell Lung Cancer"
+    "Non-Small Cell Lung Cancer",
+    "non-small cell lung carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "NSCLC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "small-cell-lung-cancer"
@@ -12932,7 +12882,9 @@
     "Ovarian Cancer",
     "ovarian carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "HGSOC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -13071,7 +13023,9 @@
     "pancreatic ductal adenocarcinoma",
     "pancreatic carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "PDAC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -14220,7 +14174,9 @@
     "small cell lung carcinoma",
     "SCLC"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "SCLC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "egfr-mutant-lung-cancer",
@@ -14657,7 +14613,10 @@
    "synonyms": [
     "T-Cell Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "PTCL",
+    "CTCL"
+   ],
    "narrowerThan": [
     "non-hodgkin-lymphoma"
    ],

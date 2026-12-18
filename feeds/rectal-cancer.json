@@ -1,7 +1,7 @@
 {
 "name": "Rectal Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07134296",
@@ -22,14 +22,15 @@
 "maxAge": "80 Years",
 "meta": "NCT07134296 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -69,13 +70,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -115,53 +117,14 @@
 "oa": "https://doi.org/10.1016/j.zemedi.2026.11.011"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer"
-]
-}
-},
-{
-"id": "pmid:43200763",
-"kind": "paper",
-"title": "Telmisartan-associated severe hypotension during general anesthesia induction: A case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43200763/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "International journal of clinical pharmacology and therapeutics · 2026 Dec 17",
-"c": {
-"au": [
-"Chen Z",
-"Quan Z"
 ],
-"more": false,
-"j": "Int J Clin Pharmacol Ther",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.5414/CP205082",
-"pmid": "43200763"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9382",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rectal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -183,12 +146,13 @@
 "maxAge": "",
 "meta": "NCT08000200 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -210,14 +174,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -239,13 +204,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07999498 · Active, not recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -264,14 +230,15 @@
 "maxAge": "90 Years",
 "meta": "NCT07980999 · Not yet recruiting · Age range: 76 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -293,12 +260,13 @@
 "maxAge": "",
 "meta": "NCT07486180 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -320,12 +288,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07026422 · Active, not recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -364,14 +333,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -411,12 +381,13 @@
 "oa": "https://doi.org/10.1007/s00464-026-13573-z"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -455,13 +426,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -500,12 +472,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -527,7 +500,7 @@
 "maxAge": "75 Years",
 "meta": "NCT07175636 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
@@ -535,7 +508,8 @@
 "condition:rectal cancer",
 "condition:rectal cancer",
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -557,14 +531,15 @@
 "maxAge": "",
 "meta": "NCT05646511 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -586,14 +561,15 @@
 "maxAge": "75 Years",
 "meta": "NCT05228431 · Active, not recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -627,56 +603,13 @@
 "maxAge": "",
 "meta": "NCT04291105 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal cancer"
-]
-}
-},
-{
-"id": "pmid:43191361",
-"kind": "paper",
-"title": "Pre-Existing Mental Health Disorders and Receipt of Cancer Treatments Among Individuals With Breast and Colorectal Cancer in Taiwan.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191361/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "International journal of cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Wang YH",
-"Davies EA",
-"Aggarwal A"
 ],
-"more": false,
-"j": "Int J Cancer",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/ijc.70870",
-"pmid": "43191361"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1002/ijc.70870"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9382",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rectal cancers",
-"abstract:rectal cancer",
-"abstract:rectal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -717,13 +650,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -745,14 +679,15 @@
 "maxAge": "80 Years",
 "meta": "NCT07726966 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectum cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -780,12 +715,13 @@
 "maxAge": "",
 "meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -807,14 +743,15 @@
 "maxAge": "80 Years",
 "meta": "NCT06718543 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -851,12 +788,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -878,13 +816,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07781774 · Study recruiting · Age range: 45 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -906,7 +845,7 @@
 "maxAge": "",
 "meta": "NCT07035600 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
@@ -914,7 +853,8 @@
 "condition:rectal cancer",
 "condition:rectal cancer",
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -948,12 +888,13 @@
 "maxAge": "",
 "meta": "NCT07213609 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -975,13 +916,14 @@
 "maxAge": "",
 "meta": "NCT06824688 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1021,13 +963,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1049,12 +992,13 @@
 "maxAge": "",
 "meta": "NCT06576986 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1117,12 +1061,13 @@
 "maxAge": "",
 "meta": "NCT03452774 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1144,14 +1089,15 @@
 "maxAge": "",
 "meta": "NCT07483060 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1173,13 +1119,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07974564 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1201,14 +1148,15 @@
 "maxAge": "80 Years",
 "meta": "NCT07070622 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1230,14 +1178,15 @@
 "maxAge": "",
 "meta": "NCT03516708 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1298,13 +1247,14 @@
 "maxAge": "",
 "meta": "NCT07283939 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal carcinoma",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1327,14 +1277,15 @@
 "maxAge": "90 Years",
 "meta": "NCT06530303 · Study recruiting · Age range: 16 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectum cancer",
 "condition:rectum cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1356,13 +1307,14 @@
 "maxAge": "",
 "meta": "NCT06263088 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "condition:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1404,13 +1356,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1445,104 +1398,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43068140",
-"kind": "paper",
-"title": "Synergistic Effects of Radiotherapy and Immunotherapy in Gastrointestinal Malignancies: Biological Rationale, Clinical Evidence, and Future Directions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068140/",
-"date": "2026-11-22",
-"pediatricQuery": false,
-"meta": "Clinical and translational radiation oncology · 2027 Jan",
-"c": {
-"au": [
-"Ezzatollahi Tanha A",
-"Ghane Y",
-"Ezzatollahi Tanha A",
-"Abyaneh R",
-"Ghalehtaki R"
 ],
-"more": false,
-"j": "Clin Transl Radiat Oncol",
-"y": "2027 Jan",
-"v": "62",
-"i": "",
-"p": "101348",
-"doi": "10.1016/j.ctro.2026.101348",
-"pmid": "43068140"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13788561",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9382",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rectal cancer",
-"abstract:rectal cancer"
-]
-}
-},
-{
-"id": "pmid:43057175",
-"kind": "paper",
-"title": "Beyond cytotoxic chemotherapy: Aspirin and structured exercise to reduce colorectal cancer recurrence.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43057175/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan",
-"c": {
-"au": [
-"Sabbagh R",
-"Sharma N",
-"Sinicrope FA"
-],
-"more": false,
-"j": "Eur J Cancer",
-"y": "2027 Jan",
-"v": "250",
-"i": "",
-"p": "118181",
-"doi": "10.1016/j.ejca.2026.118181",
-"pmid": "43057175"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9382",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rectal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1582,57 +1446,13 @@
 "oa": "https://doi.org/10.1016/j.ejca.2026.118182"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer"
-]
-}
-},
-{
-"id": "pmid:43044531",
-"kind": "paper",
-"title": "Non-operative management after declining surgery in frail older adults with localised colorectal cancer: Survival, palliative interventions and healthcare utilisation in a prospective cohort.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43044531/",
-"date": "2026-11-17",
-"pediatricQuery": false,
-"meta": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology · 2027 Jan",
-"c": {
-"au": [
-"Granados-Maturano A",
-"Garcia-Nalda A",
-"Pallisera-Lloveras A",
-"Pujol-Caballe G",
-"Serracant-Barrera A",
-"Comet-Monte R"
 ],
-"more": true,
-"j": "Eur J Surg Oncol",
-"y": "2027 Jan",
-"v": "53",
-"i": "1",
-"p": "113127",
-"doi": "10.1016/j.ejso.2026.113127",
-"pmid": "43044531"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-},
-"oa": "https://doi.org/10.1016/j.ejso.2026.113127"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9382",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rectal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1671,13 +1491,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer",
 "mesh:Rectal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

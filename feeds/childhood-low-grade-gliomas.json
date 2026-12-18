@@ -1,7 +1,7 @@
 {
 "name": "Childhood Low-Grade Gliomas",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06712875",
@@ -22,12 +22,13 @@
 "maxAge": "26 Years",
 "meta": "NCT06712875 · Study recruiting · Age range: 1 Year to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -95,14 +96,15 @@
 "maxAge": "21 Years",
 "meta": "NCT04166409 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -142,13 +144,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "keyword:pediatric low-grade glioma"
-]
+],
+"age": "mesh:Infant"
 }
 },
 {
@@ -188,57 +191,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low grade glioma",
 "keyword:low-grade glioma"
-]
-}
-},
-{
-"id": "pmid:43161055",
-"kind": "paper",
-"title": "Towards early diagnosis of childhood suprasellar brain tumours through improved growth monitoring: a cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161055/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Archives of disease in childhood · 2026 Dec 9",
-"c": {
-"au": [
-"van Roessel IMAA",
-"van Dommelen P",
-"Bakker B",
-"de Graaf JP",
-"Hokken-Koelega ACS",
-"Renes JS"
 ],
-"more": true,
-"j": "Arch Dis Child",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1136/archdischild-2026-331384",
-"pmid": "43161055"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C202299",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:low-grade glioma"
-]
+"age": "mesh:Infant"
 }
 },
 {
@@ -272,7 +232,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07110246 · Study recruiting · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
@@ -280,7 +240,8 @@
 "condition:low-grade glioma",
 "condition:low grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -320,12 +281,13 @@
 "oa": "https://doi.org/10.1093/neuonc/noag293"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pediatric low-grade glioma"
-]
+],
+"age": "keyword:pediatric"
 }
 },
 {
@@ -364,13 +326,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric low-grade glioma",
 "keyword:pediatric low-grade glioma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -390,12 +353,13 @@
 "maxAge": "21 Years",
 "meta": "NCT07963098 · Not yet recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -437,12 +401,13 @@
 "oa": "https://doi.org/10.1002/1545-5017.70897"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma"
-]
+],
+"age": "title:child"
 }
 },
 {
@@ -465,12 +430,13 @@
 "maxAge": "",
 "meta": "NCT04044937 · Completed · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -540,60 +506,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03871257 · Active, not recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low grade glioma"
-]
-}
-},
-{
-"id": "pmid:43068321",
-"kind": "paper",
-"title": "Advances in Diagnostic Strategies and Surgical Management of Pediatric Brain and Spinal Tumors: A Systematic Literature Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068321/",
-"date": "2026-11-22",
-"pediatricQuery": true,
-"meta": "Cureus · 2026 Oct",
-"c": {
-"au": [
-"Pathan SY",
-"Tailor DR",
-"Arya NK",
-"Prakasan DS",
-"Sahoo H",
-"Singh A"
 ],
-"more": true,
-"j": "Cureus",
-"y": "2026 Oct",
-"v": "18",
-"i": "10",
-"p": "e118340",
-"doi": "10.7759/cureus.118340",
-"pmid": "43068321"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13788923",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C202299",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pediatric low-grade glioma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -635,13 +555,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "keyword:low-grade glioma"
-]
+],
+"age": "mesh:Infant"
 }
 },
 {
@@ -703,12 +624,13 @@
 "maxAge": "99 Years",
 "meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:pilocytic astrocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -776,13 +698,14 @@
 "maxAge": "25 Years",
 "meta": "NCT04576117 · Active, not recruiting · Age range: 2 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -810,13 +733,14 @@
 "maxAge": "",
 "meta": "NCT06159478 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -842,12 +766,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06666348 · Study recruiting · Age range: 2 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:pediatric low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -869,13 +794,14 @@
 "maxAge": "21 Years",
 "meta": "NCT05555550 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:low-grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -897,7 +823,7 @@
 "maxAge": "24 Years",
 "meta": "NCT04923126 · Study recruiting · Age range: 2 Years to 24 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
@@ -905,7 +831,8 @@
 "condition:low-grade glioma",
 "condition:low-grade glioma",
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -927,12 +854,13 @@
 "maxAge": "25 Years",
 "meta": "NCT05180825 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -966,12 +894,13 @@
 "maxAge": "25 Years",
 "meta": "NCT04485559 · Study recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -993,7 +922,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07506239 · Study recruiting · Age range: 2 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
@@ -1001,7 +930,8 @@
 "condition:low-grade glioma",
 "condition:low grade glioma",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1023,13 +953,14 @@
 "maxAge": "21 Years",
 "meta": "NCT02358187 · Study recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low grade gliomas",
 "condition:low grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1051,13 +982,14 @@
 "maxAge": "25 Years",
 "meta": "NCT06381570 · Study recruiting · Age range: 0 Weeks to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low grade gliomas",
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1100,13 +1032,14 @@
 "maxAge": "25 Years",
 "meta": "NCT04775485 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1129,13 +1062,14 @@
 "maxAge": "",
 "meta": "NCT05996653 · Study recruiting · Age range: 12 Years or older · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C202299",
 "rule": "specific-mention",
 "evidence": [
 "title:low-grade glioma",
 "condition:low-grade glioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

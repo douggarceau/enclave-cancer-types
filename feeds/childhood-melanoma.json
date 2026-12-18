@@ -1,7 +1,7 @@
 {
 "name": "Childhood Melanoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207293",
@@ -41,13 +41,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -88,58 +89,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
-}
-},
-{
-"id": "pmid:43192627",
-"kind": "paper",
-"title": "Myxoid Spitz nevus: A case report and review of the literature.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43192627/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Revista espanola de patologia : publicacion oficial de la Sociedad Espanola de Anatomia Patologica y de la Sociedad Espanola de Citologia · 2026 Dec 15",
-"c": {
-"au": [
-"López-Solache L",
-"Blanco-Bellas M",
-"Ojea-Varona S",
-"Monteagudo Sánchez B",
-"Martínez-Campayo N"
 ],
-"more": false,
-"j": "Rev Esp Patol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "100910",
-"doi": "10.1016/j.patol.2026.100910",
-"pmid": "43192627"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "keyword:pediatrics"
 }
 },
 {
@@ -162,13 +119,14 @@
 "maxAge": "99 Years",
 "meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -206,13 +164,14 @@
 "maxAge": "30 Years",
 "meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -250,57 +209,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
-}
-},
-{
-"id": "pmid:43171093",
-"kind": "paper",
-"title": "Live Birth Rates After Oncologic Immunotherapy in Girls and Women Aged 15 to 49 Years.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171093/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "JAMA network open · 2026 Dec 1",
-"c": {
-"au": [
-"Benseler A",
-"Nguyen L",
-"Liu N",
-"Look Hong NJ",
-"Vicus D",
-"Covens A"
 ],
-"more": true,
-"j": "JAMA Netw Open",
-"y": "2026 Dec 1",
-"v": "9",
-"i": "12",
-"p": "e2648547",
-"doi": "10.1001/jamanetworkopen.2026.48547",
-"pmid": "43171093"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13863027",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "abstract:14-year-old"
 }
 },
 {
@@ -339,13 +254,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "title:adolescents"
 }
 },
 {
@@ -366,13 +282,14 @@
 "maxAge": "",
 "meta": "NCT07468357 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -425,12 +342,13 @@
 "maxAge": "",
 "meta": "NCT04314401 · Active, not recruiting · Age range: 13 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -517,12 +435,13 @@
 "maxAge": "25 Years",
 "meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -563,7 +482,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
@@ -571,7 +490,8 @@
 "keyword:melanoma",
 "keyword:melanoma",
 "keyword:melanoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -594,13 +514,14 @@
 "maxAge": "",
 "meta": "NCT05770544 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -663,12 +584,13 @@
 "maxAge": "",
 "meta": "NCT03452774 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -692,13 +614,14 @@
 "maxAge": "100 Years",
 "meta": "NCT03340506 · Study recruiting · Age range: 9 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -737,12 +660,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -765,102 +689,14 @@
 "maxAge": "",
 "meta": "NCT05770102 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
-}
-},
-{
-"id": "pmid:43108895",
-"kind": "paper",
-"title": "Burden and Trend of Skin Cancer in Tigray, Northern Ethiopia: A Systemic Analysis From the Global Burden of Disease Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43108895/",
-"date": "2026-11-30",
-"pediatricQuery": true,
-"meta": "Cancer reports (Hoboken, N.J.) · 2026 Dec",
-"c": {
-"au": [
-"Gebregergs GB",
-"Nigusse AT",
-"Amare H"
 ],
-"more": false,
-"j": "Cancer Rep (Hoboken)",
-"y": "2026 Dec",
-"v": "9",
-"i": "12",
-"p": "",
-"doi": "10.1002/cnr2.70782",
-"pmid": "43108895"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13817522",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43094790",
-"kind": "paper",
-"title": "Atypical Spitz tumours across age groups: clinicopathological features, management strategies and long-term outcomes in a 20-year retrospective cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43094790/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Skin health and disease · 2026 Dec",
-"c": {
-"au": [
-"Cassalia F",
-"Mazza M",
-"Guadagnini E",
-"Del Fiore P",
-"Ventura L",
-"Galasso E"
-],
-"more": true,
-"j": "Skin Health Dis",
-"y": "2026 Dec",
-"v": "6",
-"i": "6",
-"p": "945-952",
-"doi": "10.1093/skinhd/vzag123",
-"pmid": "43094790"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13796738",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma",
-"abstract:melanoma",
-"abstract:melanoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -900,99 +736,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-]
-}
-},
-{
-"id": "pmid:43075969",
-"kind": "paper",
-"title": "Sectoral Melanocytosis in an Infant With Unilateral Retinoblastoma: Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43075969/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Journal of pediatric ophthalmology and strabismus · 2026 Nov-Dec",
-"c": {
-"au": [
-"Ramasubramanian A",
-"Kikani B"
 ],
-"more": false,
-"j": "J Pediatr Ophthalmol Strabismus",
-"y": "2026 Nov-Dec",
-"v": "63",
-"i": "6",
-"p": "e62-e64",
-"doi": "10.3928/01913913-20261002-01",
-"pmid": "43075969"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43075089",
-"kind": "paper",
-"title": "Pulmonary metastasectomy across primary tumor types: a histology- and treatment-state-calibrated decision framework.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43075089/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Frontiers in medicine · 2026",
-"c": {
-"au": [
-"Zhao X",
-"Li Z"
-],
-"more": false,
-"j": "Front Med (Lausanne)",
-"y": "2026",
-"v": "13",
-"i": "",
-"p": "2003484",
-"doi": "10.3389/fmed.2026.2003484",
-"pmid": "43075089"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13791295",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma",
-"abstract:melanoma"
-]
+"age": "abstract:childhood"
 }
 },
 {
@@ -1029,238 +780,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
-}
-},
-{
-"id": "pmid:43063426",
-"kind": "paper",
-"title": "Eruptive Melanocytic Nevi in a 11-Year-Old Girl Following Stevens-Johnson Syndrome: Case Report and Systematic Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43063426/",
-"date": "2026-11-20",
-"pediatricQuery": true,
-"meta": "Dermatology practical & conceptual · 2026 Oct 29",
-"c": {
-"au": [
-"Ambrogio F",
-"De Marco A",
-"Tirone B",
-"Cazzato G",
-"Ciccarese G",
-"Romita P"
 ],
-"more": true,
-"j": "Dermatol Pract Concept",
-"y": "2026 Oct 29",
-"v": "16",
-"i": "4",
-"p": "",
-"doi": "10.5826/dpc.1604a7299",
-"pmid": "43063426"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13777319",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma",
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43060955",
-"kind": "paper",
-"title": "GLOBAL CLINICO-EPIDEMIOLOGIC CHARACTERISTICS OF OCULAR CANCER AND ITS IMPLICATIONS FOR GLOBAL HEALTH POLICY: A NARRATIVE REVIEW.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43060955/",
-"date": "2026-11-20",
-"pediatricQuery": true,
-"meta": "Annals of Ibadan postgraduate medicine · 2026 Aug 31",
-"c": {
-"au": [
-"Eze UA",
-"Salami AA",
-"Aminu K",
-"Norah C",
-"Akinyemiju T",
-"Gbadamosi AA"
-],
-"more": true,
-"j": "Ann Ib Postgrad Med",
-"y": "2026 Aug 31",
-"v": "24",
-"i": "2",
-"p": "133-141",
-"doi": "",
-"pmid": "43060955"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13783268",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43048974",
-"kind": "paper",
-"title": "Dermatological conditions in endurance athletes: prevalence and associated factors in a cross-sectional online survey.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43048974/",
-"date": "2026-11-18",
-"pediatricQuery": true,
-"meta": "Revista da Associacao Medica Brasileira (1992) · 2026",
-"c": {
-"au": [
-"Paniago GJ",
-"Figueira TC",
-"Miot HA"
-],
-"more": false,
-"j": "Rev Assoc Med Bras (1992)",
-"y": "2026",
-"v": "72",
-"i": "10",
-"p": "e20260994",
-"doi": "10.1590/1806-9282.20260994",
-"pmid": "43048974"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13772666",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43047596",
-"kind": "paper",
-"title": "Glial brain tumors in pediatric patients with germline biallelic variation in the MBD4 gene: Expanding the spectrum of MBD4-associated neoplasia syndrome.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43047596/",
-"date": "2026-11-18",
-"pediatricQuery": true,
-"meta": "Neuro-oncology practice · 2026 Dec",
-"c": {
-"au": [
-"Gorsi HS",
-"Das A",
-"Stengs L",
-"Dimayacyac JR",
-"Bianchi V",
-"Levine A"
-],
-"more": true,
-"j": "Neurooncol Pract",
-"y": "2026 Dec",
-"v": "13",
-"i": "6",
-"p": "1229-1235",
-"doi": "10.1093/nop/npag076",
-"pmid": "43047596"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13773849",
-"emb": "2027-07-30",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43045230",
-"kind": "paper",
-"title": "Pediatric Dermatologic Conditions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43045230/",
-"date": "2026-11-17",
-"pediatricQuery": true,
-"meta": "Clinics in podiatric medicine and surgery · 2027 Jan",
-"c": {
-"au": [
-"Vlahovic TC"
-],
-"more": false,
-"j": "Clin Podiatr Med Surg",
-"y": "2027 Jan",
-"v": "44",
-"i": "1",
-"p": "29-37",
-"doi": "10.1016/j.cpm.2026.08.002",
-"pmid": "43045230"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C131506",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "abstract:childhood"
 }
 },
 {
@@ -1282,13 +808,14 @@
 "maxAge": "18 Years",
 "meta": "NCT02775643 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1323,13 +850,14 @@
 "maxAge": "17 Years",
 "meta": "NCT02332668 · Study recruiting · Age range: 6 Months to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1351,13 +879,14 @@
 "maxAge": "50 Years",
 "meta": "NCT03093909 · Study recruiting · Age range: 12 Years to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1380,14 +909,15 @@
 "maxAge": "99 Years",
 "meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1410,12 +940,13 @@
 "maxAge": "",
 "meta": "NCT05033678 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1438,14 +969,15 @@
 "maxAge": "",
 "meta": "NCT04792463 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1468,14 +1000,15 @@
 "maxAge": "",
 "meta": "NCT06508775 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1498,14 +1031,15 @@
 "maxAge": "",
 "meta": "NCT04474301 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1534,7 +1068,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07621614 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
@@ -1542,7 +1076,8 @@
 "condition:melanoma",
 "condition:melanoma",
 "condition:melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1565,13 +1100,14 @@
 "maxAge": "",
 "meta": "NCT01772771 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1594,14 +1130,15 @@
 "maxAge": "",
 "meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43208961",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -66,12 +67,13 @@
 "maxAge": "",
 "meta": "NCT08003710 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -93,7 +95,7 @@
 "maxAge": "",
 "meta": "NCT07984275 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
@@ -101,7 +103,8 @@
 "condition:colon cancer",
 "condition:colon adenocarcinoma",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -124,13 +127,14 @@
 "maxAge": "",
 "meta": "NCT07878988 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -153,13 +157,14 @@
 "maxAge": "",
 "meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -181,57 +186,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43205393",
-"kind": "paper",
-"title": "An orally bioavailable bifunctional PGK1 inhibitor suppresses solid tumor growth by inhibiting PGK1 glycolytic and protein kinase activities.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43205393/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Cell reports. Medicine · 2026 Dec 17",
-"c": {
-"au": [
-"Jiang X",
-"Liu L",
-"Zhao H",
-"Yang Q",
-"Guo D",
-"Yang H"
 ],
-"more": true,
-"j": "Cell Rep Med",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "103229",
-"doi": "10.1016/j.xcrm.2026.103229",
-"pmid": "43205393"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.xcrm.2026.103229"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -270,99 +231,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43204472",
-"kind": "paper",
-"title": "Tumor-Informed ctDNA in Gastrointestinal Cancers Review: Promise and Pitfalls.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43204472/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "The oncologist · 2026 Dec 17",
-"c": {
-"au": [
-"Alkrekshi A",
-"Marshall J"
 ],
-"more": false,
-"j": "Oncologist",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/oncolo/oyag500",
-"pmid": "43204472"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43203486",
-"kind": "paper",
-"title": "Predictors of Adherence to a Structured Exercise Program and Physical Activity Targets: A Secondary Analysis of the CHALLENGE Randomized Clinical Trial.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43203486/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "JAMA oncology · 2026 Dec 17",
-"c": {
-"au": [
-"Booth CM",
-"Vardy JL",
-"O'Callaghan CJ",
-"Gill S",
-"Dhillon HM",
-"Wong RKS"
-],
-"more": true,
-"j": "JAMA Oncol",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1001/jamaoncol.2026.5377",
-"pmid": "43203486"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer",
-"abstract:colon cancer",
-"abstract:colon cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -398,15 +274,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "retraction-notice",
+"about": "40841502"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -446,13 +325,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -475,7 +355,7 @@
 "maxAge": "",
 "meta": "NCT08000018 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
@@ -483,7 +363,8 @@
 "condition:colon adenocarcinoma",
 "condition:colon cancer",
 "condition:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -505,12 +386,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -546,14 +428,15 @@
 "maxAge": "",
 "meta": "NCT06490536 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -575,14 +458,15 @@
 "maxAge": "",
 "meta": "NCT02448173 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -605,14 +489,15 @@
 "maxAge": "",
 "meta": "NCT06802991 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -651,96 +536,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43191361",
-"kind": "paper",
-"title": "Pre-Existing Mental Health Disorders and Receipt of Cancer Treatments Among Individuals With Breast and Colorectal Cancer in Taiwan.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191361/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "International journal of cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Wang YH",
-"Davies EA",
-"Aggarwal A"
 ],
-"more": false,
-"j": "Int J Cancer",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/ijc.70870",
-"pmid": "43191361"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1002/ijc.70870"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer",
-"abstract:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43191022",
-"kind": "paper",
-"title": "Adenocarcinoma Arising in a Colonic Interposition Graft After 56 Years With Pericolonic Thymic Tissue Causing a Tumor Staging Obstacle.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191022/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "International journal of surgical pathology · 2026 Dec 15",
-"c": {
-"au": [
-"Jett DA",
-"Shi C"
-],
-"more": false,
-"j": "Int J Surg Pathol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "10668969261512751",
-"doi": "10.1177/10668969261512751",
-"pmid": "43191022"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer",
-"abstract:colon cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -780,12 +582,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "keyword:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -807,13 +610,14 @@
 "maxAge": "",
 "meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -835,13 +639,14 @@
 "maxAge": "",
 "meta": "NCT07991035 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -869,12 +674,13 @@
 "maxAge": "",
 "meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -896,14 +702,15 @@
 "maxAge": "",
 "meta": "NCT06731894 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "condition:colon carcinoma",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -940,12 +747,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "keyword:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -985,13 +793,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1013,13 +822,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07781774 · Study recruiting · Age range: 45 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1047,12 +857,13 @@
 "maxAge": "",
 "meta": "NCT07318805 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1086,12 +897,13 @@
 "maxAge": "",
 "meta": "NCT07213609 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1118,14 +930,15 @@
 "maxAge": "",
 "meta": "NCT07808151 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1147,13 +960,14 @@
 "maxAge": "",
 "meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1175,12 +989,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07230639 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1304,12 +1119,13 @@
 "maxAge": "",
 "meta": "NCT07222800 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1372,12 +1188,13 @@
 "maxAge": "",
 "meta": "NCT03452774 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1404,12 +1221,13 @@
 "maxAge": "",
 "meta": "NCT07897721 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1448,13 +1266,14 @@
 "maxAge": "",
 "meta": "NCT07127874 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1494,59 +1313,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43068536",
-"kind": "paper",
-"title": "Exosomal proteomic profiling from specimen-derived blood reveals enriched prognostic biomarkers in colorectal cancer.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068536/",
-"date": "2026-11-22",
-"pediatricQuery": false,
-"meta": "Translational oncology · 2027 Jan",
-"c": {
-"au": [
-"Yang MQ",
-"Pan Y",
-"Lin Y",
-"Lu TT",
-"Zhang XL",
-"Sheng S"
 ],
-"more": true,
-"j": "Transl Oncol",
-"y": "2027 Jan",
-"v": "75",
-"i": "",
-"p": "103129",
-"doi": "10.1016/j.tranon.2026.103129",
-"pmid": "43068536"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13815634",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer",
-"abstract:colon cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1584,57 +1358,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "keyword:colon cancer"
-]
-}
-},
-{
-"id": "pmid:43054811",
-"kind": "paper",
-"title": "Serrated Pathway-Related Post-Colonoscopy Colorectal Cancer　Detected During Surveillance Colonoscopy: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43054811/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "DEN open · 2027 Apr",
-"c": {
-"au": [
-"Hadatsuki H",
-"Ichijima R",
-"Mizuguchi Y",
-"Toyoshima N",
-"Okita H",
-"Haga T"
 ],
-"more": true,
-"j": "DEN Open",
-"y": "2027 Apr",
-"v": "7",
-"i": "1",
-"p": "e70426",
-"doi": "10.1002/deo2.70426",
-"pmid": "43054811"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13779187",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4910",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:colon cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1674,14 +1404,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer",
 "mesh:Colonic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

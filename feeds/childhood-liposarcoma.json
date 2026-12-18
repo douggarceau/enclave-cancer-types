@@ -1,7 +1,7 @@
 {
 "name": "Childhood Liposarcoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06541262",
@@ -40,13 +40,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -69,14 +70,15 @@
 "maxAge": "",
 "meta": "NCT03361436 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "title:liposarcoma",
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -99,12 +101,13 @@
 "maxAge": "80 Years",
 "meta": "NCT06083883 · Study recruiting · Age range: 16 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -125,57 +128,14 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
-}
-},
-{
-"id": "pmid:43119371",
-"kind": "paper",
-"title": "[Clinicopathological and molecular characteristics of lipoblastoma-like tumor: an analysis of three cases].",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43119371/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Zhonghua bing li xue za zhi = Chinese journal of pathology · 2026 Dec 8",
-"c": {
-"au": [
-"Du HY",
-"Han SB",
-"Yang SM"
 ],
-"more": false,
-"j": "Zhonghua Bing Li Xue Za Zhi",
-"y": "2026 Dec 8",
-"v": "55",
-"i": "12",
-"p": "1167-1172",
-"doi": "10.3760/cma.j.cn112151-20260824-00608",
-"pmid": "43119371"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8091",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:liposarcoma",
-"abstract:liposarcoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -197,14 +157,15 @@
 "maxAge": "18 Years",
 "meta": "NCT07961226 · Not yet recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "title:liposarcoma",
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -245,13 +206,14 @@
 "maxAge": "75 Years",
 "meta": "NCT04044768 · Active, not recruiting · Age range: 10 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "title:liposarcoma",
 "condition:liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -274,7 +236,7 @@
 "maxAge": "",
 "meta": "NCT04668300 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
@@ -282,7 +244,8 @@
 "condition:liposarcoma",
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -331,12 +294,13 @@
 "maxAge": "",
 "meta": "NCT05993299 · Completed · Age range: 10 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "title:liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -358,13 +322,14 @@
 "maxAge": "21 Years",
 "meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -392,7 +357,7 @@
 "maxAge": "30 Years",
 "meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
@@ -400,7 +365,8 @@
 "condition:liposarcoma",
 "condition:liposarcoma",
 "condition:liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -422,13 +388,14 @@
 "maxAge": "26 Years",
 "meta": "NCT07148050 · Study recruiting · Age range: 1 Year to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8091",
 "rule": "specific-mention",
 "evidence": [
 "condition:liposarcoma",
 "mesh:Liposarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

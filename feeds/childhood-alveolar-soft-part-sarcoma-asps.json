@@ -1,7 +1,7 @@
 {
 "name": "Childhood Alveolar Soft Part Sarcoma (ASPS)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07297667",
@@ -25,13 +25,14 @@
 "maxAge": "",
 "meta": "NCT07297667 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -68,7 +69,7 @@
 "maxAge": "",
 "meta": "NCT03141684 · Active, not recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
@@ -76,7 +77,8 @@
 "condition:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -97,13 +99,14 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -126,7 +129,7 @@
 "maxAge": "",
 "meta": "NCT06813417 · Completed · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
@@ -134,7 +137,8 @@
 "condition:alveolar soft part sarcoma",
 "condition:ASPS",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -196,14 +200,15 @@
 "maxAge": "30 Years",
 "meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -233,7 +238,7 @@
 "maxAge": "",
 "meta": "NCT05333458 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
@@ -241,52 +246,8 @@
 "condition:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma"
-]
-}
-},
-{
-"id": "pmid:43045990",
-"kind": "paper",
-"title": "Intracranial metastases in sarcoma: a (not so) rare localization, experience of a sarcoma reference center.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43045990/",
-"date": "2026-11-17",
-"pediatricQuery": true,
-"meta": "BMC cancer · 2026 Aug 19",
-"c": {
-"au": [
-"Murtas F",
-"Chiusole B",
-"Buzzaccarini MS",
-"Di Maggio A",
-"Ghirelli A",
-"Librizzi G"
 ],
-"more": true,
-"j": "BMC Cancer",
-"y": "2026 Aug 19",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12885-026-16712-w",
-"pmid": "43045990"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13779626",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8092",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:alveolar soft part sarcoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -309,14 +270,15 @@
 "maxAge": "",
 "meta": "NCT07548177 · Study recruiting · Age range: 14 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "title:alveolar soft part sarcoma",
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -339,7 +301,7 @@
 "maxAge": "",
 "meta": "NCT07104682 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
@@ -347,7 +309,8 @@
 "condition:alveolar soft part sarcoma",
 "condition:ASPS",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -369,13 +332,14 @@
 "maxAge": "25 Years",
 "meta": "NCT06625190 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -456,13 +420,14 @@
 "maxAge": "",
 "meta": "NCT02180867 · Completed · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -486,13 +451,14 @@
 "maxAge": "",
 "meta": "NCT04332874 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8092",
 "rule": "specific-mention",
 "evidence": [
 "condition:alveolar soft part sarcoma",
 "mesh:Sarcoma, Alveolar Soft Part"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

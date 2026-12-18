@@ -1,7 +1,7 @@
 {
 "name": "Stomach (Gastric) Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209136",
@@ -39,16 +39,19 @@
 "Study type not yet indexed by PubMed."
 ]
 },
+"nk": "correction-notice",
+"about": "29512746",
 "oa": "https://doi.org/10.3892/mmr.2026.14102"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -86,13 +89,14 @@
 "oa": "https://doi.org/10.3892/mmr.2026.14105"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -130,15 +134,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "concern-notice",
+"about": "27073571"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -158,12 +165,13 @@
 "maxAge": "",
 "meta": "NCT08003346 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -185,14 +193,15 @@
 "maxAge": "75 Years",
 "meta": "NCT08002436 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -214,12 +223,13 @@
 "maxAge": "85 Years",
 "meta": "NCT07749326 · Study recruiting · Age range: 20 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -242,13 +252,14 @@
 "maxAge": "",
 "meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -270,12 +281,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -308,13 +320,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06710756 · Study recruiting · Age range: 18 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -343,12 +356,13 @@
 "maxAge": "",
 "meta": "NCT06663319 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancers"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -402,12 +416,13 @@
 "maxAge": "100 Years",
 "meta": "NCT05094336 · Completed · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -438,14 +453,15 @@
 "maxAge": "",
 "meta": "NCT03505320 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -480,13 +496,14 @@
 "maxAge": "",
 "meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -526,13 +543,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -554,13 +572,14 @@
 "maxAge": "85 Years",
 "meta": "NCT07467174 · Study recruiting · Age range: 20 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -589,13 +608,14 @@
 "maxAge": "",
 "meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -633,13 +653,14 @@
 "maxAge": "",
 "meta": "NCT07673887 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric adenocarcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -673,12 +694,13 @@
 "maxAge": "",
 "meta": "NCT07069712 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -700,13 +722,14 @@
 "maxAge": "80 Years",
 "meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -760,13 +783,14 @@
 "maxAge": "",
 "meta": "NCT06731478 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -789,12 +813,13 @@
 "maxAge": "",
 "meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -816,13 +841,14 @@
 "maxAge": "",
 "meta": "NCT07991542 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -845,12 +871,13 @@
 "maxAge": "",
 "meta": "NCT07814872 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -872,12 +899,13 @@
 "maxAge": "80 Years",
 "meta": "NCT07687394 · Study recruiting · Age range: 20 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -899,14 +927,15 @@
 "maxAge": "",
 "meta": "NCT07509008 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -946,12 +975,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -990,14 +1020,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1032,13 +1063,14 @@
 "maxAge": "",
 "meta": "NCT07677293 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "condition:gastric adenocarcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1072,12 +1104,13 @@
 "maxAge": "",
 "meta": "NCT07213791 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1117,13 +1150,14 @@
 "maxAge": "130 Years",
 "meta": "NCT05489211 · Study recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1162,16 +1196,19 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "concern-notice",
+"about": "33760194"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1211,60 +1248,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer"
-]
-}
-},
-{
-"id": "pmid:43122039",
-"kind": "paper",
-"title": "Microbiota-Associated Metabolites in Tumor Immunity: Shared Regulatory Modules, Context-Dependent Outcomes, and Therapeutic Translation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122039/",
-"date": "2026-12-02",
-"pediatricQuery": false,
-"meta": "International journal of biological sciences · 2027",
-"c": {
-"au": [
-"Xu Z",
-"Jiang S",
-"Li J",
-"Zhang H",
-"Kang X",
-"Song ZJ"
 ],
-"more": true,
-"j": "Int J Biol Sci",
-"y": "2027",
-"v": "23",
-"i": "1",
-"p": "575-611",
-"doi": "10.7150/ijbs.137918",
-"pmid": "43122039"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13822641",
-"emb": "2027-01-01",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:gastric cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1303,13 +1293,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1350,13 +1341,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1395,14 +1387,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1441,14 +1434,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1488,58 +1482,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancers",
 "title:gastric adenocarcinoma",
 "keyword:gastric adenocarcinoma"
-]
-}
-},
-{
-"id": "pmid:43097943",
-"kind": "paper",
-"title": "Synergistic PEC-FL microfluidic biosensing based on liposome-regulated Co-CQDs and Z-scheme BiVO(4)/Au/ZnIn(2)S(4) for sensitive detection of CA19-9.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43097943/",
-"date": "2026-11-26",
-"pediatricQuery": false,
-"meta": "Biosensors & bioelectronics · 2027 Feb 15",
-"c": {
-"au": [
-"Peng S",
-"Wang H",
-"Yan T",
-"Xu Q",
-"Liu C",
-"Li L"
 ],
-"more": true,
-"j": "Biosens Bioelectron",
-"y": "2027 Feb 15",
-"v": "318",
-"i": "",
-"p": "119462",
-"doi": "10.1016/j.bios.2026.119462",
-"pmid": "43097943"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:gastric cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1577,14 +1528,15 @@
 "oa": "https://doi.org/10.36721/pjps/2026.40.16650.1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1618,14 +1570,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1666,57 +1619,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "keyword:gastric cancer"
-]
-}
-},
-{
-"id": "pmid:43067230",
-"kind": "paper",
-"title": "Validity assessment of RIDAQUICK helicobacter kits for diagnosis of helicobacter pylori infection.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43067230/",
-"date": "2026-11-21",
-"pediatricQuery": false,
-"meta": "Diagnostic microbiology and infectious disease · 2027 Feb",
-"c": {
-"au": [
-"Elhadidy RHH",
-"Shaltout SW",
-"Nabiel AM",
-"Hieza M",
-"Sharaf Eldin N",
-"Farrag NS"
 ],
-"more": true,
-"j": "Diagn Microbiol Infect Dis",
-"y": "2027 Feb",
-"v": "117",
-"i": "2",
-"p": "117765",
-"doi": "10.1016/j.diagmicrobio.2026.117765",
-"pmid": "43067230"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4911",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:gastric cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1754,13 +1664,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
 "mesh:Stomach Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

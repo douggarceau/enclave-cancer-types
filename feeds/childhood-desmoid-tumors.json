@@ -1,7 +1,7 @@
 {
 "name": "Childhood Desmoid Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43196465",
@@ -39,13 +39,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid-type fibromatosis",
 "keyword:desmoid-type fibromatosis"
-]
+],
+"age": "keyword:pediatric"
 }
 },
 {
@@ -86,12 +87,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "keyword:desmoid tumor"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -130,14 +132,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid-type fibromatosis",
 "keyword:aggressive fibromatosis",
 "keyword:desmoid-type fibromatosis"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -175,13 +178,14 @@
 "maxAge": "30 Years",
 "meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid tumors",
 "condition:desmoid fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -268,57 +272,13 @@
 "maxAge": "25 Years",
 "meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "condition:desmoid fibromatosis"
-]
-}
-},
-{
-"id": "pmid:43117445",
-"kind": "paper",
-"title": "A practical guide to diagnosing soft tissue tumors of the extremities on MRI.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43117445/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Insights into imaging · 2026 Dec 1",
-"c": {
-"au": [
-"van Langevelde K",
-"Smithuis FF",
-"Beekman KM",
-"Kox LS",
-"Muylaert DEP",
-"Hemke R"
 ],
-"more": true,
-"j": "Insights Imaging",
-"y": "2026 Dec 1",
-"v": "17",
-"i": "1",
-"p": "",
-"doi": "10.1186/s13244-026-02437-8",
-"pmid": "43117445"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13824075",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9182",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:desmoid-type fibromatosis"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -368,13 +328,14 @@
 "maxAge": "",
 "meta": "NCT04871282 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid tumors",
 "condition:desmoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -414,13 +375,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid-type fibromatosis",
 "keyword:desmoid-type fibromatosis"
-]
+],
+"age": "mesh:Infant, Newborn"
 }
 },
 {
@@ -444,12 +406,13 @@
 "maxAge": "",
 "meta": "NCT05041036 · Available · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "condition:desmoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -514,7 +477,7 @@
 "maxAge": "18 Years",
 "meta": "NCT04195399 · Active, not recruiting · Age range: 12 Months to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
@@ -522,7 +485,8 @@
 "condition:desmoid fibromatosis",
 "condition:desmoid fibromatosis",
 "condition:desmoid fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -545,12 +509,13 @@
 "maxAge": "",
 "meta": "NCT06224283 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -573,13 +538,14 @@
 "maxAge": "",
 "meta": "NCT02867033 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:aggressive fibromatosis",
 "condition:aggressive fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -602,13 +568,14 @@
 "maxAge": "",
 "meta": "NCT07461246 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "condition:desmoid tumor",
 "condition:desmoid-type fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -631,13 +598,14 @@
 "maxAge": "",
 "meta": "NCT06081400 · Study recruiting · Age range: 13 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid tumors",
 "condition:desmoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -660,13 +628,14 @@
 "maxAge": "",
 "meta": "NCT06945887 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9182",
 "rule": "specific-mention",
 "evidence": [
 "title:desmoid fibromatosis",
 "condition:desmoid fibromatosis"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

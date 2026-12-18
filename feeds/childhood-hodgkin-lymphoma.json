@@ -1,7 +1,7 @@
 {
 "name": "Childhood Hodgkin Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43191360",
@@ -39,13 +39,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:childhood"
 }
 },
 {
@@ -124,14 +125,15 @@
 "maxAge": "60 Years",
 "meta": "NCT05675410 · Study recruiting · Age range: 5 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -152,14 +154,15 @@
 "maxAge": "",
 "meta": "NCT07992972 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -182,7 +185,7 @@
 "maxAge": "",
 "meta": "NCT05355051 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -190,7 +193,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -228,7 +232,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -236,7 +240,8 @@
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -276,14 +281,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -322,13 +328,14 @@
 "oa": "https://doi.org/10.1093/jnci/djag437"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:childhood hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:childhood"
 }
 },
 {
@@ -365,13 +372,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "keyword:pediatric"
 }
 },
 {
@@ -412,13 +420,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -458,14 +467,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -488,14 +498,15 @@
 "meta": "NCT07641010 · Not yet recruiting · Age range: 6 Years to 18 Years · Registered condition: Hodgkin Lymphoma",
 "matchedCondition": "Hodgkin Lymphoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -517,7 +528,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07222345 · Study recruiting · Age range: 10 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -525,7 +536,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -573,7 +585,7 @@
 "maxAge": "69 Years",
 "meta": "NCT04685616 · Study recruiting · Age range: 16 Years to 69 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -581,7 +593,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -662,7 +675,7 @@
 "maxAge": "",
 "meta": "NCT03907488 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -670,7 +683,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -748,7 +762,7 @@
 "maxAge": "22 Years",
 "meta": "NCT02166463 · Active, not recruiting · Age range: 2 Years to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -756,7 +770,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -777,7 +792,7 @@
 "maxAge": "75 Years",
 "meta": "NCT07572123 · Not yet recruiting · Age range: 5 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -785,7 +800,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -850,7 +866,7 @@
 "maxAge": "",
 "meta": "NCT01896999 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -858,7 +874,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -898,14 +915,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:childhood hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -941,13 +959,14 @@
 "meta": "NCT02332668 · Study recruiting · Age range: 6 Months to 17 Years · Registered condition: Classical Hodgkin Lymphoma",
 "matchedCondition": "Classical Hodgkin Lymphoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -975,7 +994,7 @@
 "maxAge": "",
 "meta": "NCT06098430 · Study recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -983,7 +1002,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1021,7 +1041,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1029,7 +1049,8 @@
 "keyword:pediatric hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -1068,7 +1089,7 @@
 "oa": "https://doi.org/10.21203/rs.3.rs-7981034/v1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1076,7 +1097,8 @@
 "keyword:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1099,7 +1121,7 @@
 "maxAge": "",
 "meta": "NCT05039073 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1107,7 +1129,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1129,14 +1152,15 @@
 "maxAge": "21 Years",
 "meta": "NCT07551583 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1159,13 +1183,14 @@
 "meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years · Registered condition: Refractory Childhood Hodgkin Lymphoma",
 "matchedCondition": "Refractory Childhood Hodgkin Lymphoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1210,14 +1235,15 @@
 "maxAge": "",
 "meta": "NCT05705531 · Study recruiting · Age range: 7 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1240,7 +1266,7 @@
 "maxAge": "",
 "meta": "NCT07514819 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1248,7 +1274,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1288,7 +1315,7 @@
 "oa": "https://doi.org/10.2139/ssrn.6888879"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1296,7 +1323,8 @@
 "keyword:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1334,14 +1362,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:adolescent"
 }
 },
 {
@@ -1381,7 +1410,7 @@
 "oa": "https://doi.org/10.1080/16078454.2026.2700811"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1389,7 +1418,8 @@
 "keyword:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1449,13 +1479,14 @@
 "meta": "NCT01790152 · Study recruiting · Age range: check registry · Registered condition: Hodgkin Lymphoma in Remission",
 "matchedCondition": "Hodgkin Lymphoma in Remission",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1495,14 +1526,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1524,7 +1556,7 @@
 "maxAge": "18 Years",
 "meta": "NCT05481437 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1532,7 +1564,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1554,13 +1587,14 @@
 "maxAge": "35 Years",
 "meta": "NCT06563245 · Study recruiting · Age range: 2 Years to 35 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1582,13 +1616,14 @@
 "maxAge": "18 Years",
 "meta": "NCT05407480 · Study recruiting · Age range: 0 Months to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1629,14 +1664,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1659,14 +1695,15 @@
 "maxAge": "",
 "meta": "NCT07356882 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1688,7 +1725,7 @@
 "maxAge": "18 Years",
 "meta": "NCT06931613 · Enrolling by invitation · Age range: 2 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1696,7 +1733,8 @@
 "condition:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1718,14 +1756,15 @@
 "maxAge": "18 Years",
 "meta": "NCT03500133 · Study recruiting · Age range: 2 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric hodgkin lymphoma",
 "condition:pediatric hodgkin disease",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1748,7 +1787,7 @@
 "maxAge": "90 Years",
 "meta": "NCT05595447 · Study recruiting · Age range: 15 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
@@ -1756,7 +1795,8 @@
 "condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "condition:hodgkin disease"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

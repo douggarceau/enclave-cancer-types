@@ -1,7 +1,7 @@
 {
 "name": "Hemolytic Disease of the Newborn",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43151152",
@@ -37,13 +37,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hemolytic disease of the fetus and newborn",
 "keyword:hemolytic disease of the fetus and newborn"
-]
+],
+"age": "title:newborn"
 }
 },
 {
@@ -84,12 +85,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "mesh:Infant, Newborn"
 }
 },
 {
@@ -129,14 +131,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hemolytic disease of the fetus and newborn",
 "keyword:hemolytic disease of the fetus and newborn",
 "keyword:hdfn"
-]
+],
+"age": "title:newborn"
 }
 },
 {
@@ -159,60 +162,15 @@
 "maxAge": "",
 "meta": "NCT07972419 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "title:hdfn",
 "condition:hemolytic disease of the fetus and newborn",
 "condition:hdfn"
-]
-}
-},
-{
-"id": "pmid:43072609",
-"kind": "paper",
-"title": "RhD-positive low-titer O whole blood in persons of childbearing potential: known risk, unproven benefit, and the case for restraint.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43072609/",
-"date": "2026-11-23",
-"pediatricQuery": true,
-"meta": "American journal of obstetrics & gynecology MFM · 2026 Nov 23",
-"c": {
-"au": [
-"Yates SG",
-"Scheid LM",
-"Patel S",
-"Burner JD",
-"DeSimone N",
-"Pacheco LD"
 ],
-"more": false,
-"j": "Am J Obstet Gynecol MFM",
-"y": "2026 Nov 23",
-"v": "9",
-"i": "1",
-"p": "102227",
-"doi": "10.1016/j.ajogmf.2026.102227",
-"pmid": "43072609"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C101304",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:hemolytic disease of the fetus and newborn"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -235,14 +193,15 @@
 "maxAge": "",
 "meta": "NCT07885592 · Study recruiting · Age range: 20 Weeks or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "condition:hemolytic disease of the newborn",
 "condition:erythroblastosis fetalis",
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -261,12 +220,13 @@
 "maxAge": "30 Days",
 "meta": "NCT07188298 · Not yet recruiting · Age range: 1 Day to 30 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -287,12 +247,13 @@
 "maxAge": "14 Days",
 "meta": "NCT04218318 · Study recruiting · Age range: 1 Hour to 14 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -311,13 +272,14 @@
 "maxAge": "3 Days",
 "meta": "NCT05617612 · Status unknown · Age range: 1 Day to 3 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "condition:hemolytic disease of the newborn",
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -338,12 +300,13 @@
 "maxAge": "28 Days",
 "meta": "NCT00917007 · Withdrawn · Age range: up to 28 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -364,7 +327,7 @@
 "maxAge": "2 Years",
 "meta": "NCT03104426 · Status unknown · Age range: up to 2 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
@@ -372,7 +335,8 @@
 "condition:erythroblastosis fetalis",
 "condition:erythroblastosis fetalis",
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -395,12 +359,13 @@
 "maxAge": "",
 "meta": "NCT00295516 · Completed · Age range: 0 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -422,12 +387,13 @@
 "maxAge": "24 Hours",
 "meta": "NCT00004381 · Completed · Age range: 0 Years to 24 Hours",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C101304",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Erythroblastosis, Fetal"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

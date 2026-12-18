@@ -1,7 +1,7 @@
 {
 "name": "Pancreatic Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT08003398",
@@ -22,13 +22,14 @@
 "maxAge": "",
 "meta": "NCT08003398 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic ductal adenocarcinoma",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -51,14 +52,16 @@
 "maxAge": "",
 "meta": "NCT07963059 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic ductal adenocarcinoma",
 "condition:pancreatic ductal adenocarcinoma",
+"condition:PDAC",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -81,12 +84,13 @@
 "maxAge": "",
 "meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -111,15 +115,16 @@
 "maxAge": "",
 "meta": "NCT07491445 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "condition:pancreatic cancer",
 "condition:pancreatic ductal adenocarcinoma",
-"condition:pancreatic ductal adenocarcinoma"
-]
+"condition:PDAC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -148,12 +153,13 @@
 "maxAge": "",
 "meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -175,12 +181,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -236,13 +243,14 @@
 "maxAge": "",
 "meta": "NCT04858334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "condition:pancreatic carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -312,15 +320,16 @@
 "maxAge": "",
 "meta": "NCT07562152 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "condition:pancreatic cancer",
 "condition:pancreatic ductal adenocarcinoma",
-"condition:pancreatic ductal adenocarcinoma"
-]
+"condition:PDAC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -354,14 +363,16 @@
 "maxAge": "",
 "meta": "NCT07349537 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic ductal adenocarcinoma",
+"condition:PDAC",
 "condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -383,7 +394,7 @@
 "maxAge": "",
 "meta": "NCT07124611 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
@@ -391,7 +402,8 @@
 "condition:pancreatic ductal adenocarcinoma",
 "condition:pancreatic cancer",
 "condition:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -414,14 +426,15 @@
 "maxAge": "",
 "meta": "NCT06094140 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -448,15 +461,16 @@
 "maxAge": "",
 "meta": "NCT07805954 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "condition:pancreatic cancer",
 "condition:pancreatic ductal adenocarcinoma",
-"condition:pancreatic ductal adenocarcinoma"
-]
+"condition:PDAC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -501,15 +515,16 @@
 "maxAge": "",
 "meta": "NCT07621718 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "condition:pancreatic cancer",
 "condition:pancreatic ductal adenocarcinoma",
-"condition:pancreatic ductal adenocarcinoma"
-]
+"condition:PDAC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -558,12 +573,13 @@
 "maxAge": "",
 "meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -585,13 +601,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07132541 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreas cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -614,7 +631,7 @@
 "maxAge": "",
 "meta": "NCT06423326 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
@@ -622,7 +639,8 @@
 "condition:pancreatic ductal adenocarcinoma",
 "condition:pancreatic cancer",
 "condition:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -653,12 +671,13 @@
 "maxAge": "130 Years",
 "meta": "NCT05417594 · Study recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -683,13 +702,14 @@
 "maxAge": "",
 "meta": "NCT04503265 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -713,13 +733,14 @@
 "maxAge": "",
 "meta": "NCT03334708 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -742,13 +763,14 @@
 "maxAge": "",
 "meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreas cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -770,13 +792,14 @@
 "maxAge": "72 Years",
 "meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -812,13 +835,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -854,14 +878,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic ductal adenocarcinoma",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -897,59 +922,17 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer"
-]
-}
-},
-{
-"id": "pmid:43170149",
-"kind": "paper",
-"title": "Immunotherapy and nanobiotechnology: A dual‑pronged strategy for gastrointestinal tumors (Review).",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170149/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Oncology reports · 2027 Feb",
-"c": {
-"au": [
-"Qiu M",
-"Wang Y",
-"Wu S"
 ],
-"more": false,
-"j": "Oncol Rep",
-"y": "2027 Feb",
-"v": "57",
-"i": "2",
-"p": "",
-"doi": "10.3892/or.2026.9235",
-"pmid": "43170149"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13871415",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C207229",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pancreatic cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -989,12 +972,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1032,12 +1016,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1077,13 +1062,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1122,16 +1108,19 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "concern-notice",
+"about": "26782786"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1172,58 +1161,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43107379",
-"kind": "paper",
-"title": "Magnetic Resonance Signature Matching With Adaptive Motion Learning for Real-Time 3-Dimensional Magnetic Resonance Imaging Robust to Respiratory Motion Drifts on a 1.5 T Magnetic Resonance-Linac.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43107379/",
-"date": "2026-11-29",
-"pediatricQuery": false,
-"meta": "Advances in radiation oncology · 2027 Feb",
-"c": {
-"au": [
-"Pramanik A",
-"Siddiq SS",
-"Murray V",
-"Wu C",
-"Otazo R"
 ],
-"more": false,
-"j": "Adv Radiat Oncol",
-"y": "2027 Feb",
-"v": "12",
-"i": "2",
-"p": "102233",
-"doi": "10.1016/j.adro.2026.102233",
-"pmid": "43107379"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13815765",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C207229",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pancreatic cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1262,63 +1208,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "concern-notice"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic carcinoma"
-]
-}
-},
-{
-"id": "pmid:43068731",
-"kind": "paper",
-"title": "β-hydroxybutyrate and cancer: an update on conflicting roles and therapeutic targeting.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068731/",
-"date": "2026-11-22",
-"pediatricQuery": false,
-"meta": "Biochemical pharmacology · 2027 Jan",
-"c": {
-"au": [
-"Wu S",
-"Xie A",
-"Zhang M",
-"Wang J",
-"Zeng W",
-"Zhang Y"
 ],
-"more": true,
-"j": "Biochem Pharmacol",
-"y": "2027 Jan",
-"v": "255",
-"i": "",
-"p": "118685",
-"doi": "10.1016/j.bcp.2026.118685",
-"pmid": "43068731"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1016/j.bcp.2026.118685"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C207229",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pancreatic cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1357,14 +1258,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic ductal adenocarcinoma",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1403,61 +1305,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43051355",
-"kind": "paper",
-"title": "Small molecule inhibitors targeting METTL3 in cancer: Preclinical and clinical advances, combination strategies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43051355/",
-"date": "2026-11-18",
-"pediatricQuery": false,
-"meta": "European journal of pharmacology · 2027 Jan 10",
-"c": {
-"au": [
-"Ren Q",
-"Sun H",
-"Ji L",
-"Jia X",
-"Ding L",
-"Hao S"
 ],
-"more": true,
-"j": "Eur J Pharmacol",
-"y": "2027 Jan 10",
-"v": "1040",
-"i": "",
-"p": "179504",
-"doi": "10.1016/j.ejphar.2026.179504",
-"pmid": "43051355"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1016/j.ejphar.2026.179504"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C207229",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pancreatic cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1496,13 +1352,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1541,15 +1398,16 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer",
 "keyword:pancreatic ductal adenocarcinoma",
-"mesh:Pancreatic Neoplasms"
-]
+"keyword:PDAC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

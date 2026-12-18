@@ -1,7 +1,7 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209140",
@@ -40,13 +40,14 @@
 "oa": "https://doi.org/10.3892/mmr.2026.14099"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "keyword:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -85,12 +86,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -112,12 +114,13 @@
 "maxAge": "",
 "meta": "NCT08003788 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -141,13 +144,14 @@
 "maxAge": "",
 "meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:oral cavity cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -198,100 +202,13 @@
 "maxAge": "",
 "meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43206898",
-"kind": "paper",
-"title": "Assessment of the effect of tumor thickness on lymph node metastases in squamous cell carcinoma of the tongue.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43206898/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "BMC oral health · 2026 Dec 14",
-"c": {
-"au": [
-"Shawky M",
-"Atef M",
-"Elbeialy RR",
-"Zedan MH"
 ],
-"more": false,
-"j": "BMC Oral Health",
-"y": "2026 Dec 14",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12903-026-10267-9",
-"pmid": "43206898"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1186/s12903-026-10267-9"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
-}
-},
-{
-"id": "pmid:43206266",
-"kind": "paper",
-"title": "Exploring the concept of superficial oral tongue carcinoma: local recurrence risk and implications for surgical management.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43206266/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "International journal of oral and maxillofacial surgery · 2026 Dec 17",
-"c": {
-"au": [
-"Obayashi F",
-"Ito N",
-"Morishita K",
-"Kataoka N",
-"Ando T",
-"Yanamoto S"
-],
-"more": false,
-"j": "Int J Oral Maxillofac Surg",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.ijom.2026.12.012",
-"pmid": "43206266"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.ijom.2026.12.012"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -332,13 +249,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "keyword:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -377,12 +295,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -422,13 +341,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -463,12 +383,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "keyword:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -506,13 +427,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cavity cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -534,12 +456,13 @@
 "maxAge": "",
 "meta": "NCT05970471 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -578,12 +501,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -623,57 +547,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cavity cancer",
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43184047",
-"kind": "paper",
-"title": "Clinical Evaluation of Disposable Skin Staplers for Wound Closure in Maxillofacial Defect Repair and Reconstruction.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184047/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "The Journal of craniofacial surgery · 2026 Dec 14",
-"c": {
-"au": [
-"Zhang ZR",
-"Wu P",
-"Li H",
-"Li YM",
-"He Y",
-"Lu RJ"
 ],
-"more": false,
-"j": "J Craniofac Surg",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/SCS.0000000000013639",
-"pmid": "43184047"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -695,7 +576,7 @@
 "maxAge": "",
 "meta": "NCT07990983 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
@@ -703,7 +584,8 @@
 "condition:oral cancer",
 "condition:oral cavity cancer",
 "condition:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -723,13 +605,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07990918 · Not yet recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:oral cavity carcinoma",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -776,59 +659,15 @@
 "maxAge": "",
 "meta": "NCT07195734 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:oral cavity cancer",
 "condition:oral cavity cancer",
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43170133",
-"kind": "paper",
-"title": "Discovery of Danthron as a potent p53 activator for the treatment of head and neck cancers.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170133/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "International journal of oncology · 2027 Jan",
-"c": {
-"au": [
-"Xu A",
-"Zhu Y",
-"Zhang Z",
-"Li H",
-"Liu W",
-"Ma S"
 ],
-"more": true,
-"j": "Int J Oncol",
-"y": "2027 Jan",
-"v": "70",
-"i": "1",
-"p": "",
-"doi": "10.3892/ijo.2026.5971",
-"pmid": "43170133"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.3892/ijo.2026.5971"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -868,13 +707,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "keyword:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -896,13 +736,14 @@
 "maxAge": "100 Years",
 "meta": "NCT05837221 · Study recruiting · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -924,57 +765,13 @@
 "maxAge": "",
 "meta": "NCT06915454 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43135196",
-"kind": "paper",
-"title": "Impact of sex differences on metronomic chemotherapy efficacy in oral squamous cell carcinoma patients.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43135196/",
-"date": "2026-12-04",
-"pediatricQuery": false,
-"meta": "Molecular therapy. Oncology · 2026 Dec 17",
-"c": {
-"au": [
-"Kina S",
-"Miyamoto S",
-"Kina-Tanada M",
-"Ogawa M",
-"Arasaki A",
-"Yokoo S"
 ],
-"more": false,
-"j": "Mol Ther Oncol",
-"y": "2026 Dec 17",
-"v": "34",
-"i": "4",
-"p": "201380",
-"doi": "10.1016/j.omton.2026.201380",
-"pmid": "43135196"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13832413",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1003,56 +800,13 @@
 "maxAge": "",
 "meta": "NCT06980038 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43124951",
-"kind": "paper",
-"title": "Proteomics-Guided Aptamer Discovery for Molecular Recognition of Tenascin C in Tongue Squamous Cell Carcinoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43124951/",
-"date": "2026-12-02",
-"pediatricQuery": false,
-"meta": "Analytical chemistry · 2026 Dec 15",
-"c": {
-"au": [
-"Du K",
-"Peng Z",
-"Zhang N",
-"Tang Y",
-"Hou P",
-"Yu J"
 ],
-"more": true,
-"j": "Anal Chem",
-"y": "2026 Dec 15",
-"v": "98",
-"i": "49",
-"p": "35641-35651",
-"doi": "10.1021/acs.analchem.6c05337",
-"pmid": "43124951"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8990",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:oral cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1091,13 +845,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "keyword:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1134,14 +889,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "keyword:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1171,12 +927,13 @@
 "maxAge": "",
 "meta": "NCT04198766 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1215,12 +972,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "keyword:oral cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1242,13 +1000,14 @@
 "maxAge": "",
 "meta": "NCT07518485 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:oral cavity cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1270,13 +1029,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07827872 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
+"condition:OSCC",
 "condition:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1298,12 +1059,13 @@
 "maxAge": "",
 "meta": "NCT06736379 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1353,12 +1115,13 @@
 "maxAge": "",
 "meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1392,13 +1155,14 @@
 "maxAge": "130 Years",
 "meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "condition:mouth cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1420,12 +1184,13 @@
 "maxAge": "",
 "meta": "NCT07783581 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cavity cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1447,14 +1212,15 @@
 "maxAge": "",
 "meta": "NCT06550050 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
 "condition:oral cancer",
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1483,12 +1249,13 @@
 "maxAge": "",
 "meta": "NCT05172245 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8990",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Mouth Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

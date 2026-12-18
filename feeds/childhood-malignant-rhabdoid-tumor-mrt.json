@@ -1,54 +1,8 @@
 {
 "name": "Childhood Malignant Rhabdoid Tumor (MRT)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43151023",
-"kind": "paper",
-"title": "Applications, technical progress, and clinical outcomes of indocyanine green-guided near-infrared fluorescence in pediatric urological surgery: a comprehensive review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43151023/",
-"date": "2026-12-08",
-"pediatricQuery": true,
-"meta": "Frontiers in pediatrics · 2026",
-"c": {
-"au": [
-"Wang Z",
-"Fang Z",
-"Dai S",
-"Yan X",
-"Zhang L"
-],
-"more": false,
-"j": "Front Pediatr",
-"y": "2026",
-"v": "14",
-"i": "",
-"p": "2035717",
-"doi": "10.3389/fped.2026.2035717",
-"pmid": "43151023"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13841422",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C6586",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:malignant rhabdoid tumor"
-]
-}
-},
 {
 "id": "pmid:43119970",
 "kind": "paper",
@@ -86,12 +40,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6586",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant rhabdoid tumor"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -131,14 +86,15 @@
 "oa": "https://doi.org/10.1002/1545-5017.70854"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6586",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant rhabdoid tumors",
 "keyword:malignant rhabdoid tumor",
 "keyword:rhabdoid tumor of the kidney"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -160,12 +116,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C6586",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant rhabdoid tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

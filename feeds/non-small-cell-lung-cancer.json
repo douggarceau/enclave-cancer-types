@@ -1,7 +1,7 @@
 {
 "name": "Non-Small Cell Lung Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT08003970",
@@ -22,14 +22,16 @@
 "maxAge": "75 Years",
 "meta": "NCT08003970 · Not yet recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "condition:nsclc",
 "condition:non-small cell lung cancer",
+"condition:NSCLC",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -52,14 +54,16 @@
 "maxAge": "",
 "meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "condition:nsclc",
 "condition:non-small cell lung cancer",
+"condition:NSCLC",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -115,14 +119,15 @@
 "maxAge": "",
 "meta": "NCT07680790 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -165,14 +170,15 @@
 "maxAge": "",
 "meta": "NCT07659782 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -217,7 +223,7 @@
 "maxAge": "",
 "meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
@@ -225,7 +231,8 @@
 "title:nsclc",
 "condition:lung non-small cell carcinoma",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -264,12 +271,13 @@
 "maxAge": "",
 "meta": "NCT07286149 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -298,14 +306,16 @@
 "maxAge": "",
 "meta": "NCT07230691 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "title:nsclc",
+"title:NSCLC",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -334,12 +344,13 @@
 "maxAge": "",
 "meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -365,13 +376,14 @@
 "maxAge": "",
 "meta": "NCT07227025 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -465,15 +477,16 @@
 "maxAge": "",
 "meta": "NCT07185997 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:nsclc",
-"condition:non-small-cell lung cancer",
+"title:NSCLC",
 "condition:non-small-cell lung cancer",
 "condition:non-small-cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -560,7 +573,7 @@
 "maxAge": "",
 "meta": "NCT07100080 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
@@ -568,7 +581,8 @@
 "title:egfr-mutated non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -726,13 +740,14 @@
 "maxAge": "",
 "meta": "NCT07063745 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -903,13 +918,14 @@
 "maxAge": "",
 "meta": "NCT06875310 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -953,14 +969,16 @@
 "maxAge": "",
 "meta": "NCT06667908 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "title:nsclc",
+"title:NSCLC",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1034,13 +1052,15 @@
 "maxAge": "",
 "meta": "NCT06627647 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:nsclc",
+"title:NSCLC",
 "condition:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1070,13 +1090,14 @@
 "maxAge": "",
 "meta": "NCT06116786 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1131,12 +1152,13 @@
 "maxAge": "",
 "meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "condition:lung non-small cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1177,13 +1199,14 @@
 "maxAge": "",
 "meta": "NCT05498428 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1234,14 +1257,15 @@
 "maxAge": "",
 "meta": "NCT05388669 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1263,15 +1287,16 @@
 "maxAge": "",
 "meta": "NCT05361564 · Completed · Age range: 20 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "title:nsclc",
-"condition:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-]
+"title:NSCLC",
+"condition:non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1318,14 +1343,15 @@
 "maxAge": "95 Years",
 "meta": "NCT05061550 · Study recruiting · Age range: 18 Years to 95 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1392,14 +1418,15 @@
 "maxAge": "",
 "meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:lung non-small cell carcinoma",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1457,12 +1484,13 @@
 "maxAge": "",
 "meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1505,14 +1533,15 @@
 "maxAge": "",
 "meta": "NCT02609776 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small-cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1548,13 +1577,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "keyword:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1593,103 +1623,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "keyword:non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43193296",
-"kind": "paper",
-"title": "Development of Liquid Chromatography Tandem Mass Spectrometry Assay for Measuring Sunvozertinib in Human Plasma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43193296/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Biomedical chromatography : BMC · 2027 Jan",
-"c": {
-"au": [
-"Liu Y",
-"Zhou L",
-"Zhang X",
-"Zhang S",
-"Chen J"
 ],
-"more": false,
-"j": "Biomed Chromatogr",
-"y": "2027 Jan",
-"v": "41",
-"i": "1",
-"p": "",
-"doi": "10.1002/bmc.70690",
-"pmid": "43193296"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2926",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43170154",
-"kind": "paper",
-"title": "Emerging insights into TRIM35 as a novel target for cancer therapy: Proliferation, metabolism and immune modulation (Review).",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170154/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Oncology reports · 2027 Feb",
-"c": {
-"au": [
-"Li P",
-"Li F",
-"Zhao J",
-"Wu H",
-"Yuan X",
-"Yan Y"
-],
-"more": true,
-"j": "Oncol Rep",
-"y": "2027 Feb",
-"v": "57",
-"i": "2",
-"p": "",
-"doi": "10.3892/or.2026.9239",
-"pmid": "43170154"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.3892/or.2026.9239"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2926",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-small cell lung cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1729,14 +1670,16 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:nsclc",
+"title:NSCLC",
 "keyword:non-small cell lung cancer",
 "keyword:nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1776,12 +1719,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1821,12 +1765,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1866,12 +1811,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1910,13 +1856,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1955,14 +1902,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "keyword:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2001,13 +1949,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2046,12 +1995,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2090,12 +2040,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2132,59 +2083,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43051355",
-"kind": "paper",
-"title": "Small molecule inhibitors targeting METTL3 in cancer: Preclinical and clinical advances, combination strategies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43051355/",
-"date": "2026-11-18",
-"pediatricQuery": false,
-"meta": "European journal of pharmacology · 2027 Jan 10",
-"c": {
-"au": [
-"Ren Q",
-"Sun H",
-"Ji L",
-"Jia X",
-"Ding L",
-"Hao S"
 ],
-"more": true,
-"j": "Eur J Pharmacol",
-"y": "2027 Jan 10",
-"v": "1040",
-"i": "",
-"p": "179504",
-"doi": "10.1016/j.ejphar.2026.179504",
-"pmid": "43051355"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1016/j.ejphar.2026.179504"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2926",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-small cell lung cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2223,14 +2128,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2926",
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
 "keyword:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

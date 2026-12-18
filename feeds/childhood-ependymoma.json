@@ -1,7 +1,7 @@
 {
 "name": "Childhood Ependymoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT08002969",
@@ -23,59 +23,15 @@
 "maxAge": "",
 "meta": "NCT08002969 · Not yet recruiting · Age range: 4 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
-}
-},
-{
-"id": "pmid:43194511",
-"kind": "paper",
-"title": "The family of CNS-BCOR tumors comprises two molecularly related but clinically distinct tumor types: BCOR-ITD and BCOR-FUS.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194511/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Neuro-oncology · 2026 Dec 15",
-"c": {
-"au": [
-"Gojo J",
-"Federico A",
-"Bruckner K",
-"Bernaudo F",
-"Geisemeyer N",
-"Schmitt-Hoffner F"
 ],
-"more": true,
-"j": "Neuro Oncol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/neuonc/noag320",
-"pmid": "43194511"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/neuonc/noag320"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ependymoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -136,12 +92,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -163,13 +120,14 @@
 "maxAge": "21 Years",
 "meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -191,14 +149,15 @@
 "maxAge": "21 Years",
 "meta": "NCT02125786 · Active, not recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -238,12 +197,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric ependymoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -265,7 +225,7 @@
 "maxAge": "21 Years",
 "meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
@@ -273,7 +233,8 @@
 "condition:ependymoma",
 "condition:childhood ependymoma",
 "condition:ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -295,13 +256,14 @@
 "maxAge": "21 Years",
 "meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -331,12 +293,13 @@
 "maxAge": "39 Years",
 "meta": "NCT07226453 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -359,12 +322,13 @@
 "maxAge": "75 Years",
 "meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -386,57 +350,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
-}
-},
-{
-"id": "pmid:43129422",
-"kind": "paper",
-"title": "Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43129422/",
-"date": "2026-12-03",
-"pediatricQuery": true,
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Del Baldo G",
-"Carai A",
-"Mastronuzzi A"
 ],
-"more": false,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1980506",
-"doi": "10.3389/fimmu.2026.1980506",
-"pmid": "43129422"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13824775",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ependymoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -458,13 +379,14 @@
 "maxAge": "21 Years",
 "meta": "NCT07390539 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -486,13 +408,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06779487 · Study recruiting · Age range: 5 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -532,58 +455,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "keyword:ependymoma"
-]
-}
-},
-{
-"id": "pmid:43114525",
-"kind": "paper",
-"title": "Nanopore-based liquid biopsy analysis enables preoperative tumor classification in pediatric brain tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43114525/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Acta neuropathologica communications · 2026 Aug 1",
-"c": {
-"au": [
-"Stepien N",
-"Al Tukmachi D",
-"Balura M",
-"Pokorna P",
-"Bruckner K",
-"Laemmerer A"
 ],
-"more": true,
-"j": "Acta Neuropathol Commun",
-"y": "2026 Aug 1",
-"v": "14",
-"i": "1",
-"p": "",
-"doi": "10.1186/s40478-026-02395-8",
-"pmid": "43114525"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13822119",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8578",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ependymoma"
-]
+"age": "abstract:pediatric"
 }
 },
 {
@@ -623,14 +502,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymomas",
 "keyword:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -668,12 +548,13 @@
 "oa": "https://doi.org/10.1016/j.canrad.2026.104932"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -712,14 +593,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "keyword:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -760,14 +642,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "keyword:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -803,13 +686,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "keyword:ependymoma"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -833,12 +717,13 @@
 "maxAge": "22 Years",
 "meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -860,13 +745,14 @@
 "maxAge": "39 Years",
 "meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -888,14 +774,15 @@
 "maxAge": "25 Years",
 "meta": "NCT06485908 · Study recruiting · Age range: 4 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -922,13 +809,14 @@
 "maxAge": "",
 "meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -950,7 +838,7 @@
 "maxAge": "22 Years",
 "meta": "NCT03750513 · Study recruiting · Age range: up to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
@@ -958,7 +846,8 @@
 "condition:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -980,13 +869,14 @@
 "maxAge": "25 Years",
 "meta": "NCT05106296 · Study recruiting · Age range: 3 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1008,13 +898,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06193759 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1044,14 +935,15 @@
 "maxAge": "19 Years",
 "meta": "NCT01356290 · Study recruiting · Age range: up to 19 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1073,14 +965,15 @@
 "maxAge": "21 Years",
 "meta": "NCT07061626 · Study recruiting · Age range: 6 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "title:ependymoma",
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1102,12 +995,13 @@
 "maxAge": "25 Years",
 "meta": "NCT07664176 · Study recruiting · Age range: 3 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1129,12 +1023,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1161,7 +1056,7 @@
 "maxAge": "39 Years",
 "meta": "NCT05057702 · Study recruiting · Age range: 12 Months to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
@@ -1169,7 +1064,8 @@
 "condition:ependymoma",
 "condition:ependymoma",
 "condition:ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1197,13 +1093,14 @@
 "maxAge": "21 Years",
 "meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1226,12 +1123,13 @@
 "maxAge": "",
 "meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1253,13 +1151,14 @@
 "maxAge": "25 Years",
 "meta": "NCT07424092 · Study recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8578",
 "rule": "specific-mention",
 "evidence": [
 "condition:ependymoma",
 "mesh:Ependymoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Thalassemia",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06421636",
@@ -39,13 +39,14 @@
 "maxAge": "65 Years",
 "meta": "NCT06421636 · Terminated · Age range: 18 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -68,13 +69,14 @@
 "maxAge": "35 Years",
 "meta": "NCT06280378 · Study recruiting · Age range: 3 Years to 35 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -112,13 +114,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -154,61 +157,15 @@
 "maxAge": "65 Years",
 "meta": "NCT04987489 · Completed · Age range: 12 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "mesh:Thalassemia"
-]
-}
-},
-{
-"id": "pmid:43198604",
-"kind": "paper",
-"title": "Benefits and Safety of Using Prenatal Multiple Micronutrient Supplements (MMS) in Selected Health Conditions during Pregnancy: A Narrative Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43198604/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Nutrition reviews · 2026 Dec 16",
-"c": {
-"au": [
-"Gomes F",
-"Abioye I",
-"Agustina R",
-"Andang'o PEA",
-"Asare EV",
-"Askari S"
 ],
-"more": true,
-"j": "Nutr Rev",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/nutrit/nuag176",
-"pmid": "43198604"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C35069",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thalassemia",
-"abstract:thalassemia",
-"abstract:thalassemia",
-"abstract:thalassemia"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -246,58 +203,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thalassemia"
-]
-}
-},
-{
-"id": "pmid:43194118",
-"kind": "paper",
-"title": "MARCO restrains TLR4-NF-κB-mediated macrophage inflammation to maintain erythropoietic niche homeostasis during development and in erythroid disorders.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194118/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Journal of hematology & oncology · 2026 Dec 15",
-"c": {
-"au": [
-"Zuo S",
-"Huang H",
-"Xu L",
-"Li X",
-"Sun H",
-"Zhang B"
 ],
-"more": true,
-"j": "J Hematol Oncol",
-"y": "2026 Dec 15",
-"v": "19",
-"i": "1",
-"p": "",
-"doi": "10.1186/s13045-026-01877-5",
-"pmid": "43194118"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13875996",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C35069",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thalassemia",
-"abstract:thalassemia"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -336,12 +248,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -380,13 +293,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -424,13 +338,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -449,14 +364,15 @@
 "maxAge": "17 Years",
 "meta": "NCT07995260 · Not yet recruiting · Age range: 0 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -496,12 +412,13 @@
 "oa": "https://doi.org/10.1038/s41591-026-04801-z"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -540,13 +457,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -586,12 +504,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -630,55 +549,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "mesh:Thalassemia"
-]
-}
-},
-{
-"id": "pmid:43171222",
-"kind": "paper",
-"title": "Laboratory testing in methemoglobinemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171222/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
-"c": {
-"au": [
-"Herrick JL"
 ],
-"more": false,
-"j": "Hematology Am Soc Hematol Educ Program",
-"y": "2026 Dec 11",
-"v": "2026",
-"i": "1",
-"p": "250-259",
-"doi": "10.1182/hematology.2026000790",
-"pmid": "43171222"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13852826",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C35069",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thalassemia"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -720,12 +598,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -764,13 +643,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "mesh:Thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -792,13 +672,14 @@
 "maxAge": "",
 "meta": "NCT05693909 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -832,13 +713,14 @@
 "maxAge": "17 Years",
 "meta": "NCT04143724 · Study recruiting · Age range: 6 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -860,12 +742,13 @@
 "maxAge": "70 Years",
 "meta": "NCT03937817 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -888,7 +771,7 @@
 "maxAge": "",
 "meta": "NCT07974902 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
@@ -896,7 +779,8 @@
 "condition:thalassemia",
 "condition:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -919,12 +803,13 @@
 "maxAge": "65 Years",
 "meta": "NCT07599176 · Study recruiting · Age range: 4 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -949,14 +834,15 @@
 "maxAge": "17 Years",
 "meta": "NCT07506863 · Study recruiting · Age range: 1 Year to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -987,58 +873,14 @@
 "maxAge": "",
 "meta": "NCT05777993 · Enrolling by invitation · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia",
 "mesh:Thalassemia"
-]
-}
-},
-{
-"id": "pmid:43084925",
-"kind": "paper",
-"title": "Dilatative versus steno-occlusive intracranial arteriopathies in patients with sickle cell disease: A retrospective study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43084925/",
-"date": "2026-11-25",
-"pediatricQuery": false,
-"meta": "Blood cells, molecules & diseases · 2027 Feb",
-"c": {
-"au": [
-"Anthes VB",
-"Hendriks EJ",
-"Kuo KHM",
-"Agid N",
-"O'Cearbhaill RM",
-"Sriranjan N"
 ],
-"more": true,
-"j": "Blood Cells Mol Dis",
-"y": "2027 Feb",
-"v": "122",
-"i": "",
-"p": "103052",
-"doi": "10.1016/j.bcmd.2026.103052",
-"pmid": "43084925"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-},
-"oa": "https://doi.org/10.2139/ssrn.7305613"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C35069",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thalassemia"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1059,14 +901,15 @@
 "maxAge": "12 Years",
 "meta": "NCT07955090 · Study recruiting · Age range: 8 Years to 12 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "mesh:Thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1088,14 +931,15 @@
 "maxAge": "",
 "meta": "NCT07579949 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "mesh:Thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1118,12 +962,13 @@
 "maxAge": "",
 "meta": "NCT07206095 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1144,13 +989,14 @@
 "maxAge": "14 Years",
 "meta": "NCT05991336 · Study recruiting · Age range: 3 Years to 14 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1175,14 +1021,15 @@
 "maxAge": "17 Years",
 "meta": "NCT07517133 · Study recruiting · Age range: 1 Year to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1203,12 +1050,13 @@
 "maxAge": "17 Years",
 "meta": "NCT06479616 · Study recruiting · Age range: 3 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1230,12 +1078,13 @@
 "maxAge": "30 Years",
 "meta": "NCT04099966 · Study recruiting · Age range: 1 Day to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1256,7 +1105,7 @@
 "maxAge": "15 Years",
 "meta": "NCT07884773 · Study recruiting · Age range: 5 Years to 15 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
@@ -1264,7 +1113,8 @@
 "condition:thalassemia",
 "condition:thalassemia",
 "mesh:Thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1286,12 +1136,13 @@
 "maxAge": "",
 "meta": "NCT07207577 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C35069",
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

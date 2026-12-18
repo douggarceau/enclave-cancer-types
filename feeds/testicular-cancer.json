@@ -1,7 +1,7 @@
 {
 "name": "Testicular Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43198475",
@@ -40,12 +40,13 @@
 "oa": "https://doi.org/10.1016/j.canep.2026.103311"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -84,57 +85,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer"
-]
-}
-},
-{
-"id": "pmid:43186776",
-"kind": "paper",
-"title": "Infertility and subsequent negative health outcomes in men: a systematic umbrella review with meta-analysis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186776/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Human reproduction update · 2026 Dec 15",
-"c": {
-"au": [
-"Marozzi J",
-"Li W",
-"Venetis C",
-"Hanly M",
-"O'Bryan MK",
-"Chambers GM"
 ],
-"more": false,
-"j": "Hum Reprod Update",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/humupd/dmag037",
-"pmid": "43186776"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/humupd/dmag037"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7251",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:testicular cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -155,14 +112,15 @@
 "maxAge": "39 Years",
 "meta": "NCT05836688 · Study recruiting · Age range: 18 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -202,13 +160,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "keyword:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -247,13 +206,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -278,12 +238,13 @@
 "maxAge": "120 Years",
 "meta": "NCT00104676 · Completed · Age range: 16 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -323,12 +284,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -369,12 +331,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -437,12 +400,13 @@
 "maxAge": "",
 "meta": "NCT03452774 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -465,13 +429,14 @@
 "maxAge": "",
 "meta": "NCT07977710 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -509,12 +474,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -554,13 +520,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -600,12 +567,13 @@
 "oa": "https://doi.org/10.1016/j.radonc.2026.111893"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -643,13 +611,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "keyword:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -671,13 +640,14 @@
 "maxAge": "",
 "meta": "NCT05588700 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -716,14 +686,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "keyword:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -763,14 +734,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "keyword:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -792,13 +764,14 @@
 "maxAge": "",
 "meta": "NCT06191575 · Suspended · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -818,13 +791,14 @@
 "maxAge": "",
 "meta": "NCT07958197 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -847,103 +821,15 @@
 "maxAge": "77 Years",
 "meta": "NCT00034424 · Completed · Age range: 12 Years to 77 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43102019",
-"kind": "paper",
-"title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43102019/",
-"date": "2026-11-27",
-"pediatricQuery": false,
-"meta": "Journal of the American Heart Association · 2026 Dec",
-"c": {
-"au": [
-"La J",
-"Lang D",
-"Strampe J",
-"Dulberger KN",
-"Chitalia V",
-"Guha A"
 ],
-"more": true,
-"j": "J Am Heart Assoc",
-"y": "2026 Dec",
-"v": "15",
-"i": "23",
-"p": "e050751",
-"doi": "10.1161/JAHA.126.050751",
-"pmid": "43102019"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-},
-"oa": "https://doi.org/10.1161/jaha.126.050751"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7251",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:testicular cancer"
-]
-}
-},
-{
-"id": "pmid:43101263",
-"kind": "paper",
-"title": "Adjunctive Rosmarinic Acid Supplementation Improves Surgical Outcomes in Experimental Cryptorchidism.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43101263/",
-"date": "2026-11-27",
-"pediatricQuery": false,
-"meta": "Food science & nutrition · 2026 Dec",
-"c": {
-"au": [
-"Raisi A",
-"Soleimanzadeh A",
-"Davoodi F",
-"Norouzi-GhalehBala A",
-"Rezaei-Varmaziar M"
-],
-"more": false,
-"j": "Food Sci Nutr",
-"y": "2026 Dec",
-"v": "14",
-"i": "12",
-"p": "e72584",
-"doi": "10.1002/fsn3.72584",
-"pmid": "43101263"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13810502",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7251",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:testicular cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -964,13 +850,14 @@
 "maxAge": "40 Years",
 "meta": "NCT06193369 · Study recruiting · Age range: 18 Years to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1002,13 +889,14 @@
 "maxAge": "",
 "meta": "NCT06515613 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1042,12 +930,13 @@
 "maxAge": "130 Years",
 "meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1069,13 +958,14 @@
 "maxAge": "",
 "meta": "NCT06828185 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1098,12 +988,13 @@
 "maxAge": "",
 "meta": "NCT02099734 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1125,14 +1016,15 @@
 "maxAge": "99 Years",
 "meta": "NCT05611307 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1158,12 +1050,13 @@
 "maxAge": "",
 "meta": "NCT06060873 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1186,12 +1079,13 @@
 "maxAge": "",
 "meta": "NCT07847190 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1232,12 +1126,13 @@
 "maxAge": "",
 "meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1260,13 +1155,14 @@
 "maxAge": "99 Years",
 "meta": "NCT06814496 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1288,12 +1184,13 @@
 "maxAge": "",
 "meta": "NCT07852871 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1316,13 +1213,14 @@
 "maxAge": "70 Years",
 "meta": "NCT06866964 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7251",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular cancer",
 "mesh:Testicular Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

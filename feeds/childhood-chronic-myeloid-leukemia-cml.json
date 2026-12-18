@@ -1,7 +1,7 @@
 {
 "name": "Childhood Chronic Myeloid Leukemia (CML)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07354074",
@@ -55,60 +55,15 @@
 "maxAge": "18 Years",
 "meta": "NCT07354074 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:CML",
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
-}
-},
-{
-"id": "pmid:43199554",
-"kind": "paper",
-"title": "Temporal trends and spatial patterns of leukemia subtypes in Asia, 1990-2021: a global burden of disease study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199554/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Annals of hematology · 2026 Sep 28",
-"c": {
-"au": [
-"Jiang N",
-"Yao R",
-"Zhou H",
-"Yan W",
-"Liu W",
-"Dai X"
 ],
-"more": true,
-"j": "Ann Hematol",
-"y": "2026 Sep 28",
-"v": "106",
-"i": "1",
-"p": "",
-"doi": "10.1007/s00277-026-07232-5",
-"pmid": "43199554"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877725",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia",
-"abstract:CML"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -131,102 +86,14 @@
 "maxAge": "80 Years",
 "meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "condition:chronic myelogenous leukemia"
-]
-}
-},
-{
-"id": "pmid:43165061",
-"kind": "paper",
-"title": "Proceedings of the 2025 society for hematopathology/European association for hematopathology workshop session 3: juvenile myelomonocytic leukemia (JMML) and myeloproliferative neoplasms (MPN) in children.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43165061/",
-"date": "2026-12-10",
-"pediatricQuery": true,
-"meta": "Journal of hematopathology · 2026 Dec 10",
-"c": {
-"au": [
-"Calvo KR",
-"Niemeyer CM",
-"Simonitsch-Klupp I"
 ],
-"more": false,
-"j": "J Hematop",
-"y": "2026 Dec 10",
-"v": "20",
-"i": "1",
-"p": "",
-"doi": "10.1007/s12308-026-00757-8",
-"pmid": "43165061"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13855667",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia",
-"abstract:CML"
-]
-}
-},
-{
-"id": "pmid:43161692",
-"kind": "paper",
-"title": "Co-production of ESBL and OXA-48 in 3 of 67 isolates, with a unique NDM-1/OXA-48 co-producing strain from a pediatric ALL patient: a case series.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161692/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Journal of medical case reports · 2026 Sep 20",
-"c": {
-"au": [
-"Roshani M",
-"Taheri M",
-"Goodarzi A",
-"Yosefimashouf R",
-"Shokoohizadeh L"
-],
-"more": false,
-"j": "J Med Case Rep",
-"y": "2026 Sep 20",
-"v": "20",
-"i": "1",
-"p": "",
-"doi": "10.1186/s13256-026-06605-8",
-"pmid": "43161692"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13849733",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -266,13 +133,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -294,13 +162,14 @@
 "maxAge": "21 Years",
 "meta": "NCT02566395 · Completed · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -361,14 +230,15 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia (cml)",
 "condition:CML",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -390,14 +260,15 @@
 "maxAge": "21 Years",
 "meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "condition:CML",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -420,13 +291,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03622788 · Active, not recruiting · Age range: 12 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -464,12 +336,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic myeloid leukemia"
-]
+],
+"age": "abstract:infant"
 }
 },
 {
@@ -492,14 +365,15 @@
 "maxAge": "65 Years",
 "meta": "NCT07971678 · Not yet recruiting · Age range: 10 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood chronic myeloid leukemia, bcr-abl1 positive",
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -522,57 +396,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03128359 · Completed · Age range: 5 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
-}
-},
-{
-"id": "pmid:43115609",
-"kind": "paper",
-"title": "The broadening role of blinatumomab outside of B-cell acute lymphoblastic leukemia: a scoping review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43115609/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Frontiers in oncology · 2026",
-"c": {
-"au": [
-"Yassin MA",
-"Benkhadra M",
-"Saglio G"
 ],
-"more": false,
-"j": "Front Oncol",
-"y": "2026",
-"v": "16",
-"i": "",
-"p": "1978510",
-"doi": "10.3389/fonc.2026.1978510",
-"pmid": "43115609"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13817838",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -602,14 +433,15 @@
 "maxAge": "21 Years",
 "meta": "NCT02091245 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia (cml)",
 "condition:CML",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -649,58 +481,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic myeloid leukemia",
 "keyword:chronic myeloid leukemia"
-]
-}
-},
-{
-"id": "pmid:43084180",
-"kind": "paper",
-"title": "Predictive Performance of Published Population Pharmacokinetic Models of Dasatinib: An External Evaluation Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43084180/",
-"date": "2026-11-25",
-"pediatricQuery": true,
-"meta": "Drugs in R&D · 2026 Nov 25",
-"c": {
-"au": [
-"Wu J",
-"Lou L",
-"Wang L",
-"Lin T",
-"Li X",
-"Mao Y"
 ],
-"more": true,
-"j": "Drugs R D",
-"y": "2026 Nov 25",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s40268-026-00560-x",
-"pmid": "43084180"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1007/s40268-026-00560-x"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -734,12 +522,13 @@
 "maxAge": "80 Years",
 "meta": "NCT07145411 · Study recruiting · Age range: 12 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -762,55 +551,14 @@
 "maxAge": "",
 "meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
-}
-},
-{
-"id": "pmid:43041538",
-"kind": "paper",
-"title": "Leukemia as the price of immunity? An evolutionary cost framework.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43041538/",
-"date": "2026-11-17",
-"pediatricQuery": true,
-"meta": "Frontiers in cell and developmental biology · 2026",
-"c": {
-"au": [
-"Lou J"
 ],
-"more": false,
-"j": "Front Cell Dev Biol",
-"y": "2026",
-"v": "14",
-"i": "",
-"p": "1947508",
-"doi": "10.3389/fcell.2026.1947508",
-"pmid": "43041538"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13771303",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7320",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:chronic myeloid leukemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -837,14 +585,15 @@
 "maxAge": "17 Years",
 "meta": "NCT03934372 · Study recruiting · Age range: 1 Year to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "condition:chronic myeloid leukemia",
 "condition:chronic myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -867,12 +616,13 @@
 "maxAge": "",
 "meta": "NCT03589729 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -937,13 +687,14 @@
 "maxAge": "100 Years",
 "meta": "NCT04877522 · Study recruiting · Age range: 7 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -965,14 +716,15 @@
 "maxAge": "50 Years",
 "meta": "NCT05322850 · Study recruiting · Age range: up to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "condition:chronic myeloid leukemia",
 "condition:chronic myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -995,13 +747,14 @@
 "maxAge": "65 Years",
 "meta": "NCT07254793 · Study recruiting · Age range: up to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1027,13 +780,14 @@
 "maxAge": "38 Years",
 "meta": "NCT06131801 · Study recruiting · Age range: 0 Years to 38 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1056,13 +810,14 @@
 "maxAge": "65 Years",
 "meta": "NCT06013423 · Study recruiting · Age range: 6 Months to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1085,7 +840,7 @@
 "maxAge": "",
 "meta": "NCT00816114 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
@@ -1093,7 +848,8 @@
 "title:CML",
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1116,7 +872,7 @@
 "maxAge": "",
 "meta": "NCT03630991 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
@@ -1124,7 +880,8 @@
 "condition:chronic myelogenous leukemia",
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1146,12 +903,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1174,12 +932,13 @@
 "maxAge": "80 Years",
 "meta": "NCT05092451 · Study recruiting · Age range: 12 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1202,13 +961,14 @@
 "maxAge": "75 Years",
 "meta": "NCT05805605 · Study recruiting · Age range: up to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1230,13 +990,14 @@
 "maxAge": "60 Years",
 "meta": "NCT03314974 · Study recruiting · Age range: up to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1258,13 +1019,14 @@
 "maxAge": "39 Years",
 "meta": "NCT05800210 · Study recruiting · Age range: 6 Months to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myeloid leukemia",
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1286,14 +1048,15 @@
 "maxAge": "25 Years",
 "meta": "NCT05794880 · Study recruiting · Age range: 0 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7320",
 "rule": "specific-mention",
 "evidence": [
 "condition:chronic myelogenous leukemia",
 "condition:chronic myelogenous leukemia",
 "condition:chronic myelogenous leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,53 +1,8 @@
 {
 "name": "Childhood Medulloblastoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43208850",
-"kind": "paper",
-"title": "Multi-omics characterization of one-carbon metabolism reveals proliferation-associated programs and prognostic stratification in group 4 medulloblastoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43208850/",
-"date": "2026-12-18",
-"pediatricQuery": true,
-"meta": "Epigenomics · 2026 Dec 18",
-"c": {
-"au": [
-"Feng Z",
-"Deng K",
-"Wang D",
-"Miyauchi T",
-"Su Y",
-"Chen X"
-],
-"more": true,
-"j": "Epigenomics",
-"y": "2026 Dec 18",
-"v": "",
-"i": "",
-"p": "1-17",
-"doi": "10.1080/17501911.2026.2777078",
-"pmid": "43208850"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"title:medulloblastoma",
-"keyword:medulloblastoma"
-]
-}
-},
 {
 "id": "nct:NCT08002813",
 "kind": "trial",
@@ -65,14 +20,15 @@
 "maxAge": "18 Years",
 "meta": "NCT08002813 · Not yet recruiting · Age range: 3 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -116,12 +72,13 @@
 "maxAge": "18 Years",
 "meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -143,12 +100,13 @@
 "maxAge": "21 Years",
 "meta": "NCT07954778 · Not yet recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -209,13 +167,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -237,13 +196,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastomas",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -265,13 +225,14 @@
 "maxAge": "21 Years",
 "meta": "NCT05835687 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -335,14 +296,15 @@
 "maxAge": "21 Years",
 "meta": "NCT05382338 · Suspended · Age range: 4 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:childhood medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -381,14 +343,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -428,13 +391,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -474,13 +438,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -518,13 +483,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -546,14 +512,15 @@
 "maxAge": "21 Years",
 "meta": "NCT04978727 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:childhood medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -595,14 +562,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "title:teenage"
 }
 },
 {
@@ -624,13 +592,14 @@
 "maxAge": "21 Years",
 "meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -671,59 +640,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma",
 "mesh:Medulloblastoma"
-]
-}
-},
-{
-"id": "pmid:43129422",
-"kind": "paper",
-"title": "Before the CAR arrives: how neuro-oncological treatment history shapes CAR-T cell therapy in brain tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43129422/",
-"date": "2026-12-03",
-"pediatricQuery": true,
-"meta": "Frontiers in immunology · 2026",
-"c": {
-"au": [
-"Del Baldo G",
-"Carai A",
-"Mastronuzzi A"
 ],
-"more": false,
-"j": "Front Immunol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1980506",
-"doi": "10.3389/fimmu.2026.1980506",
-"pmid": "43129422"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13824775",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:medulloblastoma",
-"abstract:medulloblastoma"
-]
+"age": "abstract:pediatric"
 }
 },
 {
@@ -745,7 +670,7 @@
 "maxAge": "21 Years",
 "meta": "NCT07390539 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -753,7 +678,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "condition:medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -775,13 +701,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06779487 · Study recruiting · Age range: 5 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -821,102 +748,14 @@
 "oa": "https://doi.org/10.1002/1545-5017.70874"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
-}
-},
-{
-"id": "pmid:43122437",
-"kind": "paper",
-"title": "IDENTIFICATION OF CLINICALLY RELEVANT GENE VARIANTS IN BRAIN TUMOR TISSUE BY CANCER HOTSPOT PANEL.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43122437/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Experimental oncology · 2026 Dec 1",
-"c": {
-"au": [
-"Kovalevska L",
-"Kalman S",
-"Sushnova A",
-"Tomiak M",
-"Gulkowskyi R",
-"Malysheva O"
 ],
-"more": true,
-"j": "Exp Oncol",
-"y": "2026 Dec 1",
-"v": "48",
-"i": "3",
-"p": "246-251",
-"doi": "10.15407/exp-oncology.2026.03.246",
-"pmid": "43122437"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.15407/exp-oncology.2026.03.246"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:medulloblastoma"
-]
-}
-},
-{
-"id": "pmid:43118805",
-"kind": "paper",
-"title": "Primary central nervous system tumors in patients with Li Fraumeni syndrome-a case series and analysis of germline TP53 database.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43118805/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia · 2026 Dec 1",
-"c": {
-"au": [
-"Izhar M",
-"Hori YS",
-"Kattaa AH",
-"Lam FC",
-"Kalra N",
-"Zagzoog N"
-],
-"more": true,
-"j": "J Clin Neurosci",
-"y": "2026 Dec 1",
-"v": "156",
-"i": "",
-"p": "112414",
-"doi": "10.1016/j.jocn.2026.112414",
-"pmid": "43118805"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:medulloblastoma"
-]
+"age": "title:children"
 }
 },
 {
@@ -955,13 +794,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -1001,59 +841,13 @@
 "oa": "https://eprints.whiterose.ac.uk/id/eprint/248713/"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma"
-]
-}
-},
-{
-"id": "pmid:43088384",
-"kind": "paper",
-"title": "The p53 Pathway in Malignant Primary CNS Tumors: From Molecular Biology to Therapeutic Opportunities.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43088384/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Brain sciences · 2026 Nov 19",
-"c": {
-"au": [
-"Rangno D",
-"Nguyen TS",
-"Nguyen MLT",
-"Tran ATT",
-"Nham PLT",
-"Tran VH"
 ],
-"more": true,
-"j": "Brain Sci",
-"y": "2026 Nov 19",
-"v": "16",
-"i": "11",
-"p": "",
-"doi": "10.3390/brainsci16111268",
-"pmid": "43088384"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13801249",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3997",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:medulloblastoma"
-]
+"age": "abstract:pediatric"
 }
 },
 {
@@ -1091,12 +885,13 @@
 "oa": "https://doi.org/10.1016/j.canrad.2026.104932"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Medulloblastoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -1118,14 +913,15 @@
 "maxAge": "25 Years",
 "meta": "NCT07830134 · Study recruiting · Age range: 10 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:childhood medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1165,12 +961,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "keyword:medulloblastoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -1210,13 +1007,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "keyword:medulloblastoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -1258,12 +1056,13 @@
 "oa": "https://doi.org/10.1002/1545-5017.70827"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma"
-]
+],
+"age": "title:child"
 }
 },
 {
@@ -1293,14 +1092,15 @@
 "maxAge": "39 Years",
 "meta": "NCT05096481 · Study recruiting · Age range: 3 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1324,12 +1124,13 @@
 "maxAge": "22 Years",
 "meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1352,14 +1153,15 @@
 "maxAge": "39 Years",
 "meta": "NCT07492316 · Study recruiting · Age range: 4 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1381,7 +1183,7 @@
 "maxAge": "39 Years",
 "meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1389,7 +1191,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1411,14 +1214,15 @@
 "maxAge": "25 Years",
 "meta": "NCT06485908 · Study recruiting · Age range: 4 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1452,7 +1256,7 @@
 "maxAge": "30 Years",
 "meta": "NCT06701812 · Study recruiting · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1460,7 +1264,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1486,7 +1291,7 @@
 "maxAge": "6 Years",
 "meta": "NCT06942039 · Study recruiting · Age range: up to 6 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1494,7 +1299,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "condition:medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1516,7 +1322,7 @@
 "maxAge": "30 Years",
 "meta": "NCT06514898 · Study recruiting · Age range: 4 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1524,7 +1330,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1546,13 +1353,14 @@
 "maxAge": "25 Years",
 "meta": "NCT05106296 · Study recruiting · Age range: 3 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1574,13 +1382,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06193759 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1610,14 +1419,15 @@
 "maxAge": "19 Years",
 "meta": "NCT01356290 · Study recruiting · Age range: up to 19 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1639,7 +1449,7 @@
 "maxAge": "30 Years",
 "meta": "NCT07087002 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1647,7 +1457,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "condition:medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1670,14 +1481,15 @@
 "maxAge": "22 Years",
 "meta": "NCT07698899 · Study recruiting · Age range: 3 Years to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1699,13 +1511,14 @@
 "maxAge": "30 Years",
 "meta": "NCT05298995 · Study recruiting · Age range: 6 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1728,7 +1541,7 @@
 "maxAge": "25 Years",
 "meta": "NCT07346157 · Study recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
@@ -1736,7 +1549,8 @@
 "condition:medulloblastoma",
 "condition:medulloblastoma",
 "condition:medulloblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06395103",
@@ -85,12 +85,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -111,13 +112,14 @@
 "maxAge": "8 Years",
 "meta": "NCT06795126 · Completed · Age range: 2 Years to 8 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -181,12 +183,13 @@
 "maxAge": "365 Days",
 "meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -251,7 +254,7 @@
 "maxAge": "40 Years",
 "meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
@@ -259,7 +262,8 @@
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -296,12 +300,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -340,12 +345,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -384,58 +390,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
-}
-},
-{
-"id": "pmid:43197991",
-"kind": "paper",
-"title": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43197991/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Blood advances · 2026 Dec 16",
-"c": {
-"au": [
-"Kurtz KJ",
-"Ma E",
-"Chi YY",
-"Malvar J",
-"Tan YJ",
-"Schafer E"
 ],
-"more": true,
-"j": "Blood Adv",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/bloodadvances.2026021573",
-"pmid": "43197991"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/bloodadvances.2026021573"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute lymphoblastic leukemia",
-"abstract:acute lymphoblastic leukemia"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -475,13 +436,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -502,13 +464,14 @@
 "maxAge": "7 Years",
 "meta": "NCT07780123 · Study recruiting · Age range: 2 Years to 7 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -531,14 +494,15 @@
 "maxAge": "65 Years",
 "meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -615,13 +579,14 @@
 "maxAge": "46 Years",
 "meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -661,13 +626,14 @@
 "oa": "https://doi.org/10.1093/jncics/pkag139"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia",
 "keyword:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -704,12 +670,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -751,13 +718,14 @@
 "oa": "https://doi.org/10.1002/1545-5017.70921"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -797,12 +765,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -837,14 +806,15 @@
 "maxAge": "",
 "meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -872,13 +842,14 @@
 "maxAge": "25 Years",
 "meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -901,58 +872,14 @@
 "maxAge": "120 Years",
 "meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
-}
-},
-{
-"id": "pmid:43188000",
-"kind": "paper",
-"title": "The circulating blood proteome of childhood acute leukemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188000/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "Clinical proteomics · 2026 Dec 11",
-"c": {
-"au": [
-"Enblad AP",
-"Globisch MA",
-"Gogishvili D",
-"Tuononen TJ",
-"Krali O",
-"Lundmark A"
 ],
-"more": true,
-"j": "Clin Proteomics",
-"y": "2026 Dec 11",
-"v": "23",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12014-026-09656-7",
-"pmid": "43188000"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13866486",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3168",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute lymphoblastic leukemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -993,13 +920,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "keyword:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1020,12 +948,13 @@
 "maxAge": "17 Years",
 "meta": "NCT06560879 · Enrolling by invitation · Age range: 6 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1046,12 +975,13 @@
 "maxAge": "12 Years",
 "meta": "NCT06050850 · Study recruiting · Age range: 2 Years to 12 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1074,7 +1004,7 @@
 "maxAge": "80 Years",
 "meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
@@ -1082,7 +1012,8 @@
 "condition:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1122,13 +1053,14 @@
 "oa": "https://doi.org/10.1016/j.jtct.2026.12.009"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "title:adolescents"
 }
 },
 {
@@ -1169,13 +1101,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -1215,13 +1148,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1261,13 +1195,14 @@
 "oa": "https://doi.org/10.1080/03007995.2026.2774527"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "keyword:acute lymphoblastic leukemia"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -1289,13 +1224,14 @@
 "maxAge": "9 Years",
 "meta": "NCT06074666 · Study recruiting · Age range: 3 Years to 9 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1320,14 +1256,15 @@
 "maxAge": "18 Years",
 "meta": "NCT06533748 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1354,14 +1291,15 @@
 "maxAge": "18 Years",
 "meta": "NCT06289673 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1387,13 +1325,14 @@
 "maxAge": "18 Years",
 "meta": "NCT05929976 · Study recruiting · Age range: 3 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1416,13 +1355,14 @@
 "maxAge": "",
 "meta": "NCT07969494 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1445,13 +1385,14 @@
 "maxAge": "",
 "meta": "NCT07884474 · Study recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1485,13 +1426,14 @@
 "maxAge": "",
 "meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1513,12 +1455,13 @@
 "maxAge": "39 Years",
 "meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1579,13 +1522,14 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3168",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute lymphoblastic leukemia (all)",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

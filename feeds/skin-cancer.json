@@ -1,7 +1,7 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07156227",
@@ -24,12 +24,13 @@
 "maxAge": "",
 "meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "condition:cutaneous squamous cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -73,12 +74,13 @@
 "maxAge": "",
 "meta": "NCT07042295 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -100,7 +102,7 @@
 "maxAge": "",
 "meta": "NCT06384924 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -108,7 +110,8 @@
 "condition:skin cancer",
 "condition:basal cell carcinoma",
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -138,12 +141,13 @@
 "maxAge": "",
 "meta": "NCT06060613 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -169,12 +173,13 @@
 "maxAge": "100 Years",
 "meta": "NCT04362722 · Completed · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -214,12 +219,13 @@
 "oa": "https://doi.org/10.1136/bcr-2026-275209"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "keyword:skin cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -258,56 +264,13 @@
 "oa": "https://doi.org/10.1002/lary.71113"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "keyword:cutaneous squamous cell carcinoma"
-]
-}
-},
-{
-"id": "pmid:43205897",
-"kind": "paper",
-"title": "Engineering Bioactive Pickering Interfaces from Natural Building Blocks for Enhanced Skin Photoprotection.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43205897/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Langmuir : the ACS journal of surfaces and colloids · 2026 Dec 18",
-"c": {
-"au": [
-"Chang B",
-"Mei J",
-"Zhang Y",
-"Li W",
-"Yang C",
-"Li X"
 ],
-"more": true,
-"j": "Langmuir",
-"y": "2026 Dec 18",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1021/acs.langmuir.6c05713",
-"pmid": "43205897"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:skin cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -346,55 +309,15 @@
 "oa": "https://doi.org/10.1016/j.clinme.2026.100691"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancers",
 "keyword:basal cell carcinoma",
 "keyword:cutaneous squamous cell carcinoma"
-]
-}
-},
-{
-"id": "pmid:43205173",
-"kind": "paper",
-"title": "Sunscreen Use and Reduced Serum High-Sensitivity C-Reactive Protein: Evidence of Lowered Systemic Inflammation in US Adults.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43205173/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Archives of medical research · 2026 Dec 17",
-"c": {
-"au": [
-"Holder SE",
-"Zhu J",
-"Wei Y"
 ],
-"more": false,
-"j": "Arch Med Res",
-"y": "2026 Dec 17",
-"v": "58",
-"i": "2",
-"p": "103571",
-"doi": "10.1016/j.arcmed.2026.103571",
-"pmid": "43205173"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:skin cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -435,100 +358,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:basal cell carcinoma",
 "keyword:basal cell carcinoma",
 "keyword:skin cancer"
-]
-}
-},
-{
-"id": "pmid:43204042",
-"kind": "paper",
-"title": "Post-Zygotic GPC3 Mosaicism in an Adult Female with Clinically Relevant Features of Simpson-Golabi-Behmel Syndrome and Pulmonary Abnormalities.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43204042/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Genetic testing and molecular biomarkers · 2026 Dec 17",
-"c": {
-"au": [
-"Olarewaju BA",
-"Tejon JB",
-"Bcharah G",
-"Weaver D",
-"Crowe MM",
-"Harahsheh EY"
 ],
-"more": true,
-"j": "Genet Test Mol Biomarkers",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "19450265261515826",
-"doi": "10.1177/19450265261515826",
-"pmid": "43204042"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:basal cell carcinoma"
-]
-}
-},
-{
-"id": "pmid:43203324",
-"kind": "paper",
-"title": "Predictive value of clinical diagnosis of eyelid tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43203324/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie · 2026 Dec 17",
-"c": {
-"au": [
-"Förster GR",
-"Herber R",
-"Khoramnia R",
-"Sommer F"
-],
-"more": false,
-"j": "Graefes Arch Clin Exp Ophthalmol",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s00417-026-07650-1",
-"pmid": "43203324"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:basal cell carcinoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -568,56 +406,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer",
 "keyword:cutaneous squamous cell carcinoma",
 "mesh:Skin Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43202706",
-"kind": "paper",
-"title": "Pigmented Trichoblastoma With HRAS Mutation: Report of a Case and Literature Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43202706/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "The American Journal of dermatopathology · 2026 Dec 17",
-"c": {
-"au": [
-"Shore KT",
-"Patalas E",
-"Dias-Santagata D",
-"Hoang MP"
 ],
-"more": false,
-"j": "Am J Dermatopathol",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/DAD.0000000000003510",
-"pmid": "43202706"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:basal cell carcinoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -639,14 +436,15 @@
 "maxAge": "",
 "meta": "NCT07987213 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer",
 "condition:skin cancer",
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -669,12 +467,13 @@
 "maxAge": "",
 "meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "condition:skin cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -705,7 +504,7 @@
 "maxAge": "",
 "meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -713,7 +512,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:basal cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -735,57 +535,13 @@
 "maxAge": "",
 "meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Skin Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43199473",
-"kind": "paper",
-"title": "Identification of cytotoxic T lymphocyte associated protein-4 regulating microRNAs and their clinical relevance.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199473/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Communications medicine · 2026 Dec 16",
-"c": {
-"au": [
-"Vaxevanis C",
-"Friedrich M",
-"Blümke J",
-"Kokoretsis D",
-"Handke D",
-"Massa C"
 ],
-"more": true,
-"j": "Commun Med (Lond)",
-"y": "2026 Dec 16",
-"v": "6",
-"i": "1",
-"p": "",
-"doi": "10.1038/s43856-026-02021-7",
-"pmid": "43199473"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877873",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:skin cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -811,12 +567,13 @@
 "maxAge": "",
 "meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "condition:cutaneous squamous cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -840,13 +597,14 @@
 "maxAge": "",
 "meta": "NCT07251413 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:basal cell carcinoma",
 "condition:basal cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -895,14 +653,15 @@
 "maxAge": "",
 "meta": "NCT06585410 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:cutaneous squamous cell carcinoma",
 "condition:cutaneous squamous cell carcinoma",
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -942,13 +701,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:basal cell carcinoma",
 "keyword:basal cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -989,12 +749,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "keyword:basal cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1032,12 +793,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:basal cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1077,14 +839,15 @@
 "oa": "https://doi.org/10.2139/ssrn.7428804"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:cutaneous squamous cell carcinoma",
 "keyword:cutaneous squamous cell carcinoma",
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1124,12 +887,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancers"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1166,95 +930,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "keyword:basal cell carcinoma"
-]
-}
-},
-{
-"id": "pmid:43068535",
-"kind": "paper",
-"title": "Matrine regulates mitophagy to promote cutaneous melanoma cell apoptosis via the AKT1-SQSTM1 axis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068535/",
-"date": "2026-11-22",
-"pediatricQuery": false,
-"meta": "Translational oncology · 2027 Jan",
-"c": {
-"au": [
-"Lv Y",
-"Tian W",
-"Liu X"
 ],
-"more": false,
-"j": "Transl Oncol",
-"y": "2027 Jan",
-"v": "75",
-"i": "",
-"p": "103109",
-"doi": "10.1016/j.tranon.2026.103109",
-"pmid": "43068535"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13815641",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:skin cancer"
-]
-}
-},
-{
-"id": "pmid:43066565",
-"kind": "paper",
-"title": "An occupational medicine perspective; lessons from an Arctic research settlement.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43066565/",
-"date": "2026-11-21",
-"pediatricQuery": false,
-"meta": "International journal of circumpolar health · 2026 Dec 31",
-"c": {
-"au": [
-"Wallace E",
-"Mills D"
-],
-"more": false,
-"j": "Int J Circumpolar Health",
-"y": "2026 Dec 31",
-"v": "85",
-"i": "1",
-"p": "2721934",
-"doi": "10.1080/22423982.2026.2721934",
-"pmid": "43066565"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13801343",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2920",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:skin cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1293,12 +975,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Skin Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

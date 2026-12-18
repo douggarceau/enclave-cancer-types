@@ -1,7 +1,7 @@
 {
 "name": "Childhood Diffuse Large B-cell Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06395103",
@@ -85,13 +85,14 @@
 "maxAge": "25 Years",
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -114,13 +115,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06213636 · Study recruiting · Age range: 2 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -143,13 +145,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03128359 · Completed · Age range: 5 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -177,13 +180,14 @@
 "maxAge": "100 Years",
 "meta": "NCT06785818 · Study recruiting · Age range: 0 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -206,13 +210,14 @@
 "maxAge": "65 Years",
 "meta": "NCT03226704 · Enrolling by invitation · Age range: 3 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -251,13 +256,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "keyword:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -297,13 +303,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "title:diffuse large b-cell lymphoma",
 "keyword:diffuse large b-cell lymphoma"
-]
+],
+"age": "abstract:adolescence"
 }
 },
 {
@@ -343,102 +350,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "title:diffuse large b-cell lymphoma",
 "keyword:diffuse large b-cell lymphoma"
-]
-}
-},
-{
-"id": "pmid:43077692",
-"kind": "paper",
-"title": "Multimodal profiling identifies an HLH-spectrum inflammatory program in OHI-positive lymphoma patients.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43077692/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Blood advances · 2026 Nov 24",
-"c": {
-"au": [
-"Zoref-Lorenz A",
-"Rabinowicz N",
-"Abadi U",
-"Gurion R",
-"Malka H",
-"Osnis A"
 ],
-"more": true,
-"j": "Blood Adv",
-"y": "2026 Nov 24",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/bloodadvances.2026021571",
-"pmid": "43077692"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/bloodadvances.2026021571"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7616",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:diffuse large b-cell lymphoma"
-]
-}
-},
-{
-"id": "pmid:43073815",
-"kind": "paper",
-"title": "Janibacter melonis bone marrow infection in an immunocompetent child with prolonged fever of unknown origin: a case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43073815/",
-"date": "2026-11-23",
-"pediatricQuery": true,
-"meta": "BMC infectious diseases · 2026 Aug 28",
-"c": {
-"au": [
-"Zhao B",
-"You X",
-"Lei X"
-],
-"more": false,
-"j": "BMC Infect Dis",
-"y": "2026 Aug 28",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12879-026-14336-w",
-"pmid": "43073815"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13794514",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7616",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:diffuse large b-cell lymphoma"
-]
+"age": "title:child"
 }
 },
 {
@@ -461,12 +380,13 @@
 "maxAge": "",
 "meta": "NCT07948213 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -489,12 +409,13 @@
 "maxAge": "",
 "meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -517,13 +438,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07729397 · Not yet recruiting · Age range: 16 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
+"condition:DLBCL",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -550,13 +473,14 @@
 "maxAge": "100 Years",
 "meta": "NCT05541341 · Study recruiting · Age range: 0 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -579,12 +503,13 @@
 "maxAge": "75 Years",
 "meta": "NCT03125642 · Study recruiting · Age range: up to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -606,12 +531,13 @@
 "maxAge": "25 Years",
 "meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -639,13 +565,14 @@
 "maxAge": "",
 "meta": "NCT06323447 · Study recruiting · Age range: 10 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -671,12 +598,13 @@
 "maxAge": "38 Years",
 "meta": "NCT06131801 · Study recruiting · Age range: 0 Years to 38 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -708,13 +636,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06533579 · Study recruiting · Age range: 13 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -736,13 +665,14 @@
 "maxAge": "31 Years",
 "meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -767,13 +697,14 @@
 "maxAge": "",
 "meta": "NCT06208735 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -797,13 +728,14 @@
 "maxAge": "",
 "meta": "NCT05377307 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -826,12 +758,13 @@
 "maxAge": "75 Years",
 "meta": "NCT06176690 · Study recruiting · Age range: 12 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -859,12 +792,13 @@
 "maxAge": "",
 "meta": "NCT07065344 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "title:diffuse large b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -907,13 +841,14 @@
 "maxAge": "100 Years",
 "meta": "NCT04094311 · Study recruiting · Age range: 0 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b-cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -936,12 +871,14 @@
 "maxAge": "",
 "meta": "NCT06985576 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
-"condition:diffuse large b cell lymphoma"
-]
+"condition:diffuse large b cell lymphoma",
+"condition:DLBCL"
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -964,13 +901,15 @@
 "maxAge": "75 Years",
 "meta": "NCT05018520 · Study recruiting · Age range: 14 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
+"title:DLBCL",
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -993,13 +932,14 @@
 "maxAge": "70 Years",
 "meta": "NCT04491370 · Study recruiting · Age range: 12 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "condition:diffuse large b cell lymphoma",
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1029,12 +969,13 @@
 "maxAge": "95 Years",
 "meta": "NCT04329728 · Study recruiting · Age range: 12 Years to 95 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7616",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Large B-Cell, Diffuse"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

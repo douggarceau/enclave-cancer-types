@@ -1,7 +1,7 @@
 {
 "name": "Childhood Burkitt Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06395103",
@@ -85,13 +85,14 @@
 "maxAge": "25 Years",
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "condition:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -155,12 +156,13 @@
 "maxAge": "365 Days",
 "meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -225,12 +227,13 @@
 "maxAge": "40 Years",
 "meta": "NCT05602194 · Active, not recruiting · Age range: 15 Years to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -307,12 +310,13 @@
 "maxAge": "46 Years",
 "meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -347,12 +351,13 @@
 "maxAge": "",
 "meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -405,12 +410,13 @@
 "maxAge": "25 Years",
 "meta": "NCT03876769 · Active, not recruiting · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -450,57 +456,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "title:burkitt lymphoma"
-]
-}
-},
-{
-"id": "pmid:43161766",
-"kind": "paper",
-"title": "Colonoscopy in the diagnosis and treatment of secondary intussusception.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43161766/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "BMC pediatrics · 2026 Sep 19",
-"c": {
-"au": [
-"Hou J",
-"Cao F",
-"Cui M",
-"Wang Y",
-"Liu W",
-"Feng W"
 ],
-"more": true,
-"j": "BMC Pediatr",
-"y": "2026 Sep 19",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12887-026-07636-2",
-"pmid": "43161766"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13853860",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9095",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:burkitt lymphoma"
-]
+"age": "abstract:children"
 }
 },
 {
@@ -522,12 +484,13 @@
 "maxAge": "39 Years",
 "meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -569,13 +532,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric burkitt lymphoma",
 "keyword:burkitt lymphoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -617,58 +581,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "keyword:burkitt lymphoma"
-]
-}
-},
-{
-"id": "pmid:43108909",
-"kind": "paper",
-"title": "Fatal Disseminated Mucor indicus Infection in a Child Following Haploidentical Hematopoietic Stem Cell Transplantation: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43108909/",
-"date": "2026-11-30",
-"pediatricQuery": true,
-"meta": "Pediatric transplantation · 2026 Dec",
-"c": {
-"au": [
-"Inoue S",
-"Taniguchi K",
-"Watanabe A",
-"Okiyoshi K",
-"Okada Y",
-"Higuchi K"
 ],
-"more": true,
-"j": "Pediatr Transplant",
-"y": "2026 Dec",
-"v": "30",
-"i": "12",
-"p": "",
-"doi": "10.1111/petr.70560",
-"pmid": "43108909"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9095",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:burkitt lymphoma"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -696,12 +615,13 @@
 "maxAge": "100 Years",
 "meta": "NCT06785818 · Study recruiting · Age range: 0 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -740,59 +660,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "keyword:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
-}
-},
-{
-"id": "pmid:43078746",
-"kind": "paper",
-"title": "Primary pancreatic lymphoma in children: A retrospective multicenter study from the Taiwan Pediatric Oncology Group.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43078746/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Pediatrics and neonatology · 2026 Nov 21",
-"c": {
-"au": [
-"Lee PY",
-"Chen JS",
-"Cheng CN",
-"Su MY",
-"Huang TH",
-"Huang FL"
 ],
-"more": true,
-"j": "Pediatr Neonatol",
-"y": "2026 Nov 21",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.pedneo.2026.07.011",
-"pmid": "43078746"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.pedneo.2026.07.011"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9095",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:burkitt lymphoma",
-"abstract:burkitt lymphoma"
-]
+"age": "mesh:Child"
 }
 },
 {
@@ -878,12 +753,13 @@
 "maxAge": "31 Years",
 "meta": "NCT03914625 · Active, not recruiting · Age range: 365 Days to 31 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -927,12 +803,13 @@
 "maxAge": "",
 "meta": "NCT07570173 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -973,14 +850,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric burkitt lymphoma",
 "keyword:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -1003,13 +881,14 @@
 "maxAge": "",
 "meta": "NCT04195633 · Study recruiting · Age range: 6 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "condition:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1032,12 +911,13 @@
 "maxAge": "",
 "meta": "NCT02877303 · Study recruiting · Age range: 14 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1069,12 +949,13 @@
 "maxAge": "18 Years",
 "meta": "NCT06173518 · Study recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1102,12 +983,13 @@
 "maxAge": "",
 "meta": "NCT07223021 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1182,12 +1064,13 @@
 "maxAge": "30 Years",
 "meta": "NCT04546399 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1210,12 +1093,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07927816 · Study recruiting · Age range: 14 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1241,12 +1125,13 @@
 "maxAge": "38 Years",
 "meta": "NCT06131801 · Study recruiting · Age range: 0 Years to 38 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1268,12 +1153,13 @@
 "maxAge": "23 Years",
 "meta": "NCT07422337 · Study recruiting · Age range: 1 Year to 23 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1304,12 +1190,13 @@
 "maxAge": "",
 "meta": "NCT07476729 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1341,13 +1228,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06533579 · Study recruiting · Age range: 13 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "condition:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1369,12 +1257,13 @@
 "maxAge": "39 Years",
 "meta": "NCT05442515 · Study recruiting · Age range: 3 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1396,13 +1285,14 @@
 "maxAge": "31 Years",
 "meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "condition:burkitt lymphoma",
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1424,12 +1314,13 @@
 "maxAge": "35 Years",
 "meta": "NCT06080191 · Study recruiting · Age range: 1 Year to 35 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Burkitt Lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Ewing Sarcoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06395103",
@@ -85,57 +85,14 @@
 "maxAge": "25 Years",
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
-}
-},
-{
-"id": "pmid:43205496",
-"kind": "paper",
-"title": "Personalized ctDNA Assays for Longitudinal Monitoring of EWSR1 Fusion-Positive Sarcomas.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43205496/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "The Journal of molecular diagnostics : JMD · 2026 Dec 17",
-"c": {
-"au": [
-"Li A",
-"Flynn S",
-"Thierauf JC",
-"Kalyan P",
-"Purohit R",
-"Burdi AC"
 ],
-"more": true,
-"j": "J Mol Diagn",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.jmoldx.2026.11.004",
-"pmid": "43205496"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4817",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ewing sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -177,13 +134,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -222,14 +180,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma",
 "keyword:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -251,13 +210,14 @@
 "maxAge": "",
 "meta": "NCT06029218 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -279,13 +239,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing tumor",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -327,12 +288,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "keyword:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -371,15 +333,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice",
+"about": "32502203"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -419,13 +384,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -463,13 +429,14 @@
 "maxAge": "30 Years",
 "meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -492,7 +459,7 @@
 "maxAge": "",
 "meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
@@ -500,7 +467,8 @@
 "condition:ewing sarcoma",
 "condition:ewing sarcoma",
 "condition:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -522,12 +490,13 @@
 "maxAge": "25 Years",
 "meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -567,59 +536,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
-}
-},
-{
-"id": "pmid:43180030",
-"kind": "paper",
-"title": "CHK1-targeted therapies in bone and soft tissue sarcomas: Preclinical rationale and emerging therapeutic potential.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43180030/",
-"date": "2026-12-12",
-"pediatricQuery": false,
-"meta": "Critical reviews in oncology/hematology · 2026 Dec 12",
-"c": {
-"au": [
-"Hu P",
-"Zhang S",
-"Jing W",
-"Lu Y",
-"Wang R",
-"Liu W"
 ],
-"more": true,
-"j": "Crit Rev Oncol Hematol",
-"y": "2026 Dec 12",
-"v": "230",
-"i": "",
-"p": "105770",
-"doi": "10.1016/j.critrevonc.2026.105770",
-"pmid": "43180030"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Laboratory or animal study",
-"l": [
-"Results may not apply to people."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4817",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ewing sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -659,12 +583,13 @@
 "oa": "https://doi.org/10.1016/j.pep.2026.107057"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -695,13 +620,14 @@
 "maxAge": "30 Years",
 "meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -741,13 +667,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -784,58 +711,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
-}
-},
-{
-"id": "pmid:43157205",
-"kind": "paper",
-"title": "Clear Cell Sarcoma: Recognizing a Rare and Aggressive Mimic.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43157205/",
-"date": "2026-12-09",
-"pediatricQuery": false,
-"meta": "Case reports in oncological medicine · 2026",
-"c": {
-"au": [
-"Sadek B",
-"Glover J",
-"Patel I",
-"Hashem M",
-"Attallah J"
 ],
-"more": false,
-"j": "Case Rep Oncol Med",
-"y": "2026",
-"v": "2026",
-"i": "",
-"p": "1781048",
-"doi": "10.1155/crom/1781048",
-"pmid": "43157205"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13845920",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4817",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ewing sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -875,13 +759,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -923,13 +808,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -967,12 +853,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1011,14 +898,15 @@
 "oa": "https://doi.org/10.1016/j.bbrc.2026.155001"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "keyword:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1040,12 +928,13 @@
 "maxAge": "90 Years",
 "meta": "NCT07066982 · Study recruiting · Age range: 21 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1069,13 +958,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1099,12 +989,13 @@
 "maxAge": "49 Years",
 "meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1129,14 +1020,15 @@
 "maxAge": "50 Years",
 "meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1169,13 +1061,14 @@
 "maxAge": "26 Years",
 "meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1197,12 +1090,13 @@
 "maxAge": "25 Years",
 "meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1228,13 +1122,14 @@
 "maxAge": "",
 "meta": "NCT07197554 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1268,7 +1163,7 @@
 "maxAge": "30 Years",
 "meta": "NCT05734066 · Study recruiting · Age range: 2 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
@@ -1276,7 +1171,8 @@
 "condition:ewing sarcoma",
 "condition:ewing sarcoma",
 "condition:ewing sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1309,14 +1205,15 @@
 "maxAge": "",
 "meta": "NCT07297979 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1338,14 +1235,15 @@
 "maxAge": "",
 "meta": "NCT06571734 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1367,14 +1265,15 @@
 "maxAge": "21 Years",
 "meta": "NCT05968768 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1398,14 +1297,15 @@
 "maxAge": "",
 "meta": "NCT07188532 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "title:ewing sarcoma",
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1437,13 +1337,14 @@
 "maxAge": "",
 "meta": "NCT07194044 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1467,13 +1368,14 @@
 "maxAge": "75 Years",
 "meta": "NCT06926283 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1511,13 +1413,14 @@
 "maxAge": "85 Years",
 "meta": "NCT03715933 · Study recruiting · Age range: 12 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
 "condition:ewing sarcoma",
 "mesh:Sarcoma, Ewing"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Childhood Primary Mediastinal B-cell Lymphoma (PMBL)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43081823",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "keyword:primary mediastinal b-cell lymphoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -87,13 +88,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "title:primary mediastinal b-cell lymphoma",
 "keyword:primary mediastinal large b-cell lymphoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -175,13 +177,14 @@
 "maxAge": "",
 "meta": "NCT04759586 · Active, not recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "title:primary mediastinal b-cell lymphoma",
 "condition:primary mediastinal large b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -203,12 +206,13 @@
 "maxAge": "31 Years",
 "meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "condition:primary mediastinal b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -234,12 +238,13 @@
 "maxAge": "",
 "meta": "NCT00001337 · Completed · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "condition:primary mediastinal large b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -262,12 +267,13 @@
 "maxAge": "75 Years",
 "meta": "NCT04049513 · Active, not recruiting · Age range: 16 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9280",
 "rule": "specific-mention",
 "evidence": [
 "condition:primary mediastinal b-cell lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

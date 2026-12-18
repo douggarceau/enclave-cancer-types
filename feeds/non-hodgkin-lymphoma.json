@@ -1,7 +1,7 @@
 {
 "name": "Non-Hodgkin Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43208836",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -83,13 +84,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "keyword:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -154,13 +156,14 @@
 "maxAge": "",
 "meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -182,7 +185,7 @@
 "maxAge": "",
 "meta": "NCT06191887 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -190,7 +193,8 @@
 "condition:follicular lymphoma",
 "condition:mantle cell lymphoma",
 "condition:marginal zone lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -221,13 +225,14 @@
 "maxAge": "",
 "meta": "NCT05784441 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -266,12 +271,13 @@
 "maxAge": "",
 "meta": "NCT05421663 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -293,7 +299,7 @@
 "maxAge": "95 Years",
 "meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -301,7 +307,8 @@
 "condition:non-hodgkin lymphoma",
 "condition:t-cell lymphoma",
 "condition:t-cell lymphomas"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -323,7 +330,7 @@
 "maxAge": "",
 "meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -331,7 +338,8 @@
 "title:t-cell non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma",
 "condition:t-cell non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -357,13 +365,14 @@
 "maxAge": "",
 "meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "title:t cell non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -385,13 +394,15 @@
 "maxAge": "",
 "meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
+"title:NHL",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -414,12 +425,13 @@
 "maxAge": "75 Years",
 "meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -441,12 +453,13 @@
 "maxAge": "",
 "meta": "NCT06768905 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -486,59 +499,15 @@
 "maxAge": "",
 "meta": "NCT06564038 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:mantle-cell lymphoma",
 "condition:non-hodgkin lymphoma",
 "mesh:Lymphoma, Mantle-Cell"
-]
-}
-},
-{
-"id": "pmid:43189678",
-"kind": "paper",
-"title": "HBV Seroprevalence Across Cancer Types.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43189678/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "MedComm · 2026 Dec",
-"c": {
-"au": [
-"Li H",
-"Dai S",
-"Li S",
-"Shi YJ",
-"Li ZX",
-"Liang XY"
 ],
-"more": true,
-"j": "MedComm (2020)",
-"y": "2026 Dec",
-"v": "7",
-"i": "12",
-"p": "e71227",
-"doi": "10.1002/mco2.71227",
-"pmid": "43189678"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13865561",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -579,13 +548,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:marginal zone lymphoma",
 "keyword:marginal zone lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -607,12 +577,13 @@
 "maxAge": "80 Years",
 "meta": "NCT07335328 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -644,7 +615,7 @@
 "maxAge": "",
 "meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -652,96 +623,8 @@
 "condition:mantle cell lymphoma",
 "condition:marginal zone lymphoma",
 "condition:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43186776",
-"kind": "paper",
-"title": "Infertility and subsequent negative health outcomes in men: a systematic umbrella review with meta-analysis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186776/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Human reproduction update · 2026 Dec 15",
-"c": {
-"au": [
-"Marozzi J",
-"Li W",
-"Venetis C",
-"Hanly M",
-"O'Bryan MK",
-"Chambers GM"
 ],
-"more": false,
-"j": "Hum Reprod Update",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/humupd/dmag037",
-"pmid": "43186776"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/humupd/dmag037"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43185865",
-"kind": "paper",
-"title": "Sex and racial differences in common cancers among people with HIV in the United States and Canada.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43185865/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America · 2026 Dec 14",
-"c": {
-"au": [
-"Coburn SB",
-"Cheng Y",
-"Haw NJ",
-"Hogan BC",
-"Humes E",
-"Zhang Y"
-],
-"more": true,
-"j": "Clin Infect Dis",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/cid/ciag781",
-"pmid": "43185865"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -763,13 +646,14 @@
 "maxAge": "70 Years",
 "meta": "NCT06970496 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -812,14 +696,16 @@
 "maxAge": "",
 "meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non hodgkin lymphoma",
+"condition:NHL",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -841,13 +727,14 @@
 "maxAge": "",
 "meta": "NCT06318884 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -873,12 +760,13 @@
 "maxAge": "",
 "meta": "NCT05998642 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -918,7 +806,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -926,7 +814,8 @@
 "keyword:non-hodgkin lymphoma",
 "mesh:Lymphoma, Follicular",
 "mesh:Lymphoma, Mantle-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -964,98 +853,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
-}
-},
-{
-"id": "pmid:43171190",
-"kind": "paper",
-"title": "Beyond the uniform: understanding B-cell malignancy risks in military personnel.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171190/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
-"c": {
-"au": [
-"Ma H"
 ],
-"more": false,
-"j": "Hematology Am Soc Hematol Educ Program",
-"y": "2026 Dec 11",
-"v": "2026",
-"i": "1",
-"p": "170-175",
-"doi": "10.1182/hematology.2026000833",
-"pmid": "43171190"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13852807",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43171182",
-"kind": "paper",
-"title": "The role of CAR T-cell therapy, novel targeted agents and emerging therapies in CNS lymphomas.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43171182/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Hematology. American Society of Hematology. Education Program · 2026 Dec 11",
-"c": {
-"au": [
-"McFaline-Figueroa JR",
-"Nayak L"
-],
-"more": false,
-"j": "Hematology Am Soc Hematol Educ Program",
-"y": "2026 Dec 11",
-"v": "2026",
-"i": "1",
-"p": "501-507",
-"doi": "10.1182/hematology.2026000848",
-"pmid": "43171182"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13852952",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1096,57 +901,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43168847",
-"kind": "paper",
-"title": "Resistance to CD20 × CD3 bispecific antibodies in B-cell lymphoma: mechanisms and emerging therapeutic strategies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168847/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Blood neoplasia · 2027 Jan",
-"c": {
-"au": [
-"Piorczynski TB",
-"Jain S",
-"Cherng HJ",
-"Amengual JE"
 ],
-"more": false,
-"j": "Blood Neoplasia",
-"y": "2027 Jan",
-"v": "4",
-"i": "1",
-"p": "100325",
-"doi": "10.1016/j.bneo.2026.100325",
-"pmid": "43168847"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13851758",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1168,7 +929,7 @@
 "maxAge": "",
 "meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -1176,7 +937,8 @@
 "condition:follicular lymphoma",
 "condition:mantle cell lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1200,7 +962,7 @@
 "maxAge": "",
 "meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
@@ -1208,7 +970,8 @@
 "condition:follicular lymphoma",
 "condition:non-hodgkin lymphoma",
 "condition:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1236,57 +999,13 @@
 "maxAge": "",
 "meta": "NCT06015880 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43159311",
-"kind": "paper",
-"title": "Depth of lymphodepletion, measured by IL-15, as a modifiable risk factor for neurotoxicity and nonrelapse mortality.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159311/",
-"date": "2026-12-09",
-"pediatricQuery": false,
-"meta": "Blood · 2026 Dec 13",
-"c": {
-"au": [
-"Ruella M",
-"Davis M",
-"Budka J",
-"Ding J",
-"Rinchai D",
-"Paruzzo L"
 ],
-"more": true,
-"j": "Blood",
-"y": "2026 Dec 13",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/blood.2026034061",
-"pmid": "43159311"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/blood.2026034061"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1325,144 +1044,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7704",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "keyword:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43130376",
-"kind": "paper",
-"title": "Investigational drugs in early phase trials for Waldenström macroglobulinemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43130376/",
-"date": "2026-12-03",
-"pediatricQuery": false,
-"meta": "Expert opinion on investigational drugs · 2026 Dec 10",
-"c": {
-"au": [
-"Mashmoushi N",
-"Quezada-Ramirez SI",
-"Castillo JJ",
-"Sarosiek SR"
 ],
-"more": false,
-"j": "Expert Opin Investig Drugs",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "1-19",
-"doi": "10.1080/13543784.2026.2774278",
-"pmid": "43130376"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma",
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43084965",
-"kind": "paper",
-"title": "OTUB1 stabilizes SLC7A11 and suppresses ferroptosis in diffuse large B-cell lymphoma cells.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43084965/",
-"date": "2026-11-25",
-"pediatricQuery": false,
-"meta": "Translational oncology · 2027 Jan",
-"c": {
-"au": [
-"Li Y",
-"Guo J",
-"Zhu Z"
-],
-"more": false,
-"j": "Transl Oncol",
-"y": "2027 Jan",
-"v": "75",
-"i": "",
-"p": "103123",
-"doi": "10.1016/j.tranon.2026.103123",
-"pmid": "43084965"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13833540",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43057415",
-"kind": "paper",
-"title": "Arsenic trioxide inhibits high-grade human B-cell lymphoma cell lines by targeting zinc finger domain of BCL6 and triggering proteasomal degradation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43057415/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Life sciences · 2027 Jan 1",
-"c": {
-"au": [
-"Chen D",
-"Li X",
-"Fang Q",
-"Liu X",
-"Liang X",
-"Wang Z"
-],
-"more": true,
-"j": "Life Sci",
-"y": "2027 Jan 1",
-"v": "408",
-"i": "",
-"p": "124776",
-"doi": "10.1016/j.lfs.2026.124776",
-"pmid": "43057415"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7704",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

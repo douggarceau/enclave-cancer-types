@@ -1,7 +1,7 @@
 {
 "name": "Kaposi Sarcoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT04902443",
@@ -22,13 +22,14 @@
 "maxAge": "99 Years",
 "meta": "NCT04902443 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -68,57 +69,14 @@
 "oa": "https://doi.org/10.1177/10668969261511042"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "keyword:kaposi sarcoma"
-]
-}
-},
-{
-"id": "pmid:43193209",
-"kind": "paper",
-"title": "Nonhepatitis Viral Infections Related to Biologics.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43193209/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Infectious disease clinics of North America · 2026 Dec 15",
-"c": {
-"au": [
-"Schaenman J",
-"Chittrakarn S",
-"Ogawa L",
-"Phoompoung P"
 ],
-"more": false,
-"j": "Infect Dis Clin North Am",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.idc.2026.10.012",
-"pmid": "43193209"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -140,14 +98,15 @@
 "maxAge": "",
 "meta": "NCT06751355 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -169,12 +128,13 @@
 "maxAge": "120 Years",
 "meta": "NCT05907759 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -196,13 +156,14 @@
 "maxAge": "120 Years",
 "meta": "NCT00006518 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -241,98 +202,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "keyword:kaposi sarcoma"
-]
-}
-},
-{
-"id": "pmid:43185865",
-"kind": "paper",
-"title": "Sex and racial differences in common cancers among people with HIV in the United States and Canada.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43185865/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America · 2026 Dec 14",
-"c": {
-"au": [
-"Coburn SB",
-"Cheng Y",
-"Haw NJ",
-"Hogan BC",
-"Humes E",
-"Zhang Y"
 ],
-"more": true,
-"j": "Clin Infect Dis",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/cid/ciag781",
-"pmid": "43185865"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
-}
-},
-{
-"id": "pmid:43184708",
-"kind": "paper",
-"title": "[Follow-up of cutaneous sarcomas: an overview taking into consideration the German S1, ESMO, and NCCN guidelines].",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43184708/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Dermatologie (Heidelberg, Germany) · 2026 Dec 14",
-"c": {
-"au": [
-"Leiter U"
-],
-"more": false,
-"j": "Dermatologie (Heidelb)",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s00105-026-05820-0",
-"pmid": "43184708"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma",
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -355,13 +231,14 @@
 "maxAge": "",
 "meta": "NCT05859074 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -383,57 +260,15 @@
 "maxAge": "99 Years",
 "meta": "NCT04941274 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
-}
-},
-{
-"id": "pmid:43179164",
-"kind": "paper",
-"title": "Incidental neoplasms identified during medical kidney biopsies: a 7-year retrospective review from a single institution.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179164/",
-"date": "2026-12-12",
-"pediatricQuery": false,
-"meta": "American journal of clinical pathology · 2026 Dec 1",
-"c": {
-"au": [
-"Galloway S",
-"Wu DJ",
-"Troxell ML",
-"Chan E",
-"Sangoi AR"
 ],
-"more": false,
-"j": "Am J Clin Pathol",
-"y": "2026 Dec 1",
-"v": "166",
-"i": "6",
-"p": "",
-"doi": "10.1093/ajcp/aqag154",
-"pmid": "43179164"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -474,12 +309,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "keyword:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -501,13 +337,14 @@
 "maxAge": "",
 "meta": "NCT03300830 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -544,12 +381,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -589,57 +427,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
-}
-},
-{
-"id": "pmid:43137469",
-"kind": "paper",
-"title": "Risk factors for adolescent and young adult cancer: a scoping review of global evidence, 2014-2024.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43137469/",
-"date": "2026-12-04",
-"pediatricQuery": false,
-"meta": "Journal of the National Cancer Institute · 2026 Dec 4",
-"c": {
-"au": [
-"Harsanyi H",
-"Caffrey N",
-"Pitt TM",
-"Anderson J",
-"McKillop S",
-"O'Sullivan DE"
 ],
-"more": true,
-"j": "J Natl Cancer Inst",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/jnci/djag477",
-"pmid": "43137469"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -678,13 +473,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "keyword:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -706,59 +502,15 @@
 "maxAge": "120 Years",
 "meta": "NCT07308886 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
-}
-},
-{
-"id": "pmid:43128001",
-"kind": "paper",
-"title": "The senescence-herpesvirus axis: Cell-state control of viral susceptibility, persistence, reactivation and tissue pathology.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43128001/",
-"date": "2026-12-03",
-"pediatricQuery": false,
-"meta": "International reviews of immunology · 2026 Dec 2",
-"c": {
-"au": [
-"Isiaka ID",
-"Omodiminiyi OE",
-"Afolabi PD",
-"Obidele LA",
-"Musa RO"
 ],
-"more": false,
-"j": "Int Rev Immunol",
-"y": "2026 Dec 2",
-"v": "",
-"i": "",
-"p": "1-15",
-"doi": "10.1080/08830185.2026.2768847",
-"pmid": "43128001"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -798,12 +550,13 @@
 "oa": "https://doi.org/10.1128/jvi.01429-26"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -844,12 +597,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -871,58 +625,14 @@
 "maxAge": "120 Years",
 "meta": "NCT06052618 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma"
-]
-}
-},
-{
-"id": "pmid:43098094",
-"kind": "paper",
-"title": "Virucidal HSPG mimetics reduce B cell infection by KSHV more efficiently than by EBV in vitro and in vivo.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43098094/",
-"date": "2026-11-26",
-"pediatricQuery": false,
-"meta": "EBioMedicine · 2026 Dec",
-"c": {
-"au": [
-"Valencia-Camargo AD",
-"Peng S",
-"Vanoaica LD",
-"Jacob Silva PH",
-"Gasbarri M",
-"Pena-Francesch M"
 ],
-"more": true,
-"j": "EBioMedicine",
-"y": "2026 Dec",
-"v": "134",
-"i": "",
-"p": "106575",
-"doi": "10.1016/j.ebiom.2026.106575",
-"pmid": "43098094"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13834765",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9087",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:kaposi sarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -944,13 +654,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06004011 · Study recruiting · Age range: 15 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -972,14 +683,15 @@
 "maxAge": "120 Years",
 "meta": "NCT06375122 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1001,14 +713,15 @@
 "maxAge": "",
 "meta": "NCT07539454 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "condition:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1030,14 +743,15 @@
 "maxAge": "99 Years",
 "meta": "NCT04303117 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1060,14 +774,15 @@
 "maxAge": "",
 "meta": "NCT05797662 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1089,14 +804,15 @@
 "maxAge": "",
 "meta": "NCT06898203 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1119,12 +835,13 @@
 "maxAge": "",
 "meta": "NCT07793006 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "condition:kaposi sarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1146,12 +863,13 @@
 "maxAge": "",
 "meta": "NCT04534127 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1178,7 +896,7 @@
 "maxAge": "",
 "meta": "NCT05663502 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
@@ -1186,7 +904,8 @@
 "condition:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1208,14 +927,15 @@
 "maxAge": "",
 "meta": "NCT06445166 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9087",
 "rule": "specific-mention",
 "evidence": [
 "title:kaposi sarcoma",
 "condition:kaposi sarcoma",
 "mesh:Sarcoma, Kaposi"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

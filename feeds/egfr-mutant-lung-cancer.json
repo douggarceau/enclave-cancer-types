@@ -1,7 +1,7 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT04181060",
@@ -58,101 +58,13 @@
 "maxAge": "",
 "meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant lung cancer"
-]
-}
-},
-{
-"id": "pmid:43204792",
-"kind": "paper",
-"title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43204792/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 17",
-"c": {
-"au": [
-"Camidge DR",
-"Sommerhalder D",
-"de Miguel M",
-"Raimbourg J",
-"Hollebecque A",
-"Goldman J"
 ],
-"more": true,
-"j": "J Clin Oncol",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "JCO2600019",
-"doi": "10.1200/JCO-26-00019",
-"pmid": "43204792"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant nsclc",
-"abstract:egfr-mutant nsclc"
-]
-}
-},
-{
-"id": "pmid:43199333",
-"kind": "paper",
-"title": "Datopotamab Deruxtecan in Locally Advanced/Metastatic Urothelial Cancer and Metastatic Castration-resistant Prostate Cancer: Results from the Phase 1 TROPION‑PanTumor01 Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199333/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "European urology · 2026 Dec 16",
-"c": {
-"au": [
-"Meric-Bernstam F",
-"Alhalabi O",
-"Kojima T",
-"Drakaki A",
-"Gao X",
-"Spira A"
-],
-"more": true,
-"j": "Eur Urol",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.eururo.2026.10.005",
-"pmid": "43199333"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant non-small cell lung cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -191,98 +103,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43190902",
-"kind": "paper",
-"title": "The impact of KRAS or EGFR mutations on the efficacy of immune checkpoint inhibitors in advanced non-small-cell lung cancer: a meta-analysis and systematic review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43190902/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Clinical & translational oncology : official publication of the Federation of Spanish Oncology Societies and of the National Cancer Institute of Mexico · 2026 Dec 15",
-"c": {
-"au": [
-"He Y",
-"Wang B"
 ],
-"more": false,
-"j": "Clin Transl Oncol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s12094-026-04611-2",
-"pmid": "43190902"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant nsclc"
-]
-}
-},
-{
-"id": "pmid:43190313",
-"kind": "paper",
-"title": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43190313/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Nanoscale · 2026 Dec 15",
-"c": {
-"au": [
-"Li J",
-"Lei M",
-"Li Y",
-"Jiao G",
-"Xia Z",
-"Zou H"
-],
-"more": true,
-"j": "Nanoscale",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1039/d6nr02471h",
-"pmid": "43190313"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant nsclc"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -322,12 +149,13 @@
 "oa": "https://doi.org/10.1158/2767-9764.crc-26-0663"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -347,12 +175,13 @@
 "maxAge": "65 Years",
 "meta": "NCT07941583 · Not yet recruiting · Age range: 18 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "condition:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -390,13 +219,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc",
 "keyword:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -416,12 +246,13 @@
 "maxAge": "",
 "meta": "NCT07990996 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -457,57 +288,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant lung cancer"
-]
-}
-},
-{
-"id": "pmid:43168808",
-"kind": "paper",
-"title": "Targeting HDAC1 Overcomes Osimertinib Resistance and Triggers Immune Remodeling in Non-Small-Cell Lung Cancer via the STAT3-CSN3-PD-L1 Axis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168808/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Cancer communications (London, England) · 2026",
-"c": {
-"au": [
-"Guan L",
-"Lei X",
-"Liu L",
-"Song X",
-"Liu Q",
-"Zhu H"
 ],
-"more": true,
-"j": "Cancer Commun (Lond)",
-"y": "2026",
-"v": "46",
-"i": "",
-"p": "0064",
-"doi": "10.34133/cancomm.0064",
-"pmid": "43168808"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13852289",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant nsclc"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -548,57 +335,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer",
 "keyword:egfr-mutant non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43166144",
-"kind": "paper",
-"title": "Discovery and structure-activity relationship of 2,4-diaminopyrimidine derivatives possessing oxadiazoles moiety via a PLK1/EGFR dual-target strategy to overcome osimertinib acquired resistance.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43166144/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "European journal of medicinal chemistry · 2026 Dec 9",
-"c": {
-"au": [
-"Li Z",
-"Zhang W",
-"Wei Y",
-"Yue H",
-"Gu C",
-"Li L"
 ],
-"more": true,
-"j": "Eur J Med Chem",
-"y": "2026 Dec 9",
-"v": "323",
-"i": "",
-"p": "119588",
-"doi": "10.1016/j.ejmech.2026.119588",
-"pmid": "43166144"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant non-small cell lung cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -638,12 +382,13 @@
 "oa": "https://doi.org/10.1016/j.ccell.2026.11.008"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -665,12 +410,13 @@
 "maxAge": "",
 "meta": "NCT07911449 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -692,12 +438,13 @@
 "maxAge": "75 Years",
 "meta": "NCT05870319 · Active, not recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -719,12 +466,13 @@
 "maxAge": "",
 "meta": "NCT04545710 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -747,12 +495,13 @@
 "maxAge": "99 Years",
 "meta": "NCT03667820 · Active, not recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -774,56 +523,13 @@
 "maxAge": "",
 "meta": "NCT03122717 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant lung cancer"
-]
-}
-},
-{
-"id": "pmid:43077812",
-"kind": "paper",
-"title": "Discovery of HC9591, a selective macrocyclic EGFR (C797S) inhibitor with brain exposure in rats.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43077812/",
-"date": "2026-11-24",
-"pediatricQuery": false,
-"meta": "European journal of medicinal chemistry · 2027 Jan 15",
-"c": {
-"au": [
-"Chen H",
-"Wu Q",
-"Li S",
-"Tong L",
-"Feng W",
-"Lai M"
 ],
-"more": true,
-"j": "Eur J Med Chem",
-"y": "2027 Jan 15",
-"v": "322",
-"i": "",
-"p": "119538",
-"doi": "10.1016/j.ejmech.2026.119538",
-"pmid": "43077812"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant non-small cell lung cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -863,56 +569,14 @@
 "maxAge": "",
 "meta": "NCT07699328 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer",
 "condition:egfr-mutant non-small cell lung cancer"
-]
-}
-},
-{
-"id": "pmid:43054699",
-"kind": "paper",
-"title": "Immunohistochemistry-quantified EGFR mutant protein expression percentage outperforms next-generation sequencing-derived mutational abundance for predicting tyrosine kinase inhibitor efficacy in non-small cell lung cancer.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43054699/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Oncology letters · 2027 Jan",
-"c": {
-"au": [
-"Xiang B",
-"Zhou Q",
-"Xie R"
 ],
-"more": false,
-"j": "Oncol Lett",
-"y": "2027 Jan",
-"v": "33",
-"i": "1",
-"p": "10",
-"doi": "10.3892/ol.2026.15945",
-"pmid": "43054699"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13778729",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C227199",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:egfr-mutant non-small cell lung cancer",
-"abstract:egfr-mutant nsclc"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -940,12 +604,13 @@
 "maxAge": "",
 "meta": "NCT07462377 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -967,12 +632,13 @@
 "maxAge": "",
 "meta": "NCT05257967 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -999,12 +665,13 @@
 "maxAge": "",
 "meta": "NCT07028489 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1026,12 +693,13 @@
 "maxAge": "",
 "meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1053,12 +721,13 @@
 "maxAge": "",
 "meta": "NCT06106802 · Study recruiting · Age range: 19 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1081,12 +750,13 @@
 "maxAge": "",
 "meta": "NCT07806604 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1108,12 +778,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07348965 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1135,12 +806,13 @@
 "maxAge": "",
 "meta": "NCT04762199 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1162,12 +834,13 @@
 "maxAge": "",
 "meta": "NCT05805631 · Study recruiting · Age range: 20 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1189,13 +862,14 @@
 "maxAge": "",
 "meta": "NCT07323056 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant non-small cell lung cancer",
 "condition:egfr-mutant non-small cell lung cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1217,12 +891,13 @@
 "maxAge": "",
 "meta": "NCT07092202 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1244,12 +919,13 @@
 "maxAge": "75 Years",
 "meta": "NCT06924398 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C227199",
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

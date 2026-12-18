@@ -1,7 +1,7 @@
 {
 "name": "Cervical Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07281430",
@@ -34,14 +34,15 @@
 "maxAge": "",
 "meta": "NCT07281430 · Study recruiting · Age range: 25 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "condition:cervical carcinoma",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -70,12 +71,13 @@
 "maxAge": "",
 "meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -112,55 +114,14 @@
 "maxAge": "",
 "meta": "NCT05812027 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43201203",
-"kind": "paper",
-"title": "Green synthesis of copper oxide nanoparticles using Hibiscus rosa-sinensis flower powder extract: structural characterization and antioxidant, antimicrobial and in-vitro cytotoxicity evaluation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43201203/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "In vitro models · 2027 Dec",
-"c": {
-"au": [
-"Devi VA",
-"Kalaiselvi V"
 ],
-"more": false,
-"j": "In Vitro Model",
-"y": "2027 Dec",
-"v": "6",
-"i": "1",
-"p": "10",
-"doi": "10.1007/s44164-026-00157-3",
-"pmid": "43201203"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13874025",
-"emb": "2027-12-15",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9039",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:cervical cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -182,13 +143,14 @@
 "maxAge": "65 Years",
 "meta": "NCT08000785 · Not yet recruiting · Age range: 30 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -210,13 +172,14 @@
 "maxAge": "65 Years",
 "meta": "NCT07574190 · Active, not recruiting · Age range: 25 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "condition:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -238,12 +201,13 @@
 "maxAge": "99 Years",
 "meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -264,13 +228,14 @@
 "maxAge": "60 Years",
 "meta": "NCT06371118 · Completed · Age range: 26 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -305,13 +270,14 @@
 "maxAge": "",
 "meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -331,14 +297,15 @@
 "maxAge": "",
 "meta": "NCT05047913 · Withdrawn · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancers",
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -367,13 +334,14 @@
 "maxAge": "",
 "meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -396,14 +364,15 @@
 "maxAge": "",
 "meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "condition:cervical carcinoma",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -429,12 +398,13 @@
 "maxAge": "",
 "meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:carcinoma of the cervix"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -457,14 +427,15 @@
 "maxAge": "",
 "meta": "NCT06925724 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancers",
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -485,12 +456,13 @@
 "maxAge": "60 Years",
 "meta": "NCT07991815 · Study recruiting · Age range: 18 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -633,14 +605,15 @@
 "maxAge": "",
 "meta": "NCT07216703 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -706,7 +679,7 @@
 "maxAge": "",
 "meta": "NCT07061977 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
@@ -714,7 +687,8 @@
 "condition:cervical cancer",
 "condition:cervical cancer",
 "condition:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -737,14 +711,15 @@
 "maxAge": "",
 "meta": "NCT05838521 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -803,12 +778,13 @@
 "maxAge": "",
 "meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -846,13 +822,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -893,12 +870,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -937,13 +915,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -983,13 +962,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1029,13 +1009,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1074,13 +1055,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1124,14 +1106,15 @@
 "maxAge": "",
 "meta": "NCT06952660 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1153,12 +1136,13 @@
 "maxAge": "65 Years",
 "meta": "NCT06843720 · Study recruiting · Age range: 18 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1181,12 +1165,13 @@
 "maxAge": "",
 "meta": "NCT04343079 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1208,12 +1193,13 @@
 "maxAge": "",
 "meta": "NCT07801027 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1244,13 +1230,14 @@
 "maxAge": "",
 "meta": "NCT05107674 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1295,13 +1282,14 @@
 "maxAge": "",
 "meta": "NCT04895709 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "condition:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1323,12 +1311,13 @@
 "maxAge": "120 Years",
 "meta": "NCT04266093 · Enrolling by invitation · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1367,13 +1356,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "keyword:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1413,12 +1403,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1459,13 +1450,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1504,13 +1496,14 @@
 "oa": "https://doi.org/10.1016/j.jpba.2026.117802"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "keyword:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1549,12 +1542,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1594,14 +1588,15 @@
 "oa": "https://doi.org/10.1016/j.compbiolchem.2026.109600"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer",
 "keyword:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1640,57 +1635,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9039",
 "rule": "specific-mention",
 "evidence": [
 "keyword:cervical cancer"
-]
-}
-},
-{
-"id": "pmid:43056876",
-"kind": "paper",
-"title": "NIR-II thermoelectric nanoplatform for metabolic reprogramming-enhanced cuproptosis in uterine tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43056876/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Biomaterials · 2027 Apr",
-"c": {
-"au": [
-"Lu X",
-"Zhang L",
-"Yi R",
-"Wang J",
-"Sheng Y",
-"Xu C"
 ],
-"more": true,
-"j": "Biomaterials",
-"y": "2027 Apr",
-"v": "339",
-"i": "",
-"p": "124761",
-"doi": "10.1016/j.biomaterials.2026.124761",
-"pmid": "43056876"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.biomaterials.2026.124761"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9039",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:cervical cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

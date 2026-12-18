@@ -1,7 +1,7 @@
 {
 "name": "Childhood Polycythemia",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43139684",
@@ -40,13 +40,14 @@
 "oa": "https://doi.org/10.1016/j.anpede.2026.504392"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "keyword:polycythemia"
-]
+],
+"age": "title:neonatology"
 }
 },
 {
@@ -67,60 +68,14 @@
 "maxAge": "",
 "meta": "NCT07868081 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "condition:polycythemia"
-]
-}
-},
-{
-"id": "pmid:43048968",
-"kind": "paper",
-"title": "Delayed umbilical cord clamping in rooming-in term newborns: benefits and neonatal outcomes.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43048968/",
-"date": "2026-11-18",
-"pediatricQuery": true,
-"meta": "Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo · 2026",
-"c": {
-"au": [
-"Pelícia SMC",
-"Tutida LS",
-"Bentlin MR",
-"Lyra JC",
-"Corrente JE",
-"Rugolo LMSS"
 ],
-"more": false,
-"j": "Rev Paul Pediatr",
-"y": "2026",
-"v": "44",
-"i": "",
-"p": "e2025378",
-"doi": "10.1590/1984-0462/2026/44/2025378",
-"pmid": "43048968"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13762060",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C26863",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:polycythemia",
-"abstract:polycythemia",
-"abstract:polycythemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -143,13 +98,14 @@
 "maxAge": "",
 "meta": "NCT07734272 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -234,12 +190,13 @@
 "maxAge": "100 Years",
 "meta": "NCT02386800 · Active, not recruiting · Age range: 1 Month to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -262,12 +219,13 @@
 "maxAge": "",
 "meta": "NCT07863466 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -290,14 +248,15 @@
 "maxAge": "",
 "meta": "NCT00722527 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "condition:polycythemia",
 "mesh:Polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -318,12 +277,13 @@
 "maxAge": "",
 "meta": "NCT07282132 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -344,13 +304,14 @@
 "maxAge": "",
 "meta": "NCT04745637 · Available · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "condition:polycythemia",
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -381,13 +342,14 @@
 "maxAge": "99 Years",
 "meta": "NCT05269771 · No Longer Available · Age range: 12 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -410,12 +372,13 @@
 "maxAge": "",
 "meta": "NCT02760238 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C26863",
 "rule": "specific-mention",
 "evidence": [
 "condition:polycythemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

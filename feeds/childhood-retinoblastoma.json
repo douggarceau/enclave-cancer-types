@@ -1,7 +1,7 @@
 {
 "name": "Childhood Retinoblastoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT01109394",
@@ -23,13 +23,14 @@
 "maxAge": "",
 "meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -70,12 +71,13 @@
 "oa": "https://doi.org/10.1007/s40272-026-00790-1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -114,56 +116,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma"
-]
-}
-},
-{
-"id": "pmid:43143142",
-"kind": "paper",
-"title": "Time-driven activity-based cost analysis of examination under anesthesia with or without retinal laser in pediatric retina.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43143142/",
-"date": "2026-12-05",
-"pediatricQuery": true,
-"meta": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus · 2026 Dec 5",
-"c": {
-"au": [
-"Chaaya C",
-"Hoffman SE",
-"Pandiri S",
-"Fazal O",
-"Antonietti M",
-"Meshkin RS"
 ],
-"more": true,
-"j": "J AAPOS",
-"y": "2026 Dec 5",
-"v": "",
-"i": "",
-"p": "105371",
-"doi": "10.1016/j.jaapos.2026.105371",
-"pmid": "43143142"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7541",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:retinoblastoma"
-]
+"age": "title:children"
 }
 },
 {
@@ -200,13 +159,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -245,13 +205,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -290,13 +251,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -336,14 +298,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -384,13 +347,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -429,13 +393,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -457,58 +422,15 @@
 "maxAge": "18 Years",
 "meta": "NCT07963670 · Study recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
-}
-},
-{
-"id": "pmid:43096157",
-"kind": "paper",
-"title": "Screening Whole-Body MRI in Cancer Predisposition Syndromes: Imaging Strategies, Diagnostic Yield, and Clinical Impact.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43096157/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Journal of computer assisted tomography · 2026 Nov 26",
-"c": {
-"au": [
-"Mousa M",
-"Rupe ES",
-"Ahmed I",
-"Young P",
-"Askar M",
-"Anthony M"
 ],
-"more": true,
-"j": "J Comput Assist Tomogr",
-"y": "2026 Nov 26",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/RCT.0000000000001955",
-"pmid": "43096157"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7541",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:retinoblastoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -545,13 +467,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma"
-]
+],
+"age": "keyword:neonate"
 }
 },
 {
@@ -589,14 +512,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "keyword:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -636,12 +560,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Retinoblastoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -681,14 +606,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:childhood retinoblastoma",
 "keyword:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -726,12 +652,13 @@
 "oa": "https://doi.org/10.1002/1545-5017.70840"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -753,12 +680,13 @@
 "maxAge": "25 Years",
 "meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -780,13 +708,14 @@
 "maxAge": "30 Years",
 "meta": "NCT03618381 · Active, not recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -807,14 +736,15 @@
 "maxAge": "7 Years",
 "meta": "NCT03016156 · Terminated · Age range: up to 7 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -836,13 +766,14 @@
 "maxAge": "17 Years",
 "meta": "NCT03662776 · Enrolling by invitation · Age range: 8 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -875,7 +806,7 @@
 "maxAge": "18 Years",
 "meta": "NCT05504291 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -883,7 +814,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "condition:retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -906,7 +838,7 @@
 "maxAge": "",
 "meta": "NCT05650749 · Enrolling by invitation · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -914,7 +846,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -935,12 +868,13 @@
 "maxAge": "31 Days",
 "meta": "NCT03655223 · Active, not recruiting · Age range: 1 Day to 31 Days",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -963,12 +897,13 @@
 "maxAge": "",
 "meta": "NCT03050268 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -989,7 +924,7 @@
 "maxAge": "17 Years",
 "meta": "NCT03546387 · Study recruiting · Age range: 6 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -997,7 +932,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1019,14 +955,15 @@
 "maxAge": "8 Years",
 "meta": "NCT06679634 · Study recruiting · Age range: up to 8 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1056,7 +993,7 @@
 "maxAge": "18 Years",
 "meta": "NCT04959097 · Study recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -1064,7 +1001,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "condition:retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1087,7 +1025,7 @@
 "maxAge": "",
 "meta": "NCT06725173 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -1095,7 +1033,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "condition:retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1123,14 +1062,15 @@
 "maxAge": "18 Years",
 "meta": "NCT04425434 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1153,14 +1093,15 @@
 "maxAge": "",
 "meta": "NCT03267459 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1182,14 +1123,15 @@
 "maxAge": "35 Years",
 "meta": "NCT06227962 · Enrolling by invitation · Age range: 6 Months to 35 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1211,14 +1153,15 @@
 "maxAge": "6 Years",
 "meta": "NCT04681417 · Study recruiting · Age range: 6 Months to 6 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1249,7 +1192,7 @@
 "maxAge": "",
 "meta": "NCT03932786 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -1257,7 +1200,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "condition:retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1280,14 +1224,15 @@
 "maxAge": "",
 "meta": "NCT06424301 · Study recruiting · Age range: 6 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1308,7 +1253,7 @@
 "maxAge": "12 Years",
 "meta": "NCT06972602 · Study recruiting · Age range: 1 Year to 12 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -1316,7 +1261,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1339,14 +1285,15 @@
 "maxAge": "",
 "meta": "NCT04903678 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
 "title:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1369,7 +1316,7 @@
 "maxAge": "",
 "meta": "NCT06367530 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
@@ -1377,7 +1324,8 @@
 "condition:retinoblastoma",
 "condition:retinoblastoma",
 "mesh:Retinoblastoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,53 +1,8 @@
 {
 "name": "Childhood Adrenocortical Carcinoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43207752",
-"kind": "paper",
-"title": "Genetic heterogeneity and postoperative recurrence in pediatric bilateral adrenocortical nodular disease: a single-center series of 9 cases among 14 cases with ACTH-independent Cushing's syndrome.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43207752/",
-"date": "2026-12-18",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Ni X",
-"Meng X",
-"Li L",
-"Ding Y",
-"Wei L",
-"Qin M"
-],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1987411",
-"doi": "10.3389/fendo.2026.1987411",
-"pmid": "43207752"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877415",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9325",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:adrenocortical carcinoma"
-]
-}
-},
 {
 "id": "nct:NCT06900595",
 "kind": "trial",
@@ -89,7 +44,7 @@
 "maxAge": "",
 "meta": "NCT06900595 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
@@ -97,7 +52,8 @@
 "condition:adrenal cortical carcinoma",
 "condition:adrenal cortical carcinoma",
 "condition:adrenal cortical carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -147,12 +103,13 @@
 "maxAge": "",
 "meta": "NCT03604198 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -191,57 +148,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "title:adrenocortical carcinoma",
 "keyword:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
-}
-},
-{
-"id": "pmid:43075089",
-"kind": "paper",
-"title": "Pulmonary metastasectomy across primary tumor types: a histology- and treatment-state-calibrated decision framework.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43075089/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Frontiers in medicine · 2026",
-"c": {
-"au": [
-"Zhao X",
-"Li Z"
 ],
-"more": false,
-"j": "Front Med (Lausanne)",
-"y": "2026",
-"v": "13",
-"i": "",
-"p": "2003484",
-"doi": "10.3389/fmed.2026.2003484",
-"pmid": "43075089"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13791295",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9325",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:adrenocortical carcinoma"
-]
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -303,14 +218,15 @@
 "maxAge": "30 Years",
 "meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "condition:adrenal cortical carcinoma",
 "condition:adrenal cortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -333,14 +249,15 @@
 "maxAge": "",
 "meta": "NCT00453674 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "title:adrenocortical carcinoma",
 "condition:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -363,13 +280,14 @@
 "maxAge": "",
 "meta": "NCT03050268 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "condition:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -391,12 +309,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "condition:adrenocortical cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -419,13 +338,14 @@
 "maxAge": "100 Years",
 "meta": "NCT00669266 · Study recruiting · Age range: up to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "condition:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -448,13 +368,14 @@
 "maxAge": "",
 "meta": "NCT00568139 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "condition:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -477,14 +398,15 @@
 "maxAge": "",
 "meta": "NCT04358107 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
 "title:adrenocortical cancer",
 "condition:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

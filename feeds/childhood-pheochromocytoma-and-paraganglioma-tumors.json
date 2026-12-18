@@ -1,7 +1,7 @@
 {
 "name": "Childhood Pheochromocytoma and Paraganglioma Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207183",
@@ -36,14 +36,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "title:pheochromocytoma",
 "keyword:paraganglioma",
 "keyword:pheochromocytoma"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -66,12 +67,13 @@
 "maxAge": "",
 "meta": "NCT00001238 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -134,7 +136,7 @@
 "maxAge": "",
 "meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -142,7 +144,8 @@
 "title:paraganglioma",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -229,13 +232,14 @@
 "maxAge": "25 Years",
 "meta": "NCT02402244 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "condition:pheochromocytoma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -258,12 +262,13 @@
 "maxAge": "",
 "meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -304,13 +309,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "title:pheochromocytomas",
 "keyword:pheochromocytoma"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -331,58 +337,14 @@
 "maxAge": "17 Years",
 "meta": "NCT07961551 · Not yet recruiting · Age range: 8 Years to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
-}
-},
-{
-"id": "pmid:43096157",
-"kind": "paper",
-"title": "Screening Whole-Body MRI in Cancer Predisposition Syndromes: Imaging Strategies, Diagnostic Yield, and Clinical Impact.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43096157/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Journal of computer assisted tomography · 2026 Nov 26",
-"c": {
-"au": [
-"Mousa M",
-"Rupe ES",
-"Ahmed I",
-"Young P",
-"Askar M",
-"Anthony M"
 ],
-"more": true,
-"j": "J Comput Assist Tomogr",
-"y": "2026 Nov 26",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/RCT.0000000000001955",
-"pmid": "43096157"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C118822",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:paraganglioma",
-"abstract:pheochromocytoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -451,13 +413,14 @@
 "maxAge": "21 Years",
 "meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "condition:pheochromocytoma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -497,7 +460,7 @@
 "oa": "https://doi.org/10.1093/ejendo/lvag223"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -505,50 +468,8 @@
 "title:paraganglioma",
 "keyword:paraganglioma",
 "keyword:pheochromocytoma"
-]
-}
-},
-{
-"id": "pmid:43058541",
-"kind": "paper",
-"title": "Giant adrenal teratoma mimicking renal angiomyolipoma during pregnancy with coexisting fetal pulmonary sequestration: a case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43058541/",
-"date": "2026-11-19",
-"pediatricQuery": true,
-"meta": "BMC pregnancy and childbirth · 2026 Sep 3",
-"c": {
-"au": [
-"Yang W",
-"Hu B"
 ],
-"more": false,
-"j": "BMC Pregnancy Childbirth",
-"y": "2026 Sep 3",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12884-026-09872-x",
-"pmid": "43058541"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13783982",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C118822",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pheochromocytoma"
-]
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -592,7 +513,7 @@
 "maxAge": "",
 "meta": "NCT04394858 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -600,7 +521,8 @@
 "condition:paraganglioma",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -623,7 +545,7 @@
 "maxAge": "",
 "meta": "NCT03160274 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -631,7 +553,8 @@
 "title:paragangliomas",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -654,7 +577,7 @@
 "maxAge": "85 Years",
 "meta": "NCT07907341 · Study recruiting · Age range: 14 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -662,7 +585,8 @@
 "title:paraganglioma",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -685,14 +609,15 @@
 "maxAge": "120 Years",
 "meta": "NCT00004847 · Study recruiting · Age range: 3 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "title:pheochromocytoma",
 "condition:pheochromocytoma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -715,7 +640,7 @@
 "maxAge": "",
 "meta": "NCT07680205 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -723,7 +648,8 @@
 "condition:paraganglioma",
 "condition:pheochromocytoma",
 "condition:pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -746,13 +672,14 @@
 "maxAge": "",
 "meta": "NCT03050268 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Paraganglioma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -775,7 +702,7 @@
 "maxAge": "",
 "meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -783,7 +710,8 @@
 "condition:pheochromocytoma",
 "mesh:Paraganglioma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -806,7 +734,7 @@
 "maxAge": "",
 "meta": "NCT00107289 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -814,7 +742,8 @@
 "title:paraganglioma",
 "condition:pheochromocytoma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -837,13 +766,14 @@
 "maxAge": "100 Years",
 "meta": "NCT00669266 · Study recruiting · Age range: up to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "condition:pheochromocytoma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -866,7 +796,7 @@
 "maxAge": "",
 "meta": "NCT06573723 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -874,7 +804,8 @@
 "condition:paraganglioma",
 "mesh:Paraganglioma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -897,7 +828,7 @@
 "maxAge": "",
 "meta": "NCT07195500 · Study recruiting · Age range: 6 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -905,7 +836,8 @@
 "title:paraganglioma",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -928,7 +860,7 @@
 "maxAge": "",
 "meta": "NCT07167329 · Study recruiting · Age range: 14 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -936,7 +868,8 @@
 "condition:paraganglioma",
 "mesh:Paraganglioma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -958,12 +891,13 @@
 "maxAge": "18 Years",
 "meta": "NCT07072143 · Study recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -986,7 +920,7 @@
 "maxAge": "80 Years",
 "meta": "NCT05069220 · Study recruiting · Age range: 1 Year to 80 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -994,7 +928,8 @@
 "condition:paraganglioma",
 "mesh:Paraganglioma",
 "mesh:Pheochromocytoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1017,7 +952,7 @@
 "maxAge": "",
 "meta": "NCT03344016 · Study recruiting · Age range: 5 Years or older · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118822",
 "rule": "specific-mention",
 "evidence": [
@@ -1025,7 +960,8 @@
 "title:paraganglioma",
 "condition:pheochromocytoma",
 "condition:paraganglioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

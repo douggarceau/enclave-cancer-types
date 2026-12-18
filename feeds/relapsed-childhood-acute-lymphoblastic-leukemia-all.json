@@ -1,7 +1,7 @@
 {
 "name": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43193727",
@@ -40,13 +40,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia",
 "keyword:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -68,12 +69,13 @@
 "maxAge": "60 Years",
 "meta": "NCT06034561 · Study recruiting · Age range: 16 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -112,16 +114,19 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice",
+"about": "37800011"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia",
 "keyword:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -151,14 +156,15 @@
 "maxAge": "21 Years",
 "meta": "NCT02091245 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed childhood all",
 "condition:relapsed acute lymphoblastic leukemia",
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -198,57 +204,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia"
-]
-}
-},
-{
-"id": "pmid:43063518",
-"kind": "paper",
-"title": "Navitoclax and Venetoclax with Chemotherapy for Relapsed/Refractory ALL in Children and Young Adults.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43063518/",
-"date": "2026-11-20",
-"pediatricQuery": true,
-"meta": "Blood advances · 2026 Nov 20",
-"c": {
-"au": [
-"Del Bufalo F",
-"Lissat A",
-"Rosignoli C",
-"Carta R",
-"Becilli M",
-"Merli P"
 ],
-"more": true,
-"j": "Blood Adv",
-"y": "2026 Nov 20",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/bloodadvances.2026021957",
-"pmid": "43063518"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/bloodadvances.2026021957"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7784",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:refractory acute lymphoblastic leukemia"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -271,13 +233,14 @@
 "maxAge": "80 Years",
 "meta": "NCT03326921 · Suspended · Age range: up to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:recurrent childhood acute lymphoblastic leukemia",
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -300,14 +263,15 @@
 "maxAge": "30 Years",
 "meta": "NCT05192889 · Active, not recruiting · Age range: 4 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia",
 "condition:refractory acute lymphoblastic leukemia",
 "condition:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -330,12 +294,13 @@
 "maxAge": "",
 "meta": "NCT03132454 · Active, not recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -367,13 +332,14 @@
 "maxAge": "21 Years",
 "meta": "NCT05334823 · Study recruiting · Age range: 3 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:relapsed pediatric all",
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -396,13 +362,14 @@
 "maxAge": "",
 "meta": "NCT03136146 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:refractory acute lymphoblastic leukemia",
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -425,12 +392,13 @@
 "maxAge": "",
 "meta": "NCT07371403 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -452,12 +420,13 @@
 "maxAge": "50 Years",
 "meta": "NCT07695012 · Study recruiting · Age range: 5 Years to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -480,12 +449,13 @@
 "maxAge": "",
 "meta": "NCT05418088 · Study recruiting · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -507,12 +477,13 @@
 "maxAge": "21 Years",
 "meta": "NCT06847269 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -536,12 +507,13 @@
 "maxAge": "70 Years",
 "meta": "NCT06316856 · Study recruiting · Age range: 1 Year to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -565,13 +537,14 @@
 "maxAge": "",
 "meta": "NCT06287528 · Study recruiting · Age range: 17 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia",
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -595,12 +568,13 @@
 "maxAge": "70 Years",
 "meta": "NCT07070323 · Study recruiting · Age range: 1 Year to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -624,12 +598,13 @@
 "maxAge": "70 Years",
 "meta": "NCT06316427 · Study recruiting · Age range: 1 Year to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -651,12 +626,13 @@
 "maxAge": "30 Years",
 "meta": "NCT06709469 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -679,13 +655,14 @@
 "maxAge": "65 Years",
 "meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "condition:refractory acute lymphoblastic leukemia",
 "condition:relapsed pediatric all"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -706,12 +683,13 @@
 "maxAge": "14 Years",
 "meta": "NCT05682131 · Study recruiting · Age range: 1 Year to 14 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7784",
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed-acute lymphoblastic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

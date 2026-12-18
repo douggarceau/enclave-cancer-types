@@ -1,7 +1,7 @@
 {
 "name": "Childhood Fibrosarcoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT03834961",
@@ -62,61 +62,13 @@
 "maxAge": "30 Years",
 "meta": "NCT03834961 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "condition:fibrosarcoma"
-]
-}
-},
-{
-"id": "pmid:43146281",
-"kind": "paper",
-"title": "Pediatric Soft-Tissue Sarcoma With a Novel NPHP3::BRAF Fusion Mimicking Fibrous Hamartoma of Infancy: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43146281/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "Cureus · 2026 Dec",
-"c": {
-"au": [
-"Alrabah F",
-"Jawadi A",
-"Alamri N",
-"Khdary H",
-"Alogayyel N",
-"Aldakhil M"
 ],
-"more": true,
-"j": "Cureus",
-"y": "2026 Dec",
-"v": "18",
-"i": "12",
-"p": "e120761",
-"doi": "10.7759/cureus.120761",
-"pmid": "43146281"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13840656",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8088",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:fibrosarcoma",
-"abstract:fibrosarcoma",
-"abstract:fibrosarcoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -137,13 +89,14 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "condition:fibrosarcoma",
 "mesh:Fibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -183,56 +136,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "keyword:fibrosarcoma"
-]
-}
-},
-{
-"id": "pmid:43093273",
-"kind": "paper",
-"title": "TRK Inhibitors in NTRK-Fusion Sarcomas: A Comprehensive Review of Current Evidence and Emerging Therapies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43093273/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Pharmaceuticals (Basel, Switzerland) · 2026 Oct 26",
-"c": {
-"au": [
-"Xiao M",
-"Guo C",
-"Yang Q"
 ],
-"more": false,
-"j": "Pharmaceuticals (Basel)",
-"y": "2026 Oct 26",
-"v": "19",
-"i": "11",
-"p": "",
-"doi": "10.3390/ph19111689",
-"pmid": "43093273"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13807171",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8088",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:fibrosarcoma"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -260,13 +170,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "condition:fibrosarcoma",
 "mesh:Fibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -291,13 +202,14 @@
 "maxAge": "",
 "meta": "NCT06387485 · Study recruiting · Age range: 13 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8088",
 "rule": "specific-mention",
 "evidence": [
 "condition:fibrosarcoma",
 "mesh:Fibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209118",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "keyword:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -84,12 +85,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -123,57 +125,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "keyword:osteosarcoma"
-]
-}
-},
-{
-"id": "pmid:43201833",
-"kind": "paper",
-"title": "Synergistic anti-tumor and osteogenic potential of bimetallic Cu/Sr/CS/HA scaffolds.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43201833/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "RSC advances · 2026 Dec 16",
-"c": {
-"au": [
-"Liu C",
-"Mao Y",
-"Zhao Z",
-"Shan Y",
-"Zhang J",
-"Song K"
 ],
-"more": false,
-"j": "RSC Adv",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1039/d6ra02370c",
-"pmid": "43201833"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13875357",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:osteosarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -195,7 +153,7 @@
 "maxAge": "",
 "meta": "NCT08000330 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -203,7 +161,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -242,13 +201,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -285,7 +245,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -293,7 +253,8 @@
 "keyword:osteosarcoma",
 "mesh:Bone Neoplasms",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -332,12 +293,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "keyword:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -375,15 +337,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice",
+"about": "34961419"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -422,13 +387,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -462,15 +428,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "retraction-notice",
+"about": "32021563"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -492,13 +461,14 @@
 "maxAge": "",
 "meta": "NCT06029218 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -530,7 +500,7 @@
 "maxAge": "40 Years",
 "meta": "NCT05691478 · Study recruiting · Age range: up to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -538,7 +508,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "condition:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -560,13 +531,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcomas",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -586,57 +558,14 @@
 "maxAge": "85 Years",
 "meta": "NCT07995429 · Not yet recruiting · Age range: 18 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
-}
-},
-{
-"id": "pmid:43186766",
-"kind": "paper",
-"title": "A type II ribosome-inactivating protein from Iris hollandica induces cellular stress and apoptosis in HeLa and U2OS cancer cells.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43186766/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Toxicon : official journal of the International Society on Toxinology · 2026 Dec 14",
-"c": {
-"au": [
-"Rai A",
-"Ali M",
-"Singh TP",
-"Seervi M",
-"Sharma P",
-"Sharma S"
 ],
-"more": false,
-"j": "Toxicon",
-"y": "2026 Dec 14",
-"v": "287",
-"i": "",
-"p": "109379",
-"doi": "10.1016/j.toxicon.2026.109379",
-"pmid": "43186766"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:osteosarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -660,7 +589,7 @@
 "maxAge": "",
 "meta": "NCT07801222 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -668,7 +597,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -690,12 +620,13 @@
 "maxAge": "",
 "meta": "NCT07707024 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -733,101 +664,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma",
 "mesh:Osteosarcoma"
-]
-}
-},
-{
-"id": "pmid:43170713",
-"kind": "paper",
-"title": "Transgelins are required for peripheral actomyosin organization and cell mechanics.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170713/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "The Journal of cell biology · 2027 Feb 1",
-"c": {
-"au": [
-"Oshin AT",
-"Kokate SB",
-"Grobe H",
-"Stubb A",
-"Biswas P",
-"Wickström SA"
 ],
-"more": true,
-"j": "J Cell Biol",
-"y": "2027 Feb 1",
-"v": "226",
-"i": "2",
-"p": "",
-"doi": "10.1083/jcb.202605037",
-"pmid": "43170713"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:osteosarcoma"
-]
-}
-},
-{
-"id": "pmid:43163285",
-"kind": "paper",
-"title": "[Retracted] A furin inhibitor downregulates osteosarcoma cell migration by downregulating the expression levels of MT1-MMP via the Wnt signaling pathway.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43163285/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "Oncology letters · 2027 Jan",
-"c": {
-"au": [
-"Liu B",
-"Li G",
-"Wang X",
-"Liu Y"
-],
-"more": false,
-"j": "Oncol Lett",
-"y": "2027 Jan",
-"v": "33",
-"i": "1",
-"p": "44",
-"doi": "10.3892/ol.2026.15979",
-"pmid": "43163285"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13849470",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"title:osteosarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -849,13 +694,14 @@
 "maxAge": "",
 "meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -877,13 +723,14 @@
 "maxAge": "",
 "meta": "NCT07129226 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -906,13 +753,14 @@
 "maxAge": "",
 "meta": "NCT07888244 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone cancer",
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -955,7 +803,7 @@
 "oa": "https://doi.org/10.1016/j.ejca.2026.118205"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -963,7 +811,8 @@
 "keyword:osteosarcoma",
 "mesh:Bone Neoplasms",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -985,12 +834,13 @@
 "maxAge": "90 Years",
 "meta": "NCT07066982 · Study recruiting · Age range: 21 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1014,13 +864,14 @@
 "maxAge": "49 Years",
 "meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1043,12 +894,13 @@
 "maxAge": "",
 "meta": "NCT06129903 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1085,13 +937,14 @@
 "oa": "https://doi.org/10.1111/vru.70268"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "keyword:osteosarcoma",
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1116,14 +969,15 @@
 "maxAge": "50 Years",
 "meta": "NCT07321912 · Study recruiting · Age range: 0 Years to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1146,7 +1000,7 @@
 "maxAge": "50 Years",
 "meta": "NCT06492954 · Study recruiting · Age range: up to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
@@ -1154,7 +1008,8 @@
 "condition:osteosarcoma",
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1177,12 +1032,13 @@
 "maxAge": "",
 "meta": "NCT07729059 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1215,57 +1071,14 @@
 "maxAge": "26 Years",
 "meta": "NCT06465199 · Study recruiting · Age range: up to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
-]
-}
-},
-{
-"id": "pmid:43051087",
-"kind": "paper",
-"title": "Cross-cancer transcriptomic integration reveals shared and hepatocellular carcinoma specific programs of pulmonary metastasis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43051087/",
-"date": "2026-11-18",
-"pediatricQuery": false,
-"meta": "Computational biology and chemistry · 2027 Feb",
-"c": {
-"au": [
-"Sui W",
-"Duan Y",
-"Cai Z",
-"Xia Y",
-"Zhang L",
-"Li J"
 ],
-"more": true,
-"j": "Comput Biol Chem",
-"y": "2027 Feb",
-"v": "126",
-"i": "Pt 3",
-"p": "109594",
-"doi": "10.1016/j.compbiolchem.2026.109594",
-"pmid": "43051087"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9145",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:osteosarcoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1287,12 +1100,13 @@
 "maxAge": "",
 "meta": "NCT06165419 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1315,12 +1129,13 @@
 "maxAge": "",
 "meta": "NCT04515459 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Bone Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1357,12 +1172,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1401,13 +1217,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
 "keyword:osteosarcoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

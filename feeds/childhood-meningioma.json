@@ -1,7 +1,7 @@
 {
 "name": "Childhood Meningioma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT05130866",
@@ -32,59 +32,13 @@
 "maxAge": "",
 "meta": "NCT05130866 · Terminated · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningiomas"
-]
-}
-},
-{
-"id": "pmid:43169930",
-"kind": "paper",
-"title": "Presumed glioneuronal heterotopia mimicking an anterior skull base tumor in an adolescent: A case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43169930/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Radiology case reports · 2027 Jan-Feb",
-"c": {
-"au": [
-"Sudo D",
-"Okuda T",
-"Shimono T",
-"Nakao T",
-"Tanaka K",
-"Yoshioka H"
 ],
-"more": true,
-"j": "Radiol Case Rep",
-"y": "2027 Jan-Feb",
-"v": "22",
-"i": "1-2",
-"p": "72-78",
-"doi": "10.1016/j.radcr.2026.11.031",
-"pmid": "43169930"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13854354",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8264",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:meningioma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -126,13 +80,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric meningiomas",
 "keyword:meningioma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -155,58 +110,13 @@
 "maxAge": "75 Years",
 "meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Meningioma"
-]
-}
-},
-{
-"id": "pmid:43142231",
-"kind": "paper",
-"title": "Exploring the safety of endometriosis therapies: an updated review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43142231/",
-"date": "2026-12-05",
-"pediatricQuery": true,
-"meta": "Expert opinion on drug safety · 2026 Dec 10",
-"c": {
-"au": [
-"Giola F",
-"Piccini M",
-"Berlanda N",
-"Vignali MAM",
-"Bandini V"
 ],
-"more": false,
-"j": "Expert Opin Drug Saf",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "1-16",
-"doi": "10.1080/14740338.2026.2774689",
-"pmid": "43142231"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1080/14740338.2026.2774689"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C8264",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:meningioma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -240,14 +150,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -284,14 +195,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -329,14 +241,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "keyword:meningiomas",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -372,14 +285,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric meningiomas",
 "keyword:pediatric meningiomas",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -420,12 +334,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "keyword:meningioma"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -448,14 +363,15 @@
 "maxAge": "90 Years",
 "meta": "NCT06640582 · Study recruiting · Age range: 16 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningiomas",
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -480,13 +396,14 @@
 "maxAge": "",
 "meta": "NCT05023018 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "condition:meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -522,12 +439,13 @@
 "oa": "https://doi.org/10.1007/s00247-026-06843-4"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma"
-]
+],
+"age": "title:child"
 }
 },
 {
@@ -566,14 +484,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric meningiomas",
 "keyword:pediatric meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -595,13 +514,14 @@
 "maxAge": "39 Years",
 "meta": "NCT05278208 · Study recruiting · Age range: 4 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -628,13 +548,14 @@
 "maxAge": "",
 "meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -657,14 +578,15 @@
 "maxAge": "",
 "meta": "NCT07926633 · Completed · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -687,13 +609,14 @@
 "maxAge": "",
 "meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -716,12 +639,13 @@
 "maxAge": "",
 "meta": "NCT04792463 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -766,13 +690,14 @@
 "maxAge": "",
 "meta": "NCT04427384 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -795,13 +720,14 @@
 "maxAge": "",
 "meta": "NCT06607692 · Study recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -824,14 +750,15 @@
 "maxAge": "",
 "meta": "NCT06104930 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningioma",
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -854,14 +781,15 @@
 "maxAge": "",
 "meta": "NCT06830356 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8264",
 "rule": "specific-mention",
 "evidence": [
 "title:meningiomas",
 "condition:meningioma",
 "mesh:Meningioma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

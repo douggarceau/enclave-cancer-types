@@ -1,7 +1,7 @@
 {
 "name": "Childhood Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07980141",
@@ -22,14 +22,15 @@
 "maxAge": "39 Years",
 "meta": "NCT07980141 · Not yet recruiting · Age range: 15 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -53,12 +54,13 @@
 "maxAge": "65 Years",
 "meta": "NCT05870995 · Completed · Age range: 16 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -80,12 +82,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -123,14 +126,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Infant"
 }
 },
 {
@@ -169,58 +173,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute myeloid leukemia"
-]
-}
-},
-{
-"id": "pmid:43197991",
-"kind": "paper",
-"title": "Identifying barriers to clinical trial enrollment for pediatric relapsed or refractory hematologic malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43197991/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Blood advances · 2026 Dec 16",
-"c": {
-"au": [
-"Kurtz KJ",
-"Ma E",
-"Chi YY",
-"Malvar J",
-"Tan YJ",
-"Schafer E"
 ],
-"more": true,
-"j": "Blood Adv",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/bloodadvances.2026021573",
-"pmid": "43197991"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/bloodadvances.2026021573"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9160",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute myeloid leukemia",
-"abstract:AML"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -253,7 +212,7 @@
 "maxAge": "18 Years",
 "meta": "NCT05477589 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -261,7 +220,8 @@
 "condition:acute myeloid leukemia (aml)",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -294,14 +254,15 @@
 "maxAge": "17 Years",
 "meta": "NCT03591510 · Active, not recruiting · Age range: 3 Months to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:AML",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -324,13 +285,14 @@
 "maxAge": "80 Years",
 "meta": "NCT07116356 · Completed · Age range: 4 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -356,13 +318,14 @@
 "maxAge": "55 Years",
 "meta": "NCT05991908 · Study recruiting · Age range: 16 Years to 55 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -385,12 +348,13 @@
 "maxAge": "100 Years",
 "meta": "NCT03854318 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -413,60 +377,14 @@
 "maxAge": "120 Years",
 "meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myelogenous leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
-}
-},
-{
-"id": "pmid:43188000",
-"kind": "paper",
-"title": "The circulating blood proteome of childhood acute leukemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188000/",
-"date": "2026-12-14",
-"pediatricQuery": true,
-"meta": "Clinical proteomics · 2026 Dec 11",
-"c": {
-"au": [
-"Enblad AP",
-"Globisch MA",
-"Gogishvili D",
-"Tuononen TJ",
-"Krali O",
-"Lundmark A"
 ],
-"more": true,
-"j": "Clin Proteomics",
-"y": "2026 Dec 11",
-"v": "23",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12014-026-09656-7",
-"pmid": "43188000"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13866486",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9160",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute myeloid leukemia",
-"abstract:AML",
-"abstract:AML"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -489,13 +407,14 @@
 "maxAge": "120 Years",
 "meta": "NCT07019155 · Study recruiting · Age range: 1 Month to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -529,7 +448,7 @@
 "maxAge": "21 Years",
 "meta": "NCT07012044 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -537,7 +456,8 @@
 "condition:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "condition:acute myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -560,14 +480,15 @@
 "maxAge": "80 Years",
 "meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -607,12 +528,13 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026021493"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric acute myeloid leukemia"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -649,12 +571,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -692,14 +615,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -737,14 +661,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -784,13 +709,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric aml",
 "title:AML"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -813,12 +739,13 @@
 "maxAge": "120 Years",
 "meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -857,13 +784,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia"
-]
+],
+"age": "title:adolescents"
 }
 },
 {
@@ -897,13 +825,14 @@
 "maxAge": "",
 "meta": "NCT07155226 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -964,14 +893,15 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myelogenous leukemia",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1012,57 +942,13 @@
 "oa": "https://doi.org/10.1111/cup.70269"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "keyword:acute myeloid leukemia"
-]
-}
-},
-{
-"id": "pmid:43137909",
-"kind": "paper",
-"title": "Clinical characteristics, germline predisposition, and outcomes of subsequent malignant neoplasms in childhood cancer survivors: a multicenter retrospective cohort study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43137909/",
-"date": "2026-12-04",
-"pediatricQuery": true,
-"meta": "World journal of pediatrics : WJP · 2026 Dec 4",
-"c": {
-"au": [
-"Han YL",
-"Li H",
-"Wang LZ",
-"Mai HR",
-"Li HJ",
-"Liu CZ"
 ],
-"more": true,
-"j": "World J Pediatr",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s12519-026-01118-2",
-"pmid": "43137909"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9160",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute myeloid leukemia",
-"abstract:acute myeloid leukemia"
-]
+"age": "title:pediatric"
 }
 },
 {
@@ -1084,12 +970,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1111,14 +998,15 @@
 "maxAge": "21 Years",
 "meta": "NCT06448013 · Study recruiting · Age range: 3 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1144,14 +1032,15 @@
 "maxAge": "",
 "meta": "NCT06284486 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:AML",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1174,14 +1063,15 @@
 "maxAge": "",
 "meta": "NCT05360160 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1205,14 +1095,15 @@
 "maxAge": "",
 "meta": "NCT02143830 · Study recruiting · Age range: 3 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myelogenous leukemia",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1235,7 +1126,7 @@
 "maxAge": "90 Years",
 "meta": "NCT06420063 · Study recruiting · Age range: 6 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -1243,7 +1134,8 @@
 "condition:acute myeloid leukemia",
 "condition:AML",
 "condition:AML"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1283,14 +1175,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "mesh:Infant"
 }
 },
 {
@@ -1313,12 +1206,13 @@
 "maxAge": "120 Years",
 "meta": "NCT05436418 · Study recruiting · Age range: 12 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1341,13 +1235,14 @@
 "maxAge": "",
 "meta": "NCT06510868 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1369,7 +1264,7 @@
 "maxAge": "18 Years",
 "meta": "NCT07961187 · Study recruiting · Age range: up to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -1377,7 +1272,8 @@
 "condition:acute myeloid leukemia (aml)",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1416,7 +1312,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -1424,7 +1320,8 @@
 "title:AML",
 "keyword:pediatric aml",
 "keyword:AML"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -1544,7 +1441,7 @@
 "maxAge": "",
 "meta": "NCT07211958 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
@@ -1552,7 +1449,8 @@
 "title:AML",
 "condition:acute myeloid leukemias",
 "mesh:Leukemia, Myeloid, Acute"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1591,60 +1489,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9160",
 "rule": "specific-mention",
 "evidence": [
 "title:AML"
-]
-}
-},
-{
-"id": "pmid:43047596",
-"kind": "paper",
-"title": "Glial brain tumors in pediatric patients with germline biallelic variation in the MBD4 gene: Expanding the spectrum of MBD4-associated neoplasia syndrome.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43047596/",
-"date": "2026-11-18",
-"pediatricQuery": true,
-"meta": "Neuro-oncology practice · 2026 Dec",
-"c": {
-"au": [
-"Gorsi HS",
-"Das A",
-"Stengs L",
-"Dimayacyac JR",
-"Bianchi V",
-"Levine A"
 ],
-"more": true,
-"j": "Neurooncol Pract",
-"y": "2026 Dec",
-"v": "13",
-"i": "6",
-"p": "1229-1235",
-"doi": "10.1093/nop/npag076",
-"pmid": "43047596"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13773849",
-"emb": "2027-07-30",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9160",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:acute myeloid leukemia"
-]
+"age": "abstract:juvenile"
 }
 }
 ]

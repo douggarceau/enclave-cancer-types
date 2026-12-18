@@ -1,54 +1,8 @@
 {
 "name": "Childhood Germ Cell Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43194943",
-"kind": "paper",
-"title": "Hyperuricemia in patients with hypopituitarism: clinical characteristics and associated factors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43194943/",
-"date": "2026-12-16",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Ni Y",
-"Liu X",
-"He K",
-"Fan L",
-"Xiang B",
-"Li Y"
-],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1999969",
-"doi": "10.3389/fendo.2026.1999969",
-"pmid": "43194943"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13869615",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors",
-"abstract:germ cell tumors"
-]
-}
-},
 {
 "id": "nct:NCT03698994",
 "kind": "trial",
@@ -107,56 +61,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
-}
-},
-{
-"id": "pmid:43191479",
-"kind": "paper",
-"title": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191479/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Pediatric blood & cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Prior D",
-"Yang J",
-"Nuño MM",
-"Shaikh F",
-"Frazier AL",
-"Pashankar F"
 ],
-"more": false,
-"j": "Pediatr Blood Cancer",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/1545-5017.70940",
-"pmid": "43191479"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:pediatric germ cell tumors"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -181,58 +92,15 @@
 "maxAge": "120 Years",
 "meta": "NCT00104676 · Completed · Age range: 16 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumors",
 "condition:germ cell tumor",
 "condition:germ cell tumor"
-]
-}
-},
-{
-"id": "pmid:43159338",
-"kind": "paper",
-"title": "Epidermoid Cyst Arising in an Intra-abdominal Cryptorchid Testis: A Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159338/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Urologia internationalis · 2026 Dec 9",
-"c": {
-"au": [
-"Cuquemelle J",
-"Franquet Q",
-"Fiard G",
-"Abba J",
-"Terrier N",
-"Sarrazin C"
 ],
-"more": false,
-"j": "Urol Int",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1159/uin/aewag076",
-"pmid": "43159338"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -269,12 +137,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pediatric germ cell tumor"
-]
+],
+"age": "title:child"
 }
 },
 {
@@ -315,12 +184,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "keyword:germ cell tumor"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -342,148 +212,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
-}
-},
-{
-"id": "pmid:43121422",
-"kind": "paper",
-"title": "Association of recombinant human growth hormone replacement with improved arterial oxygenation in patients with hepatopulmonary syndrome secondary to hypopituitarism: a retrospective case series.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43121422/",
-"date": "2026-12-02",
-"pediatricQuery": true,
-"meta": "Frontiers in endocrinology · 2026",
-"c": {
-"au": [
-"Wang X",
-"Liu H",
-"Ma H",
-"Nie M",
-"Han Q",
-"Mao J"
 ],
-"more": true,
-"j": "Front Endocrinol (Lausanne)",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1977951",
-"doi": "10.3389/fendo.2026.1977951",
-"pmid": "43121422"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13820036",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors"
-]
-}
-},
-{
-"id": "pmid:43114525",
-"kind": "paper",
-"title": "Nanopore-based liquid biopsy analysis enables preoperative tumor classification in pediatric brain tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43114525/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Acta neuropathologica communications · 2026 Aug 1",
-"c": {
-"au": [
-"Stepien N",
-"Al Tukmachi D",
-"Balura M",
-"Pokorna P",
-"Bruckner K",
-"Laemmerer A"
-],
-"more": true,
-"j": "Acta Neuropathol Commun",
-"y": "2026 Aug 1",
-"v": "14",
-"i": "1",
-"p": "",
-"doi": "10.1186/s40478-026-02395-8",
-"pmid": "43114525"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13822119",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors"
-]
-}
-},
-{
-"id": "pmid:43112139",
-"kind": "paper",
-"title": "A real-world pharmacovigilance study of FDA adverse event reporting system (FAERS) for bleomycin.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43112139/",
-"date": "2026-11-30",
-"pediatricQuery": true,
-"meta": "Medicine · 2026 Nov 30",
-"c": {
-"au": [
-"Wei Y",
-"Lu Q",
-"Zhou X",
-"Chen S",
-"Lan C",
-"Chen J"
-],
-"more": true,
-"j": "Medicine (Baltimore)",
-"y": "2026 Nov 30",
-"v": "105",
-"i": "48",
-"p": "e51737",
-"doi": "10.1097/MD.0000000000051737",
-"pmid": "43112139"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13829173",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ cell tumors"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -519,12 +255,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "keyword:germ cell tumors"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -562,56 +299,13 @@
 "oa": "https://doi.org/10.1016/j.canrad.2026.104932"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
-}
-},
-{
-"id": "pmid:43075089",
-"kind": "paper",
-"title": "Pulmonary metastasectomy across primary tumor types: a histology- and treatment-state-calibrated decision framework.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43075089/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Frontiers in medicine · 2026",
-"c": {
-"au": [
-"Zhao X",
-"Li Z"
 ],
-"more": false,
-"j": "Front Med (Lausanne)",
-"y": "2026",
-"v": "13",
-"i": "",
-"p": "2003484",
-"doi": "10.3389/fmed.2026.2003484",
-"pmid": "43075089"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13791295",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7928",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:germ-cell tumors",
-"abstract:germ-cell tumors"
-]
+"age": "mesh:Child"
 }
 },
 {
@@ -681,12 +375,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04320888 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -755,12 +450,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -830,12 +526,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -903,12 +600,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -972,12 +670,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03210714 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1018,14 +717,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumor",
 "keyword:germ cell tumors",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1065,14 +765,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric germ cell tumors",
 "keyword:germ cell tumors",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1096,12 +797,13 @@
 "maxAge": "22 Years",
 "meta": "NCT03911388 · Study recruiting · Age range: 36 Months to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1124,7 +826,7 @@
 "maxAge": "",
 "meta": "NCT05564026 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
@@ -1132,7 +834,8 @@
 "condition:germ cell tumor",
 "condition:germ cell tumor",
 "condition:pediatric germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1155,14 +858,15 @@
 "maxAge": "",
 "meta": "NCT07847190 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumors",
 "condition:germ cell cancer",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1203,7 +907,7 @@
 "maxAge": "",
 "meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
@@ -1211,7 +915,8 @@
 "condition:germ cell tumor",
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1291,7 +996,7 @@
 "maxAge": "29 Years",
 "meta": "NCT04684368 · Study recruiting · Age range: 3 Years to 29 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
@@ -1299,7 +1004,8 @@
 "condition:germ cell tumor",
 "condition:germ cell tumor",
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1321,13 +1027,14 @@
 "maxAge": "49 Years",
 "meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumor",
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1371,14 +1078,15 @@
 "maxAge": "50 Years",
 "meta": "NCT02582697 · Study recruiting · Age range: 11 Years to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumors",
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1400,12 +1108,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell neoplasm"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1505,7 +1214,7 @@
 "maxAge": "",
 "meta": "NCT03067181 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
@@ -1513,7 +1222,8 @@
 "condition:germ cell tumor",
 "condition:germ cell tumor",
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1536,13 +1246,14 @@
 "maxAge": "80 Years",
 "meta": "NCT05092451 · Study recruiting · Age range: 12 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumors",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1571,12 +1282,13 @@
 "maxAge": "30 Years",
 "meta": "NCT04901702 · Study recruiting · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1598,13 +1310,14 @@
 "maxAge": "30 Years",
 "meta": "NCT04308330 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1626,13 +1339,14 @@
 "maxAge": "26 Years",
 "meta": "NCT04185038 · Study recruiting · Age range: 1 Year to 26 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1655,7 +1369,7 @@
 "maxAge": "",
 "meta": "NCT07188441 · Study recruiting · Age range: 5 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
@@ -1663,7 +1377,8 @@
 "condition:germ cell tumor",
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1686,13 +1401,14 @@
 "maxAge": "",
 "meta": "NCT05705687 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ-cell tumors",
 "condition:germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1715,13 +1431,14 @@
 "maxAge": "",
 "meta": "NCT06421805 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1744,13 +1461,14 @@
 "maxAge": "65 Years",
 "meta": "NCT02429687 · Study recruiting · Age range: 14 Years to 65 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:germ cell tumors",
 "condition:germ cell cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1772,13 +1490,14 @@
 "maxAge": "18 Years",
 "meta": "NCT05672043 · Study recruiting · Age range: 0 Years to 18 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "condition:germ cell tumor",
 "mesh:Neoplasms, Germ Cell and Embryonal"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1800,13 +1519,14 @@
 "maxAge": "20 Years",
 "meta": "NCT05455918 · Study recruiting · Age range: 1 Year to 20 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7928",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric germ cell tumor",
 "condition:pediatric germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

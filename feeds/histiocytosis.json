@@ -1,7 +1,7 @@
 {
 "name": "Histiocytosis",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07961343",
@@ -37,14 +37,15 @@
 "maxAge": "79 Years",
 "meta": "NCT07961343 · Not yet recruiting · Age range: up to 79 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "condition:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -113,7 +114,7 @@
 "maxAge": "22 Years",
 "meta": "NCT05828069 · Study recruiting · Age range: 180 Days to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -121,7 +122,8 @@
 "title:langerhans cell histiocytosis",
 "condition:histiocytosis",
 "condition:langerhans cell histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -144,13 +146,14 @@
 "maxAge": "120 Years",
 "meta": "NCT03827343 · Active, not recruiting · Age range: 1 Month to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "condition:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -172,12 +175,13 @@
 "maxAge": "55 Years",
 "meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -215,7 +219,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -223,55 +227,8 @@
 "title:langerhans cell histiocytosis",
 "keyword:histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
-}
-},
-{
-"id": "pmid:43175329",
-"kind": "paper",
-"title": "Longitudinal Changes in the Glenoid Fossa After Bilateral Costochondral Grafting for Mandibular Condylar Defects: A Case Report and Review of the Literature.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43175329/",
-"date": "2026-12-12",
-"pediatricQuery": false,
-"meta": "Journal of clinical medicine · 2026 Nov 29",
-"c": {
-"au": [
-"Uetsuki R",
-"Mizuta K",
-"Murozumi H",
-"Kurosaka H",
-"Morita C",
-"Nagamatsu S"
 ],
-"more": true,
-"j": "J Clin Med",
-"y": "2026 Nov 29",
-"v": "15",
-"i": "23",
-"p": "",
-"doi": "10.3390/jcm15239377",
-"pmid": "43175329"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13860543",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3106",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:histiocytosis",
-"abstract:langerhans cell histiocytosis"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -311,12 +268,13 @@
 "oa": "https://doi.org/10.1182/blood.2026036598"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytic neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -356,13 +314,14 @@
 "oa": "https://doi.org/10.1080/01676830.2026.2770013"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytosis",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -404,7 +363,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -412,7 +371,8 @@
 "keyword:rosai-dorfman disease",
 "keyword:rosai-dorfman disease",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -452,14 +412,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:erdheim-chester disease",
 "keyword:erdheim-chester disease",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -482,7 +443,7 @@
 "maxAge": "",
 "meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -490,7 +451,8 @@
 "condition:langerhans cell histiocytosis",
 "condition:LCH",
 "condition:erdheim-chester disease"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -514,7 +476,7 @@
 "maxAge": "",
 "meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -522,7 +484,8 @@
 "condition:histiocytosis",
 "condition:langerhans cell histiocytosis",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -559,14 +522,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytosis",
 "title:langerhans cell histiocytosis",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -607,14 +571,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytosis",
 "keyword:histiocytosis",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -653,13 +618,14 @@
 "oa": "https://doi.org/10.1111/cup.70266"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytosis",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -698,13 +664,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:rosai-dorfman disease",
 "keyword:histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -727,14 +694,15 @@
 "maxAge": "",
 "meta": "NCT05277272 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:hemophagocytic lymphohistiocytosis",
 "title:HLH",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -774,13 +742,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:histiocytosis",
 "keyword:hemophagocytic lymphohistiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -819,7 +788,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -827,7 +796,8 @@
 "title:langerhans cell histiocytosis",
 "keyword:histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -877,14 +847,15 @@
 "maxAge": "",
 "meta": "NCT05786924 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "condition:histiocytic neoplasm",
 "condition:histiocytosis",
 "mesh:Histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -923,7 +894,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -931,7 +902,8 @@
 "title:langerhans cell histiocytosis",
 "keyword:histiocytosis",
 "keyword:langerhans cell histiocytosis"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -966,7 +938,7 @@
 "maxAge": "",
 "meta": "NCT02285582 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -974,7 +946,8 @@
 "condition:histiocytic disorders",
 "condition:erdheim-chester disease",
 "condition:rosai-dorfman disease"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -997,7 +970,7 @@
 "maxAge": "120 Years",
 "meta": "NCT06339177 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -1005,7 +978,8 @@
 "title:HLH",
 "condition:hemophagocytic lymphohistiocytosis",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1027,14 +1001,15 @@
 "maxAge": "",
 "meta": "NCT03329274 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "title:erdheim-chester disease",
 "condition:erdheim-chester disease",
 "mesh:Histiocytosis, Langerhans-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1056,7 +1031,7 @@
 "maxAge": "",
 "meta": "NCT07905066 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
@@ -1064,7 +1039,8 @@
 "condition:hemophagocytic lymphohistiocytosis",
 "condition:HLH",
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1087,12 +1063,13 @@
 "maxAge": "",
 "meta": "NCT01793168 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphohistiocytosis, Hemophagocytic"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Esophageal Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06710756",
@@ -33,13 +33,14 @@
 "maxAge": "90 Years",
 "meta": "NCT06710756 · Study recruiting · Age range: 18 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -93,12 +94,13 @@
 "maxAge": "100 Years",
 "meta": "NCT05094336 · Completed · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -238,14 +240,16 @@
 "maxAge": "",
 "meta": "NCT04210115 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal carcinoma",
 "condition:esophageal squamous cell carcinoma",
+"condition:ESCC",
 "condition:esophageal adenocarcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -284,13 +288,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "keyword:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -329,13 +334,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal carcinoma",
 "keyword:esophageal carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -374,13 +380,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "keyword:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -400,13 +407,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07353541 · Not yet recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal squamous cell carcinoma",
-"condition:esophageal squamous cell carcinoma"
-]
+"condition:esophageal squamous cell carcinoma",
+"condition:ESCC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -441,13 +450,14 @@
 "maxAge": "",
 "meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -469,13 +479,14 @@
 "maxAge": "120 Years",
 "meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -547,14 +558,15 @@
 "maxAge": "",
 "meta": "NCT05152147 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancers",
 "condition:esophageal adenocarcinoma",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -589,12 +601,13 @@
 "oa": "https://doi.org/10.4274/tjtcs.2026.2026-4-6"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -620,13 +633,14 @@
 "maxAge": "",
 "meta": "NCT07554521 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal squamous cell carcinoma",
 "condition:esophageal squamous cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -656,13 +670,14 @@
 "maxAge": "",
 "meta": "NCT07284186 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal squamous cell carcinoma",
 "condition:esophageal adenocarcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -691,13 +706,14 @@
 "maxAge": "",
 "meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -720,12 +736,13 @@
 "maxAge": "",
 "meta": "NCT06435286 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -747,59 +764,15 @@
 "maxAge": "",
 "meta": "NCT02213497 · Terminated · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43193783",
-"kind": "paper",
-"title": "Impact of Volume Thresholds on Travel Time in Digestive Cancer Surgery Patients: A French Nationwide Cohort.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43193783/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Annals of surgical oncology · 2026 Dec 15",
-"c": {
-"au": [
-"Jaquet R",
-"Challine A",
-"Tzedakis S",
-"De Ponthaud C",
-"Dhote A",
-"Katsahian S"
 ],
-"more": true,
-"j": "Ann Surg Oncol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1245/s10434-026-21057-6",
-"pmid": "43193783"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://hal.sorbonne-universite.fr/hal-05289114"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3513",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:esophageal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -838,12 +811,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -882,12 +856,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "keyword:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -913,12 +888,13 @@
 "maxAge": "",
 "meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:carcinoma of the esophagus"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -940,13 +916,14 @@
 "maxAge": "80 Years",
 "meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1009,13 +986,14 @@
 "maxAge": "",
 "meta": "NCT06780111 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "condition:esophageal squamous cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1050,12 +1028,14 @@
 "maxAge": "",
 "meta": "NCT06349408 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
-"condition:esophageal squamous cell carcinoma"
-]
+"condition:esophageal squamous cell carcinoma",
+"condition:ESCC"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1081,14 +1061,15 @@
 "maxAge": "",
 "meta": "NCT05055648 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1127,13 +1108,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1172,14 +1154,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "keyword:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1201,13 +1184,14 @@
 "maxAge": "",
 "meta": "NCT07989917 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1229,12 +1213,13 @@
 "maxAge": "",
 "meta": "NCT07625930 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1266,13 +1251,14 @@
 "maxAge": "",
 "meta": "NCT07519655 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1306,12 +1292,13 @@
 "maxAge": "",
 "meta": "NCT07213791 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1345,7 +1332,7 @@
 "maxAge": "",
 "meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
@@ -1353,7 +1340,8 @@
 "condition:esophageal squamous cell carcinoma",
 "condition:esophageal adenocarcinoma",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1388,13 +1376,14 @@
 "maxAge": "75 Years",
 "meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal carcinoma",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1416,14 +1405,15 @@
 "maxAge": "",
 "meta": "NCT04214119 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal carcinoma",
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1465,57 +1455,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "keyword:esophageal cancer"
-]
-}
-},
-{
-"id": "pmid:43162037",
-"kind": "paper",
-"title": "Does Prior Neck Radiotherapy Increase the Risk of Cervical Anastomotic Leakage in McKeown Esophagectomy?",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43162037/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "World journal of surgery · 2026 Dec 9",
-"c": {
-"au": [
-"Asai Y",
-"Okamura A",
-"Koga N",
-"Sugiura K",
-"Kato T",
-"Kanamori J"
 ],
-"more": true,
-"j": "World J Surg",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/wjs.70714",
-"pmid": "43162037"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3513",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:esophageal cancer",
-"abstract:esophageal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1556,13 +1502,14 @@
 "maxAge": "",
 "meta": "NCT03526835 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1601,12 +1548,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1644,12 +1592,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1683,61 +1632,18 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-}
+},
+"nk": "correction-notice",
+"about": "42892344"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-]
-}
-},
-{
-"id": "pmid:43068140",
-"kind": "paper",
-"title": "Synergistic Effects of Radiotherapy and Immunotherapy in Gastrointestinal Malignancies: Biological Rationale, Clinical Evidence, and Future Directions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43068140/",
-"date": "2026-11-22",
-"pediatricQuery": false,
-"meta": "Clinical and translational radiation oncology · 2027 Jan",
-"c": {
-"au": [
-"Ezzatollahi Tanha A",
-"Ghane Y",
-"Ezzatollahi Tanha A",
-"Abyaneh R",
-"Ghalehtaki R"
 ],
-"more": false,
-"j": "Clin Transl Radiat Oncol",
-"y": "2027 Jan",
-"v": "62",
-"i": "",
-"p": "101348",
-"doi": "10.1016/j.ctro.2026.101348",
-"pmid": "43068140"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13788561",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3513",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:esophageal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1777,14 +1683,15 @@
 "oa": "https://doi.org/10.1016/j.ejso.2026.112375"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3513",
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
 "keyword:esophageal cancer",
 "mesh:Esophageal Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

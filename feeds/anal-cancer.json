@@ -1,7 +1,7 @@
 {
 "name": "Anal Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT05686226",
@@ -23,13 +23,14 @@
 "maxAge": "",
 "meta": "NCT05686226 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -55,57 +56,14 @@
 "maxAge": "",
 "meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:carcinoma of the anus",
 "mesh:Anus Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43185865",
-"kind": "paper",
-"title": "Sex and racial differences in common cancers among people with HIV in the United States and Canada.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43185865/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America · 2026 Dec 14",
-"c": {
-"au": [
-"Coburn SB",
-"Cheng Y",
-"Haw NJ",
-"Hogan BC",
-"Humes E",
-"Zhang Y"
 ],
-"more": true,
-"j": "Clin Infect Dis",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/cid/ciag781",
-"pmid": "43185865"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9291",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:anal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -127,12 +85,13 @@
 "maxAge": "",
 "meta": "NCT06507917 · Study recruiting · Age range: 30 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -170,13 +129,14 @@
 "oa": "https://doi.org/10.1016/j.ejon.2026.103391"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -250,7 +210,7 @@
 "maxAge": "",
 "meta": "NCT03233711 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
@@ -258,54 +218,8 @@
 "condition:anal cancer",
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43166440",
-"kind": "paper",
-"title": "Detection of high-risk HPV16 in clinical anal specimens: a molecular evaluation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43166440/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "Diagnostic microbiology and infectious disease · 2026 Dec 2",
-"c": {
-"au": [
-"Rafek R",
-"Portet Sulla V",
-"Nouts A",
-"Pregermain C",
-"Proust S",
-"Laurent-Bellue A"
 ],
-"more": true,
-"j": "Diagn Microbiol Infect Dis",
-"y": "2026 Dec 2",
-"v": "117",
-"i": "3",
-"p": "117801",
-"doi": "10.1016/j.diagmicrobio.2026.117801",
-"pmid": "43166440"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9291",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:anal cancer",
-"abstract:anal cancer",
-"abstract:anal cancer",
-"abstract:anal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -342,54 +256,13 @@
 "oa": "https://doi.org/10.1016/j.bpobgyn.2026.102798"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "keyword:anal cancer"
-]
-}
-},
-{
-"id": "pmid:43164993",
-"kind": "paper",
-"title": "The role of serological (rapid) tests for the early detection of HPV-related cancers.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43164993/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "Dermatologie (Heidelberg, Germany) · 2026 Dec 10",
-"c": {
-"au": [
-"Wieland U",
-"Waterboer T"
 ],
-"more": false,
-"j": "Dermatologie (Heidelb)",
-"y": "2026 Dec 10",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s00105-026-05828-6",
-"pmid": "43164993"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9291",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:anal cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -427,13 +300,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -453,14 +327,15 @@
 "maxAge": "",
 "meta": "NCT07984717 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -498,12 +373,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -543,13 +419,14 @@
 "oa": "https://doi.org/10.1016/j.ejca.2026.118217"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -569,12 +446,13 @@
 "maxAge": "",
 "meta": "NCT07680088 · Withdrawn · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -614,12 +492,13 @@
 "oa": "https://doi.org/10.1093/jncics/pkag137"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -641,13 +520,14 @@
 "maxAge": "",
 "meta": "NCT07795801 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -669,13 +549,14 @@
 "maxAge": "",
 "meta": "NCT07668284 · Not yet recruiting · Age range: 19 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -697,13 +578,14 @@
 "maxAge": "",
 "meta": "NCT04432597 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -725,12 +607,13 @@
 "maxAge": "",
 "meta": "NCT07977437 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -769,12 +652,13 @@
 "maxAge": "",
 "meta": "NCT06270706 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -796,12 +680,13 @@
 "maxAge": "",
 "meta": "NCT06697964 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -840,12 +725,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -867,13 +753,14 @@
 "maxAge": "",
 "meta": "NCT07511023 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:carcinoma of the anus",
 "condition:carcinoma of the anus"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -895,13 +782,14 @@
 "maxAge": "",
 "meta": "NCT06263088 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -923,14 +811,15 @@
 "maxAge": "",
 "meta": "NCT05351931 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal carcinoma",
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -952,14 +841,15 @@
 "maxAge": "",
 "meta": "NCT04094454 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -982,12 +872,13 @@
 "maxAge": "",
 "meta": "NCT01416714 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1009,12 +900,13 @@
 "maxAge": "65 Years",
 "meta": "NCT07438080 · Study recruiting · Age range: 30 Years to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1036,14 +928,15 @@
 "maxAge": "",
 "meta": "NCT07029152 · Study recruiting · Age range: 35 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1083,12 +976,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1129,13 +1023,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1168,12 +1063,13 @@
 "maxAge": "",
 "meta": "NCT07217171 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1195,13 +1091,14 @@
 "maxAge": "70 Years",
 "meta": "NCT06528353 · Study recruiting · Age range: 50 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1240,12 +1137,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1279,13 +1177,14 @@
 "maxAge": "130 Years",
 "meta": "NCT07124000 · Study recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1325,13 +1224,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "keyword:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1353,13 +1253,14 @@
 "maxAge": "",
 "meta": "NCT03958240 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal cancer",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1395,13 +1296,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1423,12 +1325,13 @@
 "maxAge": "99 Years",
 "meta": "NCT04907643 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1451,7 +1354,7 @@
 "maxAge": "",
 "meta": "NCT07927998 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
@@ -1459,7 +1362,8 @@
 "condition:anal cancer",
 "condition:anal carcinoma",
 "mesh:Anus Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1482,12 +1386,13 @@
 "maxAge": "",
 "meta": "NCT05969860 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
 "condition:anal carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

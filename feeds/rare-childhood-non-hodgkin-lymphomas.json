@@ -1,7 +1,7 @@
 {
 "name": "Rare Childhood Non-Hodgkin Lymphomas",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43202349",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -105,13 +106,14 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -149,12 +151,13 @@
 "maxAge": "30 Years",
 "meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -176,12 +179,13 @@
 "maxAge": "21 Years",
 "meta": "NCT02566395 · Completed · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -242,12 +246,13 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -275,102 +280,13 @@
 "maxAge": "",
 "meta": "NCT06357754 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43144855",
-"kind": "paper",
-"title": "[Analysis of the epidemiological characteristics and treatment of wounds in pediatric patients with hematologic malignancies].",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43144855/",
-"date": "2026-12-06",
-"pediatricQuery": true,
-"meta": "Zhonghua shao shang yu chuang mian xiu fu za zhi · 2026 Nov 20",
-"c": {
-"au": [
-"Zhu H",
-"Liu ZY",
-"Guo CL",
-"Chen K"
 ],
-"more": false,
-"j": "Zhonghua Shao Shang Yu Chuang Mian Xiu Fu Za Zhi",
-"y": "2026 Nov 20",
-"v": "42",
-"i": "11",
-"p": "1086-1094",
-"doi": "10.3760/cma.j.cn501225-20250623-00278",
-"pmid": "43144855"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13844659",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43143734",
-"kind": "paper",
-"title": "Recurrent intussusception and clinically diagnosed acute pancreatitis preceding pediatric Burkitt lymphoma: a case report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43143734/",
-"date": "2026-12-06",
-"pediatricQuery": true,
-"meta": "AME case reports · 2026",
-"c": {
-"au": [
-"Zhang Y",
-"Sun J",
-"Zhang Y",
-"Gu C",
-"Pan S",
-"Wang X"
-],
-"more": false,
-"j": "AME Case Rep",
-"y": "2026",
-"v": "10",
-"i": "",
-"p": "236",
-"doi": "10.21037/acr-2026-0251",
-"pmid": "43143734"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13838573",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -392,12 +308,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -440,13 +357,14 @@
 "maxAge": "30 Years",
 "meta": "NCT05533775 · Study recruiting · Age range: 6 Months to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -469,12 +387,13 @@
 "maxAge": "90 Years",
 "meta": "NCT06213636 · Study recruiting · Age range: 2 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -515,102 +434,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "keyword:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43094528",
-"kind": "paper",
-"title": "Evaluation of fear of cancer recurrence after treatment in patients with aggressive lymphomas: a cross-sectional study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43094528/",
-"date": "2026-11-26",
-"pediatricQuery": true,
-"meta": "Frontiers in psychology · 2026",
-"c": {
-"au": [
-"Rebah M",
-"Sayadi M",
-"Miled W",
-"Mansouri R",
-"Kacem K",
-"Benlakhal R"
 ],
-"more": false,
-"j": "Front Psychol",
-"y": "2026",
-"v": "17",
-"i": "",
-"p": "1932405",
-"doi": "10.3389/fpsyg.2026.1932405",
-"pmid": "43094528"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13796204",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43085038",
-"kind": "paper",
-"title": "Plerixafor in poor mobilizers: A reliable rescue strategy for hematopoietic stem cell collection in patients with lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43085038/",
-"date": "2026-11-25",
-"pediatricQuery": true,
-"meta": "Transfusion and apheresis science : official journal of the World Apheresis Association : official journal of the European Society for Haemapheresis · 2026 Dec",
-"c": {
-"au": [
-"Sarici A",
-"Sincan G",
-"Bozan E",
-"Namdaroglu S",
-"Ekinci O",
-"Guner SI"
-],
-"more": true,
-"j": "Transfus Apher Sci",
-"y": "2026 Dec",
-"v": "65",
-"i": "6",
-"p": "104567",
-"doi": "10.1016/j.transci.2026.104567",
-"pmid": "43085038"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "mesh:Child"
 }
 },
 {
@@ -650,101 +481,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43078746",
-"kind": "paper",
-"title": "Primary pancreatic lymphoma in children: A retrospective multicenter study from the Taiwan Pediatric Oncology Group.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43078746/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Pediatrics and neonatology · 2026 Nov 21",
-"c": {
-"au": [
-"Lee PY",
-"Chen JS",
-"Cheng CN",
-"Su MY",
-"Huang TH",
-"Huang FL"
 ],
-"more": true,
-"j": "Pediatr Neonatol",
-"y": "2026 Nov 21",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.pedneo.2026.07.011",
-"pmid": "43078746"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.pedneo.2026.07.011"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
-}
-},
-{
-"id": "pmid:43063839",
-"kind": "paper",
-"title": "Optimizing stem cell collection: Hematopoietic stem cell mobilization following GDP or GemOx-based salvage therapy in relapsed or refractory lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43063839/",
-"date": "2026-11-20",
-"pediatricQuery": true,
-"meta": "Transfusion and apheresis science : official journal of the World Apheresis Association : official journal of the European Society for Haemapheresis · 2026 Dec",
-"c": {
-"au": [
-"Uncu Ulu B",
-"Ekinci O",
-"Batgi H",
-"Sincan G",
-"Erkurt MA",
-"Guven ZT"
-],
-"more": true,
-"j": "Transfus Apher Sci",
-"y": "2026 Dec",
-"v": "65",
-"i": "6",
-"p": "104562",
-"doi": "10.1016/j.transci.2026.104562",
-"pmid": "43063839"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7706",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:non-hodgkin lymphoma"
-]
+"age": "abstract:adolescence"
 }
 },
 {
@@ -782,12 +525,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-hodgkin lymphoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -810,12 +554,13 @@
 "maxAge": "",
 "meta": "NCT07945470 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -847,13 +592,14 @@
 "maxAge": "18 Years",
 "meta": "NCT06173518 · Study recruiting · Age range: 0 Years to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -875,12 +621,13 @@
 "maxAge": "39 Years",
 "meta": "NCT06004011 · Study recruiting · Age range: 15 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -903,12 +650,13 @@
 "maxAge": "75 Years",
 "meta": "NCT03125642 · Study recruiting · Age range: up to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -931,12 +679,13 @@
 "maxAge": "65 Years",
 "meta": "NCT07254793 · Study recruiting · Age range: up to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -962,12 +711,13 @@
 "maxAge": "38 Years",
 "meta": "NCT06131801 · Study recruiting · Age range: 0 Years to 38 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -989,12 +739,13 @@
 "maxAge": "21 Years",
 "meta": "NCT02508038 · Study recruiting · Age range: 7 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1026,12 +777,13 @@
 "maxAge": "90 Years",
 "meta": "NCT06533579 · Study recruiting · Age range: 13 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1054,12 +806,13 @@
 "maxAge": "65 Years",
 "meta": "NCT06013423 · Study recruiting · Age range: 6 Months to 65 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1081,12 +834,13 @@
 "maxAge": "39 Years",
 "meta": "NCT05442515 · Study recruiting · Age range: 3 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1108,12 +862,13 @@
 "maxAge": "30 Years",
 "meta": "NCT04099966 · Study recruiting · Age range: 1 Day to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1135,12 +890,13 @@
 "maxAge": "31 Years",
 "meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
 "condition:non-hodgkin lymphoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

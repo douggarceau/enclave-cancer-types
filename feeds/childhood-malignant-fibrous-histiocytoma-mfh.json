@@ -1,7 +1,7 @@
 {
 "name": "Childhood Malignant Fibrous Histiocytoma (MFH)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06526897",
@@ -21,57 +21,13 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Histiocytoma, Malignant Fibrous"
-]
-}
-},
-{
-"id": "pmid:43045990",
-"kind": "paper",
-"title": "Intracranial metastases in sarcoma: a (not so) rare localization, experience of a sarcoma reference center.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43045990/",
-"date": "2026-11-17",
-"pediatricQuery": true,
-"meta": "BMC cancer · 2026 Aug 19",
-"c": {
-"au": [
-"Murtas F",
-"Chiusole B",
-"Buzzaccarini MS",
-"Di Maggio A",
-"Ghirelli A",
-"Librizzi G"
 ],
-"more": true,
-"j": "BMC Cancer",
-"y": "2026 Aug 19",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12885-026-16712-w",
-"pmid": "43045990"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13779626",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C114749",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:undifferentiated pleomorphic sarcoma"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -94,12 +50,13 @@
 "maxAge": "70 Years",
 "meta": "NCT03449108 · Active, not recruiting · Age range: 16 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -180,12 +137,13 @@
 "maxAge": "",
 "meta": "NCT02180867 · Completed · Age range: 2 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -209,13 +167,14 @@
 "maxAge": "",
 "meta": "NCT04332874 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "condition:undifferentiated pleomorphic sarcoma",
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -238,13 +197,14 @@
 "maxAge": "",
 "meta": "NCT04055220 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "condition:undifferentiated pleomorphic sarcoma",
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -288,13 +248,14 @@
 "maxAge": "",
 "meta": "NCT03425279 · Completed · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "condition:undifferentiated pleomorphic sarcoma",
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -321,12 +282,13 @@
 "maxAge": "80 Years",
 "meta": "NCT03277924 · Completed · Age range: 12 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -368,14 +330,15 @@
 "maxAge": "",
 "meta": "NCT04480502 · Status unknown · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "title:undifferentiated pleomorphic sarcoma",
 "condition:undifferentiated pleomorphic sarcoma",
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -398,12 +361,13 @@
 "maxAge": "",
 "meta": "NCT00020267 · Completed · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C114749",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Histiocytoma, Malignant Fibrous"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

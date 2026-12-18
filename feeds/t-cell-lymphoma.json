@@ -1,7 +1,7 @@
 {
 "name": "T-Cell Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207665",
@@ -40,13 +40,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "keyword:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -68,13 +69,14 @@
 "maxAge": "95 Years",
 "meta": "NCT07283822 · Study recruiting · Age range: 18 Years to 95 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma",
 "condition:t-cell lymphomas"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -96,7 +98,7 @@
 "maxAge": "",
 "meta": "NCT07225985 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
@@ -104,7 +106,8 @@
 "condition:t-cell non-hodgkin lymphoma",
 "condition:t-cell non-hodgkin lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -130,12 +133,13 @@
 "maxAge": "",
 "meta": "NCT07192471 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t cell non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -164,12 +168,14 @@
 "maxAge": "75 Years",
 "meta": "NCT05589896 · Active, not recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
-"condition:t cell lymphomas"
-]
+"condition:t cell lymphomas",
+"condition:CTCL"
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -192,12 +198,13 @@
 "maxAge": "75 Years",
 "meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -239,12 +246,13 @@
 "oa": "https://doi.org/10.1111/vde.70149"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -284,13 +292,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "keyword:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -333,12 +342,13 @@
 "maxAge": "",
 "meta": "NCT06393738 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -361,7 +371,7 @@
 "maxAge": "",
 "meta": "NCT05996185 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
@@ -369,7 +379,8 @@
 "condition:t cell lymphoma",
 "condition:t-cell lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -391,13 +402,14 @@
 "maxAge": "",
 "meta": "NCT05728879 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t cell lymphoma",
 "condition:t cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -420,14 +432,15 @@
 "maxAge": "",
 "meta": "NCT05313243 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "condition:t-cell lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -466,56 +479,13 @@
 "oa": "https://doi.org/10.3904/kjim.2026.181"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma"
-]
-}
-},
-{
-"id": "pmid:43179405",
-"kind": "paper",
-"title": "Nitrogen Mustard-Induced Wound Model for Epithelial Tissue.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43179405/",
-"date": "2026-12-12",
-"pediatricQuery": false,
-"meta": "Methods in molecular biology (Clifton, N.J.) · 2027",
-"c": {
-"au": [
-"Sandoval-Castellanos AM",
-"Min W",
-"Ke Y",
-"Mannis MJ",
-"Maverakis E",
-"Wang XJ"
 ],
-"more": true,
-"j": "Methods Mol Biol",
-"y": "2027",
-"v": "3088",
-"i": "",
-"p": "89-99",
-"doi": "10.1007/978-1-0716-5614-3_6",
-"pmid": "43179405"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Laboratory or animal study",
-"l": [
-"Results may not apply to people."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3466",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:t-cell lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -554,13 +524,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t cell lymphoma",
 "keyword:t cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -602,14 +573,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "keyword:t-cell lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -631,7 +603,7 @@
 "maxAge": "",
 "meta": "NCT06588868 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
@@ -639,7 +611,8 @@
 "condition:t cell lymphoma",
 "condition:t-cell lymphoma",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -661,13 +634,15 @@
 "maxAge": "",
 "meta": "NCT01087333 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t cell lymphoma",
+"condition:CTCL",
 "condition:t cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -707,56 +682,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "keyword:t-cell lymphoma"
-]
-}
-},
-{
-"id": "pmid:43153285",
-"kind": "paper",
-"title": "Gut microbiome dysbiosis and multi-omics approaches to gastrointestinal malignancy risk in Celiac disease: emerging applications of artificial intelligence.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43153285/",
-"date": "2026-12-08",
-"pediatricQuery": false,
-"meta": "Personalized medicine · 2026 Dec 8",
-"c": {
-"au": [
-"Shibi Anilkumar A",
-"Ajay N",
-"Veerabathiran R"
 ],
-"more": false,
-"j": "Per Med",
-"y": "2026 Dec 8",
-"v": "",
-"i": "",
-"p": "1-17",
-"doi": "10.1080/17410541.2026.2775314",
-"pmid": "43153285"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3466",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:t-cell lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -795,13 +728,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "keyword:t-cell lymphoma",
 "keyword:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -840,12 +774,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "keyword:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -885,12 +820,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -916,13 +852,14 @@
 "maxAge": "",
 "meta": "NCT05463263 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphomas",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -960,12 +897,13 @@
 "oa": "https://doi.org/10.1182/blood.2026036071"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -989,14 +927,15 @@
 "maxAge": "",
 "meta": "NCT06712810 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma",
 "condition:t-cell non-hodgkin lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1019,14 +958,15 @@
 "maxAge": "90 Years",
 "meta": "NCT06420076 · Study recruiting · Age range: 2 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t cell lymphoma",
 "condition:t-cell lymphoma",
 "mesh:Lymphoma, T-Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1048,13 +988,14 @@
 "maxAge": "75 Years",
 "meta": "NCT05527275 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphoma",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1076,12 +1017,13 @@
 "maxAge": "",
 "meta": "NCT05296304 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1133,7 +1075,7 @@
 "maxAge": "75 Years",
 "meta": "NCT06724237 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
@@ -1141,7 +1083,8 @@
 "condition:t-cell lymphoma",
 "condition:t-cell lymphoma",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1163,14 +1106,15 @@
 "maxAge": "",
 "meta": "NCT04848064 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphomas",
 "condition:t-cell non-hodgkin lymphoma",
 "condition:t-cell non-hodgkin lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1194,13 +1138,14 @@
 "maxAge": "",
 "meta": "NCT03964480 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t cell lymphoma",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1222,13 +1167,15 @@
 "maxAge": "",
 "meta": "NCT07018752 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
 "title:t-cell lymphomas",
+"condition:PTCL",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1250,7 +1197,7 @@
 "maxAge": "",
 "meta": "NCT07278856 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3466",
 "rule": "specific-mention",
 "evidence": [
@@ -1258,7 +1205,8 @@
 "condition:t-cell lymphoma",
 "condition:t-cell lymphoma",
 "condition:t-cell lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

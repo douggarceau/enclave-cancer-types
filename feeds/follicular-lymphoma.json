@@ -1,7 +1,7 @@
 {
 "name": "Follicular Lymphoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207569",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -109,12 +110,13 @@
 "maxAge": "",
 "meta": "NCT07519772 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -139,14 +141,15 @@
 "maxAge": "",
 "meta": "NCT07173790 · Enrolling by invitation · Age range: 19 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -168,7 +171,7 @@
 "maxAge": "",
 "meta": "NCT06948786 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
@@ -176,7 +179,8 @@
 "condition:follicular lymphoma",
 "condition:follicular lymphoma",
 "condition:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -213,12 +217,13 @@
 "maxAge": "",
 "meta": "NCT06860594 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -245,12 +250,13 @@
 "maxAge": "",
 "meta": "NCT06832306 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -272,14 +278,15 @@
 "maxAge": "",
 "meta": "NCT06191887 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -351,57 +358,14 @@
 "maxAge": "",
 "meta": "NCT01804686 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
-}
-},
-{
-"id": "pmid:43201805",
-"kind": "paper",
-"title": "Oncocytic lipoadenoma of the thyroid: expanding the clinicopathologic spectrum of thyroid lipomatous neoplasms.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43201805/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "JCEM case reports · 2027 Jan",
-"c": {
-"au": [
-"Vashchenko M",
-"Marshall D",
-"Treitl D"
 ],
-"more": false,
-"j": "JCEM Case Rep",
-"y": "2027 Jan",
-"v": "5",
-"i": "1",
-"p": "luag393",
-"doi": "10.1210/jcemcr/luag393",
-"pmid": "43201805"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13875075",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -463,14 +427,15 @@
 "maxAge": "",
 "meta": "NCT06337318 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "condition:follicular lymphoma",
 "condition:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -523,13 +488,14 @@
 "maxAge": "",
 "meta": "NCT05776160 · Available · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -551,12 +517,13 @@
 "maxAge": "",
 "meta": "NCT01200134 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -595,55 +562,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "keyword:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43193484",
-"kind": "paper",
-"title": "Primary gastrointestinal lymphoma: epidemiology, types, pathogenicity, clinical features, diagnosis and management.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43193484/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Signal transduction and targeted therapy · 2026 Dec 16",
-"c": {
-"au": [
-"Watanabe T"
 ],
-"more": false,
-"j": "Signal Transduct Target Ther",
-"y": "2026 Dec 16",
-"v": "11",
-"i": "1",
-"p": "",
-"doi": "10.1038/s41392-026-03123-3",
-"pmid": "43193484"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13873894",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -678,12 +604,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -723,57 +650,13 @@
 "oa": "https://doi.org/10.1016/s0140-6736(26)02364-0"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43192596",
-"kind": "paper",
-"title": "Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43192596/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Lancet (London, England) · 2026 Dec 15",
-"c": {
-"au": [
-"Thompson MC",
-"Frustaci AM",
-"Ahn IE",
-"Parrondo RD",
-"Allan JN",
-"Ghia P"
 ],
-"more": true,
-"j": "Lancet",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/S0140-6736(26)02292-0",
-"pmid": "43192596"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/s0140-6736(26)02292-0"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -812,58 +695,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43188344",
-"kind": "paper",
-"title": "Histologic transformation redefines survival in marginal zone lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43188344/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Biomarker research · 2026 Dec 15",
-"c": {
-"au": [
-"Pattnaik H",
-"Munir M",
-"Rimmalapudi S",
-"Vaughn JL",
-"Epperla N"
 ],
-"more": false,
-"j": "Biomark Res",
-"y": "2026 Dec 15",
-"v": "14",
-"i": "1",
-"p": "",
-"doi": "10.1186/s40364-026-01022-x",
-"pmid": "43188344"
-},
-"x": {
-"pt": [
-"Letter"
-],
-"pmc": "PMC13871841",
-"ev": {
-"g": "Commentary or letter",
-"l": [
-"Opinion or brief report."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -885,12 +723,13 @@
 "maxAge": "",
 "meta": "NCT06816888 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -922,147 +761,14 @@
 "maxAge": "",
 "meta": "NCT05602363 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
-}
-},
-{
-"id": "pmid:43187318",
-"kind": "paper",
-"title": "Prognosis of B-cell lymphomas occurring after immunosuppressive and biologic exposure in patients with inflammatory bowel disease: A matched case-control study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43187318/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver · 2026 Dec 14",
-"c": {
-"au": [
-"Gallon C",
-"Brand S",
-"Severyns T",
-"Meignin V",
-"Kirchgesner J",
-"Amiot A"
 ],
-"more": true,
-"j": "Dig Liver Dis",
-"y": "2026 Dec 14",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.dld.2026.11.024",
-"pmid": "43187318"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.dld.2026.11.024"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43187085",
-"kind": "paper",
-"title": "Risk factors associated with advanced stage ocular adnexal lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43187085/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "BMJ open ophthalmology · 2026 Dec 14",
-"c": {
-"au": [
-"Oku H",
-"Watanabe A",
-"Nakayama T",
-"Yoneda A",
-"Fujino T",
-"Tsukamoto T"
-],
-"more": true,
-"j": "BMJ Open Ophthalmol",
-"y": "2026 Dec 14",
-"v": "11",
-"i": "4",
-"p": "",
-"doi": "10.1136/bmjophth-2026-002960",
-"pmid": "43187085"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13872148",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
-}
-},
-{
-"id": "pmid:43182928",
-"kind": "paper",
-"title": "The mechanisms, clinical manifestations, and management of bispecific antibody toxicities.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43182928/",
-"date": "2026-12-14",
-"pediatricQuery": false,
-"meta": "Cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Bird SA",
-"Cardillo L",
-"Pawlyn C"
-],
-"more": false,
-"j": "Cancer",
-"y": "2026 Dec 15",
-"v": "132",
-"i": "24",
-"p": "",
-"doi": "10.1002/cncr.70702",
-"pmid": "43182928"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13866020",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3209",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:follicular lymphoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1115,14 +821,15 @@
 "maxAge": "",
 "meta": "NCT07634471 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1217,14 +924,15 @@
 "maxAge": "",
 "meta": "NCT06091254 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1264,12 +972,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1307,13 +1016,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1352,13 +1062,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1397,13 +1108,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1425,13 +1137,14 @@
 "maxAge": "",
 "meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1455,12 +1168,13 @@
 "maxAge": "85 Years",
 "meta": "NCT07546760 · Study recruiting · Age range: 18 Years to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1484,13 +1198,14 @@
 "maxAge": "",
 "meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "condition:follicular lymphoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1512,12 +1227,13 @@
 "maxAge": "",
 "meta": "NCT06264362 · Study recruiting · Age range: 60 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1541,12 +1257,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07630545 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1574,12 +1291,13 @@
 "maxAge": "",
 "meta": "NCT06651177 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1601,12 +1319,13 @@
 "maxAge": "",
 "meta": "NCT07752056 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1668,13 +1387,14 @@
 "maxAge": "",
 "meta": "NCT05006716 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1706,14 +1426,15 @@
 "maxAge": "",
 "meta": "NCT03460977 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3209",
 "rule": "specific-mention",
 "evidence": [
 "title:follicular lymphoma",
 "condition:follicular lymphoma",
 "mesh:Lymphoma, Follicular"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

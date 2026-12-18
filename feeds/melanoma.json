@@ -1,53 +1,8 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43207859",
-"kind": "paper",
-"title": "Atg5 Deletion Augments Inflammasome Responses to Influence Epithelial Repair Through Amphiregulin in Macrophages During Pseudomonas aeruginosa Infection.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43207859/",
-"date": "2026-12-18",
-"pediatricQuery": false,
-"meta": "MedComm · 2027 Jan",
-"c": {
-"au": [
-"Liu Y",
-"Wang J",
-"Zhang L",
-"Liu T",
-"Yang F",
-"Wei J"
-],
-"more": true,
-"j": "MedComm (2020)",
-"y": "2027 Jan",
-"v": "8",
-"i": "1",
-"p": "e71096",
-"doi": "10.1002/mco2.71096",
-"pmid": "43207859"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877731",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
 {
 "id": "nct:NCT07476326",
 "kind": "trial",
@@ -76,14 +31,15 @@
 "maxAge": "",
 "meta": "NCT07476326 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -113,14 +69,15 @@
 "maxAge": "",
 "meta": "NCT06060613 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -265,14 +222,15 @@
 "maxAge": "99 Years",
 "meta": "NCT06054555 · Active, not recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -309,12 +267,13 @@
 "maxAge": "",
 "meta": "NCT05812027 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -354,14 +313,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "keyword:melanoma",
 "keyword:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -384,14 +344,15 @@
 "maxAge": "",
 "meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -422,7 +383,7 @@
 "maxAge": "",
 "meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
@@ -430,7 +391,8 @@
 "condition:melanoma",
 "condition:melanoma",
 "condition:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -452,14 +414,15 @@
 "maxAge": "",
 "meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -481,7 +444,7 @@
 "maxAge": "",
 "meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
@@ -489,7 +452,8 @@
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -511,12 +475,13 @@
 "maxAge": "",
 "meta": "NCT03315975 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -550,13 +515,14 @@
 "maxAge": "",
 "meta": "NCT07804186 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -578,13 +544,14 @@
 "maxAge": "",
 "meta": "NCT07631325 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -633,12 +600,13 @@
 "maxAge": "",
 "meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -660,13 +628,14 @@
 "maxAge": "99 Years",
 "meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -688,14 +657,15 @@
 "maxAge": "",
 "meta": "NCT06999980 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -717,14 +687,15 @@
 "maxAge": "120 Years",
 "meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -746,13 +717,14 @@
 "maxAge": "",
 "meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -789,14 +761,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanomas",
 "keyword:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -826,13 +799,14 @@
 "maxAge": "",
 "meta": "NCT06150664 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -863,7 +837,7 @@
 "maxAge": "90 Years",
 "meta": "NCT05655312 · Study recruiting · Age range: 18 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
@@ -871,7 +845,8 @@
 "condition:melanoma",
 "condition:melanoma",
 "condition:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -894,144 +869,15 @@
 "maxAge": "",
 "meta": "NCT04903119 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-]
-}
-},
-{
-"id": "pmid:43180638",
-"kind": "paper",
-"title": "Integrated evaluation of the CCCTC-binding factor across digestive system cancers reveals diagnostic, prognostic, and immune associations.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43180638/",
-"date": "2026-12-13",
-"pediatricQuery": false,
-"meta": "3 Biotech · 2027 Jan",
-"c": {
-"au": [
-"Luo L",
-"Xiong X",
-"Wu Z",
-"Zhao L",
-"Wang F",
-"Wen Z"
 ],
-"more": false,
-"j": "3 Biotech",
-"y": "2027 Jan",
-"v": "17",
-"i": "1",
-"p": "25",
-"doi": "10.1007/s13205-026-05172-5",
-"pmid": "43180638"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13862676",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43170878",
-"kind": "paper",
-"title": "Carbon Dots in Oncology: Synthetic Approaches and Therapeutic Applications.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170878/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Methods in molecular biology (Clifton, N.J.) · 2027",
-"c": {
-"au": [
-"Deshpande SS",
-"Misra S",
-"Ghosh S"
-],
-"more": false,
-"j": "Methods Mol Biol",
-"y": "2027",
-"v": "3108",
-"i": "",
-"p": "187-207",
-"doi": "10.1007/978-1-0716-5715-7_13",
-"pmid": "43170878"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43170872",
-"kind": "paper",
-"title": "Mesoporous Silica Nanoparticles (SBA-15): Synthesis, Derivatization with Crotamine, Characterization, and Antitumoral Applications.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170872/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Methods in molecular biology (Clifton, N.J.) · 2027",
-"c": {
-"au": [
-"Oyadomari WY",
-"de Farias IS",
-"Pedroso-Fidelis GS",
-"Basso L",
-"Sant'anna OA",
-"Alves WA"
-],
-"more": true,
-"j": "Methods Mol Biol",
-"y": "2027",
-"v": "3108",
-"i": "",
-"p": "89-101",
-"doi": "10.1007/978-1-0716-5715-7_7",
-"pmid": "43170872"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1072,12 +918,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "keyword:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1100,13 +947,14 @@
 "maxAge": "",
 "meta": "NCT06022029 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "condition:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1128,7 +976,7 @@
 "maxAge": "",
 "meta": "NCT05370807 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
@@ -1136,52 +984,8 @@
 "title:melanoma",
 "condition:melanoma",
 "condition:melanoma"
-]
-}
-},
-{
-"id": "pmid:43167559",
-"kind": "paper",
-"title": "Extracellular DNA as a Key DAMP in Inflammaging: Molecular Mechanisms and Clinical Implications.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43167559/",
-"date": "2026-12-10",
-"pediatricQuery": false,
-"meta": "Immunological reviews · 2027 Jan",
-"c": {
-"au": [
-"Kostyuk SV",
-"Veiko NN",
-"Malinovskaya EM",
-"Yakushenko EV",
-"Moskalev A"
 ],
-"more": false,
-"j": "Immunol Rev",
-"y": "2027 Jan",
-"v": "345",
-"i": "1",
-"p": "",
-"doi": "10.1111/imr.70201",
-"pmid": "43167559"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1218,12 +1022,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1260,12 +1065,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1302,12 +1108,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1344,12 +1151,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1388,104 +1196,18 @@
 "Study type not yet indexed by PubMed."
 ]
 },
+"nk": "correction-notice",
+"about": "43039121",
 "oa": "https://doi.org/10.1016/j.ijpharm.2026.127740"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
-]
-}
-},
-{
-"id": "pmid:43142999",
-"kind": "paper",
-"title": "In-clinic small molecule latanoprost as a novel vaccine adjuvant.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43142999/",
-"date": "2026-12-05",
-"pediatricQuery": false,
-"meta": "Vaccine · 2027 Jan 25",
-"c": {
-"au": [
-"Hao X",
-"Falo LD 3rd",
-"Balmert SC",
-"Erdos G",
-"Carey CD",
-"Storkus WJ"
 ],
-"more": true,
-"j": "Vaccine",
-"y": "2027 Jan 25",
-"v": "97",
-"i": "",
-"p": "129393",
-"doi": "10.1016/j.vaccine.2026.129393",
-"pmid": "43142999"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Laboratory or animal study",
-"l": [
-"Results may not apply to people."
-]
-},
-"oa": "https://doi.org/10.1016/j.vaccine.2026.129393"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
-}
-},
-{
-"id": "pmid:43072642",
-"kind": "paper",
-"title": "PES1 couples RNA-DNA hybrid homeostasis to innate immune suppression in cancer.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43072642/",
-"date": "2026-11-23",
-"pediatricQuery": false,
-"meta": "Cancer letters · 2027 Jan 28",
-"c": {
-"au": [
-"Yuan S",
-"Yang J",
-"Ye T",
-"Wen L",
-"Jin Z",
-"Wang S"
-],
-"more": true,
-"j": "Cancer Lett",
-"y": "2027 Jan 28",
-"v": "666",
-"i": "",
-"p": "219008",
-"doi": "10.1016/j.canlet.2026.219008",
-"pmid": "43072642"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3224",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:melanoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1523,7 +1245,7 @@
 "oa": "https://doi.org/10.1016/j.cellsig.2026.113014"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
@@ -1531,7 +1253,8 @@
 "keyword:melanoma",
 "keyword:melanoma",
 "mesh:Melanoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

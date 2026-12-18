@@ -1,7 +1,7 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209007",
@@ -40,13 +40,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "keyword:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -70,13 +71,14 @@
 "maxAge": "",
 "meta": "NCT06931743 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -99,58 +101,15 @@
 "maxAge": "",
 "meta": "NCT06007924 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43203500",
-"kind": "paper",
-"title": "Validation of Instrument for Assessing Observation or Surgery for Patients With Thyroid Lesions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43203500/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "JAMA otolaryngology-- head & neck surgery · 2026 Dec 17",
-"c": {
-"au": [
-"Randolph GW",
-"Zhang SK",
-"Russell M",
-"Stanlie A",
-"Ahmed AHA",
-"Alkhatib S"
 ],
-"more": true,
-"j": "JAMA Otolaryngol Head Neck Surg",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1001/jamaoto.2026.3974",
-"pmid": "43203500"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thyroid cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -192,12 +151,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -237,12 +197,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -264,14 +225,15 @@
 "maxAge": "100 Years",
 "meta": "NCT06991738 · Not yet recruiting · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -311,101 +273,13 @@
 "oa": "https://doi.org/10.1038/s43018-026-01294-0"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer"
-]
-}
-},
-{
-"id": "pmid:43199448",
-"kind": "paper",
-"title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199448/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Signal transduction and targeted therapy · 2026 Dec 17",
-"c": {
-"au": [
-"Aravindan N",
-"Mohanvelu S",
-"Subramanian P",
-"Jahir Hussain AP",
-"Somasundaram DB",
-"Fung KM"
 ],
-"more": true,
-"j": "Signal Transduct Target Ther",
-"y": "2026 Dec 17",
-"v": "11",
-"i": "1",
-"p": "",
-"doi": "10.1038/s41392-026-03116-2",
-"pmid": "43199448"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877876",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thyroid cancer"
-]
-}
-},
-{
-"id": "pmid:43199239",
-"kind": "paper",
-"title": "[Risk factors for secondary cancers among patients with myeloproliferative neoplasms].",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199239/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Zhonghua yi xue za zhi · 2026 Dec 22",
-"c": {
-"au": [
-"Wei XJ",
-"Teng GS",
-"Zhang DL",
-"Zhang YH",
-"Du CX",
-"Duan YF"
-],
-"more": true,
-"j": "Zhonghua Yi Xue Za Zhi",
-"y": "2026 Dec 22",
-"v": "106",
-"i": "47",
-"p": "5357-5362",
-"doi": "10.3760/cma.j.cn112137-20260326-00813",
-"pmid": "43199239"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4815",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thyroid cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -427,12 +301,13 @@
 "maxAge": "75 Years",
 "meta": "NCT07999017 · Completed · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -458,7 +333,7 @@
 "maxAge": "",
 "meta": "NCT04624477 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
@@ -466,7 +341,8 @@
 "condition:thyroid cancer",
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -488,14 +364,15 @@
 "maxAge": "",
 "meta": "NCT00435851 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -517,14 +394,15 @@
 "maxAge": "",
 "meta": "NCT07777536 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -546,7 +424,7 @@
 "maxAge": "",
 "meta": "NCT07485569 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
@@ -554,7 +432,8 @@
 "condition:thyroid cancer",
 "condition:thyroid cancer",
 "condition:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -576,13 +455,14 @@
 "maxAge": "",
 "meta": "NCT01837745 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -605,7 +485,7 @@
 "maxAge": "98 Years",
 "meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
@@ -613,7 +493,8 @@
 "condition:thyroid cancer",
 "condition:thyroid cancer",
 "condition:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -653,13 +534,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -682,14 +564,15 @@
 "maxAge": "",
 "meta": "NCT07218315 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -711,7 +594,7 @@
 "maxAge": "",
 "meta": "NCT07536412 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
@@ -719,7 +602,8 @@
 "condition:thyroid cancer",
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -742,12 +626,13 @@
 "maxAge": "99 Years",
 "meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -770,12 +655,13 @@
 "maxAge": "",
 "meta": "NCT07969494 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -797,12 +683,13 @@
 "maxAge": "",
 "meta": "NCT07977437 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -824,12 +711,13 @@
 "maxAge": "",
 "meta": "NCT06440850 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -871,14 +759,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -901,12 +790,13 @@
 "maxAge": "",
 "meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "condition:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -928,7 +818,7 @@
 "maxAge": "",
 "meta": "NCT07971782 · Enrolling by invitation · Age range: 19 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
@@ -936,7 +826,8 @@
 "condition:thyroid cancer",
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -958,13 +849,14 @@
 "maxAge": "75 Years",
 "meta": "NCT07405320 · Enrolling by invitation · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1005,13 +897,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "keyword:thyroid cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1054,14 +947,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "keyword:thyroid cancer",
 "keyword:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1101,12 +995,13 @@
 "oa": "https://doi.org/10.64898/2026.08.26.746581"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1128,14 +1023,15 @@
 "maxAge": "",
 "meta": "NCT06146764 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma",
 "condition:thyroid carcinoma",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1158,14 +1054,15 @@
 "maxAge": "",
 "meta": "NCT07959952 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1188,12 +1085,13 @@
 "maxAge": "",
 "meta": "NCT07357571 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1215,12 +1113,13 @@
 "maxAge": "",
 "meta": "NCT06356272 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1259,14 +1158,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1306,13 +1206,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1351,14 +1252,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
 "keyword:thyroid cancer",
 "mesh:Thyroid Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

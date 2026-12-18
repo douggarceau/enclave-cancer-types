@@ -1,7 +1,7 @@
 {
 "name": "Childhood Aplastic Anemia",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07999888",
@@ -23,61 +23,15 @@
 "maxAge": "",
 "meta": "NCT07999888 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
-}
-},
-{
-"id": "pmid:43189709",
-"kind": "paper",
-"title": "Antithymocyte globulin for immune-mediated poor graft function after hematopoietic cell transplantation.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43189709/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "Blood cell therapy · 2026 Nov 25",
-"c": {
-"au": [
-"Mouri N",
-"Sakamoto K",
-"Okura E",
-"Maruyama Y",
-"Furui Y",
-"Saito S"
 ],
-"more": true,
-"j": "Blood Cell Ther",
-"y": "2026 Nov 25",
-"v": "9",
-"i": "4",
-"p": "168-172",
-"doi": "10.31547/bct-2026-031",
-"pmid": "43189709"
-},
-"x": {
-"pt": [
-"Case Reports"
-],
-"pmc": "PMC13865608",
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -103,14 +57,15 @@
 "maxAge": "25 Years",
 "meta": "NCT06430788 · Study recruiting · Age range: 0 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -133,12 +88,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -161,13 +117,14 @@
 "maxAge": "100 Years",
 "meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -190,14 +147,15 @@
 "maxAge": "75 Years",
 "meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -220,14 +178,15 @@
 "maxAge": "75 Years",
 "meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -250,14 +209,15 @@
 "maxAge": "80 Years",
 "meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -280,58 +240,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
-}
-},
-{
-"id": "pmid:43159007",
-"kind": "paper",
-"title": "Fertility Preservation in Women with Non-Malignant Hematologic Disorders: Current Strategies and Clinical Considerations.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159007/",
-"date": "2026-12-09",
-"pediatricQuery": true,
-"meta": "Reproductive sciences (Thousand Oaks, Calif.) · 2026 Dec 9",
-"c": {
-"au": [
-"Sacinti KG",
-"Penack O",
-"Sadat R",
-"Arat M",
-"Sonmezer M"
 ],
-"more": false,
-"j": "Reprod Sci",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s43032-026-02278-2",
-"pmid": "43159007"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -354,13 +270,14 @@
 "maxAge": "99 Years",
 "meta": "NCT05012111 · Study recruiting · Age range: 2 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -421,58 +338,13 @@
 "maxAge": "",
 "meta": "NCT01351545 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
-}
-},
-{
-"id": "pmid:43139177",
-"kind": "paper",
-"title": "Combined Hematopoietic Stem Cell Transplantation and Solid Organ Transplantation: Clinical Indications and Course, Immunologic Principles, and Future Directions.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43139177/",
-"date": "2026-12-04",
-"pediatricQuery": true,
-"meta": "Transplantation and cellular therapy · 2026 Dec 4",
-"c": {
-"au": [
-"AlJohani NI",
-"Dada A",
-"Zabani N",
-"Mawardi M",
-"Shihata N",
-"Toor AA"
 ],
-"more": true,
-"j": "Transplant Cell Ther",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.jtct.2026.11.060",
-"pmid": "43139177"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -514,12 +386,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -541,12 +414,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -586,14 +460,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -633,14 +508,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -677,12 +553,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -705,7 +582,7 @@
 "maxAge": "75 Years",
 "meta": "NCT05757310 · Study recruiting · Age range: up to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
@@ -713,7 +590,8 @@
 "condition:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -752,100 +630,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
-}
-},
-{
-"id": "pmid:43106142",
-"kind": "paper",
-"title": "BK Virus Nephropathy After Hematopoietic Stem Cell Transplantation in Children: a Case Report and Literature Review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43106142/",
-"date": "2026-11-28",
-"pediatricQuery": true,
-"meta": "Clinical pediatrics · 2026 Nov 28",
-"c": {
-"au": [
-"Huang Y",
-"Zhang L",
-"Wang X",
-"Hao G",
-"Gu Y",
-"Chen X"
 ],
-"more": true,
-"j": "Clin Pediatr (Phila)",
-"y": "2026 Nov 28",
-"v": "",
-"i": "",
-"p": "99228261507740",
-"doi": "10.1177/00099228261507740",
-"pmid": "43106142"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
-}
-},
-{
-"id": "pmid:43077126",
-"kind": "paper",
-"title": "Acute appendicitis in children with hematologic disorders: a single-center retrospective study of diagnostic challenges and individualized management.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43077126/",
-"date": "2026-11-24",
-"pediatricQuery": true,
-"meta": "Pediatric surgery international · 2026 Nov 24",
-"c": {
-"au": [
-"Zhou Y",
-"Li H",
-"Yang J",
-"Bian H"
-],
-"more": false,
-"j": "Pediatr Surg Int",
-"y": "2026 Nov 24",
-"v": "43",
-"i": "1",
-"p": "",
-"doi": "10.1007/s00383-026-06726-7",
-"pmid": "43077126"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C2870",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia"
-]
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -879,12 +672,13 @@
 "maxAge": "80 Years",
 "meta": "NCT07145411 · Study recruiting · Age range: 12 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -921,13 +715,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -950,12 +745,13 @@
 "maxAge": "99 Years",
 "meta": "NCT07877727 · Study recruiting · Age range: 28 Days to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -978,13 +774,14 @@
 "maxAge": "",
 "meta": "NCT06689800 · Study recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1007,14 +804,15 @@
 "maxAge": "",
 "meta": "NCT07930793 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C2870",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Anemia, Aplastic"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

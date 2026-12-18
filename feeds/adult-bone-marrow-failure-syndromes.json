@@ -1,7 +1,7 @@
 {
 "name": "Adult Bone Marrow Failure Syndromes",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43208588",
@@ -37,12 +37,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -65,13 +66,14 @@
 "maxAge": "",
 "meta": "NCT07999888 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -93,58 +95,15 @@
 "maxAge": "",
 "meta": "NCT07786922 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "mesh:Bone Marrow Failure Disorders"
-]
-}
-},
-{
-"id": "pmid:43190301",
-"kind": "paper",
-"title": "Hematological impacts of telomere biology disorders: current clinical approaches and where we should be heading.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43190301/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Expert review of hematology · 2026 Dec 16",
-"c": {
-"au": [
-"Tummala H",
-"Badat M",
-"Dokal I"
 ],
-"more": false,
-"j": "Expert Rev Hematol",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "1-16",
-"doi": "10.1080/17474086.2026.2779987",
-"pmid": "43190301"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1080/17474086.2026.2779987"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -184,13 +143,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "keyword:bone marrow failure",
 "keyword:bone marrow failure syndromes"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -213,12 +173,13 @@
 "maxAge": "99 Years",
 "meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure syndromes"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -240,14 +201,15 @@
 "maxAge": "50 Years",
 "meta": "NCT04232085 · Study recruiting · Age range: 4 Months to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:bone marrow failures",
 "condition:bone marrow failure",
 "mesh:Bone Marrow Failure Disorders"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -269,12 +231,13 @@
 "maxAge": "55 Years",
 "meta": "NCT01962415 · Study recruiting · Age range: 2 Months to 55 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure syndromes"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -297,14 +260,15 @@
 "maxAge": "100 Years",
 "meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:bone marrow failure syndromes",
 "condition:bone marrow failure syndrome",
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -327,12 +291,13 @@
 "maxAge": "90 Years",
 "meta": "NCT05687149 · Study recruiting · Age range: 8 Years to 90 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure syndrome"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -355,13 +320,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -384,13 +350,14 @@
 "maxAge": "75 Years",
 "meta": "NCT03173937 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -413,14 +380,15 @@
 "maxAge": "80 Years",
 "meta": "NCT01174108 · Study recruiting · Age range: 4 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "title:bone marrow failure syndromes",
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -460,59 +428,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia",
 "keyword:bone marrow failure"
-]
-}
-},
-{
-"id": "pmid:43173972",
-"kind": "paper",
-"title": "Clonal Hematopoiesis and Clonal Evolution in Patients with Fanconi Anemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43173972/",
-"date": "2026-12-12",
-"pediatricQuery": false,
-"meta": "Cancers · 2026 Dec 7",
-"c": {
-"au": [
-"Herba AB",
-"Hoffmann B",
-"Gabdoulline R",
-"Albert C",
-"Behrens YL",
-"Dutzmann C"
 ],
-"more": true,
-"j": "Cancers (Basel)",
-"y": "2026 Dec 7",
-"v": "18",
-"i": "23",
-"p": "",
-"doi": "10.3390/cancers18233924",
-"pmid": "43173972"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13857874",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -554,13 +478,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "keyword:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -599,57 +524,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "keyword:bone marrow failure"
-]
-}
-},
-{
-"id": "pmid:43168904",
-"kind": "paper",
-"title": "Conservation of the Fanconi Anemia Genome Maintenance Pathway in the Model Nematode Caenorhabditis elegans.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168904/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Bioinformatics and biology insights · 2026",
-"c": {
-"au": [
-"Leighton JE",
-"Collins ME",
-"Noyes-Martel NB",
-"Palmer QC",
-"Powers C",
-"Turgeon L"
 ],
-"more": true,
-"j": "Bioinform Biol Insights",
-"y": "2026",
-"v": "20",
-"i": "",
-"p": "11779322261508155",
-"doi": "10.1177/11779322261508155",
-"pmid": "43168904"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13852481",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -672,12 +553,13 @@
 "maxAge": "75 Years",
 "meta": "NCT03016806 · Study recruiting · Age range: 2 Months to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -698,106 +580,14 @@
 "maxAge": "25 Years",
 "meta": "NCT07585136 · Study recruiting · Age range: 18 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure syndrome",
 "mesh:Bone Marrow Failure Disorders"
-]
-}
-},
-{
-"id": "pmid:43159007",
-"kind": "paper",
-"title": "Fertility Preservation in Women with Non-Malignant Hematologic Disorders: Current Strategies and Clinical Considerations.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43159007/",
-"date": "2026-12-09",
-"pediatricQuery": false,
-"meta": "Reproductive sciences (Thousand Oaks, Calif.) · 2026 Dec 9",
-"c": {
-"au": [
-"Sacinti KG",
-"Penack O",
-"Sadat R",
-"Arat M",
-"Sonmezer M"
 ],
-"more": false,
-"j": "Reprod Sci",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1007/s43032-026-02278-2",
-"pmid": "43159007"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:aplastic anemia",
-"abstract:bone marrow failure syndromes"
-]
-}
-},
-{
-"id": "pmid:43158024",
-"kind": "paper",
-"title": "IPIG Modified Delphi Panel Consensus Recommendations for the Diagnosis and Management of Paroxysmal Nocturnal Hemoglobinuria.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43158024/",
-"date": "2026-12-09",
-"pediatricQuery": false,
-"meta": "American journal of hematology · 2026 Dec 9",
-"c": {
-"au": [
-"Calado RT",
-"Scheinberg P",
-"Araten D",
-"Arnold LM",
-"Buccisano F",
-"Griffin M"
-],
-"more": true,
-"j": "Am J Hematol",
-"y": "2026 Dec 9",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/ajh.70561",
-"pmid": "43158024"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.1002/ajh.70561"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -820,14 +610,15 @@
 "maxAge": "99 Years",
 "meta": "NCT05012111 · Study recruiting · Age range: 2 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:bone marrow failure syndromes",
 "condition:aplastic anemia",
 "condition:bone marrow failure syndromes"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -849,58 +640,14 @@
 "maxAge": "",
 "meta": "NCT01624805 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia"
-]
-}
-},
-{
-"id": "pmid:43134971",
-"kind": "paper",
-"title": "Control of Intravascular and Extravascular Hemolysis With Iptacopan in Paroxysmal Nocturnal Hemoglobinuria (PNH): Insights From Two Cases With Clinical Challenges.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43134971/",
-"date": "2026-12-04",
-"pediatricQuery": false,
-"meta": "Case reports in hematology · 2026",
-"c": {
-"au": [
-"Midic D",
-"Grießbach AS",
-"Rüddel U",
-"Morath O",
-"Yomade O",
-"Eigendorff E"
 ],
-"more": true,
-"j": "Case Rep Hematol",
-"y": "2026",
-"v": "2026",
-"i": "",
-"p": "9402638",
-"doi": "10.1155/crh/9402638",
-"pmid": "43134971"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13831617",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -922,59 +669,15 @@
 "maxAge": "25 Years",
 "meta": "NCT06839456 · Study recruiting · Age range: 1 Month to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "condition:aplastic anemia",
 "condition:bone marrow failure",
 "mesh:Bone Marrow Failure Disorders"
-]
-}
-},
-{
-"id": "pmid:43123869",
-"kind": "paper",
-"title": "Radiation/Busulfan-Free Haplo-HSCT for Fanconi Anemia using Briquilimab and TCRαβ/CD19-Depleted Grafts.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43123869/",
-"date": "2026-12-02",
-"pediatricQuery": false,
-"meta": "Blood · 2026 Dec 1",
-"c": {
-"au": [
-"Agarwal R",
-"Bertaina A",
-"Kunte N",
-"Saini G",
-"Tiwari RL",
-"Shehadeh B"
 ],
-"more": true,
-"j": "Blood",
-"y": "2026 Dec 1",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/blood.2026034827",
-"pmid": "43123869"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/blood.2026034827"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -997,60 +700,15 @@
 "maxAge": "75 Years",
 "meta": "NCT05757310 · Study recruiting · Age range: up to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "title:aplastic anemia",
 "condition:aplastic anemia",
 "condition:aplastic anemia"
-]
-}
-},
-{
-"id": "pmid:43120041",
-"kind": "paper",
-"title": "FADDosome blocks lymphoproliferative disorder in mice lacking CASP8-mediated apoptosis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43120041/",
-"date": "2026-12-01",
-"pediatricQuery": false,
-"meta": "Nature cell biology · 2026 Dec",
-"c": {
-"au": [
-"Fritsch M",
-"Stachelscheid J",
-"Daoud M",
-"Schwab T",
-"Thaqi B",
-"Mildenberger F"
 ],
-"more": true,
-"j": "Nat Cell Biol",
-"y": "2026 Dec",
-"v": "28",
-"i": "12",
-"p": "2472-2482",
-"doi": "10.1038/s41556-026-02133-1",
-"pmid": "43120041"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13855365",
-"ev": {
-"g": "Laboratory or animal study",
-"l": [
-"Results may not apply to people."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure",
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1090,12 +748,13 @@
 "oa": "https://doi.org/10.1111/bjh.71004"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "keyword:bone marrow failure syndromes"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1137,57 +796,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C165614",
 "rule": "specific-mention",
 "evidence": [
 "keyword:bone marrow failure"
-]
-}
-},
-{
-"id": "pmid:43056514",
-"kind": "paper",
-"title": "Second allo-HSCT in dyskeratosis congenita patient with relapsed AML: a case report and literature review.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43056514/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Current opinion in hematology · 2027 Jan 1",
-"c": {
-"au": [
-"Ofir N",
-"Sherf Y",
-"Stavi V"
 ],
-"more": false,
-"j": "Curr Opin Hematol",
-"y": "2027 Jan 1",
-"v": "34",
-"i": "1",
-"p": "41-46",
-"doi": "10.1097/MOH.0000000000000957",
-"pmid": "43056514"
-},
-"x": {
-"pt": [
-"Review",
-"Case Reports"
-],
-"ev": {
-"g": "Case report",
-"l": [
-"Describes one or a few patients."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C165614",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:bone marrow failure syndromes",
-"abstract:bone marrow failure"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

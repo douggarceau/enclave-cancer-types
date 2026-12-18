@@ -1,7 +1,7 @@
 {
 "name": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43190527",
@@ -35,12 +35,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "keyword:malignant peripheral nerve sheath tumor"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -63,13 +64,14 @@
 "maxAge": "",
 "meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant peripheral nerve sheath tumor",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -93,13 +95,14 @@
 "maxAge": "120 Years",
 "meta": "NCT04222413 · Study recruiting · Age range: 12 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant peripheral nerve sheath tumor",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -122,13 +125,14 @@
 "maxAge": "",
 "meta": "NCT02211768 · Completed · Age range: 10 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -149,12 +153,13 @@
 "maxAge": "85 Years",
 "meta": "NCT06526897 · Withdrawn · Age range: 1 Year to 85 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -193,12 +198,13 @@
 "oa": "https://doi.org/10.1080/14737140.2026.2753641"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "keyword:malignant peripheral nerve sheath tumor"
-]
+],
+"age": "keyword:pediatric"
 }
 },
 {
@@ -221,12 +227,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06222203 · Study recruiting · Age range: 3 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -247,14 +254,15 @@
 "maxAge": "",
 "meta": "NCT07743554 · Not yet recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumor",
 "condition:malignant peripheral nerve sheath tumor",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -286,13 +294,14 @@
 "maxAge": "",
 "meta": "NCT05985161 · Study recruiting · Age range: 12 Months or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -314,12 +323,13 @@
 "maxAge": "30 Years",
 "meta": "NCT03618381 · Active, not recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -342,12 +352,13 @@
 "maxAge": "",
 "meta": "NCT07298083 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -370,14 +381,15 @@
 "maxAge": "",
 "meta": "NCT07549022 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumor",
 "condition:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -408,13 +420,14 @@
 "maxAge": "21 Years",
 "meta": "NCT05642455 · Study recruiting · Age range: 2 Years to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "condition:malignant peripheral nerve sheath tumor",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -442,12 +455,13 @@
 "maxAge": "30 Years",
 "meta": "NCT06239272 · Study recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -470,13 +484,14 @@
 "maxAge": "",
 "meta": "NCT06693284 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumor",
 "condition:malignant peripheral nerve sheath tumors"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -498,12 +513,13 @@
 "maxAge": "21 Years",
 "meta": "NCT04897321 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -529,14 +545,15 @@
 "maxAge": "",
 "meta": "NCT03141021 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumors",
 "condition:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -560,14 +577,15 @@
 "maxAge": "",
 "meta": "NCT04872543 · Study recruiting · Age range: 16 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C8094",
 "rule": "specific-mention",
 "evidence": [
 "title:malignant peripheral nerve sheath tumors",
 "condition:malignant peripheral nerve sheath tumors",
 "mesh:Neurofibrosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

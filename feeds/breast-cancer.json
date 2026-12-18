@@ -1,7 +1,7 @@
 {
 "name": "Breast Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209128",
@@ -40,13 +40,14 @@
 "oa": "https://doi.org/10.3892/or.2026.9245"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -85,7 +86,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -93,7 +94,8 @@
 "title:breast cancer",
 "keyword:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -113,14 +115,15 @@
 "maxAge": "",
 "meta": "NCT08002553 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -142,7 +145,7 @@
 "maxAge": "",
 "meta": "NCT07840599 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -150,7 +153,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -173,13 +177,15 @@
 "maxAge": "",
 "meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "condition:breast cancer",
+"condition:TNBC",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -213,13 +219,14 @@
 "maxAge": "",
 "meta": "NCT07604571 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -243,14 +250,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07560124 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -283,14 +291,15 @@
 "maxAge": "",
 "meta": "NCT07524855 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -312,13 +321,14 @@
 "maxAge": "70 Years",
 "meta": "NCT07517224 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -378,7 +388,7 @@
 "maxAge": "",
 "meta": "NCT07391774 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -386,7 +396,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -409,15 +420,16 @@
 "maxAge": "",
 "meta": "NCT07367178 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
-"condition:breast cancer",
+"title:TNBC",
 "condition:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -446,12 +458,13 @@
 "maxAge": "",
 "meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -488,14 +501,15 @@
 "maxAge": "",
 "meta": "NCT07054190 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -520,12 +534,14 @@
 "maxAge": "",
 "meta": "NCT06908928 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
+"title:TNBC",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -559,7 +575,7 @@
 "maxAge": "",
 "meta": "NCT06590857 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -567,7 +583,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -591,14 +608,15 @@
 "maxAge": "",
 "meta": "NCT06265558 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -623,7 +641,7 @@
 "maxAge": "",
 "meta": "NCT06176261 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -631,7 +649,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "condition:breast carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -696,7 +715,7 @@
 "maxAge": "",
 "meta": "NCT06058377 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -704,7 +723,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "condition:breast carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -726,7 +746,7 @@
 "maxAge": "",
 "meta": "NCT05930483 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -734,7 +754,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -761,7 +782,7 @@
 "maxAge": "",
 "meta": "NCT05927779 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
@@ -769,7 +790,8 @@
 "condition:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -795,14 +817,15 @@
 "maxAge": "",
 "meta": "NCT05646862 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -824,14 +847,15 @@
 "maxAge": "80 Years",
 "meta": "NCT04469296 · Study recruiting · Age range: 18 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -854,12 +878,13 @@
 "maxAge": "",
 "meta": "NCT03417544 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "condition:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -900,14 +925,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -935,13 +961,14 @@
 "maxAge": "",
 "meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -963,14 +990,15 @@
 "maxAge": "",
 "meta": "NCT04543799 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "condition:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1007,14 +1035,15 @@
 "oa": "https://doi.org/10.1080/13696998.2026.2776140"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1053,106 +1082,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
-}
-},
-{
-"id": "pmid:43170166",
-"kind": "paper",
-"title": "[Retracted] Angiotensin II receptor type 1 blockers suppress the cell proliferation effects of angiotensin II in breast cancer cells by inhibiting AT1R signaling.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170166/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Oncology reports · 2027 Feb",
-"c": {
-"au": [
-"Du N",
-"Feng J",
-"Hu LJ",
-"Sun X",
-"Sun HB",
-"Zhao Y"
 ],
-"more": true,
-"j": "Oncol Rep",
-"y": "2027 Feb",
-"v": "57",
-"i": "2",
-"p": "",
-"doi": "10.3892/or.2026.9233",
-"pmid": "43170166"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13853593",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"keyword:breast cancer"
-]
-}
-},
-{
-"id": "pmid:43170154",
-"kind": "paper",
-"title": "Emerging insights into TRIM35 as a novel target for cancer therapy: Proliferation, metabolism and immune modulation (Review).",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170154/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Oncology reports · 2027 Feb",
-"c": {
-"au": [
-"Li P",
-"Li F",
-"Zhao J",
-"Wu H",
-"Yuan X",
-"Yan Y"
-],
-"more": true,
-"j": "Oncol Rep",
-"y": "2027 Feb",
-"v": "57",
-"i": "2",
-"p": "",
-"doi": "10.3892/or.2026.9239",
-"pmid": "43170154"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.3892/or.2026.9239"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4872",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:breast cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1191,63 +1128,19 @@
 "Study type not yet indexed by PubMed."
 ]
 },
+"nk": "correction-notice",
+"about": "24402230",
 "oa": "https://doi.org/10.3892/or.2026.9238"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
-}
-},
-{
-"id": "pmid:43168984",
-"kind": "paper",
-"title": "Investigating bone metastases: imaging and analytics perspectives.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43168984/",
-"date": "2026-12-11",
-"pediatricQuery": false,
-"meta": "Journal of bone oncology · 2027 Feb",
-"c": {
-"au": [
-"Salimi M",
-"Fiedler IAK",
-"Groenewoud A",
-"Leal-Egaña A",
-"Engel FB",
-"Kurzyukova A"
 ],
-"more": true,
-"j": "J Bone Oncol",
-"y": "2027 Feb",
-"v": "62",
-"i": "",
-"p": "100816",
-"doi": "10.1016/j.jbo.2026.100816",
-"pmid": "43168984"
-},
-"x": {
-"pt": [
-"Review"
-],
-"pmc": "PMC13852661",
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4872",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:breast cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1284,13 +1177,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1330,12 +1224,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1375,13 +1270,14 @@
 "oa": "https://doi.org/10.2139/ssrn.7138670"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "mesh:Breast Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1420,57 +1316,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer",
 "mesh:Breast Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43097823",
-"kind": "paper",
-"title": "Identification of potential JAK2/STAT3 dual inhibitors through the MolGTC self-supervised GNN-transformer framework and molecular dynamics analysis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43097823/",
-"date": "2026-11-26",
-"pediatricQuery": false,
-"meta": "Computational biology and chemistry · 2027 Feb",
-"c": {
-"au": [
-"Xing Z",
-"Ye S",
-"Yu Y",
-"Xun D",
-"Tan R"
 ],
-"more": false,
-"j": "Comput Biol Chem",
-"y": "2027 Feb",
-"v": "126",
-"i": "Pt 3",
-"p": "109579",
-"doi": "10.1016/j.compbiolchem.2026.109579",
-"pmid": "43097823"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4872",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:breast cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1510,57 +1364,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
-}
-},
-{
-"id": "pmid:43063719",
-"kind": "paper",
-"title": "Biotin-modulated mitochondria-targeted near-infrared probe for imaging hydrogen peroxide in cells and tissue sections.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43063719/",
-"date": "2026-11-20",
-"pediatricQuery": false,
-"meta": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy · 2027 Mar 5",
-"c": {
-"au": [
-"Yu X",
-"Wang D",
-"Li S",
-"Fan L",
-"Zhang Y"
 ],
-"more": false,
-"j": "Spectrochim Acta A Mol Biomol Spectrosc",
-"y": "2027 Mar 5",
-"v": "368",
-"i": "Pt 2",
-"p": "129159",
-"doi": "10.1016/j.saa.2026.129159",
-"pmid": "43063719"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.2139/ssrn.7240612"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4872",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:breast cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1599,13 +1410,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1645,13 +1457,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4872",
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

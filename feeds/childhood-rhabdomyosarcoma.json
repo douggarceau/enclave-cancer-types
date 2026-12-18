@@ -1,7 +1,7 @@
 {
 "name": "Childhood Rhabdomyosarcoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43197004",
@@ -39,12 +39,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -105,12 +106,13 @@
 "maxAge": "21 Years",
 "meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -132,13 +134,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcomas",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -176,12 +179,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -220,12 +224,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "keyword:adolescent"
 }
 },
 {
@@ -257,14 +262,15 @@
 "maxAge": "",
 "meta": "NCT04388839 · Active, not recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -300,13 +306,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcomas",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -346,13 +353,14 @@
 "maxAge": "30 Years",
 "meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -374,13 +382,14 @@
 "maxAge": "25 Years",
 "meta": "NCT00186992 · Active, not recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -422,13 +431,14 @@
 "oa": "https://doi.org/10.1002/ajmg.a.70369"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:neonate"
 }
 },
 {
@@ -467,12 +477,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -509,13 +520,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:pediatric rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -558,14 +570,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -650,7 +663,7 @@
 "maxAge": "40 Years",
 "meta": "NCT02567435 · Active, not recruiting · Age range: up to 40 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
@@ -658,7 +671,8 @@
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -698,12 +712,13 @@
 "oa": "https://doi.org/10.1172/jci198345"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -734,13 +749,14 @@
 "maxAge": "30 Years",
 "meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -777,14 +793,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "keyword:pediatric"
 }
 },
 {
@@ -823,13 +840,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma"
-]
+],
+"age": "title:16-year-old"
 }
 },
 {
@@ -869,12 +887,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -914,58 +933,13 @@
 "oa": "https://doi.org/10.1200/jco-26-01066"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma"
-]
-}
-},
-{
-"id": "pmid:43145999",
-"kind": "paper",
-"title": "Survival trends of children with sarcomas over four decades: An observational study in Osaka.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43145999/",
-"date": "2026-12-07",
-"pediatricQuery": true,
-"meta": "JNCI cancer spectrum · 2026 Dec 4",
-"c": {
-"au": [
-"Kishimoto K",
-"Nakata K",
-"Kato MS",
-"Ikawa T",
-"Kudo H",
-"Iwaki Y"
 ],
-"more": true,
-"j": "JNCI Cancer Spectr",
-"y": "2026 Dec 4",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1093/jncics/pkag136",
-"pmid": "43145999"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1093/jncics/pkag136"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7705",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:rhabdomyosarcoma",
-"abstract:rhabdomyosarcoma"
-]
+"age": "abstract:children"
 }
 },
 {
@@ -987,14 +961,15 @@
 "maxAge": "39 Years",
 "meta": "NCT06865664 · Study recruiting · Age range: 3 Years to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1022,13 +997,14 @@
 "maxAge": "18 Years",
 "meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1052,13 +1028,14 @@
 "maxAge": "39 Years",
 "meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1082,13 +1059,14 @@
 "maxAge": "49 Years",
 "meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1110,14 +1088,15 @@
 "maxAge": "60 Years",
 "meta": "NCT07355855 · Study recruiting · Age range: 14 Years to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1160,14 +1139,15 @@
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103188"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1206,14 +1186,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1275,14 +1256,15 @@
 "maxAge": "50 Years",
 "meta": "NCT07466316 · Study recruiting · Age range: up to 50 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1321,14 +1303,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "keyword:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -1351,14 +1334,15 @@
 "maxAge": "22 Years",
 "meta": "NCT06023641 · Study recruiting · Age range: up to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1380,12 +1364,13 @@
 "maxAge": "25 Years",
 "meta": "NCT01050296 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1407,13 +1392,14 @@
 "maxAge": "21 Years",
 "meta": "NCT02508038 · Study recruiting · Age range: 7 Months to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1436,14 +1422,15 @@
 "maxAge": "",
 "meta": "NCT06932861 · Study recruiting · Age range: 6 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "title:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1465,12 +1452,13 @@
 "maxAge": "18 Years",
 "meta": "NCT07888114 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1495,13 +1483,14 @@
 "maxAge": "20 Years",
 "meta": "NCT02013336 · Study recruiting · Age range: 12 Months to 20 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1527,14 +1516,15 @@
 "maxAge": "30 Years",
 "meta": "NCT06721689 · Study recruiting · Age range: 1 Year to 30 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1556,12 +1546,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05857969 · Study recruiting · Age range: 1 Day to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:childhood rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1640,7 +1631,7 @@
 "maxAge": "21 Years",
 "meta": "NCT05304585 · Study recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
@@ -1648,7 +1639,8 @@
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma",
 "condition:rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1671,13 +1663,14 @@
 "maxAge": "",
 "meta": "NCT07514819 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1699,13 +1692,14 @@
 "maxAge": "23 Years",
 "meta": "NCT07172958 · Study recruiting · Age range: 1 Year to 23 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -1727,13 +1721,14 @@
 "maxAge": "21 Years",
 "meta": "NCT04715191 · Study recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7705",
 "rule": "specific-mention",
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

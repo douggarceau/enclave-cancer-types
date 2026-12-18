@@ -1,7 +1,7 @@
 {
 "name": "Childhood Pancreatic Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43196018",
@@ -41,12 +41,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pancreatic tumor"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -69,12 +70,13 @@
 "maxAge": "",
 "meta": "NCT07814872 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -97,12 +99,13 @@
 "maxAge": "",
 "meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic neoplasm"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -138,13 +141,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "title:solid pseudopapillary neoplasm",
 "keyword:solid pseudopapillary neoplasm"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -183,14 +187,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "title:solid pseudopapillary neoplasms",
 "keyword:pancreatic tumors",
 "keyword:solid pseudopapillary neoplasm"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -230,12 +235,13 @@
 "oa": "https://doi.org/10.1016/j.pedneo.2026.07.011"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "keyword:pancreatic tumors"
-]
+],
+"age": "title:children"
 }
 },
 {
@@ -258,12 +264,13 @@
 "maxAge": "100 Years",
 "meta": "NCT01950572 · Study recruiting · Age range: 2 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3305",
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreatic neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

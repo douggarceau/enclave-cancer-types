@@ -1,7 +1,7 @@
 {
 "name": "Childhood Schwannoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43184798",
@@ -40,7 +40,7 @@
 "oa": "https://doi.org/10.21203/rs.3.rs-10871843/v1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
@@ -48,7 +48,8 @@
 "keyword:schwannoma",
 "keyword:schwannoma",
 "mesh:Neurilemmoma"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -71,12 +72,13 @@
 "maxAge": "75 Years",
 "meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Neurilemmoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -118,13 +120,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "title:schwannoma",
 "keyword:schwannoma"
-]
+],
+"age": "abstract:15-year-old"
 }
 },
 {
@@ -162,59 +165,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "title:schwannoma",
 "keyword:schwannoma",
 "mesh:Neurilemmoma"
-]
-}
-},
-{
-"id": "pmid:43117445",
-"kind": "paper",
-"title": "A practical guide to diagnosing soft tissue tumors of the extremities on MRI.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43117445/",
-"date": "2026-12-01",
-"pediatricQuery": true,
-"meta": "Insights into imaging · 2026 Dec 1",
-"c": {
-"au": [
-"van Langevelde K",
-"Smithuis FF",
-"Beekman KM",
-"Kox LS",
-"Muylaert DEP",
-"Hemke R"
 ],
-"more": true,
-"j": "Insights Imaging",
-"y": "2026 Dec 1",
-"v": "17",
-"i": "1",
-"p": "",
-"doi": "10.1186/s13244-026-02437-8",
-"pmid": "43117445"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13824075",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C188992",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:schwannoma"
-]
+"age": "mesh:Child"
 }
 },
 {
@@ -241,13 +200,14 @@
 "maxAge": "",
 "meta": "NCT04374305 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "condition:schwannoma",
 "condition:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -270,12 +230,13 @@
 "maxAge": "",
 "meta": "NCT07707947 · Not yet recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "condition:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -298,12 +259,13 @@
 "maxAge": "",
 "meta": "NCT05521048 · Active, not recruiting · Age range: 8 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "title:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -330,13 +292,14 @@
 "maxAge": "",
 "meta": "NCT03079999 · Active, not recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "title:schwannoma",
 "condition:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -361,13 +324,14 @@
 "maxAge": "",
 "meta": "NCT07713745 · Not yet recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "condition:schwannoma",
 "condition:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -390,12 +354,13 @@
 "maxAge": "100 Years",
 "meta": "NCT06572475 · Study recruiting · Age range: 16 Years to 100 Years · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "condition:schwannoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -418,13 +383,14 @@
 "maxAge": "",
 "meta": "NCT06421805 · Study recruiting · Age range: check registry · Recruitment status not updated by the sponsor in over two years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C188992",
 "rule": "specific-mention",
 "evidence": [
 "condition:schwannoma",
 "mesh:Neurilemmoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

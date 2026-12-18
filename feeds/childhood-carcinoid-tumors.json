@@ -1,7 +1,7 @@
 {
 "name": "Childhood Carcinoid Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43207183",
@@ -36,12 +36,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "keyword:neuroendocrine tumor"
-]
+],
+"age": "abstract:childhood"
 }
 },
 {
@@ -104,13 +105,14 @@
 "maxAge": "",
 "meta": "NCT04924075 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroendocrine tumor",
 "condition:neuroendocrine tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -133,14 +135,15 @@
 "maxAge": "",
 "meta": "NCT04074135 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroendocrine tumors",
 "condition:neuroendocrine tumors",
 "condition:neuroendocrine tumors"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -179,12 +182,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:carcinoid tumor"
-]
+],
+"age": "title:adolescent"
 }
 },
 {
@@ -222,12 +226,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "keyword:neuroendocrine tumor"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -267,13 +272,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "title:neuroendocrine tumor",
 "keyword:neuroendocrine tumor"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -299,12 +305,13 @@
 "maxAge": "",
 "meta": "NCT07620574 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C118810",
 "rule": "specific-mention",
 "evidence": [
 "condition:neuroendocrine tumors"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

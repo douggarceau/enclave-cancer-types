@@ -1,7 +1,7 @@
 {
 "name": "Childhood Choroid Plexus Tumor",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06357377",
@@ -24,13 +24,14 @@
 "meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years · Registered condition: Choroid Plexus Carcinoma, Childhood",
 "matchedCondition": "Choroid Plexus Carcinoma, Childhood",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -67,14 +68,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus papilloma",
 "keyword:choroid plexus papilloma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:infant"
 }
 },
 {
@@ -111,14 +113,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus papilloma",
 "keyword:choroid plexus papilloma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -158,7 +161,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -166,7 +169,8 @@
 "keyword:choroid plexus tumor",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -191,14 +195,15 @@
 "maxAge": "5 Years",
 "meta": "NCT00602667 · Active, not recruiting · Age range: up to 5 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus carcinoma",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -218,14 +223,15 @@
 "meta": "NCT07703605 · Not yet recruiting · Age range: 0 Years to 17 Years · Registered condition: Choroid Plexus Tumors",
 "matchedCondition": "Choroid Plexus Tumors",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus tumors",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -263,7 +269,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -271,7 +277,8 @@
 "keyword:choroid plexus carcinoma",
 "keyword:choroid plexus papilloma",
 "mesh:Choroid Plexus Neoplasms"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -309,14 +316,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus papilloma",
 "keyword:choroid plexus papilloma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -340,13 +348,14 @@
 "meta": "NCT03050268 · Study recruiting · Age range: check registry · Registered condition: Choroid Plexus Carcinoma",
 "matchedCondition": "Choroid Plexus Carcinoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -369,7 +378,7 @@
 "maxAge": "100 Years",
 "meta": "NCT04994977 · Terminated · Age range: 0 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -377,7 +386,8 @@
 "title:choroid plexus carcinoma",
 "condition:choroid plexus papilloma",
 "condition:choroid plexus carcinoma"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -407,13 +417,14 @@
 "meta": "NCT05934630 · Terminated · Age range: up to 40 Years · Registered condition: Choroid Plexus Carcinoma",
 "matchedCondition": "Choroid Plexus Carcinoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -436,13 +447,14 @@
 "meta": "NCT04185038 · Study recruiting · Age range: 1 Year to 26 Years · Registered condition: Choroid Plexus Carcinoma",
 "matchedCondition": "Choroid Plexus Carcinoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -482,13 +494,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:pediatric"
 }
 },
 {
@@ -527,7 +540,7 @@
 "oa": "https://doi.org/10.47391/jpma.26-06"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -535,7 +548,8 @@
 "keyword:choroid plexus carcinoma",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:children"
 }
 },
 {
@@ -576,14 +590,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus papilloma",
 "keyword:choroid plexus papilloma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -606,13 +621,14 @@
 "meta": "NCT03638167 · Completed · Age range: 1 Year to 26 Years · Registered condition: Choroid Plexus Carcinoma",
 "matchedCondition": "Choroid Plexus Carcinoma",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "condition:choroid plexus carcinoma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -654,7 +670,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -662,7 +678,8 @@
 "keyword:choroid plexus tumor",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Infant"
 }
 },
 {
@@ -702,14 +719,15 @@
 "oa": "https://doi.org/10.21203/rs.3.rs-6048559/v1"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus tumors",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -749,14 +767,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus papillomas",
 "keyword:choroid plexus papilloma",
 "title:verified diagnosis pattern"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -796,7 +815,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -804,7 +823,8 @@
 "keyword:choroid plexus papilloma",
 "keyword:choroid plexus papilloma",
 "keyword:choroid plexus tumor"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -843,7 +863,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -851,7 +871,8 @@
 "keyword:choroid plexus tumor",
 "mesh:Choroid Plexus Neoplasms",
 "title:verified diagnosis pattern"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -887,7 +908,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
@@ -895,7 +916,8 @@
 "keyword:choroid plexus carcinoma",
 "keyword:choroid plexus papilloma",
 "mesh:Choroid Plexus Neoplasms"
-]
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -935,14 +957,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3473",
 "rule": "specific-mention",
 "evidence": [
 "title:choroid plexus tumors",
 "keyword:choroid plexus tumor",
 "title:verified diagnosis pattern"
-]
+],
+"age": "abstract:children"
 }
 }
 ]

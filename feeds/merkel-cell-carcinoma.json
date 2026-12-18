@@ -1,53 +1,8 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
-{
-"id": "pmid:43208707",
-"kind": "paper",
-"title": "Utilization of Pembrolizumab Within and Across Tumor Types in Medicare Fee-for-Service Beneficiaries: A National Claims-Based Analysis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43208707/",
-"date": "2026-12-18",
-"pediatricQuery": false,
-"meta": "Journal of health economics and outcomes research · 2026",
-"c": {
-"au": [
-"Oskar S",
-"Betor N",
-"Houde L",
-"Norris K",
-"Hunt O",
-"Burke T"
-],
-"more": false,
-"j": "J Health Econ Outcomes Res",
-"y": "2026",
-"v": "13",
-"i": "2",
-"p": "326-335",
-"doi": "10.36469/001c.175452",
-"pmid": "43208707"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13880154",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9231",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:merkel cell carcinoma"
-]
-}
-},
 {
 "id": "nct:NCT03271372",
 "kind": "trial",
@@ -75,7 +30,7 @@
 "maxAge": "",
 "meta": "NCT03271372 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
@@ -83,7 +38,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -122,12 +78,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -166,13 +123,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -203,7 +161,7 @@
 "maxAge": "",
 "meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
@@ -211,7 +169,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -233,12 +192,13 @@
 "maxAge": "",
 "meta": "NCT06608511 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -278,12 +238,13 @@
 "oa": "https://doi.org/10.1002/jso.70483"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -306,13 +267,14 @@
 "maxAge": "",
 "meta": "NCT05859074 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -351,12 +313,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -396,13 +359,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -466,7 +430,7 @@
 "maxAge": "",
 "meta": "NCT03712605 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
@@ -474,7 +438,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -511,14 +476,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell",
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -559,12 +525,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -593,13 +560,14 @@
 "maxAge": "",
 "meta": "NCT07115043 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -639,13 +607,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -667,13 +636,14 @@
 "maxAge": "",
 "meta": "NCT04157985 · Terminated · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -700,13 +670,14 @@
 "maxAge": "",
 "meta": "NCT06047379 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -748,13 +719,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -776,7 +748,7 @@
 "maxAge": "",
 "meta": "NCT07472322 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
@@ -784,7 +756,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -806,57 +779,14 @@
 "maxAge": "99 Years",
 "meta": "NCT06223659 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
-}
-},
-{
-"id": "pmid:43099276",
-"kind": "paper",
-"title": "Intraoperative Augmented Reality Visualization During Lymph Node Dissection in Cutaneous Malignancies: A Prospective Feasibility Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43099276/",
-"date": "2026-11-26",
-"pediatricQuery": false,
-"meta": "Annals of surgical oncology · 2026 Nov 26",
-"c": {
-"au": [
-"Israeli A",
-"Yoschpe A",
-"Shapira-Frommer R",
-"Grynberg S",
-"Mutai R",
-"Schachter J"
 ],
-"more": true,
-"j": "Ann Surg Oncol",
-"y": "2026 Nov 26",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1245/s10434-026-20924-6",
-"pmid": "43099276"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9231",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:merkel cell carcinoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -896,60 +826,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
-}
-},
-{
-"id": "pmid:43083512",
-"kind": "paper",
-"title": "Modeling skin cancer in vitro: From 2-dimensional monolayers to sophisticated 3-dimensional organotypic models.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43083512/",
-"date": "2026-11-25",
-"pediatricQuery": false,
-"meta": "The Journal of investigative dermatology · 2026 Nov 25",
-"c": {
-"au": [
-"Altunbek M",
-"Hasterok S",
-"Karakesisoglou I",
-"Koc B",
-"Kyriakou S",
-"Martini F"
 ],
-"more": true,
-"j": "J Invest Dermatol",
-"y": "2026 Nov 25",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1016/j.jid.2026.10.006",
-"pmid": "43083512"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Laboratory or animal study",
-"l": [
-"Results may not apply to people."
-]
-},
-"oa": "https://doi.org/10.1016/j.jid.2026.10.006"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9231",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:merkel cell carcinoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -987,14 +871,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1016,13 +901,14 @@
 "maxAge": "",
 "meta": "NCT05251389 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1062,13 +948,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1090,13 +977,14 @@
 "maxAge": "",
 "meta": "NCT07957820 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1132,13 +1020,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1178,13 +1067,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1210,12 +1100,13 @@
 "maxAge": "",
 "meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1239,12 +1130,13 @@
 "maxAge": "",
 "meta": "NCT07600476 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1284,12 +1176,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1315,12 +1208,13 @@
 "maxAge": "",
 "meta": "NCT06444815 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1356,13 +1250,14 @@
 "maxAge": "",
 "meta": "NCT07080242 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1385,13 +1280,14 @@
 "maxAge": "100 Years",
 "meta": "NCT02471352 · Study recruiting · Age range: 1 Day to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1419,7 +1315,7 @@
 "maxAge": "",
 "meta": "NCT07387198 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
@@ -1427,7 +1323,8 @@
 "condition:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1450,14 +1347,15 @@
 "maxAge": "",
 "meta": "NCT06940440 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1479,13 +1377,14 @@
 "maxAge": "",
 "meta": "NCT06536257 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1508,13 +1407,14 @@
 "maxAge": "99 Years",
 "meta": "NCT06814496 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1536,12 +1436,13 @@
 "maxAge": "",
 "meta": "NCT07285044 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1565,14 +1466,15 @@
 "maxAge": "",
 "meta": "NCT05583708 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell cancer",
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1601,13 +1503,14 @@
 "maxAge": "100 Years",
 "meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1630,13 +1533,14 @@
 "maxAge": "",
 "meta": "NCT06021626 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

@@ -1,7 +1,7 @@
 {
 "name": "Endometrial Cancer",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "pmid:43209124",
@@ -41,13 +41,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -86,13 +87,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -132,13 +134,14 @@
 "oa": "https://doi.org/10.3802/jgo.2027.38.e44"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -165,13 +168,14 @@
 "maxAge": "",
 "meta": "NCT07743541 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -200,12 +204,13 @@
 "maxAge": "",
 "meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -269,7 +274,7 @@
 "maxAge": "",
 "meta": "NCT07198074 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
@@ -277,7 +282,8 @@
 "condition:endometrial carcinoma",
 "condition:endometrial carcinoma",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -299,14 +305,15 @@
 "maxAge": "130 Years",
 "meta": "NCT06746116 · Active, not recruiting · Age range: 18 Years to 130 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -328,13 +335,14 @@
 "maxAge": "",
 "meta": "NCT06680739 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -390,58 +398,13 @@
 "maxAge": "",
 "meta": "NCT05548296 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43206305",
-"kind": "paper",
-"title": "Bariatric Surgery and Cancer Risk: An Umbrella Review With a Living Evidence Platform.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43206305/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "Obesity reviews : an official journal of the International Association for the Study of Obesity · 2026 Dec 17",
-"c": {
-"au": [
-"Yuan J",
-"Yu L",
-"Huang W",
-"Pan H",
-"Meng M",
-"Liu H"
 ],
-"more": true,
-"j": "Obes Rev",
-"y": "2026 Dec 17",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1111/obr.70281",
-"pmid": "43206305"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -481,59 +444,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer"
-]
-}
-},
-{
-"id": "pmid:43200578",
-"kind": "paper",
-"title": "Screening and early detection of gynecologic cancers in women with hereditary cancer syndromes.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43200578/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics · 2026 Dec 16",
-"c": {
-"au": [
-"Fletcher A",
-"Ndukwe MI",
-"Vieira-Serna S",
-"Peralta J",
-"Fotopoulou C",
-"Cuello M"
 ],
-"more": true,
-"j": "Int J Gynaecol Obstet",
-"y": "2026 Dec 16",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/ijgo.71543",
-"pmid": "43200578"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancers",
-"abstract:endometrial cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -556,7 +473,7 @@
 "maxAge": "",
 "meta": "NCT07316361 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
@@ -564,7 +481,8 @@
 "condition:endometrial carcinoma",
 "condition:endometrial carcinoma",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -585,13 +503,14 @@
 "maxAge": "45 Years",
 "meta": "NCT07028242 · Study recruiting · Age range: 18 Years to 45 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -613,12 +532,13 @@
 "maxAge": "99 Years",
 "meta": "NCT06906705 · Study recruiting · Age range: 18 Years to 99 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -643,13 +563,14 @@
 "maxAge": "",
 "meta": "NCT06795009 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -684,13 +605,14 @@
 "maxAge": "",
 "meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -713,7 +635,7 @@
 "maxAge": "",
 "meta": "NCT02912572 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
@@ -721,96 +643,8 @@
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43199448",
-"kind": "paper",
-"title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199448/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "Signal transduction and targeted therapy · 2026 Dec 17",
-"c": {
-"au": [
-"Aravindan N",
-"Mohanvelu S",
-"Subramanian P",
-"Jahir Hussain AP",
-"Somasundaram DB",
-"Fung KM"
 ],
-"more": true,
-"j": "Signal Transduct Target Ther",
-"y": "2026 Dec 17",
-"v": "11",
-"i": "1",
-"p": "",
-"doi": "10.1038/s41392-026-03116-2",
-"pmid": "43199448"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877876",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancer"
-]
-}
-},
-{
-"id": "pmid:43199058",
-"kind": "paper",
-"title": "Fatal spontaneous tumour lysis syndrome in a patient with advanced poorly differentiated uterine carcinoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43199058/",
-"date": "2026-12-16",
-"pediatricQuery": false,
-"meta": "BMJ case reports · 2026 Dec 16",
-"c": {
-"au": [
-"Nelis MA",
-"Posever N",
-"Mohl M",
-"Mertz M",
-"Beffa L"
-],
-"more": false,
-"j": "BMJ Case Rep",
-"y": "2026 Dec 16",
-"v": "19",
-"i": "12",
-"p": "",
-"doi": "10.1136/bcr-2026-275901",
-"pmid": "43199058"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancer",
-"abstract:endometrial cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -849,13 +683,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -884,13 +719,14 @@
 "maxAge": "",
 "meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -959,14 +795,15 @@
 "maxAge": "",
 "meta": "NCT06989112 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1137,56 +974,15 @@
 "maxAge": "",
 "meta": "NCT06952504 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
-}
-},
-{
-"id": "pmid:43190507",
-"kind": "paper",
-"title": "Adoptive cell therapy in gynecologic malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43190507/",
-"date": "2026-12-15",
-"pediatricQuery": false,
-"meta": "Current opinion in obstetrics & gynecology · 2026 Dec 15",
-"c": {
-"au": [
-"AlAshqar A",
-"Dorigo O"
 ],
-"more": false,
-"j": "Curr Opin Obstet Gynecol",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1097/GCO.0000000000001163",
-"pmid": "43190507"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1097/gco.0000000000001163"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancers",
-"abstract:endometrial cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1226,13 +1022,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:ucec"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1271,13 +1068,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1299,14 +1097,15 @@
 "maxAge": "",
 "meta": "NCT07583329 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1362,14 +1161,15 @@
 "maxAge": "",
 "meta": "NCT07022483 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1392,13 +1192,14 @@
 "maxAge": "",
 "meta": "NCT06925724 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1420,14 +1221,15 @@
 "maxAge": "",
 "meta": "NCT06677112 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1449,13 +1251,14 @@
 "maxAge": "100 Years",
 "meta": "NCT05655260 · Study recruiting · Age range: 18 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial carcinoma",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1477,12 +1280,13 @@
 "maxAge": "72 Years",
 "meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1521,15 +1325,18 @@
 "Study type not yet indexed by PubMed."
 ]
 },
+"nk": "retraction-notice",
+"about": "38430743",
 "oa": "https://doi.org/10.1016/j.compbiomed.2026.112137"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1588,13 +1395,14 @@
 "maxAge": "",
 "meta": "NCT05579366 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1659,13 +1467,14 @@
 "maxAge": "",
 "meta": "NCT05564377 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "condition:endometrial carcinoma",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1687,12 +1496,13 @@
 "maxAge": "",
 "meta": "NCT04258449 · Enrolling by invitation · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1732,14 +1542,15 @@
 "oa": "https://doi.org/10.1016/j.xcrm.2026.103200"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1780,14 +1591,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer",
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1825,12 +1637,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Endometrial Neoplasms"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1871,103 +1684,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial cancer"
-]
-}
-},
-{
-"id": "pmid:43056876",
-"kind": "paper",
-"title": "NIR-II thermoelectric nanoplatform for metabolic reprogramming-enhanced cuproptosis in uterine tumors.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43056876/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Biomaterials · 2027 Apr",
-"c": {
-"au": [
-"Lu X",
-"Zhang L",
-"Yi R",
-"Wang J",
-"Sheng Y",
-"Xu C"
 ],
-"more": true,
-"j": "Biomaterials",
-"y": "2027 Apr",
-"v": "339",
-"i": "",
-"p": "124761",
-"doi": "10.1016/j.biomaterials.2026.124761",
-"pmid": "43056876"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1016/j.biomaterials.2026.124761"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancer"
-]
-}
-},
-{
-"id": "pmid:43054192",
-"kind": "paper",
-"title": "Releasing Immunosuppression in the Tumor: A Phase 1/2 Study of Arginase Inhibitor INCB001158 in Combination with Chemotherapy in Advanced Malignancies.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43054192/",
-"date": "2026-11-19",
-"pediatricQuery": false,
-"meta": "Journal of immunotherapy and precision oncology · 2027 Feb",
-"c": {
-"au": [
-"Naing A",
-"Javle M",
-"Cho M",
-"Gbolahan O",
-"Alkharabsheh O",
-"Thistlethwaite F"
-],
-"more": true,
-"j": "J Immunother Precis Oncol",
-"y": "2027 Feb",
-"v": "10",
-"i": "1",
-"p": "8-19",
-"doi": "10.36401/JIPO-26-27",
-"pmid": "43054192"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13777791",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C7558",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:endometrial cancer"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -2005,13 +1729,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C7558",
 "rule": "specific-mention",
 "evidence": [
 "title:endometrial cancer",
 "keyword:endometrial carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

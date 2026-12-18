@@ -1,7 +1,7 @@
 {
 "name": "Childhood Ovarian Tumors",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT07814872",
@@ -23,12 +23,13 @@
 "maxAge": "",
 "meta": "NCT07814872 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -70,13 +71,14 @@
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.003"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian tumor",
 "keyword:ovarian tumor"
-]
+],
+"age": "title:pediatric"
 }
 },
 {
@@ -141,12 +143,13 @@
 "maxAge": "",
 "meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -186,12 +189,13 @@
 "oa": "https://doi.org/10.1002/uog.70407"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "keyword:ovarian neoplasms"
-]
+],
+"age": "title:infants"
 }
 },
 {
@@ -214,12 +218,13 @@
 "maxAge": "",
 "meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasms"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -242,57 +247,13 @@
 "maxAge": "",
 "meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasms"
-]
-}
-},
-{
-"id": "pmid:43085155",
-"kind": "paper",
-"title": "Management of pediatric patients with ovarian masses: some insights, challenges, and needs from an Italian survey.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43085155/",
-"date": "2026-11-25",
-"pediatricQuery": true,
-"meta": "European journal of obstetrics, gynecology, and reproductive biology · 2027 Jan",
-"c": {
-"au": [
-"Moro F",
-"Sassu C",
-"Romeo P",
-"Marcoccio I",
-"Paradiso FV",
-"Ciccarone F"
 ],
-"more": true,
-"j": "Eur J Obstet Gynecol Reprod Biol",
-"y": "2027 Jan",
-"v": "328",
-"i": "",
-"p": "115564",
-"doi": "10.1016/j.ejogrb.2026.115564",
-"pmid": "43085155"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-},
-"oa": "https://doi.org/10.1016/j.ejogrb.2026.115564"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C4984",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:ovarian tumor"
-]
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -315,13 +276,14 @@
 "maxAge": "80 Years",
 "meta": "NCT03393962 · Enrolling by invitation · Age range: 10 Years to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian cancer",
 "condition:ovarian cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -344,12 +306,13 @@
 "maxAge": "",
 "meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -390,13 +353,14 @@
 "maxAge": "",
 "meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian cancer",
 "condition:ovarian germ cell tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -418,12 +382,13 @@
 "maxAge": "49 Years",
 "meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian tumor"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -445,12 +410,13 @@
 "maxAge": "25 Years",
 "meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasm"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -474,13 +440,14 @@
 "maxAge": "",
 "meta": "NCT02302742 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian cancer",
 "condition:ovarian cancer"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -503,12 +470,13 @@
 "maxAge": "",
 "meta": "NCT00488878 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasm"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]

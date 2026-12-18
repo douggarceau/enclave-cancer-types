@@ -1,12 +1,12 @@
 {
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "papersWithIndexing": 1480,
 "papers": 1480,
 "totals": {
-"accept": 4238,
+"accept": 3830,
 "reject": 436,
-"quarantine": 5,
+"quarantine": 413,
 "invalid": 0
 },
 "types": {
@@ -20,138 +20,141 @@
 }
 },
 "acute-myeloid-leukemia-aml": {
-"accept": 38,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 35,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "adrenocortical-carcinoma": {
-"accept": 36,
+"accept": 32,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 1
 }
 },
 "adult-bone-marrow-failure-syndromes": {
-"accept": 32,
+"accept": 23,
 "reject": 4,
-"quarantine": 0,
+"quarantine": 9,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 23,
-"accept: abstract-mention": 9,
+"quarantine: abstract-only": 9,
 "reject: no-evidence": 4
 }
 },
 "anal-cancer": {
-"accept": 41,
+"accept": 38,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 38
 }
 },
 "biliary-cancer": {
-"accept": 43,
+"accept": 42,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 42,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 2
 }
 },
 "bladder-cancer": {
-"accept": 45,
+"accept": 41,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 43,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2,
+"quarantine: retracted-article": 2
 }
 },
 "bone-cancer-osteosarcoma": {
-"accept": 38,
+"accept": 33,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 34,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
+"quarantine: retracted-article": 1,
 "reject: no-evidence": 5
 }
 },
 "bone-marrow-failure-in-children": {
-"accept": 29,
+"accept": 28,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 28
 }
 },
 "brain-tumors": {
-"accept": 39,
+"accept": 38,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 38,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 3
 }
 },
 "breast-cancer": {
-"accept": 41,
+"accept": 36,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 37,
-"accept: abstract-mention": 4
+"quarantine: retracted-article": 1,
+"quarantine: abstract-only": 4
 }
 },
 "cervical-cancer": {
-"accept": 40,
+"accept": 38,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "accept: specific-mention": 38
 }
 },
 "childhood-acute-lymphoblastic-leukemia-all": {
-"accept": 37,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 35,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "childhood-acute-myeloid-leukemia-aml": {
-"accept": 41,
+"accept": 37,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 37,
-"accept: abstract-mention": 4
+"quarantine: abstract-only": 4
 }
 },
 "childhood-adamantinoma": {
@@ -173,23 +176,23 @@
 }
 },
 "childhood-adrenocortical-carcinoma": {
-"accept": 12,
+"accept": 10,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "accept: specific-mention": 10,
 "reject: no-evidence": 1
 }
 },
 "childhood-alveolar-soft-part-sarcoma-asps": {
-"accept": 12,
+"accept": 11,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: population": 1,
 "accept: specific-mention": 11
 }
@@ -224,46 +227,46 @@
 }
 },
 "childhood-aplastic-anemia": {
-"accept": 27,
+"accept": 22,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "accept: specific-mention": 22,
 "reject: no-evidence": 5
 }
 },
 "childhood-astrocytoma": {
-"accept": 27,
+"accept": 21,
 "reject": 10,
-"quarantine": 0,
+"quarantine": 6,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 21,
-"accept: abstract-mention": 6,
+"quarantine: abstract-only": 6,
 "reject: no-evidence": 10
 }
 },
 "childhood-atypical-teratoid-rhabdoid-tumor-atrt": {
-"accept": 12,
+"accept": 10,
 "reject": 17,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "accept: specific-mention": 10,
 "reject: no-evidence": 17
 }
 },
 "childhood-burkitt-lymphoma": {
-"accept": 31,
+"accept": 28,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 28,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "childhood-carcinoid-tumors": {
@@ -287,12 +290,12 @@
 }
 },
 "childhood-chondrosarcoma": {
-"accept": 21,
+"accept": 15,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 6,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 6,
+"quarantine: abstract-only": 6,
 "reject: population": 1,
 "accept: specific-mention": 15,
 "reject: no-evidence": 1
@@ -308,55 +311,55 @@
 }
 },
 "childhood-chronic-myeloid-leukemia-cml": {
-"accept": 35,
+"accept": 29,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 6,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 6,
+"quarantine: abstract-only": 6,
 "accept: specific-mention": 29,
 "reject: population": 1
 }
 },
 "childhood-craniopharyngioma": {
-"accept": 23,
+"accept": 19,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 19,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 2
 }
 },
 "childhood-desmoid-tumors": {
-"accept": 15,
+"accept": 14,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 14,
-"accept: abstract-mention": 1
+"quarantine: abstract-only": 1
 }
 },
 "childhood-diffuse-intrinsic-pontine-glioma": {
-"accept": 28,
+"accept": 27,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 27,
-"accept: abstract-mention": 1
+"quarantine: abstract-only": 1
 }
 },
 "childhood-diffuse-large-b-cell-lymphoma": {
-"accept": 29,
+"accept": 27,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 27,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "childhood-dysembryoplastic-neuroepithelial-tumor": {
@@ -370,33 +373,33 @@
 }
 },
 "childhood-ependymoma": {
-"accept": 36,
+"accept": 33,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 33
 }
 },
 "childhood-ewing-sarcoma": {
-"accept": 43,
+"accept": 41,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 41,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 1
 }
 },
 "childhood-fibrosarcoma": {
-"accept": 7,
+"accept": 5,
 "reject": 15,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "accept: specific-mention": 5,
 "reject: no-evidence": 15
 }
@@ -421,23 +424,23 @@
 }
 },
 "childhood-germ-cell-tumors": {
-"accept": 40,
+"accept": 33,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 7,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 7,
+"quarantine: abstract-only": 7,
 "accept: specific-mention": 33,
 "reject: no-evidence": 2
 }
 },
 "childhood-germinoma": {
-"accept": 13,
+"accept": 12,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 12,
 "reject: no-evidence": 1
 }
@@ -462,24 +465,24 @@
 }
 },
 "childhood-hemophagocytic-lymphohistiocytosis-hlh": {
-"accept": 37,
+"accept": 35,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 35,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 1
 }
 },
 "childhood-hepatoblastoma": {
-"accept": 33,
+"accept": 30,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 30,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "childhood-hepatocellular-carcinoma": {
@@ -504,142 +507,143 @@
 }
 },
 "childhood-immune-thrombocytopenia-itp": {
-"accept": 46,
+"accept": 43,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 43,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "childhood-langerhans-cell-histiocytosis-lch": {
-"accept": 33,
+"accept": 32,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 1
+"quarantine: abstract-only": 1
 }
 },
 "childhood-leiomyosarcoma": {
-"accept": 14,
+"accept": 13,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 13
 }
 },
 "childhood-liposarcoma": {
-"accept": 12,
+"accept": 11,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 11
 }
 },
 "childhood-low-grade-gliomas": {
-"accept": 27,
+"accept": 25,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 25,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 3
 }
 },
 "childhood-lymphoblastic-lymphoma": {
-"accept": 21,
+"accept": 20,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 20,
 "reject: population": 1,
 "reject: no-evidence": 4
 }
 },
 "childhood-malignant-fibrous-histiocytoma-mfh": {
-"accept": 10,
+"accept": 9,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 9
 }
 },
 "childhood-malignant-rhabdoid-tumor-mrt": {
-"accept": 4,
+"accept": 3,
 "reject": 25,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 3,
 "reject: subtype-protection": 1,
 "reject: no-evidence": 24
 }
 },
 "childhood-medulloblastoma": {
-"accept": 45,
+"accept": 40,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
-"accept: specific-mention": 41,
-"accept: abstract-mention": 4,
+"quarantine: age-unconfirmed": 1,
+"accept: specific-mention": 40,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 1
 }
 },
 "childhood-melanoma": {
-"accept": 39,
+"accept": 28,
 "reject": 3,
-"quarantine": 1,
+"quarantine": 12,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 28,
-"accept: abstract-mention": 11,
+"quarantine: abstract-only": 11,
 "reject: no-evidence": 3,
 "quarantine: context": 1
 }
 },
 "childhood-meningioma": {
-"accept": 23,
+"accept": 21,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "accept: specific-mention": 21,
 "reject: no-evidence": 1
 }
 },
 "childhood-multiple-endocrine-neoplasia-men": {
-"accept": 10,
+"accept": 8,
 "reject": 6,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 8,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 6
 }
 },
 "childhood-myelodysplastic-syndrome-mds": {
-"accept": 24,
+"accept": 20,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "accept: specific-mention": 20,
 "reject: no-evidence": 2
 }
@@ -655,13 +659,13 @@
 }
 },
 "childhood-neuroblastoma": {
-"accept": 39,
+"accept": 38,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 38,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 1
 }
 },
@@ -676,13 +680,13 @@
 }
 },
 "childhood-non-hodgkin-lymphoma-nhl": {
-"accept": 32,
+"accept": 27,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 27,
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "reject: no-evidence": 2
 }
 },
@@ -705,24 +709,24 @@
 }
 },
 "childhood-osteosarcoma": {
-"accept": 33,
+"accept": 30,
 "reject": 11,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 30,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 11
 }
 },
 "childhood-ovarian-tumors": {
-"accept": 14,
+"accept": 13,
 "reject": 11,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 13,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 11
 }
 },
@@ -746,23 +750,23 @@
 }
 },
 "childhood-pheochromocytoma-and-paraganglioma-tumors": {
-"accept": 26,
+"accept": 24,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 24,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "childhood-pilocytic-astrocytoma": {
-"accept": 17,
+"accept": 12,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 12,
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "reject: no-evidence": 2
 }
 },
@@ -776,13 +780,13 @@
 }
 },
 "childhood-polycythemia": {
-"accept": 11,
+"accept": 10,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 10,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 2
 }
 },
@@ -807,46 +811,46 @@
 }
 },
 "childhood-retinoblastoma": {
-"accept": 38,
+"accept": 36,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 36,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 1
 }
 },
 "childhood-rhabdomyosarcoma": {
-"accept": 42,
+"accept": 41,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 41,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 1
 }
 },
 "childhood-schwannoma": {
-"accept": 12,
+"accept": 11,
 "reject": 6,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 11,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 6
 }
 },
 "childhood-soft-tissue-sarcomas": {
-"accept": 31,
+"accept": 30,
 "reject": 7,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 30,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 7
 }
 },
@@ -861,12 +865,12 @@
 }
 },
 "childhood-synovial-sarcoma": {
-"accept": 18,
+"accept": 17,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 17
 }
 },
@@ -890,87 +894,87 @@
 }
 },
 "childhood-thalamic-and-hypothalamic-astrocytoma": {
-"accept": 18,
+"accept": 0,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 18,
 "invalid": 0,
 "rules": {
-"accept: specific-mention": 18
+"quarantine: registry-unresolved": 18
 }
 },
 "childhood-thyroid-carcinoma": {
-"accept": 35,
+"accept": 34,
 "reject": 2,
-"quarantine": 1,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 34,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "quarantine: context": 1,
 "reject: no-evidence": 2
 }
 },
 "childhood-white-blood-cell-disorders": {
-"accept": 2,
+"accept": 0,
 "reject": 23,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 23,
-"accept: specific-mention": 1
+"quarantine: registry-unresolved": 1
 }
 },
 "childhood-wilms-tumor": {
-"accept": 36,
+"accept": 33,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 33,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 5
 }
 },
 "chronic-granulomatous-disease-cgd": {
-"accept": 22,
+"accept": 21,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "accept: specific-mention": 21,
 "reject: no-evidence": 1
 }
 },
 "chronic-lymphocytic-leukemia-cll": {
-"accept": 38,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 35
 }
 },
 "chronic-myelogenous-leukemia-cml": {
-"accept": 27,
+"accept": 25,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 25,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "colon-cancer": {
-"accept": 42,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 7,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 7,
-"accept: specific-mention": 35
+"accept: specific-mention": 35,
+"quarantine: abstract-only": 7
 }
 },
 "diamond-blackfan-anemia-dba": {
@@ -992,67 +996,67 @@
 }
 },
 "egfr-mutant-lung-cancer": {
-"accept": 35,
+"accept": 27,
 "reject": 6,
-"quarantine": 0,
+"quarantine": 8,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 8,
+"quarantine: abstract-only": 8,
 "accept: specific-mention": 27,
 "reject: no-evidence": 6
 }
 },
 "endometrial-cancer": {
-"accept": 44,
+"accept": 37,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 7,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 7,
-"accept: specific-mention": 37
+"accept: specific-mention": 37,
+"quarantine: abstract-only": 7
 }
 },
 "esophageal-cancer": {
-"accept": 41,
+"accept": 38,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 38,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 1
 }
 },
 "ewing-sarcoma": {
-"accept": 38,
+"accept": 35,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 35,
 "reject: no-evidence": 1
 }
 },
 "fanconi-anemia": {
-"accept": 20,
+"accept": 19,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 19,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 5
 }
 },
 "follicular-lymphoma": {
-"accept": 39,
+"accept": 32,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 7,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 7
+"quarantine: abstract-only": 7
 }
 },
 "gastrointestinal-carcinoid-tumors": {
@@ -1065,55 +1069,55 @@
 }
 },
 "gastrointestinal-stromal-tumor-gist": {
-"accept": 37,
+"accept": 33,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 33,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 1
 }
 },
 "gestational-trophoblastic-disease-gtd": {
-"accept": 20,
+"accept": 0,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 20,
 "invalid": 0,
 "rules": {
-"accept: specific-mention": 20,
+"quarantine: registry-unresolved": 20,
 "reject: no-evidence": 2
 }
 },
 "hemolytic-disease-of-the-newborn": {
-"accept": 13,
+"accept": 12,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 12,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 1
 }
 },
 "hepatocellular-carcinoma-hcc": {
-"accept": 39,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 4,
-"accept: specific-mention": 35
+"accept: specific-mention": 35,
+"quarantine: abstract-only": 4
 }
 },
 "histiocytosis": {
-"accept": 26,
+"accept": 25,
 "reject": 8,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 25,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 8
 }
 },
@@ -1127,185 +1131,185 @@
 }
 },
 "intrahepatic-cholangiocarcinoma-icc": {
-"accept": 40,
+"accept": 38,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 38,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "juvenile-myelomonocytic-leukemia-jmml": {
-"accept": 17,
+"accept": 16,
 "reject": 7,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 16,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 7
 }
 },
 "kaposi-sarcoma": {
-"accept": 34,
+"accept": 27,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 7,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 27,
-"accept: abstract-mention": 7,
+"quarantine: abstract-only": 7,
 "reject: no-evidence": 3
 }
 },
 "kidney-cancer": {
-"accept": 45,
+"accept": 43,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 43,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 1
 }
 },
 "liver-cancer": {
-"accept": 39,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 4,
-"accept: specific-mention": 35
+"accept: specific-mention": 35,
+"quarantine: abstract-only": 4
 }
 },
 "lynch-syndrome": {
-"accept": 39,
+"accept": 36,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 36,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 3
 }
 },
 "mantle-cell-lymphoma": {
-"accept": 38,
+"accept": 33,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 33,
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "reject: no-evidence": 1
 }
 },
 "marginal-zone-lymphoma": {
-"accept": 39,
+"accept": 35,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 35,
-"accept: abstract-mention": 4
+"quarantine: abstract-only": 4
 }
 },
 "melanoma": {
-"accept": 37,
+"accept": 30,
 "reject": 2,
-"quarantine": 1,
+"quarantine": 8,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 7,
+"quarantine: abstract-only": 7,
 "accept: specific-mention": 30,
 "quarantine: context": 1,
 "reject: no-evidence": 2
 }
 },
 "merkel-cell-carcinoma": {
-"accept": 43,
+"accept": 40,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 40,
 "reject: no-evidence": 1
 }
 },
 "mesothelioma": {
-"accept": 41,
+"accept": 36,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "accept: specific-mention": 36
 }
 },
 "mouth-oral-cavity-cancer": {
-"accept": 38,
+"accept": 32,
 "reject": 7,
-"quarantine": 0,
+"quarantine": 6,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 6,
+"quarantine: abstract-only": 6,
 "reject: no-evidence": 7
 }
 },
 "multiple-myeloma": {
-"accept": 49,
+"accept": 46,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 46,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "myelodysplastic-syndromes-mds": {
-"accept": 38,
+"accept": 34,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 34,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 2
 }
 },
 "myeloproliferative-neoplasms-mpns": {
-"accept": 32,
+"accept": 29,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 29,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 5
 }
 },
 "non-hodgkin-lymphoma": {
-"accept": 37,
+"accept": 27,
 "reject": 4,
-"quarantine": 0,
+"quarantine": 10,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 27,
-"accept: abstract-mention": 10,
+"quarantine: abstract-only": 10,
 "reject: no-evidence": 4
 }
 },
 "non-small-cell-lung-cancer": {
-"accept": 40,
+"accept": 37,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 37,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 1
 }
 },
@@ -1320,23 +1324,23 @@
 }
 },
 "ovarian-cancer": {
-"accept": 40,
+"accept": 37,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 37
 }
 },
 "pancreatic-cancer": {
-"accept": 38,
+"accept": 34,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 34,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 2
 }
 },
@@ -1351,56 +1355,57 @@
 }
 },
 "pheochromocytoma-and-paraganglioma-syndromes": {
-"accept": 39,
+"accept": 37,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 37,
-"accept: abstract-mention": 2
+"quarantine: abstract-only": 2
 }
 },
 "prostate-cancer": {
-"accept": 44,
+"accept": 39,
 "reject": 2,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 4,
 "accept: specific-mention": 40,
+"quarantine: abstract-only": 4,
+"quarantine: retracted-article": 1,
 "reject: no-evidence": 2
 }
 },
 "rare-childhood-non-hodgkin-lymphomas": {
-"accept": 30,
+"accept": 24,
 "reject": 4,
-"quarantine": 0,
+"quarantine": 6,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 24,
-"accept: abstract-mention": 6,
+"quarantine: abstract-only": 6,
 "reject: no-evidence": 4
 }
 },
 "rectal-cancer": {
-"accept": 45,
+"accept": 40,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 40,
-"accept: abstract-mention": 5,
+"quarantine: abstract-only": 5,
 "reject: no-evidence": 1
 }
 },
 "relapsed-childhood-acute-lymphoblastic-leukemia-all": {
-"accept": 22,
+"accept": 21,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 1,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 21,
-"accept: abstract-mention": 1,
+"quarantine: abstract-only": 1,
 "reject: no-evidence": 5
 }
 },
@@ -1423,23 +1428,23 @@
 }
 },
 "sickle-cell-disease": {
-"accept": 43,
+"accept": 39,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 39,
-"accept: abstract-mention": 4
+"quarantine: abstract-only": 4
 }
 },
 "skin-cancer": {
-"accept": 32,
+"accept": 24,
 "reject": 11,
-"quarantine": 0,
+"quarantine": 8,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 24,
-"accept: abstract-mention": 8,
+"quarantine: abstract-only": 8,
 "reject: no-evidence": 11
 }
 },
@@ -1453,101 +1458,101 @@
 }
 },
 "soft-tissue-sarcoma": {
-"accept": 34,
+"accept": 26,
 "reject": 12,
-"quarantine": 0,
+"quarantine": 8,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 26,
-"accept: abstract-mention": 8,
+"quarantine: abstract-only": 8,
 "reject: no-evidence": 12
 }
 },
 "stomach-gastric-cancer": {
-"accept": 44,
+"accept": 41,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 41,
-"accept: abstract-mention": 3
+"quarantine: abstract-only": 3
 }
 },
 "systemic-mastocytosis": {
-"accept": 23,
+"accept": 21,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 21,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 3
 }
 },
 "t-cell-lymphoma": {
-"accept": 34,
+"accept": 32,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 2,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 2,
+"quarantine: abstract-only": 2,
 "reject: no-evidence": 1
 }
 },
 "testicular-cancer": {
-"accept": 35,
+"accept": 32,
 "reject": 5,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 32,
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "reject: no-evidence": 5
 }
 },
 "thalassemia": {
-"accept": 35,
+"accept": 31,
 "reject": 4,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 31,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 4
 }
 },
 "throat-laryngeal-cancer": {
-"accept": 35,
+"accept": 32,
 "reject": 3,
-"quarantine": 0,
+"quarantine": 3,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
+"quarantine: abstract-only": 3,
 "accept: specific-mention": 32,
 "reject: no-evidence": 3
 }
 },
 "thymoma-thymic-malignancies": {
-"accept": 35,
+"accept": 31,
 "reject": 4,
-"quarantine": 1,
+"quarantine": 5,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "accept: specific-mention": 31,
 "reject: no-evidence": 4,
 "quarantine: context": 1
 }
 },
 "thyroid-cancer": {
-"accept": 38,
+"accept": 35,
 "reject": 3,
-"quarantine": 1,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
-"accept: abstract-mention": 3,
 "accept: specific-mention": 35,
+"quarantine: abstract-only": 3,
 "quarantine: context": 1,
 "reject: no-evidence": 3
 }
@@ -1563,24 +1568,24 @@
 }
 },
 "vulvar-cancer": {
-"accept": 34,
+"accept": 30,
 "reject": 1,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 30,
-"accept: abstract-mention": 4,
+"quarantine: abstract-only": 4,
 "reject: no-evidence": 1
 }
 },
 "waldenstrom-s-macroglobulinemia": {
-"accept": 40,
+"accept": 36,
 "reject": 0,
-"quarantine": 0,
+"quarantine": 4,
 "invalid": 0,
 "rules": {
 "accept: specific-mention": 36,
-"accept: abstract-mention": 4
+"quarantine: abstract-only": 4
 }
 }
 }

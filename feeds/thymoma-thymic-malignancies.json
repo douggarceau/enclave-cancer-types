@@ -1,7 +1,7 @@
 {
 "name": "Thymoma/Thymic Malignancies",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT06885697",
@@ -22,57 +22,13 @@
 "maxAge": "120 Years",
 "meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Thymoma"
-]
-}
-},
-{
-"id": "pmid:43202335",
-"kind": "paper",
-"title": "Preoperative Localization in Primary Hyperparathyroidism with Combined 4DCT-MIBI SPECT/CT.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43202335/",
-"date": "2026-12-17",
-"pediatricQuery": false,
-"meta": "World journal of nuclear medicine · 2026 Dec",
-"c": {
-"au": [
-"Li KY",
-"Wu SK",
-"Tang C",
-"Wong HK",
-"Leung HM",
-"Luk WH"
 ],
-"more": false,
-"j": "World J Nucl Med",
-"y": "2026 Dec",
-"v": "25",
-"i": "4",
-"p": "289-294",
-"doi": "10.1055/s-0046-1826009",
-"pmid": "43202335"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13877309",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3411",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thymoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -114,14 +70,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "keyword:thymoma",
 "keyword:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -143,14 +100,15 @@
 "maxAge": "120 Years",
 "meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "condition:thymic epithelial tumors",
 "condition:thymic carcinomas",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -188,13 +146,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "keyword:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -216,7 +175,7 @@
 "maxAge": "120 Years",
 "meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -224,7 +183,8 @@
 "condition:thymic epithelial tumors",
 "condition:thymic carcinomas",
 "condition:thymomas"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -246,14 +206,15 @@
 "maxAge": "",
 "meta": "NCT02364076 · Completed · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic carcinoma",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -293,13 +254,14 @@
 "oa": "https://doi.org/10.1016/j.lungcan.2026.109727"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "keyword:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -340,13 +302,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic epithelial tumors",
 "keyword:thymic epithelial tumors"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -368,12 +331,13 @@
 "maxAge": "70 Years",
 "meta": "NCT06311955 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "condition:thymic epithelial tumor"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -395,7 +359,7 @@
 "maxAge": "70 Years",
 "meta": "NCT06186726 · Study recruiting · Age range: 18 Years to 70 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -403,7 +367,8 @@
 "condition:thymoma",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -443,59 +408,15 @@
 "oa": "https://doi.org/10.1016/j.esmoop.2026.108635"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic epithelial tumors",
 "keyword:thymic carcinoma",
 "keyword:thymoma"
-]
-}
-},
-{
-"id": "pmid:43160794",
-"kind": "paper",
-"title": "Predicting treatment response in myasthenia gravis patients using in vitro tests (RTMGTX): protocol for a prospective observational study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43160794/",
-"date": "2026-12-09",
-"pediatricQuery": false,
-"meta": "BMJ open · 2026 Dec 9",
-"c": {
-"au": [
-"Arets B",
-"Beumers K",
-"Mané-Damas M",
-"Mohile T",
-"Marcuse F",
-"Molenaar PC"
 ],
-"more": true,
-"j": "BMJ Open",
-"y": "2026 Dec 9",
-"v": "16",
-"i": "12",
-"p": "e116375",
-"doi": "10.1136/bmjopen-2026-116375",
-"pmid": "43160794"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13875173",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3411",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thymoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -534,14 +455,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "keyword:thymoma",
 "keyword:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -583,12 +505,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -630,56 +553,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma"
-]
-}
-},
-{
-"id": "pmid:43145893",
-"kind": "paper",
-"title": "Reduced Circulating γδ T Cells and Altered Checkpoint Expression in Myasthenia Gravis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43145893/",
-"date": "2026-12-07",
-"pediatricQuery": false,
-"meta": "Muscle & nerve · 2026 Dec 6",
-"c": {
-"au": [
-"Jia J",
-"Gu Y",
-"Xiang X",
-"Xiao X",
-"Ji X",
-"Tian J"
 ],
-"more": true,
-"j": "Muscle Nerve",
-"y": "2026 Dec 6",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/mus.70470",
-"pmid": "43145893"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3411",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thymoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -701,7 +581,7 @@
 "maxAge": "",
 "meta": "NCT03076554 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -709,7 +589,8 @@
 "title:thymic carcinoma",
 "condition:thymoma",
 "condition:thymic carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -745,12 +626,13 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -788,58 +670,14 @@
 "oa": "https://doi.org/10.1016/j.jtho.2026.104181"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "title:thymoma"
-]
-}
-},
-{
-"id": "pmid:43127196",
-"kind": "paper",
-"title": "Rapid Thymectomy Following Administration of Ravulizumab in Myasthenia Gravis: Case Report.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43127196/",
-"date": "2026-12-02",
-"pediatricQuery": false,
-"meta": "Internal medicine (Tokyo, Japan) · 2026 Dec 3",
-"c": {
-"au": [
-"Muraoka Y",
-"Komatsu T",
-"Kida H",
-"Sarukawa H",
-"Mizuno-Shojima Y",
-"Sakai K"
 ],
-"more": true,
-"j": "Intern Med",
-"y": "2026 Dec 3",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.2169/internalmedicine.7957-26",
-"pmid": "43127196"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.2169/internalmedicine.7957-26"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C3411",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:thymoma"
-]
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -861,7 +699,7 @@
 "maxAge": "",
 "meta": "NCT04417660 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -869,7 +707,8 @@
 "title:thymic carcinoma",
 "condition:thymic epithelial tumor",
 "condition:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -907,14 +746,15 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "keyword:thymic carcinoma",
 "keyword:thymoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -937,13 +777,14 @@
 "maxAge": "100 Years",
 "meta": "NCT01950572 · Study recruiting · Age range: 2 Years to 100 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "condition:thymoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -965,7 +806,7 @@
 "maxAge": "120 Years",
 "meta": "NCT05104736 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -973,7 +814,8 @@
 "title:thymic carcinoma",
 "condition:thymic epithelial tumor",
 "condition:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -995,12 +837,13 @@
 "maxAge": "",
 "meta": "NCT06980077 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic cancer"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1025,7 +868,7 @@
 "maxAge": "",
 "meta": "NCT06248515 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -1033,7 +876,8 @@
 "condition:thymoma",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1055,12 +899,13 @@
 "maxAge": "",
 "meta": "NCT07761026 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "condition:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1082,14 +927,15 @@
 "maxAge": "75 Years",
 "meta": "NCT07324629 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic carcinoma",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1111,7 +957,7 @@
 "maxAge": "",
 "meta": "NCT03295227 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -1119,7 +965,8 @@
 "title:thymic cancer",
 "condition:thymoma",
 "condition:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1141,7 +988,7 @@
 "maxAge": "75 Years",
 "meta": "NCT07598955 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
@@ -1149,7 +996,8 @@
 "title:thymic carcinoma",
 "condition:thymoma",
 "condition:thymic carcinoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1171,14 +1019,15 @@
 "maxAge": "75 Years",
 "meta": "NCT06019468 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic cancer",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1200,14 +1049,15 @@
 "maxAge": "75 Years",
 "meta": "NCT06402708 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymic cancer",
 "condition:thymic carcinoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1229,14 +1079,15 @@
 "maxAge": "75 Years",
 "meta": "NCT02633553 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "condition:thymoma",
 "mesh:Thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 },
 {
@@ -1258,13 +1109,14 @@
 "maxAge": "75 Years",
 "meta": "NCT04731610 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C3411",
 "rule": "specific-mention",
 "evidence": [
 "title:thymoma",
 "condition:thymoma"
-]
+],
+"age": "not required (adult or all-age diagnosis)"
 }
 }
 ]

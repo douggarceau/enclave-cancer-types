@@ -1,7 +1,7 @@
 {
 "name": "Juvenile Myelomonocytic Leukemia (JMML)",
-"updated": "2026-12-18T17:42Z",
-"registry": "0.11.0",
+"updated": "2026-12-18T18:14Z",
+"registry": "0.11.1+names-1.2.0",
 "items": [
 {
 "id": "nct:NCT05656248",
@@ -22,12 +22,13 @@
 "maxAge": "21 Years",
 "meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -67,60 +68,14 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026020783"
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "title:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
-}
-},
-{
-"id": "pmid:43170793",
-"kind": "paper",
-"title": "Classification Advancement Meeting recommendations towards a unified classification of genetic tumor syndromes predisposing to hematologic neoplasms, and pediatric myeloid proliferations/neoplasms.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43170793/",
-"date": "2026-12-11",
-"pediatricQuery": true,
-"meta": "Blood · 2026 Dec 11",
-"c": {
-"au": [
-"Churpek JE",
-"Elghetany MT",
-"Niemeyer CM",
-"Pittaluga S",
-"Siebert R",
-"Calvo KR"
 ],
-"more": true,
-"j": "Blood",
-"y": "2026 Dec 11",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1182/blood.2026036599",
-"pmid": "43170793"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-},
-"oa": "https://doi.org/10.1182/blood.2026036599"
-},
-"cls": {
-"v": "0.11.0",
-"ncit": "C9233",
-"rule": "abstract-mention",
-"evidence": [
-"abstract:juvenile myelomonocytic leukemia",
-"abstract:jmml",
-"abstract:JMML"
-]
+"age": "title:juvenile"
 }
 },
 {
@@ -157,7 +112,7 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -165,7 +120,8 @@
 "title:jmml",
 "title:JMML",
 "keyword:jmml"
-]
+],
+"age": "mesh:Child"
 }
 },
 {
@@ -207,7 +163,7 @@
 "maxAge": "21 Years",
 "meta": "NCT05849662 · Study recruiting · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -215,7 +171,8 @@
 "condition:jmml",
 "condition:jcml",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -237,7 +194,7 @@
 "maxAge": "21 Years",
 "meta": "NCT03849651 · Active, not recruiting · Age range: up to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -245,7 +202,8 @@
 "condition:jmml",
 "condition:JMML",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -284,13 +242,14 @@
 }
 },
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "title:jmml",
 "title:JMML"
-]
+],
+"age": "abstract:juvenile"
 }
 },
 {
@@ -313,13 +272,14 @@
 "maxAge": "80 Years",
 "meta": "NCT03326921 · Suspended · Age range: up to 80 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -400,13 +360,14 @@
 "maxAge": "22 Years",
 "meta": "NCT04726241 · Study recruiting · Age range: up to 22 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -458,14 +419,15 @@
 "maxAge": "21 Years",
 "meta": "NCT03190915 · Active, not recruiting · Age range: 1 Month to 21 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "title:juvenile myelomonocytic leukemia",
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -502,7 +464,7 @@
 "maxAge": "18 Years",
 "meta": "NCT06247787 · Study recruiting · Age range: 1 Year to 18 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -510,7 +472,8 @@
 "title:JMML",
 "condition:juvenile myelomonocytic leukemia",
 "condition:juvenile myelomonocytic leukemia"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -532,13 +495,14 @@
 "maxAge": "25 Years",
 "meta": "NCT03810196 · Study recruiting · Age range: up to 25 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -560,12 +524,13 @@
 "maxAge": "60 Years",
 "meta": "NCT03314974 · Study recruiting · Age range: up to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -588,13 +553,14 @@
 "maxAge": "",
 "meta": "NCT04024761 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -616,13 +582,14 @@
 "maxAge": "39 Years",
 "meta": "NCT05800210 · Study recruiting · Age range: 6 Months to 39 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -643,7 +610,7 @@
 "maxAge": "17 Years",
 "meta": "NCT00662090 · Study recruiting · Age range: up to 17 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
@@ -651,7 +618,8 @@
 "title:JMML",
 "condition:juvenile myelomonocytic leukemia",
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -673,12 +641,13 @@
 "maxAge": "60 Years",
 "meta": "NCT05735717 · Study recruiting · Age range: up to 60 Years",
 "cls": {
-"v": "0.11.0",
+"v": "0.11.1+names-1.2.0",
 "ncit": "C9233",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelomonocytic, Juvenile"
-]
+],
+"age": "registry age group:CHILD"
 }
 }
 ]
