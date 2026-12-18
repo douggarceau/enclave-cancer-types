@@ -1,430 +1,1211 @@
 {
-"fetched": "2026-12-18T01:12Z",
-"v": 4,
+"v": 5,
 "source": "NCI SEER Cancer Stat Facts",
+"fetched": "2026-12-18T09:13Z",
 "types": {
+"acute-lymphoblastic-leukemia-all": {
+"name": "Leukemia — Acute Lymphocytic Leukemia (ALL)",
+"url": "https://seer.cancer.gov/statfacts/html/alyl.html",
+"broader": false,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"6,250"
+],
+"deaths": [
+"2026",
+"1,600"
+],
+"pnew": "0.3%",
+"rate": [
+"1.9",
+"men and women",
+"2019–2023"
+],
+"median": "18",
+"common": "people aged <20"
+},
 "acute-myeloid-leukemia-aml": {
+"name": "Leukemia — Acute Myeloid Leukemia (AML)",
+"url": "https://seer.cancer.gov/statfacts/html/amyl.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "22,720"
 ],
-"pnew": "1.1%",
 "deaths": [
 "2026",
 "11,500"
 ],
+"pnew": "1.1%",
 "surv": [
 "33.4%",
 "2016–2022"
 ],
-"median": "70",
 "rate": [
 "4.4",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Acute Myeloid Leukemia (AML)",
-"url": "https://seer.cancer.gov/statfacts/html/amyl.html",
-"broader": false
+"median": "70",
+"common": "people aged 65–74"
 },
 "anal-cancer": {
+"name": "Anal Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/anus.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "11,270"
 ],
-"pnew": "0.5%",
 "deaths": [
 "2026",
 "1,700"
 ],
+"pnew": "0.5%",
 "surv": [
 "70.9%",
 "2016–2022"
 ],
-"median": "65",
 "rate": [
 "2.0",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Anus",
-"url": "https://seer.cancer.gov/statfacts/html/anus.html",
-"broader": false
+"median": "65",
+"common": "people aged 65–74"
 },
 "bladder-cancer": {
+"name": "Bladder Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/urinb.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "84,530"
 ],
-"pnew": "4.0%",
 "deaths": [
 "2026",
 "17,870"
 ],
+"pnew": "4.0%",
 "surv": [
 "79.1%",
 "2016–2022"
 ],
-"median": "73",
 "rate": [
 "17.9",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Bladder",
-"url": "https://seer.cancer.gov/statfacts/html/urinb.html",
-"broader": false
+"median": "73",
+"common": "people aged 65–74"
+},
+"bone-cancer-osteosarcoma": {
+"name": "Bone and Joint Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/bones.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"4,110"
+],
+"deaths": [
+"2026",
+"2,210"
+],
+"pnew": "0.2%",
+"rate": [
+"1.1",
+"men and women",
+"2019–2023"
+],
+"median": "48",
+"common": "people aged <20"
+},
+"brain-tumors": {
+"name": "Brain and Other Nervous System Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/brain.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"24,740"
+],
+"deaths": [
+"2026",
+"18,350"
+],
+"pnew": "1.2%",
+"surv": [
+"32.9%",
+"2016–2022"
+],
+"rate": [
+"6.1",
+"men and women",
+"2019–2023"
+],
+"median": "61",
+"common": "people aged 65–74"
+},
+"breast-cancer": {
+"name": "Female Breast Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/breast.html",
+"broader": false,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"321,910"
+],
+"deaths": [
+"2026",
+"42,140"
+],
+"pnew": "15.2%",
+"surv": [
+"91.9%",
+"2016–2022"
+],
+"rate": [
+"132.5",
+"women",
+"2019–2023"
+],
+"median": "64",
+"common": "women aged 65–74"
 },
 "cervical-cancer": {
+"name": "Cervical Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/cervix.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "13,490"
 ],
-"pnew": "0.6%",
 "deaths": [
 "2026",
 "4,200"
 ],
+"pnew": "0.6%",
 "surv": [
 "68.8%",
 "2016–2022"
 ],
-"median": "50",
 "rate": [
 "7.7",
-"women"
+"women",
+"2019–2023"
 ],
-"common": "women aged 35–44",
-"name": "Cervix Uteri",
-"url": "https://seer.cancer.gov/statfacts/html/cervix.html",
-"broader": false
+"median": "50",
+"common": "women aged 35–44"
+},
+"childhood-acute-lymphoblastic-leukemia-all": {
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"4.9",
+"children",
+"2019–2023"
+]
+},
+"childhood-acute-myeloid-leukemia-aml": {
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"4.9",
+"children",
+"2019–2023"
+]
+},
+"childhood-chronic-myeloid-leukemia-cml": {
+"name": "Childhood Leukemia (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"4.9",
+"children",
+"2019–2023"
+]
+},
+"childhood-anaplastic-astrocytoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-astrocytoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-atypical-teratoid-rhabdoid-tumor-atrt": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-diffuse-intrinsic-pontine-glioma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-ependymoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-germ-cell-tumor-of-the-brain": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-germinoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-glioblastoma-multiforme": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-gliomatosis-cerebri": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-medulloblastoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-oligodendroglioma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"childhood-thalamic-and-hypothalamic-astrocytoma": {
+"name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+"url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+"broader": true,
+"ages": "0–19",
+"survival": false,
+"rate": [
+"2.7",
+"children",
+"2019–2023"
+]
+},
+"chronic-lymphocytic-leukemia-cll": {
+"name": "Leukemia — Chronic Lymphocytic Leukemia (CLL)",
+"url": "https://seer.cancer.gov/statfacts/html/clyl.html",
+"broader": false,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"22,760"
+],
+"deaths": [
+"2026",
+"4,350"
+],
+"pnew": "1.1%",
+"surv": [
+"90.2%",
+"2016–2022"
+],
+"rate": [
+"4.8",
+"men and women",
+"2019–2023"
+],
+"median": "71",
+"common": "people aged 65–74"
 },
 "chronic-myelogenous-leukemia-cml": {
+"name": "Leukemia — Chronic Myeloid Leukemia (CML)",
+"url": "https://seer.cancer.gov/statfacts/html/cmyl.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "9,650"
 ],
-"pnew": "0.5%",
 "deaths": [
 "2026",
 "1,170"
 ],
+"pnew": "0.5%",
 "surv": [
 "71.1%",
 "2016–2022"
 ],
-"median": "67",
 "rate": [
 "2.1",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Chronic Myeloid Leukemia (CML)",
-"url": "https://seer.cancer.gov/statfacts/html/cmyl.html",
-"broader": false
+"median": "67",
+"common": "people aged 65–74"
+},
+"colon-cancer": {
+"name": "Colorectal Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"158,850"
+],
+"deaths": [
+"2026",
+"55,230"
+],
+"pnew": "7.5%",
+"surv": [
+"65.4%",
+"2016–2022"
+],
+"rate": [
+"37.6",
+"men and women",
+"2019–2023"
+],
+"median": "66",
+"common": "people aged 65–74"
+},
+"rectal-cancer": {
+"name": "Colorectal Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"158,850"
+],
+"deaths": [
+"2026",
+"55,230"
+],
+"pnew": "7.5%",
+"surv": [
+"65.4%",
+"2016–2022"
+],
+"rate": [
+"37.6",
+"men and women",
+"2019–2023"
+],
+"median": "66",
+"common": "people aged 65–74"
+},
+"endometrial-cancer": {
+"name": "Uterine Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/corp.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"68,270"
+],
+"deaths": [
+"2026",
+"14,450"
+],
+"pnew": "3.2%",
+"surv": [
+"80.9%",
+"2016–2022"
+],
+"rate": [
+"28.7",
+"women",
+"2019–2023"
+],
+"median": "64",
+"common": "women aged 55–64"
 },
 "esophageal-cancer": {
+"name": "Esophageal Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/esoph.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "22,530"
 ],
-"pnew": "1.1%",
 "deaths": [
 "2026",
 "16,290"
 ],
+"pnew": "1.1%",
 "surv": [
 "22.2%",
 "2016–2022"
 ],
-"median": "69",
 "rate": [
 "4.2",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Esophagus",
-"url": "https://seer.cancer.gov/statfacts/html/esoph.html",
-"broader": false
+"median": "69",
+"common": "people aged 65–74"
 },
 "follicular-lymphoma": {
+"name": "NHL — Follicular Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/follicular.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "surv": [
 "88.9%",
 "2016–2022"
 ],
-"median": "64",
 "rate": [
 "2.4",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Follicular Lymphoma",
-"url": "https://seer.cancer.gov/statfacts/html/follicular.html",
-"broader": false
+"median": "64",
+"common": "people aged 65–74"
 },
 "hodgkin-lymphoma": {
+"name": "Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/hodg.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "8,920"
 ],
-"pnew": "0.4%",
 "deaths": [
 "2026",
 "1,100"
 ],
+"pnew": "0.4%",
 "surv": [
 "89.3%",
 "2016–2022"
 ],
-"median": "38",
 "rate": [
 "2.5",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 20–34",
-"name": "Hodgkin Lymphoma",
-"url": "https://seer.cancer.gov/statfacts/html/hodg.html",
-"broader": false
+"median": "38",
+"common": "people aged 20–34"
+},
+"kidney-cancer": {
+"name": "Kidney and Renal Pelvis Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/kidrp.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"80,450"
+],
+"deaths": [
+"2026",
+"15,160"
+],
+"pnew": "3.8%",
+"surv": [
+"79.2%",
+"2016–2022"
+],
+"rate": [
+"18.0",
+"men and women",
+"2019–2023"
+],
+"median": "65",
+"common": "people aged 65–74"
+},
+"liver-cancer": {
+"name": "Liver and Intrahepatic Bile Duct Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"42,340"
+],
+"deaths": [
+"2026",
+"30,980"
+],
+"pnew": "2.0%",
+"surv": [
+"21.9%",
+"2016–2022"
+],
+"rate": [
+"9.5",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"hepatocellular-carcinoma-hcc": {
+"name": "Liver and Intrahepatic Bile Duct Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"42,340"
+],
+"deaths": [
+"2026",
+"30,980"
+],
+"pnew": "2.0%",
+"rate": [
+"9.5",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"intrahepatic-cholangiocarcinoma-icc": {
+"name": "Liver and Intrahepatic Bile Duct Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"42,340"
+],
+"deaths": [
+"2026",
+"30,980"
+],
+"pnew": "2.0%",
+"rate": [
+"9.5",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"small-cell-lung-cancer": {
+"name": "Lung and Bronchus Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"229,410"
+],
+"deaths": [
+"2026",
+"124,990"
+],
+"pnew": "10.8%",
+"surv": [
+"29.5%",
+"2016–2022"
+],
+"rate": [
+"47.2",
+"men and women",
+"2019–2023"
+],
+"median": "71",
+"common": "people aged 65–74"
+},
+"non-small-cell-lung-cancer": {
+"name": "Lung and Bronchus Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"229,410"
+],
+"deaths": [
+"2026",
+"124,990"
+],
+"pnew": "10.8%",
+"surv": [
+"29.5%",
+"2016–2022"
+],
+"rate": [
+"47.2",
+"men and women",
+"2019–2023"
+],
+"median": "71",
+"common": "people aged 65–74"
+},
+"egfr-mutant-lung-cancer": {
+"name": "Lung and Bronchus Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"229,410"
+],
+"deaths": [
+"2026",
+"124,990"
+],
+"pnew": "10.8%",
+"rate": [
+"47.2",
+"men and women",
+"2019–2023"
+],
+"median": "71",
+"common": "people aged 65–74"
+},
+"melanoma": {
+"name": "Melanoma of the Skin",
+"url": "https://seer.cancer.gov/statfacts/html/melan.html",
+"broader": false,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"112,000"
+],
+"deaths": [
+"2026",
+"8,510"
+],
+"pnew": "5.3%",
+"surv": [
+"94.7%",
+"2016–2022"
+],
+"rate": [
+"22.3",
+"men and women",
+"2019–2023"
+],
+"median": "67",
+"common": "people aged 65–74"
 },
 "multiple-myeloma": {
+"name": "Myeloma",
+"url": "https://seer.cancer.gov/statfacts/html/mulmy.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "36,000"
 ],
-"pnew": "1.7%",
 "deaths": [
 "2026",
 "10,850"
 ],
+"pnew": "1.7%",
 "surv": [
 "63.7%",
 "2016–2022"
 ],
-"median": "69",
 "rate": [
 "7.4",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Myeloma",
-"url": "https://seer.cancer.gov/statfacts/html/mulmy.html",
-"broader": false
+"median": "69",
+"common": "people aged 65–74"
 },
 "non-hodgkin-lymphoma": {
+"name": "Non-Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "79,320"
 ],
-"pnew": "3.8%",
 "deaths": [
 "2026",
 "19,970"
 ],
+"pnew": "3.8%",
 "surv": [
 "74.3%",
 "2016–2022"
 ],
-"median": "68",
 "rate": [
 "18.7",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
+"median": "68",
+"common": "people aged 65–74"
+},
+"mantle-cell-lymphoma": {
 "name": "Non-Hodgkin Lymphoma",
 "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
-"broader": false
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"79,320"
+],
+"deaths": [
+"2026",
+"19,970"
+],
+"pnew": "3.8%",
+"rate": [
+"18.7",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"marginal-zone-lymphoma": {
+"name": "Non-Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"79,320"
+],
+"deaths": [
+"2026",
+"19,970"
+],
+"pnew": "3.8%",
+"rate": [
+"18.7",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"t-cell-lymphoma": {
+"name": "Non-Hodgkin Lymphoma",
+"url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+"broader": true,
+"ages": "all",
+"survival": false,
+"new": [
+"2026",
+"79,320"
+],
+"deaths": [
+"2026",
+"19,970"
+],
+"pnew": "3.8%",
+"rate": [
+"18.7",
+"men and women",
+"2019–2023"
+],
+"median": "68",
+"common": "people aged 65–74"
+},
+"mouth-oral-cavity-cancer": {
+"name": "Oral Cavity and Pharynx Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/oralcav.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"60,480"
+],
+"deaths": [
+"2026",
+"13,150"
+],
+"pnew": "2.9%",
+"surv": [
+"69.9%",
+"2016–2022"
+],
+"rate": [
+"11.7",
+"men and women",
+"2019–2023"
+],
+"median": "65",
+"common": "people aged 65–74"
 },
 "ovarian-cancer": {
+"name": "Ovarian Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/ovary.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "21,010"
 ],
-"pnew": "1.0%",
 "deaths": [
 "2026",
 "12,450"
 ],
+"pnew": "1.0%",
 "surv": [
 "52.0%",
 "2016–2022"
 ],
-"median": "63",
 "rate": [
 "10.4",
-"women"
+"women",
+"2019–2023"
 ],
-"common": "women aged 55–64",
-"name": "Ovary",
-"url": "https://seer.cancer.gov/statfacts/html/ovary.html",
-"broader": false
+"median": "63",
+"common": "women aged 55–64"
 },
 "pancreatic-cancer": {
+"name": "Pancreatic Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/pancreas.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "67,530"
 ],
-"pnew": "3.2%",
 "deaths": [
 "2026",
 "52,740"
 ],
+"pnew": "3.2%",
 "surv": [
 "13.7%",
 "2016–2022"
 ],
-"median": "71",
 "rate": [
 "13.9",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Pancreas",
-"url": "https://seer.cancer.gov/statfacts/html/pancreas.html",
-"broader": false
+"median": "71",
+"common": "people aged 65–74"
 },
 "prostate-cancer": {
+"name": "Prostate Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/prost.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "333,830"
 ],
-"pnew": "15.8%",
 "deaths": [
 "2026",
 "36,320"
 ],
+"pnew": "15.8%",
 "surv": [
 "98.2%",
 "2016–2022"
 ],
-"median": "68",
 "rate": [
 "123.2",
-"men"
+"men",
+"2019–2023"
 ],
-"common": "men aged 65–74",
-"name": "Prostate",
-"url": "https://seer.cancer.gov/statfacts/html/prost.html",
-"broader": false
+"median": "68",
+"common": "men aged 65–74"
+},
+"soft-tissue-sarcoma": {
+"name": "Soft Tissue including Heart Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/soft.html",
+"broader": true,
+"ages": "all",
+"survival": true,
+"new": [
+"2026",
+"13,910"
+],
+"deaths": [
+"2026",
+"5,400"
+],
+"pnew": "0.7%",
+"surv": [
+"65.7%",
+"2016–2022"
+],
+"rate": [
+"3.5",
+"men and women",
+"2019–2023"
+],
+"median": "63",
+"common": "people aged 65–74"
 },
 "stomach-gastric-cancer": {
+"name": "Stomach Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/stomach.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "31,510"
 ],
-"pnew": "1.5%",
 "deaths": [
 "2026",
 "10,740"
 ],
+"pnew": "1.5%",
 "surv": [
 "39.8%",
 "2016–2022"
 ],
-"median": "68",
 "rate": [
 "7.5",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Stomach",
-"url": "https://seer.cancer.gov/statfacts/html/stomach.html",
-"broader": false
+"median": "68",
+"common": "people aged 65–74"
 },
 "testicular-cancer": {
+"name": "Testicular Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/testis.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "9,810"
 ],
-"pnew": "0.5%",
 "deaths": [
 "2026",
 "630"
 ],
+"pnew": "0.5%",
 "surv": [
 "94.6%",
 "2016–2022"
 ],
-"median": "33",
 "rate": [
 "6.1",
-"men"
+"men",
+"2019–2023"
 ],
-"common": "men aged 20 to 34",
-"name": "Testis",
-"url": "https://seer.cancer.gov/statfacts/html/testis.html",
-"broader": false
+"median": "33",
+"common": "men aged 20 to 34"
 },
 "throat-laryngeal-cancer": {
+"name": "Laryngeal Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/laryn.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "12,290"
 ],
-"pnew": "0.6%",
 "deaths": [
 "2026",
 "3,960"
 ],
+"pnew": "0.6%",
 "surv": [
 "62.5%",
 "2016–2022"
 ],
-"median": "67",
 "rate": [
 "2.5",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 65–74",
-"name": "Larynx",
-"url": "https://seer.cancer.gov/statfacts/html/laryn.html",
-"broader": false
+"median": "67",
+"common": "people aged 65–74"
 },
 "thyroid-cancer": {
+"name": "Thyroid Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/thyro.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "45,240"
 ],
-"pnew": "2.1%",
 "deaths": [
 "2026",
 "2,320"
 ],
+"pnew": "2.1%",
 "surv": [
 "98.3%",
 "2016–2022"
 ],
-"median": "51",
 "rate": [
 "13.7",
-"men and women"
+"men and women",
+"2019–2023"
 ],
-"common": "people aged 55–64",
-"name": "Thyroid",
-"url": "https://seer.cancer.gov/statfacts/html/thyro.html",
-"broader": false
+"median": "51",
+"common": "people aged 55–64"
 },
 "vulvar-cancer": {
+"name": "Vulvar Cancer",
+"url": "https://seer.cancer.gov/statfacts/html/vulva.html",
+"broader": false,
+"ages": "all",
+"survival": true,
 "new": [
 "2026",
 "7,130"
 ],
-"pnew": "0.3%",
 "deaths": [
 "2026",
 "1,750"
 ],
+"pnew": "0.3%",
 "surv": [
 "69.7%",
 "2016–2022"
 ],
-"median": "70",
 "rate": [
 "2.6",
-"women"
+"women",
+"2019–2023"
 ],
 "common": "women aged 65–74",
-"name": "Vulva",
-"url": "https://seer.cancer.gov/statfacts/html/vulva.html",
-"broader": false
+"median": "70"
 }
 }
 }

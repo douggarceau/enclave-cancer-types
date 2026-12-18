@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "sources": [
     "https://www.cancer.gov/publications/pdq/information-summaries/adult-treatment",
     "https://www.cancer.gov/publications/pdq/information-summaries/pediatric-treatment"
@@ -17,10 +17,22 @@
         "Acute Lymphocytic Leukemia",
         "https://medlineplus.gov/acutelymphocyticleukemia.html"
       ],
-      "seer": [
-        "Acute Lymphocytic Leukemia (ALL)",
-        "https://seer.cancer.gov/statfacts/html/alyl.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/adult-all-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "ALL is a fast-growing blood cancer that begins in cells that would normally develop into white blood cells.",
+        "points": [
+          "As leukemia cells build up, the bone marrow has less room to make healthy blood cells.",
+          "Tests on blood and marrow help identify the type of ALL."
+        ]
+      },
+      "seer": {
+        "name": "Leukemia — Acute Lymphocytic Leukemia (ALL)",
+        "url": "https://seer.cancer.gov/statfacts/html/alyl.html",
+        "broader": false,
+        "ages": "all",
+        "survival": false
+      }
     },
     "acute-myeloid-leukemia-aml": {
       "topic": "Acute Myeloid Leukemia (AML)",
@@ -34,10 +46,22 @@
         "Acute Myeloid Leukemia",
         "https://medlineplus.gov/acutemyeloidleukemia.html"
       ],
-      "seer": [
-        "Acute Myeloid Leukemia (AML)",
-        "https://seer.cancer.gov/statfacts/html/amyl.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/adult-aml-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "In AML, abnormal cells grow rapidly in the bone marrow and can enter the blood.",
+        "points": [
+          "The cells can crowd out healthy red cells, white cells and platelets.",
+          "Tests on the leukemia cells help distinguish the different subtypes."
+        ]
+      },
+      "seer": {
+        "name": "Leukemia — Acute Myeloid Leukemia (AML)",
+        "url": "https://seer.cancer.gov/statfacts/html/amyl.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "adrenocortical-carcinoma": {
       "topic": "Adrenocortical Carcinoma",
@@ -46,10 +70,22 @@
         "patient": "https://www.cancer.gov/types/adrenocortical",
         "hp": "https://www.cancer.gov/types/adrenocortical/hp/adrenocortical-treatment-pdq",
         "related": false
+      },
+      "description": "Adrenocortical carcinoma starts in the outer layer of an adrenal gland. These glands sit above the kidneys and make hormones. Some tumors release extra hormones.",
+      "resource": {
+        "title": "NCI Dictionary · adrenocortical carcinoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/adrenocortical-carcinoma",
+        "src": "National Cancer Institute"
       }
     },
     "adult-bone-marrow-failure-syndromes": {
-      "topic": "Adult Bone Marrow Failure Syndromes"
+      "topic": "Adult Bone Marrow Failure Syndromes",
+      "description": "Bone marrow is the soft tissue inside bones that makes blood cells. In marrow failure, the body cannot make enough healthy red cells, white cells or platelets.",
+      "resource": {
+        "title": "Bone Marrow Diseases",
+        "u": "https://medlineplus.gov/bonemarrowdiseases.html",
+        "src": "MedlinePlus"
+      }
     },
     "anal-cancer": {
       "topic": "Anal Cancer",
@@ -63,10 +99,13 @@
         "Anal Cancer",
         "https://medlineplus.gov/analcancer.html"
       ],
-      "seer": [
-        "Anus",
-        "https://seer.cancer.gov/statfacts/html/anus.html"
-      ]
+      "seer": {
+        "name": "Anal Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/anus.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "biliary-cancer": {
       "topic": "Biliary Cancer",
@@ -75,7 +114,8 @@
         "patient": "https://www.cancer.gov/types/liver/bile-duct-cancer/treatment",
         "hp": "",
         "related": true
-      }
+      },
+      "description": "Biliary cancers start in the system that stores and carries bile, a fluid that helps digest food. Bile duct cancer is one type of biliary cancer."
     },
     "bladder-cancer": {
       "topic": "Bladder Cancer",
@@ -93,10 +133,13 @@
         "Bladder cancer",
         "https://medlineplus.gov/genetics/condition/bladder-cancer/"
       ],
-      "seer": [
-        "Bladder",
-        "https://seer.cancer.gov/statfacts/html/urinb.html"
-      ]
+      "seer": {
+        "name": "Bladder Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/urinb.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "bone-cancer-osteosarcoma": {
       "topic": "Bone Cancer (Osteosarcoma)",
@@ -109,10 +152,32 @@
       "medline": [
         "Bone Cancer",
         "https://medlineplus.gov/bonecancer.html"
-      ]
+      ],
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Osteosarcoma starts in bone and can cause pain or swelling near the affected area.",
+        "points": [
+          "Imaging can show where a bone tumor is growing.",
+          "Examining a tissue sample helps doctors identify the type of tumor."
+        ]
+      },
+      "seer": {
+        "name": "Bone and Joint Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/bones.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
+      }
     },
     "bone-marrow-failure-in-children": {
-      "topic": "Bone Marrow Failure in Children"
+      "topic": "Bone Marrow Failure in Children",
+      "description": "A child with bone marrow failure makes too few healthy blood cells. Depending on which cells are low, this can affect the delivery of oxygen, the ability to fight infection or the way blood clots.",
+      "resource": {
+        "title": "Bone Marrow Diseases",
+        "u": "https://medlineplus.gov/bonemarrowdiseases.html",
+        "src": "MedlinePlus"
+      }
     },
     "brain-tumors": {
       "topic": "Brain Tumors",
@@ -125,7 +190,23 @@
       "medline": [
         "Brain Tumors",
         "https://medlineplus.gov/braintumors.html"
-      ]
+      ],
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/brain/patient/adult-brain-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Brain tumors develop when abnormal cells grow in the brain.",
+        "points": [
+          "A primary brain tumor starts there. A metastatic tumor starts elsewhere in the body and spreads to the brain.",
+          "Symptoms vary with the part of the brain affected."
+        ]
+      },
+      "seer": {
+        "name": "Brain and Other Nervous System Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/brain.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      }
     },
     "breast-cancer": {
       "topic": "Breast Cancer",
@@ -142,7 +223,14 @@
       "genetics": [
         "Breast cancer",
         "https://medlineplus.gov/genetics/condition/breast-cancer/"
-      ]
+      ],
+      "seer": {
+        "name": "Female Breast Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/breast.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "cervical-cancer": {
       "topic": "Cervical Cancer",
@@ -156,10 +244,13 @@
         "Cervical Cancer",
         "https://medlineplus.gov/cervicalcancer.html"
       ],
-      "seer": [
-        "Cervix Uteri",
-        "https://seer.cancer.gov/statfacts/html/cervix.html"
-      ]
+      "seer": {
+        "name": "Cervical Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/cervix.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "childhood-acute-lymphoblastic-leukemia-all": {
       "topic": "Childhood Acute Lymphoblastic Leukemia (ALL)",
@@ -168,22 +259,66 @@
         "patient": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
         "hp": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Childhood ALL is a cancer of the blood and the soft tissue inside bones called bone marrow.",
+        "points": [
+          "The disease affects developing white blood cells. Leukemia cells can crowd out the healthy cells a child needs to fight infection, carry oxygen and stop bleeding.",
+          "ALL is the most common childhood cancer."
+        ]
+      },
+      "seer": {
+        "name": "Childhood Leukemia (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-acute-myeloid-leukemia-aml": {
       "topic": "Childhood Acute Myeloid Leukemia (AML)",
       "nci": {
-        "t": "Childhood Acute Myeloid Leukemia Treatment",
+        "t": "Childhood AML and Other Myeloid Malignancies",
         "patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
         "hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "In childhood AML, abnormal immature blood cells multiply in the bone marrow.",
+        "points": [
+          "This can leave a child with too few healthy blood cells and platelets.",
+          "Blood and marrow tests help identify the subtype of AML."
+        ]
+      },
+      "seer": {
+        "name": "Childhood Leukemia (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-adamantinoma": {
-      "topic": "Childhood Adamantinoma"
+      "topic": "Childhood Adamantinoma",
+      "description": "Adamantinoma is a rare cancer that starts in bone. It most often affects a bone of the lower leg, especially the shinbone.",
+      "resource": {
+        "title": "Adamantinoma",
+        "u": "https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-bone-tumors/adamantinoma",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-adrenal-tumors": {
-      "topic": "Childhood Adrenal Tumors"
+      "topic": "Childhood Adrenal Tumors",
+      "description": "A child has an adrenal gland above each kidney. A growth in one of these glands can change how much of certain hormones the body makes. The type of growth matters when interpreting the test results.",
+      "resource": {
+        "title": "Childhood Adrenocortical Tumors",
+        "u": "https://www.cancer.gov/types/adrenocortical/childhood",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-adrenocortical-carcinoma": {
       "topic": "Childhood Adrenocortical Carcinoma",
@@ -192,6 +327,12 @@
         "patient": "https://www.cancer.gov/types/adrenocortical/childhood",
         "hp": "https://www.cancer.gov/types/adrenocortical/hp/child-adrenocortical-treatment-pdq",
         "related": false
+      },
+      "description": "This rare cancer starts in the outer part of a child’s adrenal gland, just above a kidney. Some tumors make extra hormones that can affect a child’s growth or development.",
+      "resource": {
+        "title": "NCI Dictionary · adrenocortical carcinoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/adrenocortical-carcinoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-alveolar-soft-part-sarcoma-asps": {
@@ -201,6 +342,12 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Alveolar soft part sarcoma is a rare cancer that grows in tissues that support the body, often in or near muscles. It can occur in older children and teenagers.",
+      "resource": {
+        "title": "NCI Dictionary · alveolar soft part sarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/alveolar-soft-part-sarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-anaplastic-astrocytoma": {
@@ -210,6 +357,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
+      },
+      "description": "Anaplastic astrocytoma is a name used for a higher-grade tumor of the brain or spinal cord. A child’s pathology report may use a more specific name based on changes in the tumor cells.",
+      "resource": {
+        "title": "Childhood Gliomas and Glioneuronal Tumors • Professional Reference",
+        "u": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-anaplastic-large-cell-lymphoma": {
@@ -219,6 +379,12 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
+      },
+      "description": "Anaplastic large cell lymphoma is a fast-growing form of non-Hodgkin lymphoma. It usually affects T cells, white blood cells that help the body fight infection.",
+      "resource": {
+        "title": "NCI Dictionary · anaplastic large cell lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/anaplastic-large-cell-lymphoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-angiosarcoma": {
@@ -228,10 +394,22 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Angiosarcoma begins in the cells that line blood vessels or lymph vessels. It is a rare cancer that can develop in different parts of the body.",
+      "resource": {
+        "title": "NCI Dictionary · angiosarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/angiosarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-aplastic-anemia": {
-      "topic": "Childhood Aplastic Anemia"
+      "topic": "Childhood Aplastic Anemia",
+      "description": "Aplastic anemia happens when a child’s bone marrow makes too few blood cells. Low counts can cause tiredness, more frequent infections or easy bruising.",
+      "resource": {
+        "title": "NCI Dictionary · aplastic anemia",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/aplastic-anemia",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-astrocytoma": {
       "topic": "Childhood Astrocytoma",
@@ -240,6 +418,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": false
+      },
+      "description": "Astrocytomas arise from cells that support nerve cells in the brain and spinal cord. Some grow slowly, while others grow more quickly.",
+      "resource": {
+        "title": "NCI Dictionary · astrocytoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/astrocytoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-atypical-teratoid-rhabdoid-tumor-atrt": {
@@ -249,6 +440,22 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cns-atrt-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cns-atrt-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/brain/patient/child-cns-atrt-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "AT/RT is a rare, fast-growing cancer that can develop in a child’s brain or spinal cord.",
+        "points": [
+          "Symptoms depend in part on where the tumor grows.",
+          "Doctors use scans and tests on tumor tissue to identify AT/RT."
+        ]
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-burkitt-lymphoma": {
@@ -258,10 +465,22 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
+      },
+      "description": "Burkitt lymphoma is a fast-growing form of non-Hodgkin lymphoma. It affects B cells, a type of white blood cell involved in the immune response.",
+      "resource": {
+        "title": "NCI Dictionary · Burkitt lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/burkitt-lymphoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-carcinoid-tumors": {
-      "topic": "Childhood Carcinoid Tumors"
+      "topic": "Childhood Carcinoid Tumors",
+      "description": "Carcinoid is a name used for certain neuroendocrine tumors. They begin in cells that can make hormones and may occur in the digestive tract or lungs.",
+      "resource": {
+        "title": "NCI Dictionary · carcinoid tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/carcinoid-tumor",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-carney-triad": {
       "topic": "Childhood Carney Triad",
@@ -273,10 +492,22 @@
       "description": "Carney triad is a rare condition associated with three kinds of tumors affecting the digestive tract, nerve tissue and cartilage in the lungs."
     },
     "childhood-chondrosarcoma": {
-      "topic": "Childhood Chondrosarcoma"
+      "topic": "Childhood Chondrosarcoma",
+      "description": "Chondrosarcoma is a cancer that forms in cartilage, the firm, flexible tissue found in joints and other parts of the body. It can affect bones in different areas.",
+      "resource": {
+        "title": "NCI Dictionary · chondrosarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/chondrosarcoma",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-choroid-plexus-tumor": {
-      "topic": "Childhood Choroid Plexus Tumor"
+      "topic": "Childhood Choroid Plexus Tumor",
+      "description": "The choroid plexus is tissue inside the brain that makes the fluid surrounding the brain and spinal cord. Growths in this tissue can be cancerous or noncancerous.",
+      "resource": {
+        "title": "NCI Dictionary · choroid plexus tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/choroid-plexus-tumor",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-chronic-myeloid-leukemia-cml": {
       "topic": "Childhood Chronic Myeloid Leukemia (CML)",
@@ -287,6 +518,19 @@
       "professional": {
         "title": "Childhood Chronic Myeloid Leukemia Treatment",
         "url": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq/childhood-cml-treatment-pdq"
+      },
+      "nci": {
+        "t": "Childhood AML and Other Myeloid Malignancies",
+        "patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+        "hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
+        "related": true
+      },
+      "seer": {
+        "name": "Childhood Leukemia (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childleuk.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-craniopharyngioma": {
@@ -296,10 +540,25 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cranio-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cranio-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/brain/patient/child-cranio-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "A craniopharyngioma is a rare, noncancerous tumor near the base of the brain.",
+        "points": [
+          "It often grows near the pituitary gland and hypothalamus, which help regulate hormones.",
+          "Pressure on nearby structures can affect a child’s sight or growth."
+        ]
       }
     },
     "childhood-desmoid-tumors": {
-      "topic": "Childhood Desmoid Tumors"
+      "topic": "Childhood Desmoid Tumors",
+      "description": "Desmoid tumors grow in the fibrous tissue that supports organs and muscles. They can grow into nearby structures but do not spread to distant organs.",
+      "resource": {
+        "title": "NCI Dictionary · desmoid tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/desmoid-tumor",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-diffuse-intrinsic-pontine-glioma": {
       "topic": "Childhood Diffuse Intrinsic Pontine Glioma",
@@ -308,6 +567,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/diffuse-intrinsic-pontine-glioma",
         "hp": "",
         "related": false
+      },
+      "description": "DIPG is a fast-growing tumor in the pons, a part of the brain stem. The tumor cells grow among normal cells in an area that helps control movement and other important functions.",
+      "resource": {
+        "title": "NCI Dictionary · diffuse intrinsic pontine glioma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/diffuse-intrinsic-pontine-glioma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-diffuse-large-b-cell-lymphoma": {
@@ -317,10 +589,22 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
+      },
+      "description": "Diffuse large B-cell lymphoma is a fast-growing type of non-Hodgkin lymphoma. It starts in B cells, a type of white blood cell that normally helps fight infection.",
+      "resource": {
+        "title": "NCI Dictionary · diffuse large B-cell lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/diffuse-large-b-cell-lymphoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-dysembryoplastic-neuroepithelial-tumor": {
-      "topic": "Childhood Dysembryoplastic Neuroepithelial Tumor"
+      "topic": "Childhood Dysembryoplastic Neuroepithelial Tumor",
+      "description": "A dysembryoplastic neuroepithelial tumor, often called a DNET, is a brain tumor that can cause seizures. It often develops in the temporal lobe, near the side of the head.",
+      "resource": {
+        "title": "Childhood Gliomas and Glioneuronal Tumors • Professional Reference",
+        "u": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-ependymoma": {
       "topic": "Childhood Ependymoma",
@@ -329,6 +613,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-ependymoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-ependymoma-treatment-pdq",
         "related": false
+      },
+      "description": "Ependymoma can occur in the brain or spinal cord. It develops from cells related to those that line the spaces where fluid circulates in the central nervous system.",
+      "resource": {
+        "title": "NCI Dictionary · ependymoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/ependymoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-ewing-sarcoma": {
@@ -351,10 +648,22 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Fibrosarcoma is a cancer of fibrous tissue, which helps hold muscles, bones and organs in place. It belongs to the group of cancers called soft tissue sarcomas.",
+      "resource": {
+        "title": "NCI Dictionary · fibrosarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/fibrosarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-ganglioglioma": {
-      "topic": "Childhood Ganglioglioma"
+      "topic": "Childhood Ganglioglioma",
+      "description": "Ganglioglioma is a tumor that contains both nerve cells and the cells that support them. It can begin in childhood and is one of a group of brain tumors called glioneuronal tumors.",
+      "resource": {
+        "title": "Childhood Gliomas and Glioneuronal Tumors • Professional Reference",
+        "u": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-germ-cell-tumor-of-the-brain": {
       "topic": "Childhood Germ Cell Tumor of the Brain",
@@ -363,7 +672,15 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq",
         "related": false
-      }
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
+      },
+      "description": "A germ cell tumor in the brain develops from cells that would normally give rise to eggs or sperm. Germinomas and teratomas are two examples."
     },
     "childhood-germ-cell-tumors": {
       "topic": "Childhood Germ Cell Tumors",
@@ -372,6 +689,12 @@
         "patient": "https://www.cancer.gov/types/extracranial-germ-cell/patient/germ-cell-treatment-pdq",
         "hp": "https://www.cancer.gov/types/extracranial-germ-cell/hp/germ-cell-treatment-pdq",
         "related": true
+      },
+      "description": "Germ cell tumors arise from cells that normally develop into eggs or sperm. A child can have one in an ovary or testicle, in the brain or in another part of the body.",
+      "resource": {
+        "title": "NCI Dictionary · germ cell tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/germ-cell-tumor",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-germinoma": {
@@ -381,6 +704,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cns-germ-cell-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cns-germ-cell-treatment-pdq",
         "related": true
+      },
+      "description": "A germinoma starts in cells called germ cells. In children, a germinoma can form in the brain, including near the pineal gland or pituitary gland.",
+      "resource": {
+        "title": "NCI Dictionary · germinoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/germinoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-glioblastoma-multiforme": {
@@ -390,10 +726,36 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
+      },
+      "description": "Glioblastoma is a fast-growing tumor of the central nervous system. In children, testing the tumor cells can help distinguish different types of high-grade glioma.",
+      "resource": {
+        "title": "NCI Dictionary · glioblastoma multiforme",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/glioblastoma-multiforme",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-gliomatosis-cerebri": {
-      "topic": "Childhood Gliomatosis Cerebri"
+      "topic": "Childhood Gliomatosis Cerebri",
+      "description": "Gliomatosis cerebri describes a growth pattern in which glioma cells spread through several lobes of the brain. Different types of glioma can grow this way.",
+      "resource": {
+        "title": "Gliomatosis Cerebri",
+        "u": "https://www.cancer.gov/rare-brain-spine-tumor/tumors/gliomatosis-cerebri",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
+      }
     },
     "childhood-hemophagocytic-lymphohistiocytosis-hlh": {
       "topic": "Childhood Hemophagocytic Lymphohistiocytosis (HLH)",
@@ -411,6 +773,12 @@
         "patient": "https://www.cancer.gov/types/liver/childhood-liver-cancer",
         "hp": "https://www.cancer.gov/types/liver/hp/child-liver-treatment-pdq",
         "related": true
+      },
+      "description": "Hepatoblastoma is a liver cancer that usually affects infants and young children. It is a different type of liver cancer from hepatocellular carcinoma.",
+      "resource": {
+        "title": "NCI Dictionary · hepatoblastoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hepatoblastoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-hepatocellular-carcinoma": {
@@ -420,6 +788,12 @@
         "patient": "https://www.cancer.gov/types/liver/childhood-liver-cancer",
         "hp": "https://www.cancer.gov/types/liver/hp/child-liver-treatment-pdq",
         "related": true
+      },
+      "description": "Hepatocellular carcinoma starts in the main working cells of the liver, called hepatocytes. It is one of several forms of liver cancer that can affect children.",
+      "resource": {
+        "title": "NCI Dictionary · hepatocellular carcinoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hepatocellular-carcinoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-hodgkin-lymphoma": {
@@ -429,7 +803,8 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-hodgkin-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-hodgkin-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Childhood Hodgkin lymphoma starts in cells of the lymphatic system, which helps the body fight infection. A tissue sample can help determine the type of lymphoma."
     },
     "childhood-immune-thrombocytopenia-itp": {
       "topic": "Childhood Immune Thrombocytopenia (ITP)",
@@ -458,6 +833,12 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Leiomyosarcoma is a cancer that grows from smooth muscle. This type of muscle helps organs such as the intestines work without conscious effort.",
+      "resource": {
+        "title": "NCI Dictionary · leiomyosarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/leiomyosarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-liposarcoma": {
@@ -467,6 +848,12 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Liposarcoma is a rare cancer that starts in fatty tissue. It can grow in the deeper soft tissues of the body.",
+      "resource": {
+        "title": "NCI Dictionary · liposarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/liposarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-low-grade-gliomas": {
@@ -476,7 +863,8 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Low-grade gliomas are tumors of the brain or spinal cord that tend to grow slowly. Where a tumor grows can affect the symptoms a child experiences."
     },
     "childhood-lymphoblastic-lymphoma": {
       "topic": "Childhood Lymphoblastic Lymphoma",
@@ -485,13 +873,31 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
+      },
+      "description": "Lymphoblastic lymphoma is a fast-growing form of non-Hodgkin lymphoma. It develops from immature white blood cells called lymphoblasts.",
+      "resource": {
+        "title": "NCI Dictionary · lymphoblastic lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/lymphoblastic-lymphoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-malignant-fibrous-histiocytoma-mfh": {
-      "topic": "Childhood Malignant Fibrous Histiocytoma (MFH)"
+      "topic": "Childhood Malignant Fibrous Histiocytoma (MFH)",
+      "description": "Malignant fibrous histiocytoma is an older term for a cancer that usually starts in soft tissue and can sometimes start in bone. A pathology report may call it undifferentiated pleomorphic sarcoma.",
+      "resource": {
+        "title": "NCI Dictionary · malignant fibrous histiocytoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/malignant-fibrous-histiocytoma",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-malignant-rhabdoid-tumor-mrt": {
-      "topic": "Childhood Malignant Rhabdoid Tumor (MRT)"
+      "topic": "Childhood Malignant Rhabdoid Tumor (MRT)",
+      "description": "A malignant rhabdoid tumor can start in a child’s kidney or other soft tissues. A related tumor in the brain or spinal cord is called an atypical teratoid/rhabdoid tumor.",
+      "resource": {
+        "title": "Extra-Cranial Malignant Rhabdoid Tumor",
+        "u": "https://www.cancer.gov/pediatric-adult-rare-tumor/rare-tumors/rare-soft-tissue-tumors/extra-cranial-rhabdoid-tumor",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-medulloblastoma": {
       "topic": "Childhood Medulloblastoma",
@@ -500,6 +906,22 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Medulloblastoma is a fast-growing tumor in the cerebellum, the part of the brain that helps control balance and movement.",
+        "points": [
+          "It is one of several brain cancers called embryonal tumors.",
+          "Tests can show whether the tumor has spread to other parts of the brain or spinal cord."
+        ]
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-melanoma": {
@@ -516,7 +938,13 @@
       ]
     },
     "childhood-meningioma": {
-      "topic": "Childhood Meningioma"
+      "topic": "Childhood Meningioma",
+      "description": "A meningioma begins in the protective membranes around the brain and spinal cord. Symptoms can result from pressure on nearby nerves or brain tissue.",
+      "resource": {
+        "title": "NCI Dictionary · meningioma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/meningioma",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-multiple-endocrine-neoplasia-men": {
       "topic": "Childhood Multiple Endocrine Neoplasia (MEN)",
@@ -532,7 +960,19 @@
       ]
     },
     "childhood-myelodysplastic-syndrome-mds": {
-      "topic": "Childhood Myelodysplastic Syndrome (MDS)"
+      "topic": "Childhood Myelodysplastic Syndrome (MDS)",
+      "nci": {
+        "t": "Childhood AML and Other Myeloid Malignancies",
+        "patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+        "hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
+        "related": true
+      },
+      "description": "In a myelodysplastic syndrome, developing blood cells in a child’s bone marrow do not mature normally. This may leave the child with too few healthy blood cells.",
+      "resource": {
+        "title": "NCI Dictionary · myelodysplastic syndrome",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/myelodysplastic-syndrome",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-nasopharyngeal-carcinoma": {
       "topic": "Childhood Nasopharyngeal Carcinoma",
@@ -541,6 +981,15 @@
         "patient": "https://www.cancer.gov/types/head-and-neck/patient/child/nasopharyngeal-treatment-pdq",
         "hp": "https://www.cancer.gov/types/head-and-neck/hp/child/nasopharyngeal-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/head-and-neck/patient/child/nasopharyngeal-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "This rare cancer starts in the lining of the upper throat, just behind the nose.",
+        "points": [
+          "The medical name for this area is the nasopharynx.",
+          "Among young people, this cancer is more common in teenagers than in younger children."
+        ]
       }
     },
     "childhood-neuroblastoma": {
@@ -561,7 +1010,13 @@
       ]
     },
     "childhood-neuroendocrine-tumors-nets": {
-      "topic": "Childhood Neuroendocrine Tumors (NETs)"
+      "topic": "Childhood Neuroendocrine Tumors (NETs)",
+      "description": "Neuroendocrine tumors start in cells that respond to nerve signals by releasing hormones. They can occur in different organs, and some tumors make extra hormones.",
+      "resource": {
+        "title": "NCI Dictionary · neuroendocrine tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/neuroendocrine-tumor",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-non-hodgkin-lymphoma-nhl": {
       "topic": "Childhood Non-Hodgkin Lymphoma (NHL)",
@@ -570,6 +1025,15 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Childhood non-Hodgkin lymphoma is a group of cancers that start in cells of the immune system.",
+        "points": [
+          "Major groups include mature B-cell lymphomas, lymphoblastic lymphoma and anaplastic large cell lymphoma.",
+          "Testing a tissue sample helps identify which type a child has."
+        ]
       }
     },
     "childhood-oligodendroglioma": {
@@ -579,6 +1043,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
+      },
+      "description": "Oligodendroglioma is a type of glioma, a tumor in the brain or spinal cord. Its name comes from cells that help protect nerve fibers.",
+      "resource": {
+        "title": "NCI Dictionary · oligodendroglioma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/oligodendroglioma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-optic-nerve-glioma": {
@@ -603,7 +1080,8 @@
         "patient": "https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq",
         "hp": "https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Osteosarcoma is a cancer that starts in bone. A child may have pain or swelling near the affected bone or joint."
     },
     "childhood-ovarian-tumors": {
       "topic": "Childhood Ovarian Tumors",
@@ -612,7 +1090,8 @@
         "patient": "https://www.cancer.gov/types/ovarian/childhood",
         "hp": "https://www.cancer.gov/types/ovarian/hp/child-ovarian-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Ovarian tumors are growths in one or both ovaries. Some are benign and others are cancerous. The type depends on the cells where the tumor began."
     },
     "childhood-pancreatic-tumors": {
       "topic": "Childhood Pancreatic Tumors",
@@ -621,6 +1100,12 @@
         "patient": "https://www.cancer.gov/types/pancreatic/childhood",
         "hp": "https://www.cancer.gov/types/pancreatic/hp/child-pancreatic-treatment-pdq",
         "related": true
+      },
+      "description": "Pancreatic tumors are growths in the pancreas, an organ that helps digest food and regulate blood sugar. Several different kinds of pancreatic tumor can occur in children.",
+      "resource": {
+        "title": "NCI Dictionary · pancreatic tumor",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pancreatic-tumor",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-peripheral-nerve-sheath-tumor-neurofibrosarcoma": {
@@ -630,7 +1115,8 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "A peripheral nerve sheath tumor grows in the covering around a nerve outside the brain or spinal cord. A cancer that starts in this covering is called a malignant peripheral nerve sheath tumor."
     },
     "childhood-pheochromocytoma-and-paraganglioma-tumors": {
       "topic": "Childhood Pheochromocytoma and Paraganglioma Tumors",
@@ -639,7 +1125,8 @@
         "patient": "https://www.cancer.gov/types/pheochromocytoma/patient/child-pheochromocytoma-treatment-pdq",
         "hp": "https://www.cancer.gov/types/pheochromocytoma/hp/child-pheochromocytoma-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Pheochromocytoma starts in a child’s adrenal gland. A related tumor, paraganglioma, can grow near nerves in the head, neck or other parts of the body."
     },
     "childhood-pilocytic-astrocytoma": {
       "topic": "Childhood Pilocytic Astrocytoma",
@@ -648,7 +1135,8 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Pilocytic astrocytoma is a type of glioma that usually grows slowly. It can develop in a child’s brain or spinal cord."
     },
     "childhood-pleomorphic-xanthoastrocytoma": {
       "topic": "Childhood Pleomorphic Xanthoastrocytoma",
@@ -657,6 +1145,12 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
+      },
+      "description": "Pleomorphic xanthoastrocytoma, or PXA, is a rare form of astrocytoma. It is a tumor that starts in the central nervous system, usually in the brain.",
+      "resource": {
+        "title": "Pleomorphic Xanthoastrocytoma",
+        "u": "https://www.cancer.gov/rare-brain-spine-tumor/tumors/pleomorphic-xanthroastrocytoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-polycythemia": {
@@ -675,7 +1169,8 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "This form of non-Hodgkin lymphoma starts in B cells, which are part of the immune system. It grows in the space between the lungs, called the mediastinum."
     },
     "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma": {
       "topic": "Childhood Primitive Neuroectodermal Tumors (PNETs) and Pineoblastoma",
@@ -684,6 +1179,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/child-cns-embryonal-treatment-pdq",
         "hp": "https://www.cancer.gov/types/brain/hp/child-cns-embryonal-treatment-pdq",
         "related": true
+      },
+      "description": "PNET is a term used for a group of tumors that arise from very immature cells. Pineoblastoma is a fast-growing tumor in or near the pineal gland, a small structure deep in the brain.",
+      "resource": {
+        "title": "Primitive Neuro-Ectodermal Tumors",
+        "u": "https://www.cancer.gov/rare-brain-spine-tumor/tumors/pnet",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-retinoblastoma": {
@@ -706,10 +1214,17 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/rhabdomyosarcoma-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/rhabdomyosarcoma-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Rhabdomyosarcoma is a cancer of cells that normally develop into muscle. It can start in many different areas of a child’s body."
     },
     "childhood-schwannoma": {
-      "topic": "Childhood Schwannoma"
+      "topic": "Childhood Schwannoma",
+      "description": "A schwannoma starts in cells that form a protective covering around nerves. Most schwannomas are benign, but a growing tumor can put pressure on a nerve.",
+      "resource": {
+        "title": "NCI Dictionary · schwannoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/schwannoma",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-soft-tissue-sarcomas": {
       "topic": "Childhood Soft Tissue Sarcomas",
@@ -718,10 +1233,25 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Childhood soft tissue sarcomas are cancers of tissues that connect, protect or support parts of the body.",
+        "points": [
+          "They can begin in tissues such as muscle, fat or blood vessels.",
+          "The name of the sarcoma often reflects the kind of tissue it resembles."
+        ]
       }
     },
     "childhood-spinal-cord-tumor": {
-      "topic": "Childhood Spinal Cord Tumor"
+      "topic": "Childhood Spinal Cord Tumor",
+      "description": "Spinal cord tumors are growths in or near the spinal cord. A tumor can affect how signals travel between the brain and the rest of the body. Symptoms depend on the area involved.",
+      "resource": {
+        "title": "Brain and Spine Tumors",
+        "u": "https://www.cancer.gov/rare-brain-spine-tumor/living/newly-diagnosed",
+        "src": "National Cancer Institute"
+      }
     },
     "childhood-synovial-sarcoma": {
       "topic": "Childhood Synovial Sarcoma",
@@ -730,6 +1260,12 @@
         "patient": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/child-soft-tissue-treatment-pdq",
         "hp": "https://www.cancer.gov/types/soft-tissue-sarcoma/hp/child-soft-tissue-treatment-pdq",
         "related": true
+      },
+      "description": "Synovial sarcoma is a cancer of soft tissue. It often develops near a joint in an arm or leg but can also occur elsewhere in the body.",
+      "resource": {
+        "title": "NCI Dictionary · synovial sarcoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/synovial-sarcoma",
+        "src": "National Cancer Institute"
       }
     },
     "childhood-tectal-glioma": {
@@ -739,7 +1275,8 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "A tectal glioma is a tumor in a part of the brain stem called the tectum. The term describes where the glioma grows."
     },
     "childhood-testicular-tumors": {
       "topic": "Childhood Testicular Tumors",
@@ -748,7 +1285,8 @@
         "patient": "https://www.cancer.gov/types/testicular/childhood",
         "hp": "https://www.cancer.gov/types/testicular/hp/child-testicular-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Testicular tumors are growths in a testicle. Some begin in germ cells, which normally develop into sperm. A growth can be benign or cancerous."
     },
     "childhood-thalamic-and-hypothalamic-astrocytoma": {
       "topic": "Childhood Thalamic and Hypothalamic Astrocytoma",
@@ -757,6 +1295,19 @@
         "patient": "https://www.cancer.gov/types/brain/patient/childhood-glioma-astrocytoma",
         "hp": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
         "related": true
+      },
+      "description": "These astrocytomas grow in or near the thalamus or hypothalamus, structures deep inside the brain. The location can affect the symptoms a child experiences.",
+      "resource": {
+        "title": "Childhood Gliomas and Glioneuronal Tumors • Professional Reference",
+        "u": "https://www.cancer.gov/types/brain/hp/child-astrocytoma-glioma-treatment-pdq",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Childhood Brain and Other Nervous System Cancer (Ages 0–19)",
+        "url": "https://seer.cancer.gov/statfacts/html/childbrain.html",
+        "broader": true,
+        "ages": "0–19",
+        "survival": false
       }
     },
     "childhood-thyroid-carcinoma": {
@@ -766,7 +1317,8 @@
         "patient": "https://www.cancer.gov/types/thyroid/childhood",
         "hp": "https://www.cancer.gov/types/thyroid/hp/child-thyroid-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Thyroid carcinoma is a cancer of the thyroid, a gland near the base of the neck. This gland makes hormones that help regulate growth and how the body uses energy."
     },
     "childhood-white-blood-cell-disorders": {
       "topic": "Childhood White Blood Cell Disorders",
@@ -792,7 +1344,16 @@
       "genetics": [
         "Wilms tumor",
         "https://medlineplus.gov/genetics/condition/wilms-tumor/"
-      ]
+      ],
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/kidney/patient/wilms-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Wilms tumor, also called nephroblastoma, is the most common kidney cancer in children.",
+        "points": [
+          "It usually affects young children and can occur in one or both kidneys.",
+          "Doctors use imaging to examine the kidneys and look for signs of spread."
+        ]
+      }
     },
     "chronic-granulomatous-disease-cgd": {
       "topic": "Chronic Granulomatous Disease (CGD)",
@@ -812,7 +1373,23 @@
       "medline": [
         "Chronic Lymphocytic Leukemia",
         "https://medlineplus.gov/chroniclymphocyticleukemia.html"
-      ]
+      ],
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/cll-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "CLL causes abnormal white blood cells called lymphocytes to accumulate in blood and bone marrow.",
+        "points": [
+          "Some people have no symptoms at diagnosis. Others notice swollen lymph nodes or fatigue.",
+          "Blood tests help identify the abnormal cells."
+        ]
+      },
+      "seer": {
+        "name": "Leukemia — Chronic Lymphocytic Leukemia (CLL)",
+        "url": "https://seer.cancer.gov/statfacts/html/clyl.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "chronic-myelogenous-leukemia-cml": {
       "topic": "Chronic Myelogenous Leukemia (CML)",
@@ -826,10 +1403,22 @@
         "Chronic Myeloid Leukemia",
         "https://medlineplus.gov/chronicmyeloidleukemia.html"
       ],
-      "seer": [
-        "Chronic Myeloid Leukemia (CML)",
-        "https://seer.cancer.gov/statfacts/html/cmyl.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "In CML, the bone marrow produces an unusually large number of white blood cells.",
+        "points": [
+          "Most cases involve a change in the leukemia cells known as the Philadelphia chromosome.",
+          "Tests on blood or marrow can detect the change."
+        ]
+      },
+      "seer": {
+        "name": "Leukemia — Chronic Myeloid Leukemia (CML)",
+        "url": "https://seer.cancer.gov/statfacts/html/cmyl.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "colon-cancer": {
       "topic": "Colon Cancer",
@@ -838,7 +1427,15 @@
         "patient": "https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq",
         "hp": "https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq",
         "related": false
-      }
+      },
+      "seer": {
+        "name": "Colorectal Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      },
+      "description": "Colon cancer begins in the colon, the main part of the large intestine. The colon absorbs water and helps turn digested food into stool."
     },
     "diamond-blackfan-anemia-dba": {
       "topic": "Diamond-Blackfan Anemia (DBA)",
@@ -855,7 +1452,26 @@
       ]
     },
     "egfr-mutant-lung-cancer": {
-      "topic": "EGFR Mutant Lung Cancer"
+      "topic": "EGFR Mutant Lung Cancer",
+      "nci": {
+        "t": "Non-Small Cell Lung Cancer Treatment",
+        "patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
+        "hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+        "related": true
+      },
+      "description": "In this form of lung cancer, tumor cells have a change in a gene called EGFR. A laboratory test can identify the specific change and help the care team discuss treatment options.",
+      "resource": {
+        "title": "Biomarker Testing for Cancer Treatment",
+        "u": "https://www.cancer.gov/about-cancer/treatment/types/biomarker-testing-cancer-treatment",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Lung and Bronchus Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
+      }
     },
     "endometrial-cancer": {
       "topic": "Endometrial Cancer",
@@ -864,6 +1480,19 @@
         "patient": "https://www.cancer.gov/types/uterine",
         "hp": "https://www.cancer.gov/types/uterine/hp/endometrial-treatment-pdq",
         "related": true
+      },
+      "description": "Endometrial cancer starts in the tissue that lines the inside of the uterus. It is one type of uterine cancer.",
+      "resource": {
+        "title": "NCI Dictionary · endometrial cancer",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/endometrial-cancer",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Uterine Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/corp.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
       }
     },
     "esophageal-cancer": {
@@ -878,10 +1507,13 @@
         "Esophageal Cancer",
         "https://medlineplus.gov/esophagealcancer.html"
       ],
-      "seer": [
-        "Esophagus",
-        "https://seer.cancer.gov/statfacts/html/esoph.html"
-      ]
+      "seer": {
+        "name": "Esophageal Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/esoph.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "ewing-sarcoma": {
       "topic": "Ewing Sarcoma",
@@ -911,10 +1543,19 @@
         "hp": "",
         "related": true
       },
-      "seer": [
-        "Follicular Lymphoma",
-        "https://seer.cancer.gov/statfacts/html/follicular.html"
-      ]
+      "description": "Follicular lymphoma is a form of non-Hodgkin lymphoma that starts in B cells. It often grows slowly and can affect lymph nodes and other parts of the body.",
+      "resource": {
+        "title": "NCI Dictionary · follicular lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/follicular-lymphoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "NHL — Follicular Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/follicular.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "gastrointestinal-carcinoid-tumors": {
       "topic": "Gastrointestinal Carcinoid Tumors",
@@ -923,7 +1564,8 @@
         "patient": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/patient/gi-neuroendocrine-treatment-pdq",
         "hp": "https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Gastrointestinal carcinoid tumors are a type of neuroendocrine tumor in the digestive tract. They begin in cells that can release hormones."
     },
     "gastrointestinal-stromal-tumor-gist": {
       "topic": "Gastrointestinal Stromal Tumor (GIST)",
@@ -945,10 +1587,17 @@
         "patient": "https://www.cancer.gov/types/gestational-trophoblastic/patient/gtd-treatment-pdq",
         "hp": "https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Gestational trophoblastic disease involves abnormal growth of cells that would normally help form the placenta during pregnancy. The most common form is a molar pregnancy."
     },
     "hemolytic-disease-of-the-newborn": {
-      "topic": "Hemolytic Disease of the Newborn"
+      "topic": "Hemolytic Disease of the Newborn",
+      "description": "In this condition, antibodies from the mother destroy red blood cells in the fetus or newborn. This can lead to anemia or jaundice.",
+      "resource": {
+        "title": "Hemolytic Disease of the Newborn",
+        "u": "https://medlineplus.gov/ency/article/001298.htm",
+        "src": "MedlinePlus"
+      }
     },
     "hepatocellular-carcinoma-hcc": {
       "topic": "Hepatocellular Carcinoma (HCC)",
@@ -957,10 +1606,35 @@
         "patient": "https://www.cancer.gov/types/liver/what-is-liver-cancer/treatment",
         "hp": "https://www.cancer.gov/types/liver/hp/adult-liver-treatment-pdq",
         "related": true
+      },
+      "description": "Hepatocellular carcinoma starts in hepatocytes, the cells that perform most of the liver’s work. It is a form of primary liver cancer, meaning it begins in the liver.",
+      "resource": {
+        "title": "NCI Dictionary · hepatocellular carcinoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hepatocellular-carcinoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Liver and Intrahepatic Bile Duct Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
       }
     },
     "histiocytosis": {
-      "topic": "Histiocytosis"
+      "topic": "Histiocytosis",
+      "nci": {
+        "t": "Langerhans Cell Histiocytosis Treatment",
+        "patient": "https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq",
+        "hp": "https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq",
+        "related": true
+      },
+      "description": "Histiocytosis is a group of disorders involving a buildup of immune cells called histiocytes. Langerhans cell histiocytosis is one member of this group.",
+      "resource": {
+        "title": "NCI Dictionary · histiocytosis",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/histiocytosis",
+        "src": "National Cancer Institute"
+      }
     },
     "hodgkin-lymphoma": {
       "topic": "Hodgkin Lymphoma",
@@ -974,10 +1648,13 @@
         "Hodgkin Lymphoma",
         "https://medlineplus.gov/hodgkinlymphoma.html"
       ],
-      "seer": [
-        "Hodgkin Lymphoma",
-        "https://seer.cancer.gov/statfacts/html/hodg.html"
-      ]
+      "seer": {
+        "name": "Hodgkin Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/hodg.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "intrahepatic-cholangiocarcinoma-icc": {
       "topic": "Intrahepatic Cholangiocarcinoma (ICC)",
@@ -986,10 +1663,30 @@
         "patient": "https://www.cancer.gov/types/liver/bile-duct-cancer/treatment",
         "hp": "",
         "related": true
+      },
+      "description": "Intrahepatic cholangiocarcinoma begins in the small bile ducts inside the liver. These ducts carry bile, a fluid that helps digest fats.",
+      "seer": {
+        "name": "Liver and Intrahepatic Bile Duct Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
       }
     },
     "juvenile-myelomonocytic-leukemia-jmml": {
-      "topic": "Juvenile Myelomonocytic Leukemia (JMML)"
+      "topic": "Juvenile Myelomonocytic Leukemia (JMML)",
+      "nci": {
+        "t": "Childhood AML and Other Myeloid Malignancies",
+        "patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+        "hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
+        "related": true
+      },
+      "description": "JMML is a rare childhood blood cancer. The bone marrow makes too many cells of certain white blood cell types. These cells may also collect in the liver or spleen.",
+      "resource": {
+        "title": "NCI Dictionary · juvenile myelomonocytic leukemia",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/juvenile-myelomonocytic-leukemia",
+        "src": "National Cancer Institute"
+      }
     },
     "kaposi-sarcoma": {
       "topic": "Kaposi Sarcoma",
@@ -1015,7 +1712,14 @@
       "medline": [
         "Kidney Cancer",
         "https://medlineplus.gov/kidneycancer.html"
-      ]
+      ],
+      "seer": {
+        "name": "Kidney and Renal Pelvis Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/kidrp.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      }
     },
     "liver-cancer": {
       "topic": "Liver Cancer",
@@ -1028,7 +1732,14 @@
       "medline": [
         "Liver Cancer",
         "https://medlineplus.gov/livercancer.html"
-      ]
+      ],
+      "seer": {
+        "name": "Liver and Intrahepatic Bile Duct Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/livibd.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      }
     },
     "lynch-syndrome": {
       "topic": "Lynch Syndrome",
@@ -1044,6 +1755,19 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
         "hp": "",
         "related": true
+      },
+      "description": "Mantle cell lymphoma is a form of non-Hodgkin lymphoma. It begins in immune cells called B cells, usually in a region of a lymph node called the mantle zone.",
+      "resource": {
+        "title": "NCI Dictionary · mantle cell lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/mantle-cell-lymphoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Non-Hodgkin Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
       }
     },
     "marginal-zone-lymphoma": {
@@ -1053,6 +1777,19 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
         "hp": "",
         "related": true
+      },
+      "description": "Marginal zone lymphoma is a group of non-Hodgkin lymphomas that usually grow slowly. These cancers develop in B cells, which help the body fight infections.",
+      "resource": {
+        "title": "NCI Dictionary · marginal zone lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/marginal-zone-lymphoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Non-Hodgkin Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
       }
     },
     "melanoma": {
@@ -1070,7 +1807,14 @@
       "genetics": [
         "Melanoma",
         "https://medlineplus.gov/genetics/condition/melanoma/"
-      ]
+      ],
+      "seer": {
+        "name": "Melanoma of the Skin",
+        "url": "https://seer.cancer.gov/statfacts/html/melan.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "merkel-cell-carcinoma": {
       "topic": "Merkel Cell Carcinoma",
@@ -1079,7 +1823,8 @@
         "patient": "https://www.cancer.gov/types/skin/patient/merkel-cell-treatment-pdq",
         "hp": "https://www.cancer.gov/types/skin/hp/merkel-cell-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Merkel cell carcinoma is a rare skin cancer. Sun exposure and a weakened immune system can increase the risk of developing it."
     },
     "mesothelioma": {
       "topic": "Mesothelioma",
@@ -1105,7 +1850,23 @@
       "medline": [
         "Oral Cancer",
         "https://medlineplus.gov/oralcancer.html"
-      ]
+      ],
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/lip-mouth-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Oral cavity cancer begins in the mouth, such as on the tongue, gums or inside of the cheek.",
+        "points": [
+          "A persistent sore or lump can be a sign of this cancer.",
+          "Doctors examine the area and can use a tissue sample to check for cancer cells."
+        ]
+      },
+      "seer": {
+        "name": "Oral Cavity and Pharynx Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/oralcav.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      }
     },
     "multiple-myeloma": {
       "topic": "Multiple Myeloma",
@@ -1123,10 +1884,22 @@
         "Multiple myeloma",
         "https://medlineplus.gov/genetics/condition/multiple-myeloma/"
       ],
-      "seer": [
-        "Myeloma",
-        "https://seer.cancer.gov/statfacts/html/mulmy.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/myeloma/patient/myeloma-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Multiple myeloma is a cancer of plasma cells, which normally make antibodies to fight infection.",
+        "points": [
+          "Abnormal plasma cells build up in bone marrow and may weaken bones.",
+          "Blood, urine and bone marrow tests can help distinguish myeloma from other plasma cell conditions."
+        ]
+      },
+      "seer": {
+        "name": "Myeloma",
+        "url": "https://seer.cancer.gov/statfacts/html/mulmy.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "myelodysplastic-syndromes-mds": {
       "topic": "Myelodysplastic Syndromes (MDS)",
@@ -1148,6 +1921,15 @@
         "patient": "https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq",
         "hp": "https://www.cancer.gov/types/myeloproliferative/hp/myeloproliferative-neoplasms-treatment",
         "related": false
+      },
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Myeloproliferative neoplasms are disorders in which the bone marrow produces too many blood cells.",
+        "points": [
+          "The type of disorder depends partly on which cells are affected, such as red cells, white cells or platelets.",
+          "Blood and marrow tests help doctors identify the condition."
+        ]
       }
     },
     "non-hodgkin-lymphoma": {
@@ -1158,10 +1940,22 @@
         "hp": "",
         "related": false
       },
-      "seer": [
-        "Non-Hodgkin Lymphoma",
-        "https://seer.cancer.gov/statfacts/html/nhl.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Non-Hodgkin lymphoma refers to several cancers that develop in immune cells called lymphocytes.",
+        "points": [
+          "Some subtypes grow slowly. Others grow quickly.",
+          "A biopsy helps determine the subtype."
+        ]
+      },
+      "seer": {
+        "name": "Non-Hodgkin Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "non-small-cell-lung-cancer": {
       "topic": "Non-Small Cell Lung Cancer",
@@ -1170,7 +1964,15 @@
         "patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
         "related": false
-      }
+      },
+      "seer": {
+        "name": "Lung and Bronchus Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      },
+      "description": "Non-small cell lung cancer is a group of lung cancers. Two common types are adenocarcinoma and squamous cell carcinoma. The cells of each type look different under a microscope."
     },
     "nut-carcinoma": {
       "topic": "NUT Carcinoma",
@@ -1198,10 +2000,13 @@
         "Ovarian cancer",
         "https://medlineplus.gov/genetics/condition/ovarian-cancer/"
       ],
-      "seer": [
-        "Ovary",
-        "https://seer.cancer.gov/statfacts/html/ovary.html"
-      ]
+      "seer": {
+        "name": "Ovarian Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/ovary.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "pancreatic-cancer": {
       "topic": "Pancreatic Cancer",
@@ -1209,10 +2014,19 @@
         "Pancreatic Cancer",
         "https://medlineplus.gov/pancreaticcancer.html"
       ],
-      "seer": [
-        "Pancreas",
-        "https://seer.cancer.gov/statfacts/html/pancreas.html"
-      ]
+      "nci": {
+        "t": "Pancreatic Cancer Treatment",
+        "patient": "https://www.cancer.gov/types/pancreatic/treatment",
+        "hp": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+        "related": false
+      },
+      "seer": {
+        "name": "Pancreatic Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/pancreas.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "penile-cancer": {
       "topic": "Penile Cancer",
@@ -1221,6 +2035,12 @@
         "patient": "https://www.cancer.gov/types/penile/treatment",
         "hp": "https://www.cancer.gov/types/penile/hp/penile-treatment-pdq",
         "related": false
+      },
+      "description": "Penile cancer begins in tissue of the penis. Most cases start in the flat cells that form the surface of the skin.",
+      "resource": {
+        "title": "NCI Dictionary · penile cancer",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/penile-cancer",
+        "src": "National Cancer Institute"
       }
     },
     "pheochromocytoma-and-paraganglioma-syndromes": {
@@ -1230,7 +2050,8 @@
         "patient": "https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq",
         "hp": "https://www.cancer.gov/types/pheochromocytoma/hp/pheochromocytoma-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Pheochromocytomas and paragangliomas are related tumors. A pheochromocytoma begins inside an adrenal gland. A paraganglioma begins outside the adrenal glands in cells near nerves."
     },
     "prostate-cancer": {
       "topic": "Prostate Cancer",
@@ -1248,10 +2069,13 @@
         "Prostate cancer",
         "https://medlineplus.gov/genetics/condition/prostate-cancer/"
       ],
-      "seer": [
-        "Prostate",
-        "https://seer.cancer.gov/statfacts/html/prost.html"
-      ]
+      "seer": {
+        "name": "Prostate Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/prost.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "rare-childhood-non-hodgkin-lymphomas": {
       "topic": "Rare Childhood Non-Hodgkin Lymphomas",
@@ -1260,7 +2084,8 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Non-Hodgkin lymphomas are cancers of cells in the immune system. Some subtypes are uncommon in children. The exact subtype is determined by examining the affected cells."
     },
     "rectal-cancer": {
       "topic": "Rectal Cancer",
@@ -1269,7 +2094,15 @@
         "patient": "https://www.cancer.gov/types/colorectal/patient/rectal-treatment-pdq",
         "hp": "https://www.cancer.gov/types/colorectal/hp/rectal-treatment-pdq",
         "related": false
-      }
+      },
+      "seer": {
+        "name": "Colorectal Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/colorect.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      },
+      "description": "Rectal cancer begins in the rectum, the last part of the large intestine before the anus. Doctors group cancers of the colon and rectum under the term colorectal cancer."
     },
     "relapsed-childhood-acute-lymphoblastic-leukemia-all": {
       "topic": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
@@ -1278,7 +2111,8 @@
         "patient": "https://www.cancer.gov/types/leukemia/patient/child-all-treatment-pdq",
         "hp": "https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
         "related": true
-      }
+      },
+      "description": "Relapsed childhood ALL means that acute lymphoblastic leukemia has returned after a period of remission. It can return in the bone marrow or in other parts of the body."
     },
     "salivary-gland-cancer": {
       "topic": "Salivary Gland Cancer",
@@ -1331,7 +2165,15 @@
         "patient": "https://www.cancer.gov/types/lung/patient/small-cell-lung-treatment-pdq",
         "hp": "https://www.cancer.gov/types/lung/hp/small-cell-lung-treatment-pdq",
         "related": false
-      }
+      },
+      "seer": {
+        "name": "Lung and Bronchus Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/lungb.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      },
+      "description": "Small cell lung cancer usually grows quickly. Its name refers to the appearance of the cancer cells under a microscope."
     },
     "soft-tissue-sarcoma": {
       "topic": "Soft Tissue Sarcoma",
@@ -1344,7 +2186,14 @@
       "medline": [
         "Soft Tissue Sarcoma",
         "https://medlineplus.gov/softtissuesarcoma.html"
-      ]
+      ],
+      "seer": {
+        "name": "Soft Tissue including Heart Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/soft.html",
+        "broader": true,
+        "ages": "all",
+        "survival": true
+      }
     },
     "stomach-gastric-cancer": {
       "topic": "Stomach (Gastric) Cancer",
@@ -1358,10 +2207,13 @@
         "Stomach Cancer",
         "https://medlineplus.gov/stomachcancer.html"
       ],
-      "seer": [
-        "Stomach",
-        "https://seer.cancer.gov/statfacts/html/stomach.html"
-      ]
+      "seer": {
+        "name": "Stomach Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/stomach.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "systemic-mastocytosis": {
       "topic": "Systemic Mastocytosis",
@@ -1377,6 +2229,19 @@
         "patient": "https://www.cancer.gov/types/lymphoma/patient/adult-nhl-treatment-pdq",
         "hp": "",
         "related": true
+      },
+      "description": "T-cell lymphomas begin in T cells, white blood cells that help coordinate the immune response. Some subtypes grow slowly and others progress quickly.",
+      "resource": {
+        "title": "NCI Dictionary · T-cell lymphoma",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/t-cell-lymphoma",
+        "src": "National Cancer Institute"
+      },
+      "seer": {
+        "name": "Non-Hodgkin Lymphoma",
+        "url": "https://seer.cancer.gov/statfacts/html/nhl.html",
+        "broader": true,
+        "ages": "all",
+        "survival": false
       }
     },
     "testicular-cancer": {
@@ -1391,10 +2256,13 @@
         "Testicular Cancer",
         "https://medlineplus.gov/testicularcancer.html"
       ],
-      "seer": [
-        "Testis",
-        "https://seer.cancer.gov/statfacts/html/testis.html"
-      ]
+      "seer": {
+        "name": "Testicular Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/testis.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "thalassemia": {
       "topic": "Thalassemia",
@@ -1415,10 +2283,22 @@
         "Throat Cancer",
         "https://medlineplus.gov/throatcancer.html"
       ],
-      "seer": [
-        "Larynx",
-        "https://seer.cancer.gov/statfacts/html/laryn.html"
-      ]
+      "guideNotes": {
+        "url": "https://www.cancer.gov/types/head-and-neck/patient/adult/laryngeal-treatment-pdq",
+        "checked": "2026-12-18",
+        "intro": "Laryngeal cancer starts in the voice box, also called the larynx.",
+        "points": [
+          "A persistent change in the voice or a sore throat can occur.",
+          "Doctors examine the throat and neck and may take a tissue sample to check for cancer."
+        ]
+      },
+      "seer": {
+        "name": "Laryngeal Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/laryn.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "thymoma-thymic-malignancies": {
       "topic": "Thymoma/Thymic Malignancies",
@@ -1427,12 +2307,13 @@
         "patient": "https://www.cancer.gov/types/thymus-cancer/thymoma-thymic-carcinoma",
         "hp": "https://www.cancer.gov/types/thymus-cancer/hp/thymoma-treatment-pdq",
         "related": false
-      }
+      },
+      "description": "Thymoma and thymic carcinoma start in the thymus, an organ in the chest that helps immune cells develop. The two cancers can grow and spread differently."
     },
     "thyroid-cancer": {
       "topic": "Thyroid Cancer",
       "nci": {
-        "t": "Treatment | Thyroid Cancer",
+        "t": "Thyroid Cancer Treatment",
         "patient": "https://www.cancer.gov/types/thyroid/treatment",
         "hp": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
         "related": false
@@ -1441,10 +2322,13 @@
         "Thyroid Cancer",
         "https://medlineplus.gov/thyroidcancer.html"
       ],
-      "seer": [
-        "Thyroid",
-        "https://seer.cancer.gov/statfacts/html/thyro.html"
-      ]
+      "seer": {
+        "name": "Thyroid Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/thyro.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "vaginal-cancer": {
       "topic": "Vaginal Cancer",
@@ -1471,13 +2355,22 @@
         "Vulvar Cancer",
         "https://medlineplus.gov/vulvarcancer.html"
       ],
-      "seer": [
-        "Vulva",
-        "https://seer.cancer.gov/statfacts/html/vulva.html"
-      ]
+      "seer": {
+        "name": "Vulvar Cancer",
+        "url": "https://seer.cancer.gov/statfacts/html/vulva.html",
+        "broader": false,
+        "ages": "all",
+        "survival": true
+      }
     },
     "waldenstrom-s-macroglobulinemia": {
-      "topic": "Waldenström's Macroglobulinemia"
+      "topic": "Waldenström's Macroglobulinemia",
+      "description": "Waldenström macroglobulinemia is a slow-growing type of non-Hodgkin lymphoma. Abnormal cells make excess amounts of an antibody called IgM, which can collect in the blood.",
+      "resource": {
+        "title": "Waldenström Macroglobulinemia",
+        "u": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/waldenstrom-macroglobulinemia",
+        "src": "National Cancer Institute"
+      }
     }
   }
 }

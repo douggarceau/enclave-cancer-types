@@ -6,13 +6,19 @@
    "adult"
   ],
   "q": [
-   "Acute Lymphoblastic Leukemia"
+   "Acute Lymphoblastic Leukemia",
+   "acute lymphocytic leukemia",
+   "acute lymphoblastic leukaemia"
   ],
   "ped": false,
   "info": {
    "url": "https://www.cancer.gov/types/leukemia",
    "label": "National Cancer Institute: Leukemia"
-  }
+  },
+  "direct": [
+   "\\bacute[ -](?:lymphoblastic|lymphocytic|lymphoid)[ -]leuk(?:a)?emia\\b",
+   "\\b(?:B|T|Ph|adult|adult-onset|positive|negative)[ +-]+ALL\\b"
+  ]
  },
  {
   "k": "acute-myeloid-leukemia-aml",
@@ -237,13 +243,26 @@
   ],
   "q": [
    "adrenal tumor",
-   "adrenal tumour"
+   "adrenal tumour",
+   "adrenal gland neoplasm",
+   "adrenocortical tumor",
+   "adrenocortical carcinoma"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/adrenocortical",
    "label": "National Cancer Institute: Adrenocortical Carcinoma"
-  }
+  },
+  "direct": [
+   "\\b(?:adrenal(?: gland)?|adrenocortical)[ -](?:tumo[u]?rs?|neoplasms?|mass(?:es)?|carcinomas?|adenomas?|cancers?)\\b"
+  ],
+  "paperYears": 5,
+  "exclude": [
+   "aldosteronism"
+  ],
+  "reject": [
+   "\\baldosteronism\\b"
+  ]
  },
  {
   "k": "childhood-adrenocortical-carcinoma",
@@ -403,13 +422,18 @@
    "pediatric"
   ],
   "q": [
-   "Carney Triad"
+   "Carney Triad",
+   "Carney's triad"
   ],
   "ped": true,
   "info": {
    "url": "https://vsearch.nlm.nih.gov/vivisimo/cgi-bin/query-meta?v%3Aproject=medlineplus&v%3Asources=medlineplus-bundle&query=Childhood%20Carney%20Triad",
    "label": "MedlinePlus: Childhood Carney Triad"
-  }
+  },
+  "direct": [
+   "\\bCarney(?:['’]s)?[ -]triad\\b"
+  ],
+  "paperYears": 25
  },
  {
   "k": "childhood-chondrosarcoma",
@@ -433,13 +457,29 @@
    "pediatric"
   ],
   "q": [
-   "Choroid Plexus Tumor"
+   "Choroid Plexus Tumor",
+   "choroid plexus carcinoma",
+   "choroid plexus papilloma",
+   "choroid plexus tumour",
+   "choroid plexus tumors",
+   "choroid plexus neoplasm"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\bchoroid plexus[ -](?:tumo[u]?rs?|carcinomas?|papillomas?|neoplasms?|cancers?)\\b"
+  ],
+  "paperYears": 5,
+  "exclude": [
+   "head injury",
+   "traumatic brain injury"
+  ],
+  "reject": [
+   "\\b(?:head|traumatic brain)[ -]injur(?:y|ies)\\b"
+  ]
  },
  {
   "k": "childhood-chronic-myeloid-leukemia-cml",
@@ -524,13 +564,22 @@
    "pediatric"
   ],
   "q": [
-   "dysembryoplastic neuroepithelial tumor"
+   "dysembryoplastic neuroepithelial tumor",
+   "dysembryoplastic neuroepithelial tumour",
+   "dysembryoplastic neuroepithelial tumors",
+   "dysembryoplastic neuroepithelial tumours",
+   "DNET"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\bdysembryoplastic[ -]neuroepithelial\\b",
+   "\\bDNETs?\\b"
+  ],
+  "paperYears": 5
  },
  {
   "k": "childhood-ependymoma",
@@ -584,13 +633,18 @@
    "pediatric"
   ],
   "q": [
-   "Ganglioglioma"
+   "Ganglioglioma",
+   "gangliogliomas"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\bgangliogliomas?\\b"
+  ],
+  "paperYears": 5
  },
  {
   "k": "childhood-germ-cell-tumor-of-the-brain",
@@ -666,7 +720,11 @@
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\bgliomatosis cerebri\\b"
+  ],
+  "paperYears": 10
  },
  {
   "k": "childhood-hemophagocytic-lymphohistiocytosis-hlh",
@@ -720,13 +778,29 @@
    "pediatric"
   ],
   "q": [
-   "Hodgkin Lymphoma"
+   "Hodgkin Lymphoma",
+   "Hodgkin disease",
+   "Hodgkin's lymphoma"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/lymphoma",
    "label": "National Cancer Institute: Lymphoma"
-  }
+  },
+  "direct": [
+   "\\bHodgkin(?:['’]?s)?\\b",
+   "\\b(?:cHL|NLPHL)\\b"
+  ],
+  "paperYears": 1,
+  "exclude": [
+   "non-Hodgkin",
+   "nonhodgkin",
+   "NHL"
+  ],
+  "reject": [
+   "\\bnon[\\W_]*hodgkin",
+   "\\bNHL\\b"
+  ]
  },
  {
   "k": "childhood-immune-thrombocytopenia-itp",
@@ -1007,13 +1081,21 @@
    "pediatric"
   ],
   "q": [
-   "Optic Nerve Glioma"
+   "Optic Nerve Glioma",
+   "optic pathway glioma",
+   "optic pathway gliomas",
+   "optic nerve gliomas",
+   "optic glioma"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\boptic[ -](?:(?:pathway|nerve|tract|chiasm|chiasmatic|chiasmal|low.grade)[ -]){0,2}gliomas?\\b"
+  ],
+  "paperYears": 5
  },
  {
   "k": "childhood-osteosarcoma",
@@ -1116,13 +1198,19 @@
    "pediatric"
   ],
   "q": [
-   "Pleomorphic Xanthoastrocytoma"
+   "Pleomorphic Xanthoastrocytoma",
+   "pleomorphic xanthoastrocytomas"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\bpleomorphic[ -]xanthoastrocytomas?\\b",
+   "\\bPXAs?\\b"
+  ],
+  "paperYears": 5
  },
  {
   "k": "childhood-polycythemia",
@@ -1270,13 +1358,22 @@
    "pediatric"
   ],
   "q": [
-   "Tectal Glioma"
+   "Tectal Glioma",
+   "tectal plate glioma",
+   "tectal plate tumor",
+   "tectal tumor",
+   "tectal gliomas",
+   "tectal astrocytoma"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\btectal(?: plate)?[ -](?:gliomas?|tumo[u]?rs?|astrocytomas?)\\b"
+  ],
+  "paperYears": 10
  },
  {
   "k": "childhood-testicular-tumors",
@@ -1303,13 +1400,22 @@
   "q": [
    "thalamic glioma",
    "hypothalamic glioma",
-   "thalamic astrocytoma"
+   "thalamic astrocytoma",
+   "hypothalamic astrocytoma",
+   "thalamic gliomas",
+   "hypothalamic gliomas",
+   "thalamic astrocytomas"
   ],
   "ped": true,
   "info": {
    "url": "https://www.cancer.gov/types/brain",
    "label": "National Cancer Institute: Brain Tumors"
-  }
+  },
+  "direct": [
+   "\\b(?:hypo)?thalam(?:ic|us)\\b.{0,40}\\b(?:astrocytomas?|gliomas?)\\b",
+   "\\b(?:astrocytomas?|gliomas?)\\b.{0,40}\\b(?:hypo)?thalam(?:ic|us)\\b"
+  ],
+  "paperYears": 5
  },
  {
   "k": "childhood-thyroid-carcinoma",
@@ -1547,13 +1653,26 @@
    "adult"
   ],
   "q": [
-   "Gastrointestinal Carcinoid Tumors"
+   "Gastrointestinal Carcinoid Tumors",
+   "gastrointestinal neuroendocrine tumor",
+   "gastrointestinal neuroendocrine tumour",
+   "gastrointestinal neuroendocrine neoplasm",
+   "small intestinal neuroendocrine tumor",
+   "midgut neuroendocrine tumor",
+   "rectal neuroendocrine tumor",
+   "appendiceal neuroendocrine tumor",
+   "gastric neuroendocrine tumor"
   ],
   "ped": false,
   "info": {
    "url": "https://www.cancer.gov/types/gi-neuroendocrine-tumors",
    "label": "National Cancer Institute: Gastrointestinal Neuroendocrine Tumors"
-  }
+  },
+  "direct": [
+   "\\b(?:GI|gastrointestinal|small[ -](?:bowel|intestin\\w*)|midgut|jejunal|ileal|gastric|duodenal|appendiceal|colorectal|rectal|colonic)\\b.{0,42}\\b(?:neuroendocrine|carcinoid|NETs?)\\b",
+   "\\b(?:neuroendocrine|carcinoid)\\b.{0,42}\\b(?:gastrointestinal|rectum|small intestine|midgut|stomach|ileum|appendix)\\b"
+  ],
+  "paperYears": 2
  },
  {
   "k": "gastrointestinal-stromal-tumor-gist",
@@ -1638,13 +1757,28 @@
    "adult"
   ],
   "q": [
-   "Hodgkin Lymphoma"
+   "Hodgkin Lymphoma",
+   "Hodgkin disease",
+   "Hodgkin's lymphoma"
   ],
   "ped": false,
   "info": {
    "url": "https://www.cancer.gov/types/lymphoma",
    "label": "National Cancer Institute: Lymphoma"
-  }
+  },
+  "direct": [
+   "\\bHodgkin(?:['’]?s)?\\b",
+   "\\b(?:cHL|NLPHL)\\b"
+  ],
+  "exclude": [
+   "non-Hodgkin",
+   "nonhodgkin",
+   "NHL"
+  ],
+  "reject": [
+   "\\bnon[\\W_]*hodgkin",
+   "\\bNHL\\b"
+  ]
  },
  {
   "k": "intrahepatic-cholangiocarcinoma-icc",
@@ -2113,13 +2247,30 @@
    "adult"
   ],
   "q": [
-   "Small Cell Lung Cancer"
+   "Small Cell Lung Cancer",
+   "small cell lung carcinoma",
+   "SCLC"
   ],
   "ped": false,
   "info": {
    "url": "https://www.cancer.gov/types/lung",
    "label": "National Cancer Institute: Lung Cancer"
-  }
+  },
+  "direct": [
+   "\\bsmall[\\s-]+cell[\\s-]+lung\\b",
+   "\\bSCLC\\b",
+   "\\bpulmonary small[\\s-]+cell\\b"
+  ],
+  "exclude": [
+   "non-small cell",
+   "nonsmall cell",
+   "NSCLC"
+  ],
+  "reject": [
+   "\\bnon[\\W_]*small[\\W_]*cell",
+   "\\bNSCLC",
+   "\\bnon[\\W_]*SCLC\\b"
+  ]
  },
  {
   "k": "soft-tissue-sarcoma",

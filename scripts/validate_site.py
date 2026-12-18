@@ -35,14 +35,16 @@ def validate():
             check(urlsplit(link['patient']).hostname=='www.cancer.gov','Wrong PDQ host')
             check('hairy-cell' not in link['patient'] or 'hairy-cell' in k,'Hairy cell subtype mismatch')
     check(set(read('feeds/_patient_index.json')['items'])==keys,'Incomplete summaries')
+    check('surv' not in seer.get('acute-lymphoblastic-leukemia-all',{}),'All-age survival shown for adult-only ALL')
     counts=Counter(diagnoses=len(keys), nciTopics=len(pdq), seerCohorts=len(seer))
     home=(ROOT/'index.html').read_text(encoding='utf8')
+    check('class="home-views"' not in home and 'alt="Homepage views"' not in home,'Homepage counter exposed')
     sm={x.text for x in ET.parse(ROOT/'sitemap.xml').iter() if x.tag.endswith('}loc')}
     for t in types:
         k=t['k']
         ped='pediatric' in t['a'] and 'adult' not in t['a']
         check(not ped or t['ped'], 'Missing pediatric query for '+k)
-        path='type.html?t='+k
+        path='diagnosis-'+k+'.html'
         check('href="'+path+'"' in home and u.SITE+path in sm, 'Missing directory link '+k)
         for f in ('funded','experts'):
             check(read(f'feeds/{f}/{k}.json')['type']==t['n'],f+' wrong topic '+k)
@@ -53,6 +55,7 @@ def validate():
         dates=[i['date'] for i in items]
         check(dates==sorted(dates,reverse=True), 'Order '+k)
         for item in items:
+            check(u.feed_item_allowed(t,item), 'Excluded diagnosis or age pairing '+k+' '+item['id'])
             kind=item['kind']
             ident=item['id'].split(':',1)[1]
             link=('https://pubmed.ncbi.nlm.nih.gov/'+ident+'/' if kind=='paper' else 'https://clinicaltrials.gov/study/'+ident)

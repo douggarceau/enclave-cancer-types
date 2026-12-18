@@ -1,7 +1,7 @@
 """Daily feed update for Enclave cancer types.
 
 For each cancer type in data/types.json this collects:
-  - research papers added to PubMed in the last 30 days (NCBI E-utilities)
+  - PubMed papers from the last 30 days, with longer windows for sparse diagnoses
   - clinical trials updated most recently (ClinicalTrials.gov API v2)
 and merges them into feeds/<slug>.json, newest first, keeping the latest 80 items.
 Every item is a real record with its own title, date and source link.
@@ -73,22 +73,110 @@ def child_age_evidence(nct, title, eligibility):
     return lo is not None and hi is not None and lo <= hi and lo < 18
 
 
-def papers(t):
-    term = "(" + " OR ".join(f'"{p}"[tiab]' for p in t["q"]) + ")"
+def adult_only(t):
+    return "adult" in t.get("a", ()) and "pediatric" not in t["a"]
+
+
+def child_only_title(title):
+    """Screen child-focused titles even for trials enrolling adult caregivers."""
+    import re
+    child = r"\b(?:child(?:ren|hood)?|pa?ediatric\w*|adolescen\w*|infan\w*|newborns?|neonat\w*|minors?|boys?|girls?|juvenile|teens?|youths?)\b"
+    return bool(re.search(child, title, re.I) and not re.search(r"\b(?:adults?|elderly|geriatric)\b", title, re.I))
+
+
+def adult_age_evidence(eligibility):
+    if not {"ADULT", "OLDER_ADULT"}.intersection(eligibility.get("stdAges") or []):
+        return False
+    lo = trial_years(eligibility.get("minimumAge") or "0 Years")
+    hi = trial_years(eligibility.get("maximumAge")) if eligibility.get("maximumAge") else float("inf")
+    return lo is not None and hi is not None and lo <= hi and hi >= 18
+
+
+def _topic_pattern(t, key, value):
+    import re
+    normalized = re.sub(r"[‐‑‒–—−]", "-", value)
+    return any(re.search(pattern, normalized, re.I) for pattern in t.get(key, ()))
+
+
+def feed_item_allowed(t, item):
+    """Apply the same diagnosis and age rules to fresh, retained and fallback data."""
+    title = item.get("title") or ""
+    trial = item.get("kind") == "trial"
+    condition = item.get("matchedCondition", "") if trial else ""
+    if not title or _topic_pattern(t, "reject", title) or _topic_pattern(t, "reject", condition):
+        return False
+    if t.get("direct") and not (_topic_pattern(t, "direct", title) or
+                                (condition and condition in item.get("meta", "") and
+                                 _topic_pattern(t, "direct", condition))):
+        return False
+    if adult_only(t) and child_only_title(title):
+        return False
+    if pediatric_topic(t) and adult_title(title):
+        return False
+    if not trial:
+        return item.get("kind") == "paper" and (not pediatric_topic(t) or item.get("pediatricQuery") is True)
+    eligibility = {"stdAges": item.get("ageGroups"), "minimumAge": item.get("minAge"),
+                   "maximumAge": item.get("maxAge")}
+    if adult_only(t):
+        return adult_age_evidence(eligibility)
     if pediatric_topic(t):
-        term += " AND " + PED
-    s = get(EUTILS + "esearch.fcgi", {"db": "pubmed", "term": term, "datetype": "edat", "reldate": 30,
-                                      "sort": "pub_date", "retmax": 15, "retmode": "json", **NCBI}, pubmed=True)
-    ids = s.get("esearchresult", {}).get("idlist", [])
+        return child_age_evidence(item["id"].split(":")[-1], title, eligibility)
+    return True
+
+
+def purge_ineligible():
+    """Remove old mismatches without changing their feed's upstream check date."""
+    removed = {}
+    for t in TYPES:
+        path = os.path.join(FEEDS, t["k"] + ".json")
+        if not os.path.isfile(path):
+            continue
+        with open(path, encoding="utf-8") as stream:
+            data = json.load(stream)
+        items = [i for i in data["items"] if feed_item_allowed(t, i)]
+        if len(items) != len(data["items"]):
+            removed[t["k"]] = len(data["items"]) - len(items)
+            data["items"] = items
+            with open(path, "w", encoding="utf-8") as stream:
+                json.dump(data, stream, ensure_ascii=False, indent=0)
+    return removed
+
+
+def _query_terms(t, registry=False):
+    # PubMed NOT is a set difference. ClinicalTrials.gov uses AND NOT.
+    def terms(phrases):
+        tag = "" if registry else "[tiab]"
+        return "(" + " OR ".join(f'"{p}"{tag}' for p in phrases) + ")"
+    term = terms(t["q"])
+    if t.get("exclude"):
+        term += (" AND NOT " if registry else " NOT ") + terms(t["exclude"])
+    if not registry:
+        if pediatric_topic(t):
+            term += " AND (" + PED + " OR child[mh] OR adolescent[mh] OR infant[mh] OR boy[tiab] OR girl[tiab])"
+        elif adult_only(t):
+            term += " NOT ((" + PED + " OR child[mh] OR adolescent[mh] OR infant[mh]) NOT (adult*[tiab] OR adult[mh]))"
+    return term
+
+
+def papers(t):
+    term = _query_terms(t)
+    days = t["paperYears"] * 365 if t.get("paperYears") else 30
+    s = get(EUTILS + "esearch.fcgi", {"db": "pubmed", "term": term, "datetype": "edat", "reldate": days,
+                                      "sort": "pub_date", "retmax": 45 if t.get("direct") else 15, "retmode": "json", **NCBI}, pubmed=True)
+    ids = s.get("esearchresult", {}).get("idlist")
+    if not isinstance(ids, list):
+        raise ValueError("Invalid PubMed search result for " + t.get("k", "unknown"))
     if not ids:
         return []
     r = get(EUTILS + "esummary.fcgi", {"db": "pubmed", "id": ",".join(ids), "retmode": "json", **NCBI}, pubmed=True).get("result", {})
+    if not any((r.get(i) or {}).get("title") for i in ids):
+        raise ValueError("No PubMed summaries returned for " + t.get("k", "unknown"))
     out = []
     for i in ids:
         d = r.get(i)
         if not d or not d.get("title"):
             continue
-        if pediatric_topic(t) and adult_title(d["title"]):
+        if not feed_item_allowed(t, {"kind": "paper", "title": d["title"], "pediatricQuery": pediatric_topic(t)}):
             continue
         added = next((h["date"][:10].replace("/", "-") for h in d.get("history", []) if h.get("pubstatus") == "entrez"), None)
         if not added:
@@ -100,18 +188,35 @@ def papers(t):
                 "i": d.get("issue", ""), "p": d.get("pages", ""), "doi": doi, "pmid": i}
         out.append({"id": "pmid:" + i, "kind": "paper", "title": d["title"].strip(), "url": f"https://pubmed.ncbi.nlm.nih.gov/{i}/",
                     "date": added, "pediatricQuery": pediatric_topic(t), "meta": (journal[:1].upper() + journal[1:]) + (" · " + d["pubdate"] if d.get("pubdate") else ""), "c": cite, "x": _pinfo(d)})
-    return out
+    return out[:15]
 
 
 OPEN = {"RECRUITING"}
+_adult_filter_supported = True
 
 
 def _trial_query(t, extra, size, with_loc):
+    global _adult_filter_supported
     fields = "NCTId,BriefTitle,OverallStatus,LastUpdatePostDate,StudyFirstPostDate,StdAge,MinimumAge,MaximumAge" + (",LocationCountry,LocationState,LocationStatus" if with_loc else "")
-    params = {"query.cond": " OR ".join(f'"{p}"' for p in t["q"]), "sort": "LastUpdatePostDate:desc", "pageSize": size, "fields": fields, **extra}
+    if t.get("direct"):
+        fields += ",Condition"
+    params = {"query.cond": _query_terms(t, registry=True), "sort": "LastUpdatePostDate:desc", "pageSize": size, "fields": fields, **extra}
     if pediatric_topic(t):
         params["aggFilters"] = "ages:child"
-    return get("https://clinicaltrials.gov/api/v2/studies", params).get("studies", [])
+    elif adult_only(t) and _adult_filter_supported:
+        params["aggFilters"] = "ages:adult older"
+    endpoint = "https://clinicaltrials.gov/api/v2/studies"
+    try:
+        reply = get(endpoint, params)
+    except urllib.error.HTTPError as exc:
+        # Explicit adult-eligibility checks below still apply if coarse filtering fails.
+        if exc.code != 400 or not adult_only(t) or "aggFilters" not in params:
+            raise
+        reply = get(endpoint, {k: v for k, v in params.items() if k != "aggFilters"})
+        _adult_filter_supported = False
+    if not isinstance(reply.get("studies"), list):
+        raise ValueError("Invalid trial response for " + t.get("k", "unknown"))
+    return reply["studies"]
 
 
 def trials(t):
@@ -134,8 +239,10 @@ def trials(t):
         if not (nct and title and upd) or nct in seen:
             continue
         age = p.get("eligibilityModule") or {}
-        if pediatric_topic(t) and not child_age_evidence(nct, title, age):
+        conditions = (p.get("conditionsModule") or {}).get("conditions") or []
+        if any(_topic_pattern(t, "reject", c) for c in conditions):
             continue
+        condition = next((c for c in conditions if _topic_pattern(t, "direct", c)), "")
         seen.add(nct)
         st = sm.get("overallStatus", "")
         locs = []
@@ -152,10 +259,15 @@ def trials(t):
         if st == "RECRUITING":
             status = "Study recruiting" + ("" if locs else " · No recruiting location confirmed")
 
-        out.append({"id": "nct:" + nct, "kind": "trial", "title": title.strip(), "url": f"https://clinicaltrials.gov/study/{nct}",
+        item = {"id": "nct:" + nct, "kind": "trial", "title": title.strip(), "url": f"https://clinicaltrials.gov/study/{nct}",
                     "date": upd, "label": label, "st": st, "loc": locs[:150],
                     "ageGroups": age.get("stdAges", []), "minAge": lo, "maxAge": hi,
-                    "meta": nct + " · " + status + " · Age range: " + bounds})
+                    "meta": nct + " · " + status + " · Age range: " + bounds}
+        if condition and not _topic_pattern(t, "direct", title):
+            item["matchedCondition"] = condition
+            item["meta"] += " · Registered condition: " + condition
+        if feed_item_allowed(t, item):
+            out.append(item)
     return out
 
 
@@ -318,7 +430,7 @@ def build_rss():
             continue
         items = json.load(open(path, encoding="utf-8")).get("items", [])[:30]
         open(os.path.join(d, t["k"] + ".xml"), "w", encoding="utf-8").write(
-            _rss("Enclave: " + t["n"], SITE + "type.html?t=" + t["k"], "New research papers and clinical trial updates for " + t["n"] + ", checked daily.", items))
+            _rss("Enclave: " + t["n"], SITE + "diagnosis-" + t["k"] + ".html", "New research papers and clinical trial updates for " + t["n"] + ", checked daily.", items))
         n += 1
     pp = os.path.join(FEEDS, "_pediatric.json")
     if os.path.exists(pp):
@@ -480,11 +592,28 @@ def _pdq_points(url):
     heads = [(m.start(), re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()) for m in re.finditer(r"<h2[^>]*>(.*?)</h2>", page, re.S | re.I)]
     secs = []
     for m in re.finditer(r">\s*Key Points\s*<", page):
-        chunk = page[m.end():m.end() + 12000]
-        u = re.search(r"<ul[^>]*>(.*?)</ul>", chunk, re.S | re.I)
-        if not u:
-            continue
-        pts = [re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", li))).strip() for li in re.findall(r"<li[^>]*>(.*?)</li>", u.group(1), re.S | re.I)]
+        # Keep findings attached to their own heading. A nested list in a key
+        # point contains example subtypes, not a continuation of the sentence.
+        chunk = re.split(r"<h[12]\b", page[m.end():m.end() + 24000], maxsplit=1, flags=re.I)[0]
+        pts = []
+        depth, start = 0, None
+        for tag in re.finditer(r"<(/?)(ul|li)\b[^>]*>", chunk, re.I):
+            closing, name = tag.group(1), tag.group(2).lower()
+            if name == "ul":
+                if not closing and depth == 1 and start is not None:
+                    # Capture the parent text before entering a nested list.
+                    pts.append(chunk[start:tag.start()])
+                    start = None
+                depth += -1 if closing else 1
+                if depth <= 0:
+                    break
+            elif depth == 1:
+                if not closing:
+                    start = tag.end()
+                elif start is not None:
+                    pts.append(chunk[start:tag.start()])
+                    start = None
+        pts = [re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", li))).strip() for li in pts]
         pts = [x for x in pts if 8 < len(x) < 400]
         h = next((t for pos, t in reversed(heads) if pos < m.start()), "")
         if pts:
@@ -537,35 +666,49 @@ def build_patient(budget=1500):
         saved = patient.sanitize(t, old)
         if saved != old:
             patient.save(path, saved)
-        if saved["fetched"] and _age_days(saved["fetched"]) < 30:
+        r = patient.rule(t)
+        nci = r.get("nci", {})
+        direct = nci and not nci["related"] and nci["patient"].endswith("-pdq")
+        # A fresh MedlinePlus record does not mean we fetched a newly assigned PDQ.
+        refresh_guide = direct and (not saved.get("pdq") or _age_days(saved.get("guideChecked", "")) >= 30)
+        refresh_text = not saved["fetched"] or _age_days(saved["fetched"]) >= 30
+        if not refresh_text and not refresh_guide:
             continue
         if time.monotonic() - t0 > budget:
             failures.append("patient refresh exceeded budget")
             break
-        r = patient.rule(t)
         rec = saved.copy()
         try:
-            if r.get("medline"):
+            if refresh_text and r.get("medline"):
                 title = r["medline"][0]
                 time.sleep(0.8)
                 m = _mlp_search(title, lambda name, summary, attrs: name == title)
                 if not patient.permitted(m, r["medline"]):
                     raise ValueError("MedlinePlus source changed")
                 rec["mlp"] = m
-            if r.get("genetics"):
+            if refresh_text and r.get("genetics"):
                 gen = _genetics(t)
                 if not patient.permitted(gen, r["genetics"]):
                     raise ValueError("Genetics source changed")
                 rec["gen"] = gen
-            nci = r.get("nci")
-            if nci and not nci["related"] and nci["patient"].endswith("-pdq"):
+            if refresh_guide:
                 time.sleep(0.35)
-                points = _pdq_points(nci["patient"])
-                if points:
-                    rec["pdq"] = {"t": nci["t"], "url": nci["patient"], "secs": points}
-                else:
-                    rec.pop("pdq", None)
-            rec["fetched"] = _now()
+                try:
+                    points = _pdq_points(nci["patient"])
+                    if points:
+                        rec["pdq"] = {"t": nci["t"], "url": nci["patient"], "secs": points}
+                    elif r.get("guideNotes"):
+                        # Updated NCI Q&A pages have no list. Use the exact mapped overview.
+                        rec.pop("pdq", None)
+                    else:
+                        raise ValueError("NCI guide format changed")
+                    rec.update(guideChecked=_now(), guideURL=nci["patient"])
+                except Exception as e:
+                    if not saved.get("pdq"):
+                        raise
+                    print("Retaining dated NCI guide for", k, str(e), file=sys.stderr)
+            if refresh_text:
+                rec["fetched"] = _now()
             patient.save(path, patient.sanitize(t, rec))
             done += 1
         except Exception as e:
@@ -964,53 +1107,73 @@ def build_paperinfo(budget=900):
 
 
 # ---------- key numbers from NCI's SEER Cancer Stat Facts ----------
-def _seer_page(url):
+SEER_VERSION = 5
+
+
+def _seer_page(url, cohort_name):
+    """Reject redirects, mismatched headings, undated rates and stage-only survival."""
     import re, html as H
-    txt = H.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", _clinical_page(url), flags=re.S | re.I)))
-    txt = re.sub(r"\s+", " ", txt.replace("\xa0", " "))
+    page = _clinical_page(url)
+    def plain(fragment):
+        text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", fragment, flags=re.S | re.I)
+        return " ".join(H.unescape(re.sub(r"<[^>]+>", " ", text)).split())
+    def normalized(name):
+        return re.sub(r"[^a-z0-9]", "", name.lower()).removeprefix("cancerstatfacts")
+    heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", page, flags=re.I | re.S)
+    if not heading or normalized(plain(heading[1])) != normalized(cohort_name):
+        raise ValueError("SEER source heading changed at " + url)
+    txt = plain(page)
     f = {}
-    m = re.search(r"Estimated New Cases in (\d{4})\s*([\d,]{2,})", txt)
-    if m:
-        f["new"] = [m.group(1), m.group(2)]
+    for field, label in (("new", "New Cases"), ("deaths", "Deaths")):
+        m = re.search(r"Estimated " + label + r" in (\d{4})\s*([\d,]{2,})", txt)
+        if m:
+            f[field] = list(m.groups())
     m = re.search(r"% of All New Cancer Cases\s*([\d.]+%)", txt)
     if m:
-        f["pnew"] = m.group(1)
-    m = re.search(r"Estimated Deaths in (\d{4})\s*([\d,]{2,})", txt)
+        f["pnew"] = m[1]
+    m = re.search(r"5-Year Relative Survival\s*([\d.]+%)\s*(\d{4}\s*[–-]\s*\d{4})", txt)
     if m:
-        f["deaths"] = [m.group(1), m.group(2)]
-    m = re.search(r"5-Year Relative Survival\s*([\d.]+%)\s*(\d{4}\s*[–-]\s*\d{4})?", txt)
+        f["surv"] = [m[1], m[2].replace(" ", "")]
+    m = re.search(r"\b(\d{1,2})\s*Median Age\s*At Diagnosis", txt, re.I) or re.search(r"Median Age\s*At Diagnosis\s*(\d{1,2})\b(?!\s*\d)(?!\s*[–-])", txt, re.I)
     if m:
-        f["surv"] = [m.group(1), (m.group(2) or "").replace(" ", "")]
-    m = re.search(r"\b(\d{2})\s*Median Age\s*At Diagnosis", txt, re.I) or re.search(r"Median Age\s*At Diagnosis\s*(\d{2})\b(?!\s*\d)(?!\s*[–-])", txt, re.I)
-    if m:
-        f["median"] = m.group(1)
-    m = re.search(r"The rate of new cases of [^.]{3,80}? was ([\d.]+) per 100,000 ([a-z ]{3,20}?) per year", txt)
-    if m:
-        f["rate"] = [m.group(1), m.group(2).strip()]
+        f["median"] = m[1]
+    m = re.search(r"The rate of new cases of [^.]{3,130}? was ([\d.]+) per 100,000 (children|men and women|men|women) per year based on (\d{4}\s*[–-]\s*\d{4}) cases", txt)
+    if not m:
+        raise ValueError("SEER missing dated incidence rate at " + url)
+    f["rate"] = [m[1], m[2], m[3].replace(" ", "")]
     m = re.search(r"is most frequently diagnosed among ([^.]{5,80})\.", txt)
     if m:
-        f["common"] = m.group(1).strip()
+        f["common"] = m[1].strip()
     return f
 
 
 def build_seer():
-    # Publish numeric statistics only for approved, named cohorts.
-    sp = patient.Path(FEEDS) / "_seer.json"
-    old = json.loads(sp.read_text(encoding="utf-8")) if sp.exists() else {}
-    out = patient.seer_current(TYPES, old.get("types", {}))
-    if old.get("v") == PATIENT_VER and old.get("fetched") and _age_days(old["fetched"]) < 30 and old.get("types") == out:
-        return len(out)
+    # The same SEER population can supply several explicitly named broader groups.
+    path = patient.Path(FEEDS) / "_seer.json"
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    current = patient.seer_current(TYPES, old.get("types", {}))
+    keys = {t["k"] for t in TYPES if patient.rule(t).get("seer")}
+    if (old.get("v") == SEER_VERSION and 0 <= _age_days(old.get("fetched", "")) < 30
+            and old.get("types") == current and set(current) == keys):
+        return len(current)
+    pages, out = {}, {}
     for t in TYPES:
-        pair = patient.rule(t).get("seer")
-        if not pair:
+        cohort = patient.rule(t).get("seer")
+        if not cohort:
             continue
-        name, url = pair
-        values = _seer_page(url)
-        if not values:
-            raise RuntimeError("SEER data unavailable for " + t["k"])
-        out[t["k"]] = dict(values, name=name, url=url, broader=False)
-        time.sleep(0.5)
-    patient.save(sp, {"fetched": _now(), "v": PATIENT_VER, "source": "NCI SEER Cancer Stat Facts", "types": out})
+        source = (cohort["url"], cohort["name"])
+        if source not in pages:
+            pages[source] = _seer_page(*source)
+            time.sleep(0.5)
+        values = pages[source].copy()
+        if cohort["ages"] == "0–19":
+            values = {"rate": values["rate"]}
+        if not cohort["survival"]:
+            values.pop("surv", None)
+        out[t["k"]] = {**cohort, **values}
+    if set(out) != keys or patient.seer_current(TYPES, out) != out:
+        raise ValueError("SEER cohort or data mismatch")
+    patient.save(path, {"fetched": _now(), "v": SEER_VERSION, "source": "NCI SEER Cancer Stat Facts", "types": out})
     return len(out)
 
 
@@ -1243,6 +1406,9 @@ def run_steps(only=None):
 
 
 def main():
+    removed = purge_ineligible()
+    if removed:
+        print("Removed outdated diagnosis/age matches:", removed)
     ok = fail = 0
     retained = []
     for t in TYPES:
@@ -1260,10 +1426,10 @@ def main():
             continue
         # A stale trial can retain an outdated age range or recruitment status forever.
         # Publish only this run's trials. Retain papers screened by the current query.
-        merged = {i["id"]: i for i in old if i.get("kind") == "paper" and
-                  (not pediatric_topic(t) or (i.get("pediatricQuery") and not adult_title(i["title"])))}
+        merged = {i["id"]: i for i in old if i.get("kind") == "paper" and feed_item_allowed(t, i)}
         for i in new:
-            merged[i["id"]] = i  # newer record replaces older copy (e.g. a trial's latest update date)
+            if feed_item_allowed(t, i):
+                merged[i["id"]] = i  # newer record replaces older copy (e.g. a trial's latest update date)
         items = sorted(merged.values(), key=lambda i: (i["date"], i["id"]), reverse=True)[:KEEP]
         json.dump({"name": t["n"], "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "items": items},
                   open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -1274,8 +1440,11 @@ def main():
     results = run_steps()
     if __package__:
         from .validate_site import run_checks
+        from . import static_pages
     else:
         from validate_site import run_checks
+        import static_pages
+    results["diagnosis_pages"] = {"result": static_pages.build(), "completed": _now()}
     checks = run_checks()
     # Missing individual lookups retain their prior files and original dates.
     # Publish an explicit failure count only after the combined tree validates.

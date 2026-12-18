@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", "data/**", ".github/workflows/update-feeds.yml"]
+    paths: ["scripts/**", "!scripts/lastmod.json", "data/**", "type.html", ".github/workflows/update-feeds.yml"]
 permissions:
   contents: write
 concurrency:
@@ -25,5 +25,5 @@ jobs:
         run: |
           git config user.name "enclave-feeds"
           git config user.email "publisher@islandnewsmedia.com"
-          git add feeds
+          git add feeds sitemap.xml scripts/lastmod.json diagnosis-*.html diagnosis-pages.js diagnosis-pages.css
           git diff --cached --quiet || (git commit -m "Daily feed update $(date -u +%F)" && git pull --rebase && git push)

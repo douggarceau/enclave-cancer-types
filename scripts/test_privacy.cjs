@@ -23,7 +23,9 @@ async function life(event){let wait;handlers[event]({waitUntil(p){wait=p}});awai
  for(let i=0;i<103;i++)await request("/feeds/item-"+i+".json");
  let entries=[...opened.values()].flatMap(v=>[...v.values.keys()]);
  assert(!entries.some(k=>k.includes("?")));assert(entries.filter(k=>k.startsWith("/feeds/")).length===96);
+ assert((await request("/diagnosis-small-cell-lung-cancer.html")).ok);
  state.online=false;
+ assert((await request("/diagnosis-small-cell-lung-cancer.html#patient")).ok);
  for (let u of ["/","/index.html?q=foo","/type.html?t=dummy"]){let res=await request(u);assert(res.ok);let s=await res.text();assert(s.includes("enclaveStatus"));assert(!s.includes("foo"));}
  assert((await request("/feeds/item-100.json")).ok);
  assert(notices.at(-1).at>0);assert(!(await request("/feeds/missing.json")).ok);

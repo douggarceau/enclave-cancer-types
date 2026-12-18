@@ -9,6 +9,7 @@
 <link rel="apple-touch-icon" href="img/app-icon-192.png">
 <link rel="icon" type="image/png" href="img/app-icon-192.png">
 <meta name="apple-mobile-web-app-title" content="Enclave">
+<!-- diagnosis-metadata -->
 <title>Cancer type updates | Enclave</title>
 <meta name="description" content="Explore patient resources, research papers, clinical trial records and official sources for a cancer or blood disorder.">
 <meta property="og:title" content="Cancer type updates | Enclave">
@@ -24,7 +25,18 @@
  if(!Object.hasOwn(names,k)){
   const tag=document.createElement("meta");tag.name="robots";tag.content="noindex";document.head.appendChild(tag);return;
  }
- const url="https://enclavecancer.com/type.html?t="+encodeURIComponent(k);
+ // Preserve old bookmarks and fragments. Future copies use the static URL.
+ const file="diagnosis-"+encodeURIComponent(k)+".html";
+ const url="https://enclavecancer.com/"+file;
+ document.documentElement.dataset.diagnosis=k;
+ if (!/translate\.goog$/.test(location.hostname)) {
+   try {
+     const current=new URL(location.href);
+     current.pathname=current.pathname.replace(/type\.html$/,file);
+     current.searchParams.delete("t");
+     history.replaceState(history.state,"",current.href);
+   } catch (_) {} // Restrictive browsers can still render the original link.
+ }
  const title=names[k]+" | Enclave";
  const description="Find "+names[k]+" resources, published research, trial records and links to original sources.";
  document.title=title;
@@ -36,6 +48,7 @@
  const ld=document.createElement("script");ld.type="application/ld+json";ld.textContent=JSON.stringify({"@context":"https://schema.org","@type":"WebPage",name:title,url,description,inLanguage:"en"});document.head.appendChild(ld);
 })();
 </script>
+<!-- /diagnosis-metadata -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-sans-3@5.3.1/600.css">
 <style>
@@ -355,13 +368,13 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <link rel="stylesheet" href="navigation.css">
 <main class="wrap" id="main" tabindex="-1">
 <div class="crumb"><a href="index.html#types">Cancer Types A to Z</a><div class="share"><div class="pwrap"><button type="button" id="langBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.6 15.6 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4.1c.8 1.2 1.5 2.5 1.9 3.9h-3.8c.4-1.4 1.1-2.7 1.9-3.9zM4.3 14a8.2 8.2 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4H4.3zm.8 2h2.9c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6C8.8 5.5 8.4 6.7 8 8zm4 11.9c-.8-1.2-1.5-2.5-1.9-3.9h3.8c-.4 1.4-1.1 2.7-1.9 3.9zM14.3 14H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6c.6-1.1 1.1-2.3 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zM16.3 14a16.5 16.5 0 0 0 0-4h3.4a8.2 8.2 0 0 1 0 4h-3.4z"/></svg><span>Language</span></button><div class="pmenu lmenu" id="langMenu" translate="no" hidden><p>Pages are translated automatically by Google Translate. Translations are not checked by a medical professional.</p><div id="langLinks"></div></div></div><button type="button" id="listenBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3V9zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg><span id="listenLabel">Listen</span></button><button type="button" id="sizeBtn" title="Press once to enlarge the text, twice to enlarge it more, three times for normal size"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4h2l6 16h-2.2l-1.5-4H6.7l-1.5 4H3L9 4zm-1.6 10h5.2L10 7.1 7.4 14zM19 3h2v2h2v2h-2v2h-2V7h-2V5h2V3z"/></svg><span id="sizeLabel">Enlarge text</span></button><button type="button" id="hcBtn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2v16a8 8 0 0 1 0-16z"/></svg><span id="hcLabel">High contrast</span></button><button type="button" id="dkBtn" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14.5 2.5A9.5 9.5 0 1 0 21.5 15a7.5 7.5 0 0 1-7-12.5z"/></svg><span id="dkLabel">Night mode</span></button><div class="pwrap"><button type="button" id="printBtn" aria-haspopup="true" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h12v6H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 8v3h8v-3H8zm10-5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>Print</button>
-<div class="pmenu" id="printMenu" hidden><button type="button" id="printNow">Print this page</button><button type="button" id="savePdf">Save as PDF</button><p id="printNote">The PDF lists the cancer types shown on this page. Print it from your PDF viewer.</p><p id="pdfStatus" aria-live="polite"></p></div></div><a href="mailto:?subject=Enclave%3A%20Cancer%20type%20updates"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Email</a></div></div>
+<div class="pmenu" id="printMenu" hidden><button type="button" id="printNow">Print this page</button><button type="button" id="savePdf">Save as PDF</button><p id="printNote">The PDF lists the cancer types shown on this page. Print it from your PDF viewer.</p><p id="pdfStatus" aria-live="polite"></p></div></div><a id="emailDiagnosis" href="mailto:?subject=Enclave%3A%20Cancer%20type%20updates"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v14H3V5zm2 2v.6l7 4.6 7-4.6V7H5zm14 3-7 4.6L5 10v7h14v-7z"/></svg>Email</a></div></div>
 <div class="hero"><img src="img/banner-types.jpg" alt="Two scientists working at laboratory benches" width="1536" height="604"><div class="tbox"><h1 id="pageh1">Cancer type</h1><div class="stripe"><i class="o"></i><i class="b"></i></div></div></div>
 <p class="tages" id="tages"></p>
 <div class="acts" id="tacts"><button type="button" id="followBtn" aria-pressed="false">Follow this cancer type</button></div>
 <a class="pbtn" id="info" href="index.html#types">Cancer type information</a>
 <nav class="jump" id="jump" aria-label="On this page"><span>On this page:</span><a href="#keynums">Key Numbers</a><a href="#patient">Plain-Language Summary</a><a href="#questions">Questions for Your Doctor</a><a href="#lh">Latest Research and Trials</a><a href="#expbox">Expert Finder</a><a href="#pro">For Doctors and Clinicians</a></nav>
-<section class="box" id="keynums" aria-labelledby="knh" hidden><h2 class="sec" id="knh">Key Numbers</h2><div class="kn" id="knlist"></div><p class="src" id="knsrc"></p></section>
+<section class="box" id="keynums" aria-labelledby="knh" hidden><h2 class="sec" id="knh">Key Numbers</h2><p><strong id="knscope"></strong></p><p id="knnote" hidden></p><div class="kn" id="knlist"></div><p class="src" id="knsrc"></p></section>
 <section class="box" id="patient" aria-labelledby="ph"><h2 class="sec" id="ph">For Patients: Plain-Language Summary</h2>
 <div id="pdef"></div><div id="psum"><p>Loading the plain-language summary…</p></div>
 <div id="pkp"></div><div id="pgen"></div>
@@ -659,7 +672,7 @@ if(gl)fetch("feeds/_grants.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promi
 }).catch(()=>{});
 const t5=document.getElementById("t5list");
 if(t5)fetch("feeds/_top5.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(f=>{const it=f.items||[];if(!it.length)return;
-  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="type.html?t='+encodeURIComponent(x.type.k)+'">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
+  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="diagnosis-'+encodeURIComponent(x.type.k)+'.html">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
   document.getElementById("top5").hidden=false;}).catch(()=>{});
 if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
   const n=cs.filter(c=>c.start&&c.end>=today).sort((a,b)=>a.start<b.start?-1:1)[0];
@@ -828,7 +841,7 @@ function rssItem(path,label){const u=new URL(path,"https://enclavecancer.com/").
 document.addEventListener("click",async e=>{const b=e.target.closest("[data-copyurl]");if(!b)return;const ok=await copyText(b.dataset.copyurl);b.textContent=ok?"Copied":"Copy failed";say(ok?"Feed address copied.":"The address could not be copied.");});
 
 const AGES={adult:"Adult",older_adult:"Older adult",pediatric:"Pediatric",young_adult:"Young adult"};
-const k=new URLSearchParams(location.search).get("t")||"";
+const k=document.documentElement.dataset.diagnosis||new URLSearchParams(location.search).get("t")||"";
 let T=null,items=[],shown=15,SEEN=null;
 const pOK=i=>{const tj=$("ftop").checked,ff=$("ffree").checked,np=$("fnopre").checked;return (!(tj||ff)||i.kind==="paper")&&(i.kind!=="paper"||((!tj||isTop(i))&&(!ff||freeUrl(i))&&(!np||!isPre(i))));};
 function list(){const kind=$("fkind").value,op=$("fopen").checked,co=$("fcountry").value,st=$("fstate").value;
@@ -853,6 +866,9 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
   T=types.find(t=>t.k===k);
   if(!T){$("pageh1").textContent="Cancer type not found";$("feed").innerHTML='<p class="empty">Choose a cancer type from the <a href="index.html#types">A to Z list</a>.</p>';$("info").hidden=true;$("patient").hidden=true;$("pro").hidden=true;return;}
   document.title=T.n+" | Enclave";$("pageh1").textContent=T.n;
+  const permanentURL="https://enclavecancer.com/diagnosis-"+encodeURIComponent(T.k)+".html";
+  $("emailDiagnosis").href="mailto:?subject="+encodeURIComponent(document.title)+"&body="+encodeURIComponent(permanentURL);
+  $("tacts").insertAdjacentHTML("beforeend",shareBtn(T.n,permanentURL,"Enclave"));
   $("trialLive").href="finder.html?t="+encodeURIComponent(T.k);
   $("tages").textContent="Age groups: "+T.a.filter(a=>a==="adult"||a==="pediatric").map(a=>AGES[a]).join(", ");
   $("info").href=T.info.url;$("info").textContent=T.info.label;$("info").target="_blank";$("info").rel="noopener";
@@ -880,9 +896,10 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
       $("psum").innerHTML=mlpHtml();src.push("MedlinePlus, National Library of Medicine ("+m.title+")");
     }else $("psum").innerHTML="";
     if(p.pdq&&p.pdq.secs&&p.pdq.secs.length&&P.some(x=>!x.related&&x.patient===p.pdq.url)){
-      $("pkp").innerHTML='<h3 class="psub">Key Points from the National Cancer Institute</h3><p>From the patient summary '+ext(p.pdq.url,p.pdq.t)+':</p>'+
+      const adapted=p.pdq.paraphrased===true;
+      $("pkp").innerHTML='<h3 class="psub">'+(adapted?'Key points based on the NCI patient guide':'Key Points from the National Cancer Institute')+'</h3><p>'+(adapted?'Enclave summary of ':'From the patient summary ')+ext(p.pdq.url,p.pdq.t)+'</p>'+
         p.pdq.secs.map(s=>(s.h?'<h4 class="psub2">'+esc(s.h)+'</h4>':'')+'<ul class="blist">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>').join("");
-      src.push("National Cancer Institute PDQ patient summary");
+      src.push(adapted?"Enclave summary based on the National Cancer Institute patient guide":"National Cancer Institute PDQ patient summary");
     }
     if(!$("psum").innerHTML&&!$("pkp").innerHTML&&!$("pgen").innerHTML)$("psum").innerHTML='<p>Additional patient resources are listed below. Check the diagnosis and age range on each source page.</p>';
     const LL=[];
@@ -926,17 +943,28 @@ const waitT=setInterval(()=>{if(!T)return;clearInterval(waitT);
     if(m.length){$("fdabox").hidden=false;$("fdalist").innerHTML=m.map((x,n)=>itemRow(x,9000+n)).join("");}});
   fetch("feeds/funded/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=window.EnclaveResearch?.projects(T,f).slice(0,5)||[];
     if(m.length){$("fundbox").hidden=false;$("fundlist").innerHTML=m.map(fundRow).join("");}});
-  fetch("feeds/_seer.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(f=>{const s=(f.types||{})[T.k];if(f.v!==4||!s||s.broader)return jumpFix();$("knh").textContent="US population statistics — "+s.name;
+  fetch("feeds/_seer.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(f=>{
+    const s=(f.types||{})[T.k],child=T.a.includes("pediatric")&&!T.a.includes("adult");
+    if(f.v!==5||!s||s.ages!==(child?"0–19":"all")||!/^https:\/\/seer\.cancer\.gov\/statfacts\/html\/[a-z0-9]+\.html$/.test(s.url))return jumpFix();
+    const allPage=T.k==="acute-lymphoblastic-leukemia-all";
+    const age=child?"Ages 0–19":"All ages, including children";
+    $("knh").textContent="Key Numbers";
+    $("knscope").textContent=(s.broader?"Broader group · ":"")+"U.S. "+s.name+(child?"":" · "+age);
+    $("knnote").textContent=allPage?"These figures pool children and adults. Adult-specific survival is unavailable in this table.":
+      s.broader?"SEER combines multiple diagnoses in this group. The figures describe the group as a whole.":"";
+    $("knnote").hidden=!$("knnote").textContent;
     const tiles=[];
-    if(s.new)tiles.push([s.new[1],"New cases expected in the U.S. in "+s.new[0]]);
-    if(s.deaths)tiles.push([s.deaths[1],"Deaths expected in the U.S. in "+s.deaths[0]]);
-    if(s.surv)tiles.push([s.surv[0],"Five-year relative survival (SEER"+(s.surv[1]?", "+s.surv[1]:"")+")"]);
-    if(s.median)tiles.push([s.median,"Median age at diagnosis"]);
-    if(s.pnew)tiles.push([s.pnew,"Share of all new cancer cases in the U.S."]);
-    if(s.rate)tiles.push([s.rate[0],"New cases per 100,000 "+s.rate[1]+" each year"]);
+    if(!child){
+      if(s.new)tiles.push([s.new[1],"Estimated new U.S. cases in "+s.new[0]]);
+      if(s.deaths)tiles.push([s.deaths[1],"Estimated U.S. deaths in "+s.deaths[0]]);
+      if(s.survival&&s.surv&&s.surv[1]&&!allPage)tiles.push([s.surv[0],"Five-year relative survival for "+s.name+" · "+(s.broader?"broader group, ":"")+"all ages, "+s.surv[1]]);
+      if(s.median)tiles.push([s.median,"Median age at diagnosis"]);
+      if(s.pnew)tiles.push([s.pnew,"Share of all new U.S. cancer cases"+(s.new?" in "+s.new[0]:"")]);
+    }
+    if(s.rate&&s.rate[2])tiles.push([s.rate[0],"New cases per 100,000 "+s.rate[1]+" per year · age-adjusted, "+s.rate[2]]);
     if(!tiles.length)return jumpFix();
-    $("knlist").innerHTML=tiles.map(([v,l])=>'<div><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join("")+(s.common?'<div><b style="font-size:19px;line-height:26px">'+esc(s.common.charAt(0).toUpperCase()+s.common.slice(1))+'</b><span>Age group diagnosed most often</span></div>':"");
-    $("knsrc").innerHTML='Source · <a href="'+esc(s.url)+'" target="_blank" rel="noopener">NCI SEER Cancer Stat Facts, '+esc(s.name)+'</a>. These figures describe a US population. An individual prognosis can differ.';
+    $("knlist").innerHTML=tiles.map(([v,l])=>'<div><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join("")+(!child&&s.common?'<div><b style="font-size:19px;line-height:26px">'+esc(s.common.charAt(0).toUpperCase()+s.common.slice(1))+'</b><span>Age group diagnosed most often</span></div>':"");
+    $("knsrc").innerHTML='Source · <a href="'+esc(s.url)+'" target="_blank" rel="noopener">NCI SEER Cancer Stat Facts, '+esc(s.name)+'</a>. Individual outcomes can differ.';
     $("keynums").hidden=false;jumpFix();});
   fetch("feeds/experts/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=window.EnclaveResearch?.authors(T,f).slice(0,8)||[];
     if(m.length){$("exnote").textContent=EnclaveResearch.note(f);

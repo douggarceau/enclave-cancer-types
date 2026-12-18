@@ -618,7 +618,7 @@ if(gl)fetch("feeds/_grants.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promi
 }).catch(()=>{});
 const t5=document.getElementById("t5list");
 if(t5)fetch("feeds/_top5.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(f=>{const it=f.items||[];if(!it.length)return;
-  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="type.html?t='+encodeURIComponent(x.type.k)+'">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
+  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="diagnosis-'+encodeURIComponent(x.type.k)+'.html">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
   document.getElementById("top5").hidden=false;}).catch(()=>{});
 if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
   const n=cs.filter(c=>c.start&&c.end>=today).sort((a,b)=>a.start<b.start?-1:1)[0];

@@ -43,19 +43,62 @@ def sanitize(t, rec):
         saved["gen"] = rec["gen"]
     nci = r.get("nci", {})
     points = rec.get("pdq") or {}
+    notes = r.get("guideNotes")
+    if notes:
+        if (not nci or nci["related"] or nci["patient"] != notes["url"]
+                or not notes["intro"] or not notes["points"]):
+            raise ValueError("Patient guide notes require the exact NCI source for " + t["k"])
+        if not saved.get("mlp") and not saved.get("gen"):
+            saved["description"] = notes["intro"]
     if (nci and not nci["related"] and points.get("url") == nci["patient"]
-            and points.get("secs") and nci["patient"].endswith("-pdq")):
+            and points.get("secs") and nci["patient"].endswith("-pdq") and not points.get("paraphrased")):
         saved["pdq"] = dict(points, t=nci["t"])
+    elif notes:
+        # Some NCI patient guides now use Q&A instead of a Key Points list.
+        # Keep the separately attributed overview, never a parent diagnosis.
+        saved["pdq"] = {"t": nci["t"], "url": nci["patient"], "paraphrased": True,
+                        "asOf": notes["checked"], "secs": [{"h": "", "pts": notes["points"]}]}
+    if nci and rec.get("guideChecked") and rec.get("guideURL") == nci["patient"]:
+        saved.update(guideChecked=rec["guideChecked"], guideURL=rec["guideURL"])
     return saved
 
 
 def seer_current(types, existing):
+    """Accept only reviewed cohorts with a matching age band and statistic policy."""
     kept = {}
     for t in types:
-        row = existing.get(t["k"])
-        pair = rule(t).get("seer")
-        if row and pair and [row.get("name"), row.get("url")] == pair and not row.get("broader"):
-            kept[t["k"]] = row
+        key = t["k"]
+        row = existing.get(key)
+        cohort = rule(t).get("seer")
+        if not cohort:
+            continue
+        child = "pediatric" in t["a"] and "adult" not in t["a"]
+        url = cohort["url"]
+        pediatric_url = url.endswith(("/childleuk.html", "/childbrain.html"))
+        if (not re.fullmatch(r"https://seer[.]cancer[.]gov/statfacts/html/[a-z0-9]+[.]html", url)
+                or not cohort["name"] or child != pediatric_url
+                or cohort["ages"] != ("0–19" if child else "all")
+                or not isinstance(cohort["broader"], bool) or not isinstance(cohort["survival"], bool)
+                or (child and not cohort["broader"])
+                or (cohort["survival"] and (child or key == "acute-lymphoblastic-leukemia-all"))):
+            raise ValueError("Invalid SEER population for " + key)
+        if not row or any(row.get(k) != v for k, v in cohort.items()):
+            continue
+        if ("surv" in row) != cohort["survival"]:
+            continue
+        if row.get("survival"):
+            value, period = row["surv"]
+            if not (re.fullmatch(r"\d+(?:[.]\d+)?%", value) and 0 <= float(value[:-1]) <= 100
+                    and re.fullmatch(r"\d{4}[–-]\d{4}", period)):
+                continue
+        rate = row.get("rate", [])
+        if (len(rate) != 3 or not re.fullmatch(r"\d+(?:[.]\d+)?", rate[0])
+                or not re.fullmatch(r"\d{4}[–-]\d{4}", rate[2])
+                or rate[1] not in (("children",) if child else ("women", "men", "men and women"))):
+            continue
+        if child and set(row) != set(cohort) | {"rate"}:
+            continue
+        kept[key] = row
     return kept
 
 
@@ -63,7 +106,7 @@ def short(t, gl, rec):
     r = rule(t)
     base = re.sub(r"\s*\([^)]*\)", "", t["n"])
     base = re.sub(r"^(Rare |Relapsed )?Childhood ", "", base).strip().lower()
-    d = rec.get("description") or (gl.get(base) or {}).get("d", "")
+    d = rec.get("description") or r.get("guideNotes", {}).get("intro") or (gl.get(base) or {}).get("d", "")
     if not d:
         paras = (rec.get("gen") or {}).get("paras", []) + (rec.get("mlp") or {}).get("summary", [])
         for x in paras:
@@ -102,6 +145,14 @@ def validate(types, feeds):
         rec = load("patient/" + t["k"] + ".json")
         if rec != sanitize(t, rec):
             raise ValueError("Unmatched source for " + t["k"])
+        guide = rule(t).get("nci", {})
+        points = rec.get("pdq", {}).get("secs", [])
+        if (guide and not guide["related"] and guide["patient"].endswith("-pdq")
+                and not any(s.get("pts") for s in points)):
+            raise ValueError("Missing direct NCI guide points for " + t["k"])
+        if not (rec.get("description") or (rec.get("mlp") or {}).get("summary")
+                or rec.get("gen", {}).get("paras") or any(s.get("pts") for s in points)):
+            raise ValueError("Missing patient information for " + t["k"])
     s = load("_seer.json")["types"]
     if s != seer_current(types, s):
         raise ValueError("Inconsistent SEER cohort")

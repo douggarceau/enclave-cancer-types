@@ -1,6 +1,6 @@
 {
 "v": 4,
-"checked": "2026-12-17",
+"checked": "2026-12-18",
 "types": {
 "acute-lymphoblastic-leukemia-all": [
 {
@@ -92,7 +92,7 @@
 ],
 "childhood-acute-myeloid-leukemia-aml": [
 {
-"t": "Childhood Acute Myeloid Leukemia Treatment",
+"t": "Childhood AML and Other Myeloid Malignancies",
 "patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
 "hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
 "related": false
@@ -159,6 +159,14 @@
 "t": "Childhood Non-Hodgkin Lymphoma Treatment",
 "patient": "https://www.cancer.gov/types/lymphoma/patient/child-nhl-treatment-pdq",
 "hp": "https://www.cancer.gov/types/lymphoma/hp/child-nhl-treatment-pdq",
+"related": true
+}
+],
+"childhood-chronic-myeloid-leukemia-cml": [
+{
+"t": "Childhood AML and Other Myeloid Malignancies",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
 "related": true
 }
 ],
@@ -328,6 +336,14 @@
 "patient": "https://www.cancer.gov/types/multiple-endocrine-neoplasia",
 "hp": "https://www.cancer.gov/types/multiple-endocrine-neoplasia/hp-child-men-syndromes-treatment-pdq",
 "related": false
+}
+],
+"childhood-myelodysplastic-syndrome-mds": [
+{
+"t": "Childhood AML and Other Myeloid Malignancies",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
+"related": true
 }
 ],
 "childhood-nasopharyngeal-carcinoma": [
@@ -538,6 +554,14 @@
 "related": false
 }
 ],
+"egfr-mutant-lung-cancer": [
+{
+"t": "Non-Small Cell Lung Cancer Treatment",
+"patient": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq",
+"hp": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq",
+"related": true
+}
+],
 "endometrial-cancer": [
 {
 "t": "Uterine Cancer",
@@ -602,6 +626,14 @@
 "related": true
 }
 ],
+"histiocytosis": [
+{
+"t": "Langerhans Cell Histiocytosis Treatment",
+"patient": "https://www.cancer.gov/types/langerhans/patient/langerhans-treatment-pdq",
+"hp": "https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq",
+"related": true
+}
+],
 "hodgkin-lymphoma": [
 {
 "t": "Hodgkin Lymphoma Treatment",
@@ -615,6 +647,14 @@
 "t": "Bile Duct Cancer Treatment",
 "patient": "https://www.cancer.gov/types/liver/bile-duct-cancer/treatment",
 "hp": "",
+"related": true
+}
+],
+"juvenile-myelomonocytic-leukemia-jmml": [
+{
+"t": "Childhood AML and Other Myeloid Malignancies",
+"patient": "https://www.cancer.gov/types/leukemia/patient/child-aml-treatment-pdq",
+"hp": "https://www.cancer.gov/types/leukemia/hp/child-aml-treatment-pdq",
 "related": true
 }
 ],
@@ -746,6 +786,14 @@
 "related": false
 }
 ],
+"pancreatic-cancer": [
+{
+"t": "Pancreatic Cancer Treatment",
+"patient": "https://www.cancer.gov/types/pancreatic/treatment",
+"hp": "https://www.cancer.gov/types/pancreatic/hp/pancreatic-treatment-pdq",
+"related": false
+}
+],
 "penile-cancer": [
 {
 "t": "Treatment for Penile Cancer",
@@ -868,7 +916,7 @@
 ],
 "thyroid-cancer": [
 {
-"t": "Treatment | Thyroid Cancer",
+"t": "Thyroid Cancer Treatment",
 "patient": "https://www.cancer.gov/types/thyroid/treatment",
 "hp": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq",
 "related": false

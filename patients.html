@@ -650,7 +650,7 @@ if(gl)fetch("feeds/_grants.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promi
 }).catch(()=>{});
 const t5=document.getElementById("t5list");
 if(t5)fetch("feeds/_top5.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(f=>{const it=f.items||[];if(!it.length)return;
-  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="type.html?t='+encodeURIComponent(x.type.k)+'">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
+  t5.innerHTML=it.map(x=>'<li><i>'+esc(x.label)+'</i><a href="'+esc(x.url)+'"'+(/^https?:/.test(x.url)?' target="_blank" rel="noopener"':'')+'>'+esc(x.title)+'</a>'+(x.type?'<span>Cancer type: <a href="diagnosis-'+encodeURIComponent(x.type.k)+'.html">'+esc(x.type.n)+'</a></span>':'')+'</li>').join("");
   document.getElementById("top5").hidden=false;}).catch(()=>{});
 if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
   const n=cs.filter(c=>c.start&&c.end>=today).sort((a,b)=>a.start<b.start?-1:1)[0];
@@ -817,8 +817,10 @@ if(pb){$("printNote").textContent="The PDF lists the cancer types shown on this 
 let TY=[],shown=30;
 function draw(){const q=norm($("pq").value.trim()),a=$("page").value;
   const l=TY.filter(t=>(!q||(window.enclaveTypeMatches?window.enclaveTypeMatches(t,q):norm(t.n).split(/[^a-z0-9]+/).includes(q)))&&(!a||t.a.includes(a)));
-  $("pcount").textContent=Math.min(shown,l.length)+" of "+l.length+" cancer types";
-  $("plist").innerHTML=l.slice(0,shown).map(t=>'<div class="it" data-pt="'+esc(t.n)+'" data-pm="Plain-language summary" data-pu="https://enclavecancer.com/type.html?t='+t.k+'"><a href="type.html?t='+t.k+'#patient"><b>'+esc(t.n)+'</b><span>'+esc(PI[t.k]||"")+' <em class="sub">View patient information and sources.</em></span></a></div>').join("")||'<p class="empty">No cancer types match. Try another word.</p>';
+  const trial=window.enclaveTrialHref?.(q,l);
+  const shortcut=trial?'<div class="it" data-pt="Find a Clinical Trial" data-pm="ClinicalTrials.gov" data-pu="https://enclavecancer.com/'+esc(trial)+'"><a href="'+esc(trial)+'"><b>Find a Clinical Trial</b><span>Search ClinicalTrials.gov by cancer type, age and location.</span></a></div>':"";
+  $("pcount").textContent=trial&&!l.length?"1 result":Math.min(shown,l.length)+" of "+l.length+" cancer types"+(trial?" + Trial Finder":"");
+  $("plist").innerHTML=shortcut+l.slice(0,shown).map(t=>'<div class="it" data-pt="'+esc(t.n)+'" data-pm="Plain-language summary" data-pu="https://enclavecancer.com/diagnosis-'+encodeURIComponent(t.k)+'.html"><a href="diagnosis-'+encodeURIComponent(t.k)+'.html#patient"><b>'+esc(t.n)+'</b><span>'+esc(PI[t.k]||"")+' <em class="sub">View patient information and sources.</em></span></a></div>').join("")||'<p class="empty">No cancer types match. Try another word.</p>';
   $("pmore").hidden=shown>=l.length;}
 $("pq").addEventListener("input",()=>{shown=30;draw();});$("pform").addEventListener("submit",e=>{e.preventDefault();draw();});
 $("page").addEventListener("change",()=>{shown=30;draw();});$("pmoreBtn").addEventListener("click",()=>{shown+=30;draw();});

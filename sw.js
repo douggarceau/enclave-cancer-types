@@ -1,8 +1,8 @@
 // Offline copies of public resources only. Bump VERSION when the app shell changes.
-const VERSION = "v3-20261217";
+const VERSION = "v4-20261218";
 const SHELL = "enclave-shell-" + VERSION, PUBLIC = "enclave-public-" + VERSION;
 const CORE = new Set(("index type news grants conferences patients clinicians mylist feedback privacy finder centers drugs fda funded experts")
-  .split(" ").map(n => "/" + n + ".html").concat(["/data/types.json","/manifest.webmanifest","/img/app-icon-192.png","/research-lists.js","/type-search.js","/navigation.js","/navigation.css"]));
+  .split(" ").map(n => "/" + n + ".html").concat(["/data/types.json","/manifest.webmanifest","/img/app-icon-192.png","/research-lists.js","/type-search.js","/navigation.js","/navigation.css","/diagnosis-pages.css","/diagnosis-pages.js"]));
 const DAY = 86400000, MAX = 96, SAVED = "X-Enclave-Downloaded";
 function stamp(response) {
   const headers = new Headers(response.headers);
@@ -34,6 +34,7 @@ function keyFor(req){
   const path = u.pathname==="/" ? "/index.html" : u.pathname;
   // HTML query strings are client-side state. Only canonical HTML enters storage.
   if(CORE.has(path)) return path;
+  if(/^\/diagnosis-[a-z0-9-]+\.html$/.test(path)) return path;
   if(u.search || !/^\/(?:hero\.jpg|img\/[\w-]+\.(?:png|jpg|webp)|(?:data|feeds)\/(?:[a-z-]+\/)?[\w-]+\.json)$/.test(path)) return;
   return path;
 }
