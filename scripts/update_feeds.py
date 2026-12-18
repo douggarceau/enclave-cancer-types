@@ -1132,23 +1132,36 @@ def build_paperinfo(budget=900):
     json.dump(cache, open(cp, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     flagged = 0
     for path, f in feeds.items():
+        kept = []
         for i in f.get("items", []):
             if i.get("kind") != "paper":
+                kept.append(i)
                 continue
             prior = i.get("x") or {}
             x = dict(info.get(i["id"][5:]) or prior or {"pt": []})
             x.pop("oa", None)
-            for keep in ("ev", "cn"):  # evidence grade and linked notices from the classification step
+            # Evidence grade, linked notices, notice kind and the article a notice concerns
+            # come from the classification step.
+            for keep in ("ev", "cn", "nk", "about"):
                 if keep in prior:
                     x[keep] = prior[keep]
             if any(n.get("t") in ("Retraction", "Partial retraction") for n in x.get("cn", [])) and "Retracted Publication" not in x.get("pt", []):
                 x["pt"] = list(x.get("pt", [])) + ["Retracted Publication"]
+            # Publication types refreshed here can reveal a notice or a retraction after classification.
+            kind = pms.notice_kind(i["title"], x.get("pt", []), x.get("cn", [])) or prior.get("nk", "")
+            if kind == "retracted":
+                flagged += 1
+                continue  # withheld: retracted articles are not listed
+            if kind:
+                x["nk"] = kind
+            else:
+                x.pop("nk", None)
             doi = (i.get("c") or {}).get("doi", "").strip().lower()
             if not x.get("pmc") and doi and (cache.get(doi) or {}).get("u"):
                 x["oa"] = cache[doi]["u"]
-            if "Retracted Publication" in x.get("pt", []):
-                flagged += 1
             i["x"] = x
+            kept.append(i)
+        f["items"] = kept
         json.dump(f, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     return len(info), looked, flagged
 
