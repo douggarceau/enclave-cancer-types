@@ -1,8 +1,8 @@
 // Offline copies of public resources only. Bump VERSION when the app shell changes.
-const VERSION = "v2-20261217";
+const VERSION = "v3-20261217";
 const SHELL = "enclave-shell-" + VERSION, PUBLIC = "enclave-public-" + VERSION;
 const CORE = new Set(("index type news grants conferences patients clinicians mylist feedback privacy finder centers drugs fda funded experts")
-  .split(" ").map(n => "/" + n + ".html").concat(["/data/types.json","/manifest.webmanifest","/img/app-icon-192.png","/research-lists.js","/type-search.js"]));
+  .split(" ").map(n => "/" + n + ".html").concat(["/data/types.json","/manifest.webmanifest","/img/app-icon-192.png","/research-lists.js","/type-search.js","/navigation.js","/navigation.css"]));
 const DAY = 86400000, MAX = 96, SAVED = "X-Enclave-Downloaded";
 function stamp(response) {
   const headers = new Headers(response.headers);
