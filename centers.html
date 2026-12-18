@@ -454,6 +454,8 @@ if(lgb){
   const url=c=>c==="en"?"https://enclavecancer.com"+path+(q?"?"+q:""):"https://enclavecancer-com.translate.goog"+path+"?"+(q?q+"&":"")+"_x_tr_sl=en&_x_tr_tl="+c+"&_x_tr_hl="+c+"&_x_tr_pto=wapp";
   const link=([c,n])=>'<a href="'+url(c)+'" lang="'+c+'"'+(c===cur?' aria-current="true"':'')+'>'+n+'</a>';
   lgl.innerHTML=LANGS.map(link).join("")+'<p class="lall">All languages</p>'+ALL.map(link).join("");
+  const EN=()=>["https:/","/enclave","cancer.com"].join("")+path+(q?"?"+q:"");
+  document.addEventListener("click",e=>{const a=e.target.closest('a.toEn,#langLinks a[lang="en"]');if(!a||!onTr)return;e.preventDefault();e.stopPropagation();window.location.href=EN();},true);
   if(onTr&&cur!=="en"){const eb=document.createElement("a");eb.href=url("en");eb.className="toEn notranslate";eb.setAttribute("translate","no");eb.setAttribute("lang","en");eb.textContent="Return to English";
     document.body.insertBefore(eb,document.body.firstChild);}
   const rq=document.getElementById("readIn");
