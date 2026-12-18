@@ -658,7 +658,7 @@ if(nc)fetch("data/conferences.json").then(r=>r.json()).then(cs=>{
 }).catch(()=>{});
 }
 </script>
-<script src="type-search.js"></script>
+<script src="type-search.js?v=20261218-1"></script>
 <script>
 {
 
@@ -825,7 +825,7 @@ function draw(){const q=norm($("pq").value.trim()),a=$("page").value;
 $("pq").addEventListener("input",()=>{shown=30;draw();});$("pform").addEventListener("submit",e=>{e.preventDefault();draw();});
 $("page").addEventListener("change",()=>{shown=30;draw();});$("pmoreBtn").addEventListener("click",()=>{shown+=30;draw();});
 let PI={};
-Promise.all([fetch("data/types.json").then(r=>r.json()),fetch("feeds/_patient_index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:{}}).catch(()=>({items:{}}))]).then(([t,pi])=>{PI=pi.v===4?pi.items||{}:{};TY=t.sort((a,b)=>a.n.localeCompare(b.n));draw();});
+Promise.all([fetch("data/types.json",{cache:"no-cache"}).then(r=>r.json()),fetch("feeds/_patient_index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:{}}).catch(()=>({items:{}}))]).then(([t,pi])=>{PI=pi.v===4?pi.items||{}:{};TY=t.sort((a,b)=>a.n.localeCompare(b.n));draw();});
 
 const QK="enclaveQuestions";
 const getQ=()=>{try{const q=JSON.parse(localStorage.getItem(QK)||"{}");return {qs:q.qs||[],ans:q.ans||{}};}catch(_){return {qs:[],ans:{}};}};
