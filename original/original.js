@@ -39,11 +39,14 @@ function change(t,v){
   if($('oNews').getBoundingClientRect().top<52||narrow.matches)$('oHome').scrollIntoView({block:'start'});
 }
 /* Adult and childhood collections: id -> set of diagnosis ids (built in start()). */
-let sets={},sections=[];
+let sets={},sections=[],held={};
 const topicMatch=(n,key)=>key==='all'||(sets[key]?n.topics.some(k=>sets[key].has(k)):n.topics.includes(key));
 const isChild=c=>c.population==='pediatric';
+const inView=r=>(view==='all'||r.channels.includes(view))&&r.date>=new Date(Date.now()-(period-1)*864e5).toISOString().slice(0,10);
+const countFor=id=>news.filter(r=>topicMatch(r,id)&&inView(r)).length.toLocaleString('en-US');
+function recount(){for(const b of $('oTree').querySelectorAll('button[data-subject]')){const n=b.querySelector('.o-num');if(n)n.textContent=countFor(b.dataset.subject)}}
 function topicButton(t,child=false){
-  const n=news.filter(r=>topicMatch(r,t.id)).length.toLocaleString('en-US');
+  const n=countFor(t.id);
   const b=button(t.label,()=>change(t.id,view),child?'o-sub':'o-choice');
   b.append(make('span',String(n),'o-num'));
   b.dataset.subject=t.id;return b
@@ -87,6 +90,7 @@ function card(n){
   if(n.limits)a.append(make('p',n.limits));
   const s=make('div',null,'o-source');
   s.append(link(n.trial?'ClinicalTrials.gov · '+n.source:n.source,n.url));
+  if(n.about){s.append(' · ');s.append(link('Article this notice concerns',n.about))}
   a.append(s);return a
 }
 function draw(){
@@ -100,6 +104,7 @@ function draw(){
     const empty=make('div',null,'o-empty');
     empty.append(make('p','No matching updates in this period.'));
     if(view!=='all'||q||period!==365)empty.append(button('All updates for this topic',()=>{period=365;$('oDays').value='365';change(topic,'all')},'o-clear'));
+    if(held[topic])empty.append(make('p',held[topic]));
     if(topic!=='all'){
       const term=labels[topic];
       const refs=make('p','Search the original databases for this topic. ');
@@ -126,13 +131,35 @@ function pick(){
   if(![...box.options].some(o=>o.value===topic)){const o=new Option(labels[topic],topic);o.dataset.extra='1';box.options[0].after(o)}
   box.value=topic;
 }
+/* Cancer type search. Exact names, synonyms and abbreviations rank first and keep their
+   exclusive siblings out (small cell vs non-small cell, Hodgkin vs non-Hodgkin); otherwise every
+   query word must match a whole word of a name (the last word may be the start of one). */
+function findTypes(query){
+  const qf=fold(query);if(!qf)return [];
+  const qt=qf.split(' '),scored=[];
+  for(const c of topics.flatMap(t=>t.children)){
+    let best=0;
+    for(const name of [c.label,...(c.aliases||[])]){
+      const f=fold(name),words=f.split(' ');
+      if(f===qf||fold(name.replace(/\s*\([^)]*\)/g,''))===qf){best=Math.max(best,100);continue}
+      if(!qt.includes('non')&&words.some((w,i)=>words[i-1]==='non'&&qt.includes(w)))continue;
+      const ok=qt.every((t,i)=>words.includes(t)||(i===qt.length-1&&t.length>=3&&words.some(w=>w.startsWith(t))));
+      if(ok)best=Math.max(best,60-Math.min(20,words.length-qt.length))
+    }
+    if(best)scored.push([best,c])
+  }
+  const exact=scored.filter(([b])=>b===100).map(([,c])=>c);
+  const kept=new Set(exact.flatMap(c=>c.exclusive||[]));
+  return scored.filter(([b,c])=>b===100||!kept.has(c.id))
+    .sort((a,b)=>b[0]-a[0]||isChild(a[1])-isChild(b[1])||a[1].label.localeCompare(b[1].label)).map(([,c])=>c);
+}
 /* Sidebar search: typing lists every matching cancer type; clearing restores the groups. */
 function finder(){
   const input=$('oFind');
   input.addEventListener('input',()=>{
     const tokens=fold(input.value).split(' ').filter(Boolean);
     if(!tokens.length){menu();render();return}
-    const hits=topics.flatMap(t=>t.children).filter(c=>tokens.every(x=>fold(c.label).includes(x))).sort((a,b)=>isChild(a)-isChild(b)||a.label.localeCompare(b.label));
+    const hits=findTypes(input.value);
     $('oTree').replaceChildren(...(hits.length?hits.map(c=>topicButton(c,true)):[make('p','No cancer type matches. Try another spelling.','o-none')]));
     for(const b of $('oTree').querySelectorAll('button[data-subject]'))b.setAttribute('aria-pressed',String(b.dataset.subject===topic));
   });
@@ -154,7 +181,7 @@ function render(){
   $('oRSS').hidden=!rss;
   if(rss){$('oRSS').href='feeds/rss/'+topic+'.xml';$('oRSS').title=labels[topic]+' RSS'}
   tabs(view==='papers'?'research':view==='trials'?'trials':'home');
-  draw()
+  recount();draw()
 }
 function directory(){
   const tokens=fold($('dQuery').value).split(' ').filter(Boolean);
@@ -234,7 +261,7 @@ function searchBar(){
   input.addEventListener('input',()=>{
     const tokens=fold(input.value).split(' ').filter(Boolean);
     if(!tokens.length){close();return}
-    const types=Object.entries(labels).filter(([k,l])=>k!=='all'&&tokens.every(t=>fold(l).includes(t))).slice(0,6);
+    const types=findTypes(input.value).slice(0,6).map(c=>[c.id,c.label]);
     const hits=news.filter(n=>tokens.every(t=>n.search.includes(t))).slice(0,6);
     const parts=[];
     if(types.length){parts.push(make('h4','Cancer types'));for(const [k,l] of types)parts.push(button(l,()=>{close();input.value='';change(k,'all')}))}
@@ -251,7 +278,7 @@ async function start(){
   for(const t of topics)t.children.sort((a,b)=>a.label.localeCompare(b.label,'en',{sensitivity:'base'}));
   labels={all:'All cancer types'};
   for(const t of topics)for(const x of [t,...t.children])labels[x.id]=x.label;
-  for(const t of topics)for(const x of t.children)diagnoses.add(x.id);
+  for(const t of topics)for(const x of t.children){diagnoses.add(x.id);if(x.held)held[x.id]=x.held}
   sections=[['adult-cancers','Adult cancers',c=>!isChild(c)],['childhood-cancers','Childhood cancers',isChild]].map(([id,label,keep])=>{
     const groups=topics.map(t=>({id:id.split('-')[0]+'-'+t.id,base:t.label,children:t.children.filter(keep)})).filter(g=>g.children.length);
     for(const g of groups){g.label=g.base;labels[g.id]=label+': '+g.base;sets[g.id]=new Set(g.children.map(c=>c.id))}
@@ -264,11 +291,14 @@ async function start(){
   $('oFilter').onchange=e=>change(topic,e.target.value);
   for(const [k,v] of Object.entries(channelNames)){const b=button(v,()=>change(topic,k));b.dataset.mode=k;$('oModes').append(b)}
   $('oQuery').oninput=e=>{q=e.target.value;limit=18;draw()};
-  $('oDays').onchange=e=>{period=Number(e.target.value);limit=18;draw()};
+  $('oDays').onchange=e=>{period=Number(e.target.value);limit=18;recount();draw()};
   $('oMore').onclick=()=>{limit+=24;draw()};
   $('oBrainTrials').onclick=()=>change('all','recruiting');
   $('oStamp').textContent='Feed updated '+new Date(data.updated).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
-  $('oSources').textContent=Object.entries(data.sources).map(([k,t])=>k+' · '+(t?new Date(t).toLocaleString():'unavailable')).join('\n');
+  $('oSources').textContent=Object.entries(data.sources||{}).map(([k,v])=>{
+    const s=typeof v==='string'?{last:v}:(v||{});
+    const when=s.last?new Date(s.last).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'}):'no successful check on record';
+    return k+' · last successful check '+when+(s.note?' · '+(s.partial?'Partial: ':'')+s.note:'')}).join('\n');
   addEventListener('popstate',()=>{restore();menu();render()});
   render();ticker();searchBar();
   if(location.hash==='#meetings')document.querySelector('.fbtab[data-view="meetings"]').click();

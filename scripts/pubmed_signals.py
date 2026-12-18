@@ -14,6 +14,48 @@ NOTICE = {"RetractionIn": "Retraction", "PartialRetractionIn": "Partial retracti
           "CorrectedandRepublishedIn": "Corrected and republished", "RetractedandRepublishedIn": "Retracted and republished",
           "ExpressionOfConcernIn": "Expression of concern", "CommentIn": "Published comment", "UpdateIn": "Updated version"}
 
+# Links from a notice to the article it concerns (CommentsCorrections on the notice itself).
+NOTICE_OF = {"RetractionOf": "retraction", "PartialRetractionOf": "retraction", "ErratumFor": "correction",
+             "ExpressionOfConcernFor": "concern"}
+
+# Title fallbacks for notices that PubMed has not yet indexed with a publication type.
+# Anchored at the start of the title and tied to notice wording, so that research about
+# retractions, or a title such as "Correction of hypocalcemia ...", is not caught.
+_Q = r"(?:[\"“‘'«\[]|$)"
+TITLE_RETRACTED = re.compile(r"^\W*(?:\[\s*retracted(?:\s+article)?\s*\]|retracted(?:\s+article)?\s*[:\-–—]|withdrawn\s*[:\-–—])", re.I)
+TITLE_RETRACTION = re.compile(r"^\W*(?:\[\s*(?:notice of\s+)?retraction(?:\s+(?:note|notice|statement))?\s*\]|notice of retraction\b"
+                              r"|retraction\s+(?:note|notice|statement)\b|retraction\s*[:\-–—]|retraction\s+(?:of|to|for)\s*" + _Q + ")", re.I)
+TITLE_CONCERN = re.compile(r"^\W*(?:\[\s*(?:editorial\s+)?expression of concern\s*\]|(?:editorial\s+)?expression of concern\s*(?:[:\-–—]|(?:to|for|regarding|on|about)\b))", re.I)
+TITLE_CORRECTION = re.compile(r"^\W*(?:\[\s*(?:corrigendum|erratum|correction|addendum)\s*\]|corrigend(?:um|a)\b|errat(?:um|a)\s*(?:[:\-–—]|(?:to|for)\b|$)"
+                              r"|(?:author|publisher)(?:'s)?\s+correction\b|correction\s*[:\-–—]|correction\s+(?:to|for)\s*" + _Q + ")", re.I)
+NOTICE_KINDS = {"retraction-notice": "Retraction notice", "concern-notice": "Expression of concern notice",
+                "correction-notice": "Correction notice"}
+
+
+def notice_kind(title, pub_types=(), notices=()):
+    """What a PubMed record is with respect to corrections.
+
+    retraction-notice / concern-notice / correction-notice: the record is itself a notice.
+    retracted: the article has been retracted or withdrawn.
+    under-concern / corrected: the article carries an expression of concern or a correction.
+    "": none of these. Structured publication types and links come first; the title is a fallback."""
+    pt = set(pub_types or ())
+    t = title or ""
+    kinds = {n.get("t") for n in notices or ()}
+    if "Retraction of Publication" in pt or TITLE_RETRACTION.search(t):
+        return "retraction-notice"
+    if "Expression of Concern" in pt or TITLE_CONCERN.search(t):
+        return "concern-notice"
+    if "Published Erratum" in pt or TITLE_CORRECTION.search(t):
+        return "correction-notice"
+    if "Retracted Publication" in pt or TITLE_RETRACTED.search(t) or kinds & {"Retraction", "Partial retraction", "Retracted and republished"}:
+        return "retracted"
+    if "Expression of concern" in kinds:
+        return "under-concern"
+    if kinds & {"Correction", "Corrected and republished"}:
+        return "corrected"
+    return ""
+
 
 def _text(node):
     return re.sub(r"\s+", " ", "".join(node.itertext())).strip() if node is not None else ""
@@ -42,12 +84,15 @@ def one(art):
     mesh = [(_text(h.find("DescriptorName")), (h.find("DescriptorName").get("UI") if h.find("DescriptorName") is not None else ""))
             for h in art.findall("MedlineCitation/MeshHeadingList/MeshHeading")]
     labels = [m[0] for m in mesh if m[0]]
-    notices = []
+    notices, about = [], []
     for cc in art.findall("MedlineCitation/CommentsCorrectionsList/CommentsCorrections"):
         kind = cc.get("RefType") or ""
+        ref = (cc.findtext("PMID") or "").strip()
+        ref = ref if re.fullmatch(r"\d{1,9}", ref) else ""
         if kind in NOTICE:
-            ref = (cc.findtext("PMID") or "").strip()
-            notices.append({"t": NOTICE[kind], "pmid": ref if re.fullmatch(r"\d{1,9}", ref) else ""})
+            notices.append({"t": NOTICE[kind], "pmid": ref})
+        elif kind in NOTICE_OF and ref:
+            about.append({"t": NOTICE_OF[kind], "pmid": ref})
     ids = {i.get("IdType"): (i.text or "").strip() for i in art.findall("PubmedData/ArticleIdList/ArticleId")}
     return {
         "title": _text(a.find("ArticleTitle")) if a is not None else "",
@@ -58,6 +103,7 @@ def one(art):
         "checkTags": [l for l in labels if l in CHECK_TAGS],
         "pubTypes": [_text(p) for p in (a.findall("PublicationTypeList/PublicationType") if a is not None else [])],
         "notices": notices,
+        "about": about,
         "doi": ids.get("doi", ""),
         "pmc": ids.get("pmc", ""),
         "status": (art.findtext("PubmedData/PublicationStatus") or "").strip(),

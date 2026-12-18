@@ -5,11 +5,16 @@ Expert Finder and the FDA notices. Each decision is traceable: it names the rule
 the registry version and the evidence (where the diagnosis was recognized).
 
 Decisions
-  accept      specific evidence for the diagnosis, no conflicting subtype, ages consistent
+  accept      specific evidence for the diagnosis (title, registry condition, author
+              keyword or MeSH heading), no conflicting subtype, ages consistent, and a
+              resolved registry entry. Childhood diagnoses also need positive evidence of
+              a child population (MeSH age tag, wording in the record, or registry age group).
   reject      no evidence, an excluded subtype only, or the wrong population
-  quarantine  ambiguous: mentioned only in an exclusion, or a conflicting subtype leads
-              the record. Quarantined records are withheld from the site and listed in
-              feeds/_quarantine.json for review.
+  quarantine  withheld and listed in feeds/_quarantine.json for review. Fail-closed cases:
+              mentioned only in an exclusion; a conflicting subtype leads the record;
+              named only in the abstract; source indexing unavailable and no specific
+              evidence; childhood population not confirmed; or the registry has no
+              verified NCIt concept for the diagnosis.
 
 Recognition is contextual: "small cell" inside "non-small cell", "Hodgkin" inside
 "non-Hodgkin", and mentions after "excluding", "except", "other than", "without" or
@@ -26,6 +31,11 @@ ADULT_TAGS = {"Adult", "Aged", "Aged, 80 and over", "Middle Aged"}
 NEGATORS = r"(?:excluding|exclusion of|except(?: for)?|other than|apart from|(?<!with or )without|not including|rather than|no evidence of|free of|ruled out)"
 SURVIVORSHIP = re.compile(r"\b(?:childhood|pediatric|paediatric|adolescent)\b.{0,80}\b(?:survivors?|late effects?|long[- ]term follow)"
                           r"|\b(?:survivors?|late effects?)\b.{0,40}\b(?:childhood|pediatric|paediatric|adolescent)\b", re.I)
+CHILD_TEXT = re.compile(r"\b(?:child|children|childhood|pediatrics?|infan(?:t|ts|cy|tile)|neonat\w*|newborns?|adolescen\w*"
+                        r"|juvenile|teen(?:s|age|agers?)?|toddlers?|boys?|girls?|schoolchildren|youths?|kids?|aya)\b"
+                        r"|\b(?:[0-9]|1[0-7])[- ](?:years?|yrs?)[- ]old\b|\b\d{1,2}[- ](?:months?|weeks?|days?)[- ]old\b")
+RESOLVED = ("verified", "partial")
+CURATED = ("synonyms", "abbreviations", "narrowerThan", "exclusiveWith", "populationVariantOf")
 SPELL = (("leukaemia", "leukemia"), ("tumour", "tumor"), ("oesophag", "esophag"), ("haem", "hem"),
          ("paediatric", "pediatric"), ("anaemia", "anemia"), ("’", "'"), ("ö", "o"))
 
@@ -61,8 +71,17 @@ class Registry:
                 seeds = json.load(f)
             doc = {"version": "seeds-" + seeds["version"], "groups": seeds["groups"],
                    "diagnoses": [dict(d, codes={}, verifiedSynonyms=[], status="seed") for d in seeds["diagnoses"]]}
+        # Curated names and relationships come from seeds.json, the source of truth for
+        # them; identifiers and their status come only from the verified registry build.
+        if doc.get("diagnoses") and os.path.exists(SEEDS) and not str(doc.get("version", "")).startswith("seeds-"):
+            with open(SEEDS, encoding="utf-8") as f:
+                seeds = json.load(f)
+            curated = {d["key"]: d for d in seeds["diagnoses"]}
+            doc = dict(doc, diagnoses=[dict(d, **{k: curated[d["key"]][k] for k in CURATED if k in curated.get(d["key"], {})})
+                                       for d in doc["diagnoses"]], curatedFrom=seeds["version"])
         self.doc = doc
-        self.version = doc.get("version", "unknown")
+        # The version names both inputs: the verified identifier build and the curated names.
+        self.version = doc.get("version", "unknown") + ("+names-" + doc["curatedFrom"] if doc.get("curatedFrom") else "")
         self.by_key = {d["key"]: d for d in doc["diagnoses"]}
         self.children = {}
         for d in doc["diagnoses"]:
@@ -164,6 +183,22 @@ def age_conflict(reg, key, tags, text=""):
     return None
 
 
+def child_evidence(record):
+    """Where a record shows a child population, or None. Fields: MeSH check tags,
+    registry age groups (trials), title, author keywords, abstract."""
+    tags = sorted(set(record.get("checkTags") or ()) & CHILD_TAGS)
+    if tags:
+        return "mesh:" + tags[0]
+    if "CHILD" in (record.get("ageGroups") or ()):
+        return "registry age group:CHILD"
+    for name, text in (("title", record.get("title")), ("keyword", " ; ".join(record.get("keywords") or [])),
+                       ("condition", " ; ".join(record.get("conditions") or [])), ("abstract", record.get("abstract"))):
+        m = CHILD_TEXT.search(fold(text or ""))
+        if m:
+            return name + ":" + m.group(0)
+    return None
+
+
 def classify(reg, key, record):
     """record: {"title", "abstract", "keywords": [], "mesh": [labels], "checkTags": [], "conditions": [], "signals": bool}
 
@@ -203,15 +238,28 @@ def classify(reg, key, record):
                         evidence=(strong + ev["weak"])[:4])
         return dict(base, decision="reject", rule="subtype-protection", why="title names " + ", ".join(sib_title))
     if strong:
-        return dict(base, decision="accept", rule="specific-mention", evidence=strong[:4])
+        if not reg.version.startswith("seeds-") and d.get("status") not in RESOLVED:
+            return dict(base, decision="quarantine", rule="registry-unresolved",
+                        why="the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
+                        evidence=strong[:4])
+        age = "not required (adult or all-age diagnosis)"
+        if d.get("population") == "pediatric":
+            age = child_evidence(record)
+            if not age:
+                return dict(base, decision="quarantine", rule="age-unconfirmed",
+                            why="childhood diagnosis, but no child population in the MeSH age tags, registry age groups, title, keywords or abstract",
+                            evidence=strong[:4])
+        return dict(base, decision="accept", rule="specific-mention", evidence=strong[:4], age=age)
     if ev["weak"]:
-        return dict(base, decision="accept", rule="abstract-mention", evidence=ev["weak"][:4])
+        return dict(base, decision="quarantine", rule="abstract-only",
+                    why="named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+                    evidence=ev["weak"][:4])
     if ev["discounted"]:
         return dict(base, decision="quarantine", rule="context", why="mentioned only in a negated or excluded context",
                     evidence=ev["discounted"][:4])
     if not record.get("signals"):
-        return dict(base, decision="accept", rule="query-match-provisional",
-                    why="source indexing unavailable; matched by the source query only")
+        return dict(base, decision="quarantine", rule="indexing-unavailable",
+                    why="source indexing unavailable and the diagnosis is not named in the title; matched by the source query only")
     return dict(base, decision="reject", rule="no-evidence", why="not named in the title, abstract, keywords, conditions or MeSH terms")
 
 

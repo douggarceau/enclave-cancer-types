@@ -58,7 +58,14 @@ with current data.
   treat a broad, site-only or nonspecific code as identifying a histological subtype.
 - `scripts/classify.py` — the one decision function for papers, trials, the pediatric news
   feed, Expert Finder and FDA notices. Each published record carries its decision (`cls`):
-  registry version, rule and evidence. Ambiguous records go to `feeds/_quarantine.json`.
+  registry version, rule, evidence and age evidence. Ambiguous records go to `feeds/_quarantine.json`.
+- Fail closed (audit of 2026-12-18): only the `specific-mention` rule publishes. Held, never
+  published: names only in the abstract, query-only matches, diagnoses without a verified NCIt
+  concept, childhood listings without evidence of a child population, and retracted or
+  withdrawn articles. Retraction, correction and expression-of-concern notices are labeled as
+  notices. `scripts/safety_checks.py` blocks publication if any of these slip through.
+- `data/controls.json` is the controls register; regenerate `docs/CONTROLS.md` with
+  `python scripts/controls_doc.py` after every change.
 
 ## 4. Safety controls
 

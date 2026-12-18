@@ -129,6 +129,43 @@ class Signals(unittest.TestCase):
         self.assertEqual(pms.grade(["Retracted Publication", "Randomized Controlled Trial"], [], [], "x")["g"], "Retracted publication")
         self.assertEqual(pms.grade(["Journal Article"], ["Retrospective Studies"], ["Humans"], "x")["g"], "Observational study")
 
+    def test_notice_titles_from_the_audit(self):
+        # Titles reported unflagged by the 2026-12-18 audit, plus research titles that must not be caught.
+        cases = {
+            "[Expression of Concern] A case report of gastric cancer with brain metastasis": "concern-notice",
+            'Corrigendum to "Patient-reported outcomes with tarlatamab in extensive-stage small cell lung cancer"': "correction-notice",
+            "Retraction Note: Prognostic significance of DNA ploidy, stroma fraction, and nucleotyping": "retraction-notice",
+            "CORRIGENDUM - 11-O-Galloyl Bergenin from Corylopsis coreanas Leaves": "correction-notice",
+            'Retraction notice to "ECPC-IDS: A benchmark endometrial cancer PET/CT image dataset"': "retraction-notice",
+            "Erratum: DNA Hypomethylation in Pancreatic Cancer Tissues before Treatment": "correction-notice",
+            "[Retracted] Angiotensin II receptor type 1 blockers suppress the cell proliferation": "retracted",
+            "[Corrigendum] MicroRNA-195-5p is a potential diagnostic and therapeutic target": "correction-notice",
+            'Erratum to "A degenerate Fokker-Planck stochastic modeling"': "correction-notice",
+            "RETRACTED ARTICLE: Long noncoding RNA in osteosarcoma": "retracted",
+            "Correction of hypocalcemia after total thyroidectomy": "",
+            "Retraction of publications in oncology: a bibliometric analysis": "",
+            "Errata in oncology trials: a cross-sectional study": "",
+            "Expression of concern notices in cancer journals, 2010-2025": "",
+        }
+        for title, kind in cases.items():
+            self.assertEqual(pms.notice_kind(title), kind, title)
+
+    def test_notice_structure_beats_title(self):
+        self.assertEqual(pms.notice_kind("Notice", ["Retraction of Publication"]), "retraction-notice")
+        self.assertEqual(pms.notice_kind("A trial", ["Journal Article"], [{"t": "Retraction", "pmid": "1"}]), "retracted")
+        self.assertEqual(pms.notice_kind("A trial", [], [{"t": "Expression of concern", "pmid": "1"}]), "under-concern")
+        self.assertEqual(pms.notice_kind("A trial", [], [{"t": "Correction", "pmid": "1"}]), "corrected")
+
+
+class ControlsRegister(unittest.TestCase):
+    def test_document_matches_register(self):
+        import controls_doc
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        doc = json.load(open(os.path.join(root, "data", "controls.json"), encoding="utf-8"))
+        with open(os.path.join(root, "docs", "CONTROLS.md"), encoding="utf-8") as f:
+            self.assertEqual(f.read(), controls_doc.render(doc), "run python scripts/controls_doc.py")
+        self.assertEqual(len(doc["controls"]), 24)
+
 
 class FakeNet:
     """Answers like the terminology services, from fixtures."""

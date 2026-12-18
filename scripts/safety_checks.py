@@ -13,12 +13,13 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 if __package__:
-    from . import controls as c, registry as r, classify as dx
+    from . import controls as c, registry as r, classify as dx, pubmed_signals as pms
 else:
-    import controls as c, registry as r, classify as dx
+    import controls as c, registry as r, classify as dx, pubmed_signals as pms
 
 ROOT = Path(__file__).resolve().parents[1]
-ACCEPT_RULES = {"specific-mention", "abstract-mention", "query-match-provisional"}
+# Fail closed: only specific evidence publishes. Abstract-only and query-only matches are held.
+ACCEPT_RULES = {"specific-mention"}
 SENSITIVE_FIELD = re.compile(r'<(?:input|textarea|select)[^>]*(?:name|id)="[^"]*(?:diagnos|birth|dob|ssn|social|insurance|mrn|medical.?record|patient.?id)[^"]*"', re.I)
 NOT_ADVICE = re.compile(r"not (?:give|provide) medical advice|not medical advice|does not provide medical advice", re.I)
 
@@ -64,14 +65,26 @@ def run(types, root=ROOT):
         check({d["key"] for d in doc["diagnoses"]} == {t["k"] for t in types}, "Registry does not cover every diagnosis")
         counts["registryVerified"] = doc["summary"].get("verified", 0) + doc["summary"].get("partial", 0)
         counts["registryQuarantined"] = doc["summary"].get("quarantined", 0)
-    version = dx.registry().version
+    reg = dx.registry()
+    version = reg.version
     published, urls = set(), set()
     for t in types:
         data = read(f"feeds/{t['k']}.json")
         check(data.get("registry") == version, "Feed not classified with the current registry: " + t["k"])
+        entry = reg.by_key[t["k"]]
+        resolved = version.startswith("seeds-") or entry.get("status") in dx.RESOLVED
+        check(resolved or not data["items"], "Listings published for a diagnosis without a verified registry concept: " + t["k"])
         for item in data["items"]:
             cls = item.get("cls") or {}
             check(cls.get("v") == version and cls.get("rule") in ACCEPT_RULES, "Untraceable classification " + item["id"])
+            if entry.get("population") == "pediatric":
+                check(cls.get("age") and not cls["age"].startswith("not required"), "Childhood listing without age evidence " + item["id"])
+            if item["kind"] == "paper":
+                x = item.get("x") or {}
+                kind = pms.notice_kind(item["title"], x.get("pt", []), x.get("cn", []))
+                check(kind != "retracted" and x.get("nk") != "retracted", "Retracted article published " + item["id"])
+                check(kind not in pms.NOTICE_KINDS or x.get("nk") == kind, "Unlabeled correction or retraction notice " + item["id"])
+                counts["notices"] += kind in pms.NOTICE_KINDS
             check(not c.identifier_problems(item), "Identifier " + item["id"])
             check(not c.numeric_problems(item), "Numbers " + item["id"])
             check(not c.injection_signs(item.get("title"), item.get("meta")), "Outside-text instructions " + item["id"])
@@ -108,6 +121,15 @@ def run(types, root=ROOT):
         counts["pagesChecked"] += 1
     original = read("feeds/original/latest.json")
     check({i["url"] for i in original["items"]} == urls, "Research page data out of step with the verified feeds")
+    for i in original["items"]:
+        if i["kind"] == "paper":
+            kind = pms.notice_kind(i["title"])
+            check(kind != "retracted", "Retracted article on the research page: " + i["url"])
+            # A flag keeps a notice out of the ticker and labels it in the list.
+            check(kind not in pms.NOTICE_KINDS or i.get("flag"), "Unflagged notice on the research page: " + i["url"])
+    for path in (root / "feeds" / "rss").glob("*.xml"):
+        for title in re.findall(r"<item><title>(.*?)</title>", path.read_text(encoding="utf8")):
+            check(pms.notice_kind(title) != "retracted", "Retracted article in news reader feed " + path.name)
     check(original.get("registry") == version, "Research page data built with another registry version")
     return counts
 

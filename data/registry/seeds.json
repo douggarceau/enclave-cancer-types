@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "note": "Curated inputs for scripts/registry.py. Names here are search inputs and cross-checks only. Identifiers are taken solely from the official terminology services and stored in data/registry/diseases.json after verification.",
  "groups": [
   {
@@ -354,7 +354,9 @@
     "Breast Cancer",
     "breast carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "TNBC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -991,7 +993,9 @@
     "DIPG",
     "diffuse midline glioma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "DIPG"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -1013,7 +1017,9 @@
     "Childhood Diffuse Large B-cell Lymphoma",
     "Diffuse Large B-cell Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "DLBCL"
+   ],
    "narrowerThan": [
     "childhood-non-hodgkin-lymphoma-nhl"
    ],
@@ -1282,7 +1288,9 @@
     "Glioblastoma Multiforme",
     "glioblastoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "GBM"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -2837,7 +2845,9 @@
     "esophageal squamous cell carcinoma",
     "esophageal adenocarcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "ESCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3238,7 +3248,9 @@
     "renal cancer",
     "renal carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "RCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3335,7 +3347,9 @@
    "synonyms": [
     "Marginal Zone Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "MZL"
+   ],
    "narrowerThan": [
     "non-hodgkin-lymphoma"
    ],
@@ -3417,7 +3431,9 @@
     "malignant pleural mesothelioma",
     "pleural mesothelioma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "MPM"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3448,7 +3464,9 @@
     "oral cavity cancer",
     "oral cancer"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "OSCC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3555,7 +3573,9 @@
    "synonyms": [
     "Non-Hodgkin Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "NHL"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "hodgkin-lymphoma"
@@ -3579,9 +3599,12 @@
    "population": "adult",
    "specificity": "disease",
    "synonyms": [
-    "Non-Small Cell Lung Cancer"
+    "Non-Small Cell Lung Cancer",
+    "non-small cell lung carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "NSCLC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "small-cell-lung-cancer"
@@ -3643,7 +3666,9 @@
     "Ovarian Cancer",
     "ovarian carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "HGSOC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3667,7 +3692,9 @@
     "pancreatic ductal adenocarcinoma",
     "pancreatic carcinoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "PDAC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [],
    "populationVariantOf": [],
@@ -3937,7 +3964,9 @@
     "small cell lung carcinoma",
     "SCLC"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "SCLC"
+   ],
    "narrowerThan": [],
    "exclusiveWith": [
     "egfr-mutant-lung-cancer",
@@ -4039,7 +4068,10 @@
    "synonyms": [
     "T-Cell Lymphoma"
    ],
-   "abbreviations": [],
+   "abbreviations": [
+    "PTCL",
+    "CTCL"
+   ],
    "narrowerThan": [
     "non-hodgkin-lymphoma"
    ],

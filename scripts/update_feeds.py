@@ -7,7 +7,7 @@ and merges them into feeds/<slug>.json, newest first, keeping the latest 80 item
 Every item is a real record with its own title, date and source link.
 Uses only the Python standard library.
 """
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 if __package__:
@@ -440,8 +440,18 @@ def _rss(title, link, desc, items):
             return format_datetime(datetime.strptime(d[:10], "%Y-%m-%d").replace(tzinfo=timezone.utc))
         except Exception:
             return ""
-    body = "".join(f"<item><title>{e(i['title'])}</title><link>{e(i['url'])}</link><guid isPermaLink=\"false\">{e(i['id'])}</guid>"
-                   f"<pubDate>{rfc(i.get('date', ''))}</pubDate><description>{e(i.get('meta', ''))}</description></item>" for i in items)
+    def item_title(i):
+        kind = (i.get("x") or {}).get("nk")
+        if kind in pms.NOTICE_KINDS and pms.notice_kind(i["title"]) != kind:
+            return "[" + pms.NOTICE_KINDS[kind] + "] " + i["title"]
+        return i["title"]
+
+    def item_category(i):
+        kind = (i.get("x") or {}).get("nk")
+        return f"<category>{e(pms.NOTICE_KINDS[kind])}</category>" if kind in pms.NOTICE_KINDS else ""
+    items = [i for i in items if (i.get("x") or {}).get("nk") != "retracted"]
+    body = "".join(f"<item><title>{e(item_title(i))}</title><link>{e(i['url'])}</link><guid isPermaLink=\"false\">{e(i['id'])}</guid>"
+                   f"<pubDate>{rfc(i.get('date', ''))}</pubDate>{item_category(i)}<description>{e(i.get('meta', ''))}</description></item>" for i in items)
     return (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{e(title)}</title><link>{e(link)}</link>'
             f"<description>{e(desc)}</description><language>en-us</language><lastBuildDate>{format_datetime(datetime.now(timezone.utc))}</lastBuildDate>{body}</channel></rss>\n")
 
@@ -1298,7 +1308,7 @@ def build_experts(budget=1500):
                     continue
                 verdict = dx.classify(reg, t["k"], {"title": sig["title"], "abstract": sig["abstract"], "keywords": sig["keywords"],
                                                     "mesh": sig["mesh"], "checkTags": sig["checkTags"], "signals": True})
-                if verdict["decision"] == "accept" and not any(n["t"] in ("Retraction", "Partial retraction") for n in sig["notices"]):
+                if verdict["decision"] == "accept" and not pms.notice_kind(sig["title"], sig["pubTypes"], sig["notices"]):
                     screened.append(art)
             records = screened
             if records:
@@ -1404,6 +1414,8 @@ def build_top5():
                 continue
             if any(n.get("t") in ("Retraction", "Partial retraction", "Expression of concern") for n in x.get("cn", [])):
                 continue
+            if x.get("nk") or pms.notice_kind(i["title"], x.get("pt", []), x.get("cn", [])):
+                continue
             if (x.get("ev") or {}).get("g") in ("Laboratory or animal study", "Case report", "Commentary or letter"):
                 continue
             age = (today - datetime.strptime(i["date"], "%Y-%m-%d").date()).days
@@ -1460,6 +1472,41 @@ def run_steps(only=None):
     return results
 
 
+DESIGN_TITLE = re.compile(r"\b(?:systematic review|meta-analys[ie]s|meta-analytic|umbrella review)\b", re.I)
+
+
+def study_label(ev, title):
+    """Study design label and its limitation, only as far as PubMed's indexing supports it."""
+    g = (ev or {}).get("g")
+    if not g or g == "Research article":
+        return "Study design not yet verified", "PubMed has not yet indexed the study design."
+    if g == "Narrative review" and DESIGN_TITLE.search(title or ""):
+        return "Review (design not yet verified)", "PubMed indexes this as a review; its title describes a systematic review or meta-analysis."
+    return g, " ".join(ev.get("l") or [])
+
+
+SOURCES = {}  # this run's per-source results, set by main()
+
+
+def source_report():
+    """Last successful check of each source and how complete it was, for the research page."""
+    status_path = os.path.join(FEEDS, "_status.json")
+    saved = SOURCES or (json.load(open(status_path, encoding="utf-8")).get("sources", {}) if os.path.exists(status_path) else {})
+    out = {}
+    for name, s in saved.items():
+        note = ""
+        if "refreshed" in s:
+            note = f"{s['refreshed']} of {s['of']} cancer types refreshed"
+            if s["refreshed"] < s["of"]:
+                note += "; the others keep their last verified records"
+        elif "returned" in s:
+            note = f"indexing returned for {s['returned']:,} of {s['requested']:,} papers"
+            if s["returned"] < s["requested"]:
+                note += "; papers without it are held unless their title names the cancer type"
+        out[name] = {"last": s.get("lastSuccess"), "partial": bool(s.get("partial")), "note": note}
+    return out
+
+
 def build_original():
     """Data for Version 2 (Original Enclave, /original/) from the same verified feeds."""
     reg = dx.registry()
@@ -1469,8 +1516,17 @@ def build_original():
     groups = []
     for g in reg.doc["groups"]:
         kids = sorted((d["key"] for d in reg.doc["diagnoses"] if d["group"] == g["id"]), key=lambda k: names[k].lower())
-        groups.append({"id": g["id"], "label": g["label"],
-                       "children": [{"id": k, "label": names[k], "population": reg.by_key[k]["population"]} for k in kids]})
+        children = []
+        for k in kids:
+            d = reg.by_key[k]
+            aliases = [a for a in dict.fromkeys(list(d.get("synonyms", [])) + list(d.get("abbreviations", [])))
+                       if dx.fold(a).strip() != dx.fold(names[k]).strip()][:12]
+            child = {"id": k, "label": names[k], "population": d["population"], "aliases": aliases,
+                     "exclusive": list(d.get("exclusiveWith", []))}
+            if d.get("status") not in dx.RESOLVED and not reg.version.startswith("seeds-"):
+                child["held"] = "The disease registry has no verified NCI Thesaurus concept for this cancer type yet, so its listings are held."
+            children.append(child)
+        groups.append({"id": g["id"], "label": g["label"], "children": children})
     groups.sort(key=lambda g: g["label"].lower())
     merged, stamps = {}, []
     for t in TYPES:
@@ -1484,22 +1540,28 @@ def build_original():
             n = merged.get(i["id"])
             if n is None:
                 x = i.get("x") or {}
-                retracted = "Retracted Publication" in x.get("pt", []) or any(c.get("t") in ("Retraction", "Partial retraction") for c in x.get("cn", []))
-                concern = any(c.get("t") == "Expression of concern" for c in x.get("cn", []))
                 if i["kind"] == "paper":
+                    kind = x.get("nk") or pms.notice_kind(i["title"], x.get("pt", []), x.get("cn", []))
+                    if kind == "retracted":
+                        continue  # never shown; screen() withholds these, this is a second barrier
                     c = i.get("c") or {}
                     au = c.get("au") or []
                     who = (au[0] + (" … " + au[-1] if len(au) > 1 else "")) if au else ""
                     ev = x.get("ev") or {}
-                    graded = ev.get("g") and ev.get("g") != "Research article"  # "not yet indexed" is not shown
+                    label, limits = study_label(ev, i["title"])
                     n = {"date": i["date"], "kind": "paper", "trial": False, "title": i["title"], "url": i["url"],
-                         "label": ev["g"] if graded else "Journal article", "source": c.get("j") or "PubMed",
+                         "label": label, "source": c.get("j") or "PubMed",
                          "summary": " · ".join(v for v in (who, "PMID " + i["id"][5:]) if v),
-                         "limits": " ".join(ev.get("l") or []) if graded else "", "channels": ["papers"], "topics": []}
-                    if retracted:
-                        n["flag"] = "Retracted"
-                    elif concern:
+                         "limits": limits, "channels": ["papers"], "topics": []}
+                    if kind in pms.NOTICE_KINDS:
+                        n["label"] = n["flag"] = pms.NOTICE_KINDS[kind]
+                        n["limits"] = "A notice about a published article. It is not new research."
+                        if x.get("about"):
+                            n["about"] = "https://pubmed.ncbi.nlm.nih.gov/" + x["about"] + "/"
+                    elif kind == "under-concern":
                         n["flag"] = "Expression of concern"
+                    elif kind == "corrected":
+                        n["flag"] = "Corrected"
                 else:
                     meta = i.get("meta", "")
                     n = {"date": i["date"], "kind": "trial", "trial": True, "title": i["title"], "url": i["url"],
@@ -1527,7 +1589,7 @@ def build_original():
     updated = max(stamps) if stamps else _now()
     patient.save(os.path.join(out_dir, "topics.json"), {"registry": reg.version, "groups": groups})
     with open(os.path.join(out_dir, "latest.json"), "w", encoding="utf-8") as f:
-        json.dump({"updated": updated, "registry": reg.version, "sources": {"PubMed": updated, "ClinicalTrials.gov": updated},
+        json.dump({"updated": updated, "registry": reg.version, "sources": source_report(),
                    "items": items}, f, ensure_ascii=False, separators=(",", ":"))
     patient.save(os.path.join(out_dir, "sites.json"), {"updated": updated, "items": sites})
     return len(items)
@@ -1558,7 +1620,7 @@ def pubmed_signals(pmids):
 
 def _record(item, sig):
     if item["kind"] == "trial":
-        return item.get("_signals") or {"title": item["title"], "signals": False}
+        return dict(item.get("_signals") or {"title": item["title"], "signals": False}, ageGroups=item.get("ageGroups") or [])
     if sig:
         return {"title": sig["title"] or item["title"], "abstract": sig["abstract"], "keywords": sig["keywords"],
                 "mesh": sig["mesh"], "checkTags": sig["checkTags"], "signals": True}
@@ -1606,18 +1668,36 @@ def screen(t, items, signals, log, quarantine):
         if c["decision"] != "accept":
             log["reject"] += 1
             continue
-        item["cls"] = {k: v for k, v in c.items() if k in ("v", "rule", "evidence", "ncit")}
-        if item["kind"] == "paper" and sig:
+        item["cls"] = {k: v for k, v in c.items() if k in ("v", "rule", "evidence", "ncit", "age")}
+        if item["kind"] == "paper":
             x = dict(item.get("x") or {"pt": []})
-            x["ev"] = pms.grade(sig["pubTypes"], sig["mesh"], sig["checkTags"], item["title"])
-            notices = [n for n in sig["notices"] if n["t"] != "Published comment"] + \
-                      [n for n in sig["notices"] if n["t"] == "Published comment"][:3]
-            if notices:
-                x["cn"] = notices
+            if sig:
+                x["ev"] = pms.grade(sig["pubTypes"], sig["mesh"], sig["checkTags"], item["title"])
+                notices = [n for n in sig["notices"] if n["t"] != "Published comment"] + \
+                          [n for n in sig["notices"] if n["t"] == "Published comment"][:3]
+                if notices:
+                    x["cn"] = notices
+                else:
+                    x.pop("cn", None)
+                if any(n["t"] in ("Retraction", "Partial retraction") for n in notices) and "Retracted Publication" not in x.get("pt", []):
+                    x["pt"] = x.get("pt", []) + ["Retracted Publication"]
+                if sig.get("about"):
+                    x["about"] = sig["about"][0]["pmid"]
+                else:
+                    x.pop("about", None)
+            # Corrections and retractions: structured PubMed types and links first, the title as a fallback.
+            kind = pms.notice_kind(rec.get("title") or item["title"], set(x.get("pt", [])) | set((sig or {}).get("pubTypes") or []),
+                                   x.get("cn", []))
+            if kind == "retracted":
+                quarantine.append({"dx": t["k"], "id": item["id"], "title": item["title"][:200], "rule": "retracted-article",
+                                   "why": "retracted or withdrawn; withheld from the research feeds", "date": item["date"]})
+                log["quarantine"] += 1
+                log["rules"]["quarantine: retracted-article"] = log["rules"].get("quarantine: retracted-article", 0) + 1
+                continue
+            if kind:
+                x["nk"] = kind
             else:
-                x.pop("cn", None)
-            if any(n["t"] in ("Retraction", "Partial retraction") for n in notices) and "Retracted Publication" not in x.get("pt", []):
-                x["pt"] = x.get("pt", []) + ["Retracted Publication"]
+                x.pop("nk", None)
             item["x"] = x
         log["accept"] += 1
         kept.append(item)
@@ -1646,6 +1726,8 @@ def main():
         print("Removed outdated diagnosis/age matches:", removed)
     ok = fail = 0
     retained, candidates = [], {}
+    source_ok = {"PubMed": 0, "ClinicalTrials.gov": 0}
+    source_failed = {"PubMed": [], "ClinicalTrials.gov": []}
     for t in TYPES:
         path = os.path.join(FEEDS, t["k"] + ".json")
         try:
@@ -1653,7 +1735,19 @@ def main():
         except Exception:
             old = []
         try:
-            new = papers(t) + trials(t)
+            try:
+                got = papers(t)
+                source_ok["PubMed"] += 1
+            except Exception:
+                source_failed["PubMed"].append(t["k"])
+                raise
+            try:
+                got += trials(t)
+                source_ok["ClinicalTrials.gov"] += 1
+            except Exception:
+                source_failed["ClinicalTrials.gov"].append(t["k"])
+                raise
+            new = got
         except Exception as e:
             print(f"FAILED {t['n']}: {e}", file=sys.stderr)
             fail += 1
@@ -1678,6 +1772,15 @@ def main():
     pmids = {i["id"][5:] for items, _ in candidates.values() for i in items if i["kind"] == "paper"}
     signals = pubmed_signals(pmids)
     print(f"PubMed indexing fetched for {len(signals)} of {len(pmids)} papers")
+    before = previous.get("sources", {})
+    stamp_now = _now()
+    for name in ("PubMed", "ClinicalTrials.gov"):
+        SOURCES[name] = {"lastSuccess": stamp_now if source_ok[name] else (before.get(name) or {}).get("lastSuccess"),
+                         "refreshed": source_ok[name], "of": len(TYPES), "failed": source_failed[name],
+                         "partial": source_ok[name] < len(TYPES)}
+    SOURCES["PubMed indexing"] = {"lastSuccess": stamp_now if signals else (before.get("PubMed indexing") or {}).get("lastSuccess"),
+                                  "returned": len(signals), "requested": len(pmids),
+                                  "missing": sorted(set(pmids) - set(signals))[:200], "partial": len(signals) < len(pmids)}
     quarantine, logs = [], {}
     for t in TYPES:
         if t["k"] not in candidates:
@@ -1711,7 +1814,7 @@ def main():
     checks = run_checks()
     # Missing individual lookups retain their prior files and original dates.
     # Publish an explicit failure count only after the combined tree validates.
-    status = {"updated": _now(), "types": ok, "failed": fail, "retained": retained, "raw": raw,
+    status = {"updated": _now(), "types": ok, "failed": fail, "retained": retained, "raw": raw, "sources": SOURCES,
               "classification": totals, "stages": results, "validation": checks}
     patient.save(status_path, status)
 

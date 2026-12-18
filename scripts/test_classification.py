@@ -70,9 +70,36 @@ class Context(unittest.TestCase):
     def test_no_mention_with_full_indexing_is_rejected(self):
         self.assertEqual(run("melanoma", "Venetoclax pharmacokinetics in rat plasma", abstract="A UHPLC assay.")["rule"], "no-evidence")
 
-    def test_title_only_record_is_provisional(self):
+    def test_query_only_match_is_held(self):
+        # Fail closed: no source indexing and no name in the title is never published.
         r = dx.classify(REG, "melanoma", {"title": "A new assay", "signals": False})
-        self.assertEqual(r["rule"], "query-match-provisional")
+        self.assertEqual((r["decision"], r["rule"]), ("quarantine", "indexing-unavailable"))
+
+    def test_abstract_only_mention_is_held(self):
+        r = run("melanoma", "Atg5 deletion augments inflammasome responses in macrophages",
+                abstract="Repair of the epithelium was studied; melanoma was not examined.")
+        self.assertEqual((r["decision"], r["rule"]), ("quarantine", "abstract-only"))
+
+    def test_registry_unresolved_diagnosis_is_held(self):
+        built = dx.Registry()  # the stored, verified registry build
+        unresolved = [k for k, d in built.by_key.items() if d.get("status") not in dx.RESOLVED]
+        if not unresolved or built.version.startswith("seeds-"):
+            self.skipTest("every diagnosis is resolved in this registry build")
+        k = unresolved[0]
+        r = dx.classify(built, k, {"title": built.by_key[k]["synonyms"][0] + " in children: a cohort study",
+                                   "checkTags": ["Child"], "signals": True})
+        self.assertEqual((r["decision"], r["rule"]), ("quarantine", "registry-unresolved"))
+
+    def test_childhood_diagnosis_needs_child_population(self):
+        r = run("childhood-neuroblastoma", "Neuroblastoma cell line drug screen", abstract="Cell lines were treated.")
+        self.assertEqual((r["decision"], r["rule"]), ("quarantine", "age-unconfirmed"))
+        ok = run("childhood-neuroblastoma", "High-risk neuroblastoma outcomes", abstract="We treated 45 children.")
+        self.assertEqual((ok["decision"], ok["age"]), ("accept", "abstract:children"))
+        tagged = run("childhood-neuroblastoma", "High-risk neuroblastoma outcomes", checkTags=["Child, Preschool"])
+        self.assertEqual(tagged["age"], "mesh:Child, Preschool")
+        trial = dx.classify(REG, "childhood-neuroblastoma", {"title": "Naxitamab for high-risk neuroblastoma", "signals": True,
+                                                              "conditions": ["Neuroblastoma"], "ageGroups": ["CHILD", "ADULT"]})
+        self.assertEqual(trial["age"], "registry age group:CHILD")
 
     def test_uppercase_title_does_not_match_abbreviation(self):
         self.assertEqual(run("childhood-multiple-endocrine-neoplasia-men", "OUTCOMES IN MEN WITH PROSTATE CANCER")["decision"], "reject")
