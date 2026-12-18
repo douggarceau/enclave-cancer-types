@@ -282,21 +282,80 @@ for(const b of document.querySelectorAll('.fbtab'))b.addEventListener('click',()
 });
 $('helpBtn').onclick=()=>{const d=$('helpDlg');d.showModal?d.showModal():d.setAttribute('open','')};
 /* ---------- search box in the bar ---------- */
+/* ---------- the search box in the bar: searches everything on Enclave ---------- */
+let confs=null;
+async function loadMeetings(){
+  if(confs)return confs;
+  try{const r=await fetch('data/conferences.json',{cache:'no-cache'});confs=r.ok?await r.json():[]}catch(e){confs=[]}
+  const today=new Date().toISOString().slice(0,10);
+  confs=confs.filter(c=>(c.end||c.start||'')>=today).map(c=>({...c,search:fold([c.n,c.org,c.where].join(' '))}));
+  return confs
+}
+function searchAll(text){
+  const tokens=fold(text).split(' ').filter(Boolean);
+  const has=str=>tokens.every(t=>str.includes(t));
+  const types=findTypes(text);
+  const exact=types.find(c=>[c.label,c.label.replace(/\s*\([^)]*\)/g,''),...(c.aliases||[])].some(n=>fold(n)===fold(text)));
+  const updates=news.filter(n=>has(n.search)).sort((a,b)=>has(fold(b.title))-has(fold(a.title))||b.date.localeCompare(a.date));
+  const facilities=sites.filter(x=>has(x.search));
+  const meets=(confs||[]).filter(c=>has(c.search));
+  const links=res?res.groups.flatMap(g=>g.links).filter(l=>has(fold(l.t+' '+l.src))):[];
+  return {tokens,types,exact,updates,facilities,meets,links}
+}
+function showUpdates(text){
+  change('all','all');
+  q=$('oQuery').value=text;limit=18;draw();
+  $('oNews').scrollIntoView({block:'start'})
+}
+function showFacilities(text){
+  show('home');tabs('home');
+  $('dQuery').value=text;directorySize=12;kind=$('dKind').value;directory();
+  const m=$('facilityMenu');m.open=true;m.scrollIntoView({block:'start'})
+}
 function searchBar(){
   const input=$('gsearch'),box=$('gsres');
   const close=()=>{box.hidden=true};
-  input.addEventListener('input',()=>{
-    const tokens=fold(input.value).split(' ').filter(Boolean);
-    if(!tokens.length){close();return}
-    const types=findTypes(input.value).slice(0,6).map(c=>[c.id,c.label]);
-    const hits=news.filter(n=>tokens.every(t=>n.search.includes(t))).slice(0,6);
-    const parts=[];
-    if(types.length){parts.push(make('h4','Cancer types'));for(const [k,l] of types)parts.push(button(l,()=>{close();input.value='';change(k,'all')}))}
-    if(hits.length){parts.push(make('h4','Updates'));for(const n of hits){const a=link(n.title,n.url);a.append(make('small',n.label+' · '+asDate(n.date)));parts.push(a)}}
-    if(!parts.length)parts.push(make('h4','No matches'));
+  const run=()=>{
+    const text=input.value.trim(),found=searchAll(text);
+    if(!found.tokens.length){close();return}
+    const parts=[],more=(label,fn)=>{const b=button(label,()=>{close();fn()});b.className='gs-more';return b};
+    if(found.types.length){parts.push(make('h4','Cancer types'));for(const c of found.types.slice(0,6))parts.push(button(c.label,()=>{close();input.value='';change(c.id,'all')}))}
+    if(found.updates.length){
+      parts.push(make('h4','Research and trial updates'));
+      for(const n of found.updates.slice(0,5)){const a=link(n.title,n.url);a.append(make('small',n.label+' · '+asDate(n.date)));parts.push(a)}
+      if(found.updates.length>5)parts.push(more('Show all '+found.updates.length.toLocaleString('en-US')+' matching updates',()=>showUpdates(text)))
+    }
+    if(found.facilities.length){
+      parts.push(make('h4','Worldwide facilities'));
+      for(const x of found.facilities.slice(0,3)){const a=link(x.name,x.url);a.append(make('small',[x.city,x.region,x.country].filter(Boolean).join(', ')));parts.push(a)}
+      if(found.facilities.length>3)parts.push(more('Show all '+found.facilities.length+' matching facilities',()=>showFacilities(text)))
+    }
+    if(found.meets.length){
+      parts.push(make('h4','Scientific meetings'));
+      for(const c of found.meets.slice(0,3)){const a=link(c.n,c.url);a.append(make('small',[c.start?asDate(c.start):'',c.where].filter(Boolean).join(' · ')));parts.push(a)}
+    }
+    if(found.links.length){
+      parts.push(make('h4','Resources'));
+      for(const l of found.links.slice(0,4)){const a=link(l.t,l.u);a.append(make('small',l.src));parts.push(a)}
+    }
+    if(!parts.length)parts.push(make('h4','No matches. Try another spelling or a shorter word.'));
     box.replaceChildren(...parts);box.hidden=false
+  };
+  input.addEventListener('input',run);
+  input.addEventListener('focus',()=>{loadMeetings();if(input.value.trim())run()});
+  input.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){close();input.blur();return}
+    if(e.key!=='Enter')return;
+    e.preventDefault();
+    const text=input.value.trim(),found=searchAll(text);
+    if(!found.tokens.length)return;
+    const type=found.exact||(found.types.length===1?found.types[0]:null);
+    close();input.blur();
+    if(type){input.value='';change(type.id,'all')}
+    else if(found.updates.length)showUpdates(text);
+    else if(found.facilities.length)showFacilities(text);
+    else run();
   });
-  input.addEventListener('keydown',e=>{if(e.key==='Escape'){close();input.blur()}});
   document.addEventListener('click',e=>{if(!e.target.closest('.gsearch'))close()});
 }
 async function start(){
@@ -313,7 +372,7 @@ async function start(){
     labels[id]=label;sets[id]=new Set(groups.flatMap(g=>g.children.map(c=>c.id)));
     return {id,label,groups}
   });
-  news=data.items.filter(n=>n.date>=new Date(Date.now()-364*864e5).toISOString().slice(0,10)).map(n=>({...n,search:fold([n.title,n.summary,n.source,n.label,...n.topics.map(t=>labels[t])].join(' '))}));
+  news=data.items.filter(n=>n.date>=new Date(Date.now()-364*864e5).toISOString().slice(0,10)).map(n=>({...n,search:fold([n.title,n.summary,n.source,n.label,...n.topics.filter(t=>diagnoses.has(t)).map(t=>labels[t])].join(' '))}));
   restore();menu();picker();finder();
   $('oFilter').append(...Object.entries(channelNames).map(([k,v])=>new Option(v,k)));
   $('oFilter').onchange=e=>change(topic,e.target.value);
