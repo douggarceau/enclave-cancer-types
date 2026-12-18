@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "seedVersion": "1.0.0",
- "version": "0.10.0",
- "previousVersion": null,
- "built": "2026-12-18T11:20Z",
+ "seedVersion": "1.1.0",
+ "version": "0.11.0",
+ "previousVersion": "0.10.0",
+ "built": "2026-12-18T11:41Z",
  "groups": [
   {
    "id": "brain",
@@ -84,56 +84,38 @@
   "icd10cm": "https://clinicaltables.nlm.nih.gov/api/icd10cm/v3/search"
  },
  "summary": {
-  "verified": 123,
-  "partial": 9,
-  "quarantined": 19
+  "verified": 137,
+  "partial": 11,
+  "quarantined": 3
  },
  "changedSinceLastBuild": [
   "acute-lymphoblastic-leukemia-all",
   "acute-myeloid-leukemia-aml",
-  "adrenocortical-carcinoma",
-  "adult-bone-marrow-failure-syndromes",
-  "anal-cancer",
-  "biliary-cancer",
-  "bladder-cancer",
-  "bone-cancer-osteosarcoma",
-  "bone-marrow-failure-in-children",
-  "brain-tumors",
   "breast-cancer",
-  "cervical-cancer",
   "childhood-acute-lymphoblastic-leukemia-all",
   "childhood-acute-myeloid-leukemia-aml",
-  "childhood-adamantinoma",
   "childhood-adrenal-tumors",
-  "childhood-adrenocortical-carcinoma",
   "childhood-alveolar-soft-part-sarcoma-asps",
   "childhood-anaplastic-astrocytoma",
   "childhood-anaplastic-large-cell-lymphoma",
   "childhood-angiosarcoma",
-  "childhood-aplastic-anemia",
   "childhood-astrocytoma",
   "childhood-atypical-teratoid-rhabdoid-tumor-atrt",
   "childhood-burkitt-lymphoma",
   "childhood-carcinoid-tumors",
-  "childhood-carney-triad",
   "childhood-chondrosarcoma",
-  "childhood-choroid-plexus-tumor",
   "childhood-chronic-myeloid-leukemia-cml",
   "childhood-craniopharyngioma",
   "childhood-desmoid-tumors",
-  "childhood-diffuse-intrinsic-pontine-glioma",
   "childhood-diffuse-large-b-cell-lymphoma",
   "childhood-dysembryoplastic-neuroepithelial-tumor",
   "childhood-ependymoma",
   "childhood-ewing-sarcoma",
   "childhood-fibrosarcoma",
   "childhood-ganglioglioma",
-  "childhood-germ-cell-tumor-of-the-brain",
   "childhood-germ-cell-tumors",
-  "childhood-germinoma",
   "childhood-glioblastoma-multiforme",
   "childhood-gliomatosis-cerebri",
-  "childhood-hemophagocytic-lymphohistiocytosis-hlh",
   "childhood-hepatoblastoma",
   "childhood-hepatocellular-carcinoma",
   "childhood-hodgkin-lymphoma",
@@ -148,14 +130,11 @@
   "childhood-medulloblastoma",
   "childhood-melanoma",
   "childhood-meningioma",
-  "childhood-multiple-endocrine-neoplasia-men",
   "childhood-myelodysplastic-syndrome-mds",
   "childhood-nasopharyngeal-carcinoma",
   "childhood-neuroblastoma",
   "childhood-neuroendocrine-tumors-nets",
-  "childhood-non-hodgkin-lymphoma-nhl",
   "childhood-oligodendroglioma",
-  "childhood-optic-nerve-glioma",
   "childhood-osteosarcoma",
   "childhood-ovarian-tumors",
   "childhood-pancreatic-tumors",
@@ -163,83 +142,25 @@
   "childhood-pheochromocytoma-and-paraganglioma-tumors",
   "childhood-pilocytic-astrocytoma",
   "childhood-pleomorphic-xanthoastrocytoma",
-  "childhood-polycythemia",
-  "childhood-primary-mediastinal-b-cell-lymphoma-pmbl",
-  "childhood-primitive-neuroectodermal-tumors-pnets-and-pineoblastoma",
-  "childhood-retinoblastoma",
   "childhood-rhabdomyosarcoma",
   "childhood-schwannoma",
   "childhood-soft-tissue-sarcomas",
-  "childhood-spinal-cord-tumor",
   "childhood-synovial-sarcoma",
-  "childhood-tectal-glioma",
   "childhood-testicular-tumors",
-  "childhood-thalamic-and-hypothalamic-astrocytoma",
   "childhood-thyroid-carcinoma",
-  "childhood-white-blood-cell-disorders",
   "childhood-wilms-tumor",
-  "chronic-granulomatous-disease-cgd",
   "chronic-lymphocytic-leukemia-cll",
-  "chronic-myelogenous-leukemia-cml",
-  "colon-cancer",
-  "diamond-blackfan-anemia-dba",
-  "dyskeratosis-congenita-dc",
-  "egfr-mutant-lung-cancer",
-  "endometrial-cancer",
-  "esophageal-cancer",
-  "ewing-sarcoma",
   "fanconi-anemia",
-  "follicular-lymphoma",
-  "gastrointestinal-carcinoid-tumors",
-  "gastrointestinal-stromal-tumor-gist",
-  "gestational-trophoblastic-disease-gtd",
-  "hemolytic-disease-of-the-newborn",
-  "hepatocellular-carcinoma-hcc",
-  "histiocytosis",
   "hodgkin-lymphoma",
   "intrahepatic-cholangiocarcinoma-icc",
-  "juvenile-myelomonocytic-leukemia-jmml",
-  "kaposi-sarcoma",
-  "kidney-cancer",
-  "liver-cancer",
-  "lynch-syndrome",
-  "mantle-cell-lymphoma",
-  "marginal-zone-lymphoma",
-  "melanoma",
-  "merkel-cell-carcinoma",
   "mesothelioma",
-  "mouth-oral-cavity-cancer",
-  "multiple-myeloma",
-  "myelodysplastic-syndromes-mds",
-  "myeloproliferative-neoplasms-mpns",
-  "non-hodgkin-lymphoma",
   "non-small-cell-lung-cancer",
-  "nut-carcinoma",
   "ovarian-cancer",
-  "pancreatic-cancer",
-  "penile-cancer",
-  "pheochromocytoma-and-paraganglioma-syndromes",
-  "prostate-cancer",
-  "rare-childhood-non-hodgkin-lymphomas",
-  "rectal-cancer",
   "relapsed-childhood-acute-lymphoblastic-leukemia-all",
   "salivary-gland-cancer",
-  "shwachman-diamond-syndrome-sds",
-  "sickle-cell-disease",
-  "skin-cancer",
   "small-cell-lung-cancer",
-  "soft-tissue-sarcoma",
   "stomach-gastric-cancer",
-  "systemic-mastocytosis",
-  "t-cell-lymphoma",
-  "testicular-cancer",
-  "thalassemia",
-  "throat-laryngeal-cancer",
-  "thymoma-thymic-malignancies",
-  "thyroid-cancer",
-  "vaginal-cancer",
-  "vulvar-cancer",
-  "waldenstrom-s-macroglobulinemia"
+  "systemic-mastocytosis"
  ],
  "diagnoses": [
   {
@@ -281,6 +202,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D054198",
@@ -313,10 +260,6 @@
     {
      "step": "ncit",
      "result": "C4967 Adult Acute Lymphoblastic Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -368,6 +311,20 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9861/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3171 Acute Myeloid Leukemia",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D015470",
@@ -402,10 +359,6 @@
     {
      "step": "ncit",
      "result": "C9154 Adult Acute Myeloid Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -550,7 +503,10 @@
    "specificity": "category",
    "synonyms": [
     "Adult Bone Marrow Failure Syndromes",
-    "bone marrow failure"
+    "bone marrow failure",
+    "aplastic anemia",
+    "aplastic anaemia",
+    "bone marrow failure syndrome"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -1218,6 +1174,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D001943",
@@ -1252,10 +1258,6 @@
     {
      "step": "ncit",
      "result": "C4872 Breast Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -1404,6 +1406,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D054198",
@@ -1443,10 +1471,6 @@
     {
      "step": "ncit",
      "result": "C3168 Childhood Acute Lymphoblastic Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -1507,6 +1531,20 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9861/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3171 Acute Myeloid Leukemia",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D015470",
@@ -1544,10 +1582,6 @@
     {
      "step": "ncit",
      "result": "C9160 Childhood Acute Myeloid Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -1695,28 +1729,77 @@
    "meshNames": [
     "Adrenal Gland Neoplasms"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C2859",
+     "name": "Adrenal Gland Neoplasm",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C26690",
+       "name": "Adrenal Gland Disorder"
+      },
+      {
+       "code": "C3357",
+       "name": "Retroperitoneal Neoplasm"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D000310",
+      "label": "Adrenal Gland Neoplasms",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "adrenal neoplasm"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Adrenal Gland Neoplasm",
+    "Adrenal Gland Tumor",
+    "Adrenal Neoplasm",
+    "Adrenal Neoplasms",
+    "Adrenal Tumor",
+    "Neoplasm of Adrenal Gland",
+    "Neoplasm of the Adrenal Gland",
+    "Tumor of Adrenal Gland",
+    "Tumor of the Adrenal Gland"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Adrenal Tumors",
+     "input": "Childhood Adrenal Gland Neoplasm",
      "result": "no exact match"
     },
     {
      "step": "ncit-search",
-     "input": "Pediatric Adrenal Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Adrenal Tumors",
-     "result": "no exact match"
+     "input": "Adrenal Gland Neoplasm",
+     "result": "C2859"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C2859 Adrenal Gland Neoplasm"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Adrenal Gland Neoplasms",
+     "result": "D000310"
     }
    ]
   },
@@ -1897,6 +1980,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9581/3",
+      "name": "Alveolar soft part sarcoma",
+      "relation": "inherited from NCIt parent C3750 Alveolar Soft Part Sarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9581/3",
+      "name": "Alveolar soft part sarcoma",
+      "relation": "inherited from NCIt parent C3750 Alveolar Soft Part Sarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D018234",
@@ -1926,10 +2033,6 @@
     {
      "step": "ncit",
      "result": "C8092 Childhood Alveolar Soft Part Sarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -1984,6 +2087,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9401/3",
+      "name": "Astrocytoma, anaplastic, NOS",
+      "relation": "inherited from NCIt parent C9477 Anaplastic Astrocytoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9401/3",
+      "name": "Astrocytoma, anaplastic",
+      "relation": "inherited from NCIt parent C9477 Anaplastic Astrocytoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D001254",
@@ -2027,10 +2156,6 @@
     {
      "step": "ncit",
      "result": "C6215 Childhood Anaplastic Astrocytoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2081,6 +2206,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9714/3",
+      "name": "Anaplastic large cell lymphoma, T cell and Null cell type",
+      "relation": "inherited from NCIt parent C3720 Anaplastic Large Cell Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9714/3",
+      "name": "Anaplastic large cell lymphoma, T-cell and Null-cell type",
+      "relation": "inherited from NCIt parent C3720 Anaplastic Large Cell Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D017728",
@@ -2114,10 +2263,6 @@
     {
      "step": "ncit",
      "result": "C5636 Childhood Anaplastic Large Cell Lymphoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2169,6 +2314,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9120/3",
+      "name": "Hemangiosarcoma",
+      "relation": "inherited from NCIt parent C3088 Angiosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9120/3",
+      "name": "Hemangiosarcoma",
+      "relation": "inherited from NCIt parent C3088 Angiosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D006394",
@@ -2200,10 +2369,6 @@
     {
      "step": "ncit",
      "result": "C9174 Childhood Angiosarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2353,6 +2518,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9400/3",
+      "name": "Astrocytoma, NOS",
+      "relation": "inherited from NCIt parent C60781 Astrocytoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9400/3",
+      "name": "Astrocytoma, NOS",
+      "relation": "inherited from NCIt parent C60781 Astrocytoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D001254",
@@ -2380,10 +2571,6 @@
     {
      "step": "ncit",
      "result": "C124275 Childhood Astrocytoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2419,28 +2606,83 @@
    "meshNames": [
     "Rhabdoid Tumor"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C68634",
+     "name": "Childhood Atypical Teratoid/Rhabdoid Tumor",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C6906",
+       "name": "Atypical Teratoid/Rhabdoid Tumor"
+      },
+      {
+       "code": "C114833",
+       "name": "Childhood Central Nervous System Embryonal Tumor"
+      }
+     ]
+    },
+    "icdo3": [
+     {
+      "code": "9508/3",
+      "name": "Atypical teratoid/rhabdoid tumor",
+      "relation": "inherited from NCIt parent C6906 Atypical Teratoid/Rhabdoid Tumor",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9508/3",
+      "name": "Atypical teratoid/rhabdoid tumor",
+      "relation": "inherited from NCIt parent C6906 Atypical Teratoid/Rhabdoid Tumor",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
+    "mesh": [
+     {
+      "id": "D018335",
+      "label": "Rhabdoid Tumor",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Atypical Teratoid/Rhabdoid Tumor",
+    "Atypical Teratoid/Rhabdoid Tumor"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Atypical Teratoid Rhabdoid Tumor",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Atypical Teratoid Rhabdoid Tumor",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Atypical Teratoid Rhabdoid Tumor",
-     "result": "no exact match"
+     "input": "Childhood Atypical Teratoid/Rhabdoid Tumor",
+     "result": "C68634"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C68634 Childhood Atypical Teratoid/Rhabdoid Tumor"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Rhabdoid Tumor",
+     "result": "D018335"
     }
    ]
   },
@@ -2482,6 +2724,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9687/3",
+      "name": "Burkitt lymphoma, NOS",
+      "relation": "inherited from NCIt parent C2912 Burkitt Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9687/3",
+      "name": "Burkitt lymphoma, NOS",
+      "relation": "inherited from NCIt parent C2912 Burkitt Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D002051",
@@ -2513,10 +2779,6 @@
     {
      "step": "ncit",
      "result": "C9095 Childhood Burkitt Lymphoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2551,28 +2813,66 @@
    "meshNames": [
     "Carcinoid Tumor"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C118810",
+     "name": "Childhood Neuroendocrine Tumor G1",
+     "matchedBy": "synonym",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C190077",
+       "name": "Childhood Neuroendocrine Tumor"
+      },
+      {
+       "code": "C203250",
+       "name": "Neuroendocrine Tumor G1"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D002276",
+      "label": "Carcinoid Tumor",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "carcinoid tumor"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Neuroendocrine Tumor G1",
+    "Childhood Carcinoid Tumor",
+    "Pediatric Neuroendocrine Tumor G1"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Carcinoid Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Carcinoid Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Carcinoid Tumors",
-     "result": "no exact match"
+     "input": "Childhood Carcinoid Tumor",
+     "result": "C118810"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C118810 Childhood Neuroendocrine Tumor G1"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Carcinoid Tumor",
+     "result": "D002276"
     }
    ]
   },
@@ -2683,6 +2983,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9220/3",
+      "name": "Chondrosarcoma, NOS",
+      "relation": "inherited from NCIt parent C2946 Chondrosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9220/3",
+      "name": "Chondrosarcoma, NOS",
+      "relation": "inherited from NCIt parent C2946 Chondrosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D002813",
@@ -2710,10 +3034,6 @@
     {
      "step": "ncit",
      "result": "C189027 Childhood Chondrosarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2870,6 +3190,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9875/3",
+      "name": "Chronic myelogenous leukemia, BCR/ABL positive",
+      "relation": "inherited from NCIt parent C3174 Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9875/3",
+      "name": "Chronic myelogenous leukemia, BCR/ABL positive",
+      "relation": "inherited from NCIt parent C3174 Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9863/3",
+      "name": "Chronic myeloid leukemia, NOS",
+      "relation": "inherited from NCIt parent C3174 Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9863/3",
+      "name": "Chronic myeloid leukemia, NOS",
+      "relation": "inherited from NCIt parent C3174 Chronic Myeloid Leukemia, BCR-ABL1 Positive",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D015464",
@@ -2903,10 +3273,6 @@
     {
      "step": "ncit",
      "result": "C7320 Childhood Chronic Myeloid Leukemia, BCR-ABL1 Positive"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -2956,6 +3322,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9350/1",
+      "name": "Craniopharyngioma",
+      "relation": "inherited from NCIt parent C2964 Craniopharyngioma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9350/1",
+      "name": "Craniopharyngioma",
+      "relation": "inherited from NCIt parent C2964 Craniopharyngioma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D003397",
@@ -3002,10 +3392,6 @@
      "result": "C7816 Childhood Craniopharyngioma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -3035,28 +3421,84 @@
    "meshNames": [
     "Fibromatosis, Aggressive"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C9182",
+     "name": "Desmoid Fibromatosis",
+     "matchedBy": "synonym",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C3042",
+       "name": "Fibromatosis"
+      },
+      {
+       "code": "C7333",
+       "name": "Intermediate Fibroblastic Neoplasm"
+      }
+     ]
+    },
+    "icdo3": [
+     {
+      "code": "8821/1",
+      "name": "Aggressive fibromatosis",
+      "relation": "Related To",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8821/1",
+      "name": "Aggressive fibromatosis",
+      "relation": "Related To",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Desmoid Fibromatosis",
+    "Deep Fibromatosis/Desmoid Tumor",
+    "Aggressive fibromatosis",
+    "Desmoid tumor",
+    "desmoid tumor",
+    "Aggressive Fibromatosis",
+    "Deep Fibromatosis",
+    "Desmoid Tumor",
+    "Desmoid-Type Fibromatosis"
+   ],
+   "status": "partial",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Desmoid Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Desmoid Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Desmoid Tumors",
-     "result": "no exact match"
+     "input": "Desmoid-Type Fibromatosis",
+     "result": "C9182"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C9182 Desmoid Fibromatosis"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Fibromatosis, Aggressive",
+     "result": "no exact descriptor"
+    },
+    {
+     "step": "status",
+     "result": "NCIt verified; no MeSH descriptor confirmed"
     }
    ]
   },
@@ -3189,6 +3631,20 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9680/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C8851 Diffuse Large B-Cell Lymphoma",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D016403",
@@ -3218,10 +3674,6 @@
     {
      "step": "ncit",
      "result": "C7616 Childhood Diffuse Large B-Cell Lymphoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3271,7 +3723,31 @@
        "name": "Dysembryoplastic Neuroepithelial Tumor"
       }
      ]
-    }
+    },
+    "icdo3": [
+     {
+      "code": "9413/0",
+      "name": "Dysembryoplastic neuroepithelial tumor",
+      "relation": "inherited from NCIt parent C9505 Dysembryoplastic Neuroepithelial Tumor",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9413/0",
+      "name": "Dysembryoplastic neuroepithelial tumor",
+      "relation": "inherited from NCIt parent C9505 Dysembryoplastic Neuroepithelial Tumor",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ]
    },
    "verifiedSynonyms": [
     "Childhood Dysembryoplastic Neuroepithelial Tumor"
@@ -3286,10 +3762,6 @@
     {
      "step": "ncit",
      "result": "C188931 Childhood Dysembryoplastic Neuroepithelial Tumor"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3342,6 +3814,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9391/3",
+      "name": "Ependymoma, NOS",
+      "relation": "inherited from NCIt parent C3017 Ependymoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9391/3",
+      "name": "Ependymoma, NOS",
+      "relation": "inherited from NCIt parent C3017 Ependymoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D004806",
@@ -3370,10 +3866,6 @@
     {
      "step": "ncit",
      "result": "C8578 Childhood Ependymoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3426,6 +3918,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9260/3",
+      "name": "Ewing sarcoma",
+      "relation": "inherited from NCIt parent C4817 Ewing Sarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9364/3",
+      "name": "Ewing sarcoma",
+      "relation": "inherited from NCIt parent C4817 Ewing Sarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D012512",
@@ -3455,10 +3971,6 @@
     {
      "step": "ncit",
      "result": "C189002 Childhood Ewing Sarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3509,6 +4021,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8810/3",
+      "name": "Fibrosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3043 Fibrosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8810/3",
+      "name": "Fibrosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3043 Fibrosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D005354",
@@ -3537,10 +4073,6 @@
     {
      "step": "ncit",
      "result": "C8088 Childhood Fibrosarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3590,6 +4122,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9505/1",
+      "name": "Ganglioglioma, NOS",
+      "relation": "inherited from NCIt parent C3788 Ganglioglioma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9505/1",
+      "name": "Ganglioglioma, NOS",
+      "relation": "inherited from NCIt parent C3788 Ganglioglioma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D018303",
@@ -3617,10 +4173,6 @@
     {
      "step": "ncit",
      "result": "C27362 Childhood Ganglioglioma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3735,7 +4287,10 @@
    "specificity": "category",
    "synonyms": [
     "Childhood Germ Cell Tumors",
-    "Germ Cell Tumors"
+    "Germ Cell Tumors",
+    "germ cell tumor",
+    "germ cell neoplasm",
+    "germ cell cancer"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -3744,28 +4299,69 @@
    "meshNames": [
     "Neoplasms, Germ Cell and Embryonal"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C7928",
+     "name": "Childhood Germ Cell Tumor",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C6283",
+       "name": "Childhood Neoplasm"
+      },
+      {
+       "code": "C3708",
+       "name": "Germ Cell Tumor"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D009373",
+      "label": "Neoplasms, Germ Cell and Embryonal",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "germ cell cancer",
+       "germ cell tumor"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Germ Cell Tumor",
+    "Germ Cell Tumor",
+    "Childhood Germ Cell Neoplasm",
+    "Pediatric Germ Cell Neoplasm",
+    "Pediatric Germ Cell Tumor"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Germ Cell Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Germ Cell Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Germ Cell Tumors",
-     "result": "no exact match"
+     "input": "Childhood Germ Cell Tumor",
+     "result": "C7928"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C7928 Childhood Germ Cell Tumor"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Neoplasms, Germ Cell and Embryonal",
+     "result": "D009373"
     }
    ]
   },
@@ -3905,6 +4501,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9440/3",
+      "name": "Glioblastoma, NOS",
+      "relation": "inherited from NCIt parent C3058 Glioblastoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9440/3",
+      "name": "Glioblastoma, NOS",
+      "relation": "inherited from NCIt parent C3058 Glioblastoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D005909",
@@ -3935,10 +4555,6 @@
     {
      "step": "ncit",
      "result": "C5136 Childhood Glioblastoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -3984,7 +4600,33 @@
        "name": "Gliomatosis Cerebri"
       }
      ]
-    }
+    },
+    "icdo3": [
+     {
+      "code": "9381/3",
+      "name": "Gliomatosis cerebri",
+      "relation": "inherited from NCIt parent C4318 Gliomatosis Cerebri",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9381/3",
+      "name": "Gliomatosis cerebri",
+      "relation": "inherited from NCIt parent C4318 Gliomatosis Cerebri",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ]
    },
    "verifiedSynonyms": [
     "Childhood Gliomatosis Cerebri",
@@ -4000,10 +4642,6 @@
     {
      "step": "ncit",
      "result": "C114969 Childhood Gliomatosis Cerebri"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4030,7 +4668,9 @@
    "abbreviations": [
     "HLH"
    ],
-   "narrowerThan": [],
+   "narrowerThan": [
+    "histiocytosis"
+   ],
    "exclusiveWith": [],
    "populationVariantOf": [],
    "meshNames": [
@@ -4148,6 +4788,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8970/3",
+      "name": "Hepatoblastoma, NOS",
+      "relation": "inherited from NCIt parent C3728 Hepatoblastoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8970/3",
+      "name": "Hepatoblastoma",
+      "relation": "inherited from NCIt parent C3728 Hepatoblastoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D018197",
@@ -4174,10 +4838,6 @@
     {
      "step": "ncit",
      "result": "C213351 Childhood Hepatoblastoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4234,6 +4894,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8170/3",
+      "name": "Hepatocellular carcinoma, NOS",
+      "relation": "inherited from NCIt parent C3099 Hepatocellular Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8170/3",
+      "name": "Hepatocellular carcinoma, NOS",
+      "relation": "inherited from NCIt parent C3099 Hepatocellular Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D006528",
@@ -4270,10 +4954,6 @@
     {
      "step": "ncit",
      "result": "C7955 Childhood Hepatocellular Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4329,6 +5009,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9650/3",
+      "name": "Hodgkin lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9357 Hodgkin Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9650/3",
+      "name": "Hodgkin lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9357 Hodgkin Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D006689",
@@ -4365,10 +5069,6 @@
      "result": "C7714 Childhood Hodgkin Lymphoma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -4400,9 +5100,49 @@
    "meshNames": [
     "Purpura, Thrombocytopenic, Idiopathic"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C3446",
+     "name": "Primary Immune Thrombocytopenia",
+     "matchedBy": "synonym",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C26870",
+       "name": "Thrombocytopenic Purpura"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D016553",
+      "label": "Purpura, Thrombocytopenic, Idiopathic",
+      "relation": "exact",
+      "sharedTerms": [
+       "idiopathic thrombocytopenic purpura",
+       "immune thrombocytopenia",
+       "immune thrombocytopenic purpura"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": true
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Primary Immune Thrombocytopenia",
+    "Idiopathic Thrombocytopenic Purpura",
+    "Immune thrombocytopenia",
+    "Immune thrombocytopenic purpura",
+    "idiopathic thrombocytopenic purpura",
+    "immune thrombocytopenic purpura",
+    "Idiopathic Thrombocytopenia",
+    "Idiopathic Thrombocytopenia Purpura",
+    "Immune Thrombocytopenic Purpura",
+    "Immune Thrombocytopenia"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
@@ -4411,12 +5151,25 @@
     },
     {
      "step": "ncit-search",
-     "input": "Immune Thrombocytopenia",
-     "result": "several concepts share this synonym"
+     "input": "Immune Thrombocytopenic Purpura",
+     "result": "C3446"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C3446 Primary Immune Thrombocytopenia"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Purpura, Thrombocytopenic, Idiopathic",
+     "result": "D016553"
     }
    ]
   },
@@ -4461,6 +5214,63 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9751/1",
+      "name": "Langerhans cell histiocytosis, NOS",
+      "relation": "inherited from NCIt parent C3107 Langerhans Cell Histiocytosis",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9751/3",
+      "name": "Langerhans cell histiocytosis, NOS",
+      "relation": "inherited from NCIt parent C3107 Langerhans Cell Histiocytosis",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9752/1",
+      "name": "",
+      "relation": "inherited from NCIt parent C3107 Langerhans Cell Histiocytosis",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9753/1",
+      "name": "",
+      "relation": "inherited from NCIt parent C3107 Langerhans Cell Histiocytosis",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9754/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3107 Langerhans Cell Histiocytosis",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D006646",
@@ -4488,10 +5298,6 @@
     {
      "step": "ncit",
      "result": "C114483 Childhood Langerhans Cell Histiocytosis"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4542,6 +5348,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8890/3",
+      "name": "Leiomyosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3158 Leiomyosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8890/3",
+      "name": "Leiomyosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3158 Leiomyosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D007890",
@@ -4570,10 +5400,6 @@
     {
      "step": "ncit",
      "result": "C8093 Childhood Leiomyosarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4624,6 +5450,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8850/3",
+      "name": "Liposarcoma, NOS",
+      "relation": "inherited from NCIt parent C3194 Liposarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8850/3",
+      "name": "Liposarcoma, NOS",
+      "relation": "inherited from NCIt parent C3194 Liposarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D008080",
@@ -4654,10 +5504,6 @@
      "result": "C8091 Childhood Liposarcoma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -4683,28 +5529,55 @@
    "exclusiveWith": [],
    "populationVariantOf": [],
    "meshNames": [],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C202299",
+     "name": "Childhood Low Grade Glioma",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C221717",
+       "name": "Childhood Glioma"
+      },
+      {
+       "code": "C132067",
+       "name": "Low Grade Glioma"
+      }
+     ]
+    }
+   },
+   "verifiedSynonyms": [
+    "Childhood Low Grade Glioma",
+    "Low-grade glioma pediatric",
+    "Childhood Low-Grade Glioma",
+    "Pediatric Low Grade Glioma",
+    "Pediatric Low-Grade Glioma"
+   ],
+   "status": "partial",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Low-Grade Gliomas",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Low-Grade Gliomas",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Low-Grade Gliomas",
-     "result": "no exact match"
+     "input": "Childhood Low Grade Glioma",
+     "result": "C202299"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C202299 Childhood Low Grade Glioma"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "status",
+     "result": "NCIt verified; no MeSH descriptor confirmed"
     }
    ]
   },
@@ -4746,6 +5619,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9727/3",
+      "name": "Precursor cell lymphoblastic lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9360 Lymphoblastic Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9727/3",
+      "name": "Precursor cell lymphoblastic lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9360 Lymphoblastic Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D054198",
@@ -4775,10 +5674,6 @@
     {
      "step": "ncit",
      "result": "C9124 Childhood Lymphoblastic Lymphoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4832,6 +5727,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8830/3",
+      "name": "Malignant fibrous histiocytoma",
+      "relation": "inherited from NCIt parent C4247 Undifferentiated Pleomorphic Sarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8830/3",
+      "name": "Malignant fibrous histiocytoma",
+      "relation": "inherited from NCIt parent C4247 Undifferentiated Pleomorphic Sarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D051677",
@@ -4861,10 +5782,6 @@
     {
      "step": "ncit",
      "result": "C114749 Childhood Undifferentiated Pleomorphic Sarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -4900,9 +5817,76 @@
    "meshNames": [
     "Rhabdoid Tumor"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C6586",
+     "name": "Extrarenal Rhabdoid Tumor",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C188963",
+       "name": "Childhood Connective and Soft Tissue Neoplasm"
+      },
+      {
+       "code": "C4005",
+       "name": "Childhood Malignant Neoplasm"
+      },
+      {
+       "code": "C6588",
+       "name": "Malignant Soft Tissue Neoplasm of Uncertain Differentiation"
+      },
+      {
+       "code": "C3808",
+       "name": "Rhabdoid Tumor"
+      }
+     ]
+    },
+    "icdo3": [
+     {
+      "code": "8963/3",
+      "name": "Malignant rhabdoid tumor",
+      "relation": "inherited from NCIt parent C3808 Rhabdoid Tumor",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8963/3",
+      "name": "Rhabdoid tumor, NOS",
+      "relation": "inherited from NCIt parent C3808 Rhabdoid Tumor",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
+    "mesh": [
+     {
+      "id": "D018335",
+      "label": "Rhabdoid Tumor",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Extrarenal Rhabdoid Tumor",
+    "Malignant Extrarenal Rhabdoid Neoplasm",
+    "Rhabdoid Tumor of Soft Tissue"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
@@ -4911,17 +5895,26 @@
     },
     {
      "step": "ncit-search",
-     "input": "Pediatric Malignant Rhabdoid Tumor",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
      "input": "Malignant Rhabdoid Tumor",
      "result": "no exact match"
     },
     {
+     "step": "ncit-search",
+     "input": "Extrarenal Rhabdoid Tumor",
+     "result": "C6586"
+    },
+    {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C6586 Extrarenal Rhabdoid Tumor"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Rhabdoid Tumor",
+     "result": "D018335"
     }
    ]
   },
@@ -4970,6 +5963,19 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9470/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3222 Medulloblastoma",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D008527",
@@ -4998,10 +6004,6 @@
     {
      "step": "ncit",
      "result": "C3997 Childhood Medulloblastoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5056,6 +6058,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8720/3",
+      "name": "Malignant melanoma, NOS",
+      "relation": "inherited from NCIt parent C3224 Melanoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8720/3",
+      "name": "Malignant melanoma, NOS",
+      "relation": "inherited from NCIt parent C3224 Melanoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D008545",
@@ -5082,10 +6108,6 @@
     {
      "step": "ncit",
      "result": "C131506 Childhood Melanoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5138,6 +6160,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9530/0",
+      "name": "Meningioma, NOS",
+      "relation": "inherited from NCIt parent C3230 Meningioma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9530/0",
+      "name": "Meningioma, NOS",
+      "relation": "inherited from NCIt parent C3230 Meningioma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D008579",
@@ -5166,10 +6212,6 @@
     {
      "step": "ncit",
      "result": "C8264 Childhood Meningioma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5347,6 +6389,20 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9989/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3247 Myelodysplastic Syndrome",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D009190",
@@ -5374,10 +6430,6 @@
     {
      "step": "ncit",
      "result": "C68744 Childhood Myelodysplastic Syndrome"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5430,6 +6482,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D000077274",
@@ -5457,10 +6559,6 @@
     {
      "step": "ncit",
      "result": "C190276 Childhood Nasopharyngeal Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5510,6 +6608,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9500/3",
+      "name": "Neuroblastoma, NOS",
+      "relation": "inherited from NCIt parent C3270 Neuroblastoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9500/3",
+      "name": "Neuroblastoma, NOS",
+      "relation": "inherited from NCIt parent C3270 Neuroblastoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D009447",
@@ -5537,10 +6659,6 @@
     {
      "step": "ncit",
      "result": "C124270 Childhood Neuroblastoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5573,28 +6691,63 @@
    "meshNames": [
     "Neuroendocrine Tumors"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C190075",
+     "name": "Childhood Neuroendocrine Neoplasm",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C190056",
+       "name": "Childhood Endocrine Neoplasm"
+      },
+      {
+       "code": "C3809",
+       "name": "Neuroendocrine Neoplasm"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D018358",
+      "label": "Neuroendocrine Tumors",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Neuroendocrine Neoplasm",
+    "Pediatric Neuroendocrine Neoplasm"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Neuroendocrine Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Neuroendocrine Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Neuroendocrine Tumors",
-     "result": "no exact match"
+     "input": "Childhood Neuroendocrine Neoplasm",
+     "result": "C190075"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C190075 Childhood Neuroendocrine Neoplasm"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Neuroendocrine Tumors",
+     "result": "D018358"
     }
    ]
   },
@@ -5726,6 +6879,19 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9450/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C3288 Oligodendroglioma",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D009837",
@@ -5754,10 +6920,6 @@
     {
      "step": "ncit",
      "result": "C4045 Childhood Oligodendroglioma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -5908,6 +7070,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9180/3",
+      "name": "Osteosarcoma, NOS",
+      "relation": "inherited from NCIt parent C9145 Osteosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9180/3",
+      "name": "Osteosarcoma, NOS",
+      "relation": "inherited from NCIt parent C9145 Osteosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D012516",
@@ -5941,10 +7127,6 @@
      "result": "C6585 Childhood Osteosarcoma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -5964,7 +7146,9 @@
    "synonyms": [
     "Childhood Ovarian Tumors",
     "ovarian tumor",
-    "ovarian germ cell tumor"
+    "ovarian germ cell tumor",
+    "ovarian cancer",
+    "ovarian neoplasm"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -5997,7 +7181,9 @@
       "id": "D010051",
       "label": "Ovarian Neoplasms",
       "relation": "broader or related",
-      "sharedTerms": [],
+      "sharedTerms": [
+       "ovarian cancer"
+      ],
       "source": "NLM MeSH lookup",
       "identifiesSubtype": false
      }
@@ -6068,28 +7254,74 @@
    "meshNames": [
     "Pancreatic Neoplasms"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C3305",
+     "name": "Pancreatic Neoplasm",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C26842",
+       "name": "Pancreatic Disorder"
+      },
+      {
+       "code": "C223357",
+       "name": "Pancreaticobiliary Neoplasm"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D010190",
+      "label": "Pancreatic Neoplasms",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Pancreatic Neoplasm",
+    "Neoplasm of Pancreas",
+    "Neoplasm of the Pancreas",
+    "Pancreas Neoplasm",
+    "Pancreas Tumor",
+    "Pancreatic Tumor",
+    "Tumor of Pancreas",
+    "Tumor of the Pancreas"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Pancreatic Tumors",
+     "input": "Childhood Pancreatic Neoplasm",
      "result": "no exact match"
     },
     {
      "step": "ncit-search",
-     "input": "Pediatric Pancreatic Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pancreatic Tumors",
-     "result": "no exact match"
+     "input": "Pancreatic Neoplasm",
+     "result": "C3305"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C3305 Pancreatic Neoplasm"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Pancreatic Neoplasms",
+     "result": "D010190"
     }
    ]
   },
@@ -6139,6 +7371,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9540/3",
+      "name": "Malignant peripheral nerve sheath tumor, NOS",
+      "relation": "inherited from NCIt parent C3798 Malignant Peripheral Nerve Sheath Tumor",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9540/3",
+      "name": "Malignant peripheral nerve sheath tumor",
+      "relation": "inherited from NCIt parent C3798 Malignant Peripheral Nerve Sheath Tumor",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9560/3",
+      "name": "Neurilemoma, malignant",
+      "relation": "inherited from NCIt parent C3798 Malignant Peripheral Nerve Sheath Tumor",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9560/3",
+      "name": "Neurilemoma, malignant",
+      "relation": "inherited from NCIt parent C3798 Malignant Peripheral Nerve Sheath Tumor",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D018319",
@@ -6187,10 +7469,6 @@
      "result": "C8094 Childhood Malignant Peripheral Nerve Sheath Tumor"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -6222,28 +7500,82 @@
     "Pheochromocytoma",
     "Paraganglioma"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C118822",
+     "name": "Childhood Adrenal Gland Pheochromocytoma",
+     "matchedBy": "synonym",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C3326",
+       "name": "Adrenal Gland Pheochromocytoma"
+      },
+      {
+       "code": "C190071",
+       "name": "Childhood Sympathetic Paraganglioma"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D010673",
+      "label": "Pheochromocytoma",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "pheochromocytoma"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     },
+     {
+      "id": "D010235",
+      "label": "Paraganglioma",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "paraganglioma"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Adrenal Gland Pheochromocytoma",
+    "Childhood Pheochromocytoma",
+    "Pediatric Adrenal Gland Pheochromocytoma",
+    "Pediatric Pheochromocytoma"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Pheochromocytoma and Paraganglioma Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Pheochromocytoma and Paraganglioma Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pheochromocytoma and Paraganglioma Tumors",
-     "result": "no exact match"
+     "input": "Childhood Pheochromocytoma",
+     "result": "C118822"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C118822 Childhood Adrenal Gland Pheochromocytoma"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Pheochromocytoma",
+     "result": "D010673"
+    },
+    {
+     "step": "mesh",
+     "input": "Paraganglioma",
+     "result": "D010235"
     }
    ]
   },
@@ -6287,7 +7619,31 @@
        "name": "Pilocytic Astrocytoma"
       }
      ]
-    }
+    },
+    "icdo3": [
+     {
+      "code": "9421/1",
+      "name": "Pilocytic astrocytoma",
+      "relation": "inherited from NCIt parent C4047 Pilocytic Astrocytoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9421/1",
+      "name": "Pilocytic astrocytoma",
+      "relation": "inherited from NCIt parent C4047 Pilocytic Astrocytoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "1",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ]
    },
    "verifiedSynonyms": [
     "Childhood Pilocytic Astrocytoma",
@@ -6305,10 +7661,6 @@
     {
      "step": "ncit",
      "result": "C4048 Childhood Pilocytic Astrocytoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -6360,7 +7712,31 @@
        "name": "Pleomorphic Xanthoastrocytoma"
       }
      ]
-    }
+    },
+    "icdo3": [
+     {
+      "code": "9424/3",
+      "name": "Pleomorphic xanthoastrocytoma",
+      "relation": "inherited from NCIt parent C4323 Pleomorphic Xanthoastrocytoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9424/3",
+      "name": "Pleomorphic xanthoastrocytoma",
+      "relation": "inherited from NCIt parent C4323 Pleomorphic Xanthoastrocytoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ]
    },
    "verifiedSynonyms": [
     "Childhood Pleomorphic Xanthoastrocytoma",
@@ -6376,10 +7752,6 @@
     {
      "step": "ncit",
      "result": "C114971 Childhood Pleomorphic Xanthoastrocytoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -6837,6 +8209,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8900/3",
+      "name": "Rhabdomyosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3359 Rhabdomyosarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8900/3",
+      "name": "Rhabdomyosarcoma, NOS",
+      "relation": "inherited from NCIt parent C3359 Rhabdomyosarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D012208",
@@ -6866,10 +8262,6 @@
     {
      "step": "ncit",
      "result": "C7705 Childhood Rhabdomyosarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -6920,6 +8312,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9560/0",
+      "name": "Neurilemoma, NOS",
+      "relation": "inherited from NCIt parent C3269 Schwannoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9560/0",
+      "name": "Schwannoma, NOS",
+      "relation": "inherited from NCIt parent C3269 Schwannoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "0",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D009442",
@@ -6951,10 +8367,6 @@
      "result": "C188992 Childhood Schwannoma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -6973,7 +8385,8 @@
    "specificity": "category",
    "synonyms": [
     "Childhood Soft Tissue Sarcomas",
-    "soft tissue sarcoma"
+    "soft tissue sarcoma",
+    "soft-tissue sarcoma"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -6984,28 +8397,68 @@
    "meshNames": [
     "Sarcoma"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C7715",
+     "name": "Childhood Soft Tissue Sarcoma",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C188981",
+       "name": "Childhood Sarcoma"
+      },
+      {
+       "code": "C9306",
+       "name": "Soft Tissue Sarcoma"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D012509",
+      "label": "Sarcoma",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Soft Tissue Sarcoma",
+    "Soft Tissue Sarcoma",
+    "Childhood Sarcoma of Soft Tissue",
+    "Childhood Sarcoma of the Soft Tissue",
+    "Pediatric Sarcoma of Soft Tissue",
+    "Pediatric Sarcoma of the Soft Tissue",
+    "Pediatric Soft Tissue Sarcoma"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Soft Tissue Sarcomas",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Soft Tissue Sarcomas",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Soft Tissue Sarcomas",
-     "result": "no exact match"
+     "input": "Childhood Soft Tissue Sarcoma",
+     "result": "C7715"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C7715 Childhood Soft Tissue Sarcoma"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Sarcoma",
+     "result": "D012509"
     }
    ]
   },
@@ -7127,6 +8580,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9040/3",
+      "name": "Synovial sarcoma, NOS",
+      "relation": "inherited from NCIt parent C3400 Synovial Sarcoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9040/3",
+      "name": "Synovial sarcoma, NOS",
+      "relation": "inherited from NCIt parent C3400 Synovial Sarcoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D013584",
@@ -7153,10 +8630,6 @@
     {
      "step": "ncit",
      "result": "C8089 Childhood Synovial Sarcoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -7254,7 +8727,9 @@
    "synonyms": [
     "Childhood Testicular Tumors",
     "testicular tumor",
-    "testicular germ cell tumor"
+    "testicular germ cell tumor",
+    "testicular cancer",
+    "testicular neoplasm"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -7263,28 +8738,72 @@
    "meshNames": [
     "Testicular Neoplasms"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C5053",
+     "name": "Childhood Testicular Neoplasm",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "population-specific",
+     "parents": [
+      {
+       "code": "C189258",
+       "name": "Childhood Genitourinary System Neoplasm"
+      },
+      {
+       "code": "C3404",
+       "name": "Testicular Neoplasm"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D013736",
+      "label": "Testicular Neoplasms",
+      "relation": "broader or related",
+      "sharedTerms": [
+       "testicular cancer",
+       "testicular neoplasm",
+       "testicular tumor"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Childhood Testicular Neoplasm",
+    "Childhood Neoplasm of Testis",
+    "Childhood Neoplasm of the Testis",
+    "Pediatric Neoplasm of Testis",
+    "Pediatric Neoplasm of the Testis",
+    "Pediatric Testicular Neoplasm",
+    "Testicular Tumor, Childhood"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Testicular Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Pediatric Testicular Tumors",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Testicular Tumors",
-     "result": "no exact match"
+     "input": "Childhood Testicular Neoplasm",
+     "result": "C5053"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C5053 Childhood Testicular Neoplasm"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Testicular Neoplasms",
+     "result": "D013736"
     }
    ]
   },
@@ -7317,17 +8836,12 @@
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Childhood Thalamic and Hypothalamic Astrocytoma",
+     "input": "Childhood Thalamic Astrocytoma",
      "result": "no exact match"
     },
     {
      "step": "ncit-search",
-     "input": "Pediatric Thalamic and Hypothalamic Astrocytoma",
-     "result": "no exact match"
-    },
-    {
-     "step": "ncit-search",
-     "input": "Thalamic and Hypothalamic Astrocytoma",
+     "input": "Thalamic Astrocytoma",
      "result": "no exact match"
     },
     {
@@ -7379,6 +8893,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D013964",
@@ -7408,10 +8972,6 @@
     {
      "step": "ncit",
      "result": "C118827 Childhood Thyroid Gland Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -7447,6 +9007,11 @@
     {
      "step": "ncit-search",
      "input": "Leukocyte Disorder",
+     "result": "no exact match"
+    },
+    {
+     "step": "ncit-search",
+     "input": "White Blood Cell Disorder",
      "result": "no exact match"
     },
     {
@@ -7492,6 +9057,19 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8960/3",
+      "name": "",
+      "relation": "inherited from NCIt parent C40407 Kidney Wilms Tumor",
+      "termType": "",
+      "version": "",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D009396",
@@ -7524,10 +9102,6 @@
     {
      "step": "ncit",
      "result": "C27730 Childhood Kidney Wilms Tumor"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -7664,6 +9238,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9823/3",
+      "name": "B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+      "relation": "inherited from NCIt parent C27911 Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9823/3",
+      "name": "B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+      "relation": "inherited from NCIt parent C27911 Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "icd10cm": [
      {
       "code": "C91.10",
@@ -7715,10 +9313,6 @@
     {
      "step": "ncit",
      "result": "C3163 Chronic Lymphocytic Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -8533,18 +10127,69 @@
    "meshNames": [
     "Fanconi Anemia"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C62505",
+     "name": "Fanconi Anemia",
+     "matchedBy": "one active concept among several with this preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C7757",
+       "name": "DNA Repair Disorder"
+      },
+      {
+       "code": "C94810",
+       "name": "Inherited Bone Marrow Failure Syndrome"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D005199",
+      "label": "Fanconi Anemia",
+      "relation": "exact",
+      "sharedTerms": [
+       "fanconi anemia"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": true
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Fanconi Anemia",
+    "Fanconi's anemia",
+    "Fanconi's Anemia",
+    "Pancytopenia, Congenital",
+    "Panmyelopathy, Fanconi",
+    "Primary Erythroid Hypoplasia"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
      "input": "Fanconi Anemia",
-     "result": "several concepts share this preferred name"
+     "result": "C62505"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C62505 Fanconi Anemia"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Fanconi Anemia",
+     "result": "D005199"
     }
    ]
   },
@@ -9143,7 +10788,11 @@
    "population": "adult",
    "specificity": "category",
    "synonyms": [
-    "Histiocytosis"
+    "Histiocytosis",
+    "histiocytic disorder",
+    "histiocytic neoplasm",
+    "Erdheim-Chester disease",
+    "Rosai-Dorfman disease"
    ],
    "abbreviations": [],
    "narrowerThan": [],
@@ -9252,6 +10901,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9650/3",
+      "name": "Hodgkin lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9357 Hodgkin Lymphoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9650/3",
+      "name": "Hodgkin lymphoma, NOS",
+      "relation": "inherited from NCIt parent C9357 Hodgkin Lymphoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D006689",
@@ -9283,10 +10956,6 @@
     {
      "step": "ncit",
      "result": "C7702 Adult Hodgkin Lymphoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -9341,6 +11010,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8160/3",
+      "name": "Cholangiocarcinoma",
+      "relation": "inherited from NCIt parent C4436 Cholangiocarcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8160/3",
+      "name": "Cholangiocarcinoma",
+      "relation": "inherited from NCIt parent C4436 Cholangiocarcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "icd10cm": [
      {
       "code": "C22.1",
@@ -9385,10 +11078,6 @@
     {
      "step": "ncit",
      "result": "C35417 Intrahepatic Cholangiocarcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "mesh",
@@ -10396,23 +12085,110 @@
     "Mesothelioma"
    ],
    "codes": {
-    "ncitCandidate": {
-     "code": "C3234",
-     "name": "Mesothelioma",
-     "status": "withheld for review"
-    }
+    "ncit": {
+     "code": "C4456",
+     "name": "Malignant Mesothelioma",
+     "matchedBy": "preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C9305",
+       "name": "Malignant Neoplasm"
+      },
+      {
+       "code": "C3786",
+       "name": "Mesothelial Neoplasm"
+      }
+     ]
+    },
+    "icdo3": [
+     {
+      "code": "9050/3",
+      "name": "Mesothelioma, malignant",
+      "relation": "Related To",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "9050/3",
+      "name": "Mesothelioma, malignant",
+      "relation": "Related To",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
+    "mesh": [
+     {
+      "id": "D000086002",
+      "label": "Mesothelioma, Malignant",
+      "relation": "exact",
+      "sharedTerms": [
+       "malignant mesothelioma",
+       "malignant pleural mesothelioma",
+       "mesothelioma malignant"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": true
+     },
+     {
+      "id": "D008654",
+      "label": "Mesothelioma",
+      "relation": "exact",
+      "sharedTerms": [
+       "mesothelioma"
+      ],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": true
+     }
+    ]
    },
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "verifiedSynonyms": [
+    "Malignant Mesothelioma",
+    "Malignant Mesothelial Neoplasm",
+    "Malignant Mesothelial Tumor",
+    "Malignant Neoplasm of Mesothelium",
+    "Malignant Neoplasm of the Mesothelium",
+    "Malignant Tumor of Mesothelium",
+    "Malignant Tumor of the Mesothelium",
+    "MESOTHELIOMA, MALIGNANT",
+    "Mesothelioma, malignant",
+    "Mesothelioma, unspecified",
+    "malignant mesothelioma"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
-     "input": "Mesothelioma",
-     "result": "C3234"
+     "input": "Malignant Mesothelioma",
+     "result": "C4456"
     },
     {
-     "step": "cross-validation",
-     "result": "conflict: concept is retired"
+     "step": "ncit",
+     "result": "C4456 Malignant Mesothelioma"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Mesothelioma, Malignant",
+     "result": "D000086002"
+    },
+    {
+     "step": "mesh",
+     "input": "Mesothelioma",
+     "result": "D008654"
     }
    ]
   },
@@ -10765,7 +12541,12 @@
    "population": "adult",
    "specificity": "category",
    "synonyms": [
-    "Myeloproliferative Neoplasms"
+    "Myeloproliferative Neoplasms",
+    "myeloproliferative neoplasm",
+    "polycythemia vera",
+    "essential thrombocythemia",
+    "primary myelofibrosis",
+    "myelofibrosis"
    ],
    "abbreviations": [
     "MPNs"
@@ -10995,6 +12776,30 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8046/3",
+      "name": "Non-small cell carcinoma",
+      "relation": "inherited from NCIt parent C65151 Non-Small Cell Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8046/3",
+      "name": "Non-small cell carcinoma",
+      "relation": "inherited from NCIt parent C65151 Non-Small Cell Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D002289",
@@ -11030,10 +12835,6 @@
     {
      "step": "ncit",
      "result": "C2926 Lung Non-Small Cell Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -11161,6 +12962,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D010051",
@@ -11197,10 +13048,6 @@
     {
      "step": "ncit",
      "result": "C4908 Ovarian Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -11817,6 +13664,32 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "9835/3",
+      "name": "Precursor cell lymphoblastic leukemia, NOS",
+      "relation": "inherited from NCIt parent C3167 Acute Lymphoblastic Leukemia",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D054198",
@@ -11860,10 +13733,6 @@
     {
      "step": "ncit",
      "result": "C7784 Recurrent Childhood Acute Lymphoblastic Leukemia"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -11911,6 +13780,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D012468",
@@ -11939,10 +13858,6 @@
     {
      "step": "ncit",
      "result": "C9272 Salivary Gland Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -12334,6 +14249,52 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8042/3",
+      "name": "Oat cell carcinoma",
+      "relation": "inherited from NCIt parent C3915 Small Cell Neuroendocrine Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8042/3",
+      "name": "Oat cell carcinoma",
+      "relation": "inherited from NCIt parent C3915 Small Cell Neuroendocrine Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8041/3",
+      "name": "Small cell carcinoma, NOS",
+      "relation": "inherited from NCIt parent C3915 Small Cell Neuroendocrine Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     },
+     {
+      "code": "8041/3",
+      "name": "Small cell carcinoma, NOS",
+      "relation": "inherited from NCIt parent C3915 Small Cell Neuroendocrine Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "source": "NCIt map",
+      "identifiesSubtype": true
+     }
+    ],
     "mesh": [
      {
       "id": "D055752",
@@ -12376,10 +14337,6 @@
     {
      "step": "ncit",
      "result": "C4917 Lung Small Cell Carcinoma"
-    },
-    {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
     },
     {
      "step": "icd-10-cm",
@@ -12516,6 +14473,56 @@
       }
      ]
     },
+    "icdo3": [
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8010/3",
+      "name": "Carcinoma, NOS",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.2",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     },
+     {
+      "code": "8011/3",
+      "name": "Epithelioma, malignant",
+      "relation": "inherited from NCIt parent C2916 Carcinoma",
+      "termType": "PT",
+      "version": "3.1",
+      "axis": "morphology",
+      "behavior": "3",
+      "broader": true,
+      "source": "NCIt map",
+      "identifiesSubtype": false
+     }
+    ],
     "mesh": [
      {
       "id": "D013274",
@@ -12555,10 +14562,6 @@
      "result": "C4911 Gastric Carcinoma"
     },
     {
-     "step": "icd-o-3",
-     "result": "NCIt declares no ICD-O-3 map: not recorded"
-    },
-    {
      "step": "icd-10-cm",
      "result": "NCIt declares no ICD-10-CM map: not recorded"
     },
@@ -12585,18 +14588,63 @@
    "meshNames": [
     "Mastocytosis, Systemic"
    ],
-   "codes": {},
-   "verifiedSynonyms": [],
-   "status": "quarantined",
+   "codes": {
+    "ncit": {
+     "code": "C9235",
+     "name": "Systemic Mastocytosis",
+     "matchedBy": "one active concept among several with this preferred name",
+     "version": "26.11e",
+     "source": "NCI EVS REST API",
+     "relation": "all ages",
+     "parents": [
+      {
+       "code": "C84269",
+       "name": "Mastocytosis"
+      }
+     ]
+    },
+    "mesh": [
+     {
+      "id": "D034721",
+      "label": "Mastocytosis, Systemic",
+      "relation": "broader or related",
+      "sharedTerms": [],
+      "source": "NLM MeSH lookup",
+      "identifiesSubtype": false
+     }
+    ]
+   },
+   "verifiedSynonyms": [
+    "Systemic Mastocytosis",
+    "Systemic mastocytosis, NOS",
+    "Systemic tissue mast cell disease",
+    "Systemic mastocytosis",
+    "systemic mastocytosis",
+    "Systemic Tissue Mast Cell Disease"
+   ],
+   "status": "verified",
    "decisions": [
     {
      "step": "ncit-search",
      "input": "Systemic Mastocytosis",
-     "result": "several concepts share this preferred name"
+     "result": "C9235"
     },
     {
      "step": "ncit",
-     "result": "unresolved: identifiers withheld"
+     "result": "C9235 Systemic Mastocytosis"
+    },
+    {
+     "step": "icd-o-3",
+     "result": "NCIt declares no ICD-O-3 map: not recorded"
+    },
+    {
+     "step": "icd-10-cm",
+     "result": "NCIt declares no ICD-10-CM map: not recorded"
+    },
+    {
+     "step": "mesh",
+     "input": "Mastocytosis, Systemic",
+     "result": "D034721"
     }
    ]
   },
@@ -12979,7 +15027,8 @@
     "Thymoma/Thymic Malignancies",
     "thymoma",
     "thymic carcinoma",
-    "thymic epithelial tumor"
+    "thymic epithelial tumor",
+    "thymic cancer"
    ],
    "abbreviations": [],
    "narrowerThan": [],

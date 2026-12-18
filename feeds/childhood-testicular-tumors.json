@@ -1,7 +1,7 @@
 {
 "name": "Childhood Testicular Tumors",
-"updated": "2026-12-18T11:22Z",
-"registry": "0.10.0",
+"updated": "2026-12-18T11:43Z",
+"registry": "0.11.0",
 "items": [
 {
 "id": "nct:NCT00104676",
@@ -25,7 +25,8 @@
 "maxAge": "120 Years",
 "meta": "NCT00104676 · Completed · Age range: 16 Years to 120 Years",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
+"ncit": "C5053",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular germ cell tumor"
@@ -52,10 +53,41 @@
 "maxAge": "",
 "meta": "NCT07977710 · Enrolling by invitation · Age range: check registry",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
+"ncit": "C5053",
 "rule": "specific-mention",
 "evidence": [
-"title:testicular tumor"
+"title:testicular tumor",
+"condition:testicular cancer"
+]
+}
+},
+{
+"id": "nct:NCT00034424",
+"kind": "trial",
+"title": "Cause of Familial Testicular Cancer",
+"url": "https://clinicaltrials.gov/study/NCT00034424",
+"date": "2026-11-30",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "77 Years",
+"meta": "NCT00034424 · Completed · Age range: 12 Years to 77 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"title:testicular cancer",
+"condition:testicular cancer"
 ]
 }
 },
@@ -78,7 +110,8 @@
 "maxAge": "25 Years",
 "meta": "NCT00788125 · Terminated · Age range: 1 Year to 25 Years",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
+"ncit": "C5053",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular germ cell tumor"
@@ -123,10 +156,152 @@
 "maxAge": "",
 "meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
+"ncit": "C5053",
 "rule": "specific-mention",
 "evidence": [
 "condition:testicular germ cell tumor"
+]
+}
+},
+{
+"id": "nct:NCT00183820",
+"kind": "trial",
+"title": "Study of Gemcitabine, Oxaliplatin, and Paclitaxel in Patients With Refractory Germ Cell Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT00183820",
+"date": "2026-07-01",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT00183820 · Completed · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"condition:testicular cancer"
+]
+}
+},
+{
+"id": "nct:NCT06309745",
+"kind": "trial",
+"title": "THERApy De-escalation for TESTicular Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06309745",
+"date": "2026-03-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT06309745 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"title:testicular cancer"
+]
+}
+},
+{
+"id": "nct:NCT06806917",
+"kind": "trial",
+"title": "Twenty Years' Experience in Retroperitoneal Lymph Node Dissection for Testicular Cancer in a Tertiary Referral Center",
+"url": "https://clinicaltrials.gov/study/NCT06806917",
+"date": "2025-02-04",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Italy|Bologna",
+"Italy|Italy"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06806917 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"title:testicular cancer",
+"condition:testicular cancer"
+]
+}
+},
+{
+"id": "nct:NCT05097820",
+"kind": "trial",
+"title": "Prospective Observational Study on SEBBIN Silicone Gel-filled Testicular Implants",
+"url": "https://clinicaltrials.gov/study/NCT05097820",
+"date": "2024-09-19",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Belgium|East-Flanders"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "110 Years",
+"meta": "NCT05097820 · Study recruiting · Age range: 0 Years to 110 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"condition:testicular cancer"
+]
+}
+},
+{
+"id": "nct:NCT05840575",
+"kind": "trial",
+"title": "Investigating Cognitive Impairment in Young Patients With Cancer Prospectively",
+"url": "https://clinicaltrials.gov/study/NCT05840575",
+"date": "2023-05-03",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Denmark|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "7 Years",
+"maxAge": "29 Years",
+"meta": "NCT05840575 · Study recruiting · Age range: 7 Years to 29 Years · Recruitment status not updated by the sponsor in over two years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C5053",
+"rule": "specific-mention",
+"evidence": [
+"condition:testicular cancer"
 ]
 }
 }

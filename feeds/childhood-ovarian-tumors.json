@@ -1,7 +1,7 @@
 {
 "name": "Childhood Ovarian Tumors",
-"updated": "2026-12-18T11:22Z",
-"registry": "0.10.0",
+"updated": "2026-12-18T11:43Z",
+"registry": "0.11.0",
 "items": [
 {
 "id": "nct:NCT07814872",
@@ -23,7 +23,7 @@
 "maxAge": "",
 "meta": "NCT07814872 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
@@ -70,12 +70,82 @@
 "oa": "https://doi.org/10.1016/j.cancergen.2026.12.003"
 },
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian tumor",
 "keyword:ovarian tumor"
+]
+}
+},
+{
+"id": "nct:NCT04585750",
+"kind": "trial",
+"title": "The Evaluation of PC14586 in Patients With Advanced Solid Tumors Harboring a TP53 Y220C Mutation (PYNNACLE)",
+"url": "https://clinicaltrials.gov/study/NCT04585750",
+"date": "2026-12-10",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|Florida",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|Western Australia",
+"France|Bas-Rhin",
+"France|Gironde",
+"France|Haute-Garonne",
+"France|Loire-Atlantique",
+"France|Puy-de-Dôme",
+"France|Val-de-Marne",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Germany|Bavaria",
+"Germany|Free and Hanseatic City of Hamburg",
+"Germany|North Rhine-Westphalia",
+"Italy|Lazio",
+"Italy|Lombardy",
+"Italy|Torino",
+"Italy|",
+"Singapore|",
+"South Korea|",
+"Spain|Madrid",
+"Spain|",
+"United Kingdom|Middlesex",
+"United Kingdom|Tyne and Wear"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT04585750 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer"
 ]
 }
 },
@@ -116,7 +186,7 @@
 "oa": "https://doi.org/10.1002/uog.70407"
 },
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
@@ -144,7 +214,7 @@
 "maxAge": "",
 "meta": "NCT07440290 · Study recruiting · Age range: 1 Year or older",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
@@ -172,7 +242,7 @@
 "maxAge": "",
 "meta": "NCT05786716 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
@@ -217,11 +287,68 @@
 "oa": "https://doi.org/10.1016/j.ejogrb.2026.115564"
 },
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "abstract-mention",
 "evidence": [
 "abstract:ovarian tumor"
+]
+}
+},
+{
+"id": "nct:NCT03393962",
+"kind": "trial",
+"title": "Intervention of Ovarian Cancer With Antigen-specific Engineered Immune Effectors",
+"url": "https://clinicaltrials.gov/study/NCT03393962",
+"date": "2026-11-02",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"China|Guangdong"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "10 Years",
+"maxAge": "80 Years",
+"meta": "NCT03393962 · Enrolling by invitation · Age range: 10 Years to 80 Years",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer"
+]
+}
+},
+{
+"id": "nct:NCT01441089",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer, Other Tumors, or Tumor Predisposition Syndromes for Genetic Analysis",
+"url": "https://clinicaltrials.gov/study/NCT01441089",
+"date": "2026-10-16",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "",
+"meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer"
 ]
 }
 },
@@ -263,10 +390,11 @@
 "maxAge": "",
 "meta": "NCT06276491 · Study recruiting · Age range: 15 Years or older",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
+"condition:ovarian cancer",
 "condition:ovarian germ cell tumor"
 ]
 }
@@ -290,7 +418,7 @@
 "maxAge": "49 Years",
 "meta": "NCT07614620 · Study recruiting · Age range: 15 Years to 49 Years",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
@@ -317,11 +445,41 @@
 "maxAge": "25 Years",
 "meta": "NCT06674811 · Study recruiting · Age range: 3 Years to 25 Years",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
 "condition:ovarian neoplasm"
+]
+}
+},
+{
+"id": "nct:NCT02302742",
+"kind": "trial",
+"title": "Triple Negative Breast Cancer and Germline Hereditary Breast and Ovarian Cancer Mutation Carrier Registry",
+"url": "https://clinicaltrials.gov/study/NCT02302742",
+"date": "2026-08-18",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Kansas",
+"United States|Missouri"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT02302742 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer"
 ]
 }
 },
@@ -345,7 +503,7 @@
 "maxAge": "",
 "meta": "NCT00488878 · Study recruiting · Age range: check registry",
 "cls": {
-"v": "0.10.0",
+"v": "0.11.0",
 "ncit": "C4984",
 "rule": "specific-mention",
 "evidence": [
