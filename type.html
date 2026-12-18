@@ -723,7 +723,7 @@ function ptags(i){if(i.kind!=="paper"||!i.x)return "";const pt=i.x.pt||[],t=[];
   if(pt.includes("Preprint"))t.push('<em class="ptag">Preprint, not peer reviewed</em>');
   else if(pt.some(p=>["Editorial","Comment","Letter","News"].includes(p)))t.push('<em class="ptag">Editorial or commentary</em>');
   else if(pt.includes("Published Erratum"))t.push('<em class="ptag">Correction notice</em>');
-  else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">Peer-reviewed journal</em>');
+  else if(!pt.includes("Retracted Publication"))t.push('<em class="ptag">PubMed record</em>');
   const st=STUDY.find(([a])=>pt.includes(a));if(st)t.push('<em class="ptag">'+st[1]+'</em>');
   if(isTop(i))t.push('<em class="ptag top">Top journal</em>');
   return '<p class="ptags">'+t.join("")+'</p>';}
@@ -804,7 +804,7 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
     if(d)$("pdef").innerHTML='<p><b>'+esc(d.t.charAt(0).toUpperCase()+d.t.slice(1))+':</b> '+esc(d.d)+' <span class="tnote">(<a href="'+esc(d.u)+'" target="_blank" rel="noopener">NCI Dictionary of Cancer Terms</a>)</span></p>';}).catch(()=>{});
   const pdq=fetch("feeds/_pdq.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(p=>(p.types||{})[T.k]||[]);
   fetch("feeds/patient/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(async p=>{
-    const m=p.mlp,P=await pdq,src=[];
+    p={};const m=null,P=[],src=[];
     const ext=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';
     const isQ=x=>!x.startsWith("• ")&&x.length<90&&/\?$/.test(x);
     const split=a=>a.flatMap(x=>{const q=x.match(/^([^?•]{5,90}\?)(?=[A-Z0-9“"(])(.+)$/);return q?[q[1],q[2]]:[x];});
@@ -824,7 +824,7 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
         p.pdq.secs.map(s=>(s.h?'<h4 class="psub2">'+esc(s.h)+'</h4>':'')+'<ul class="blist">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>').join("");
       src.push("National Cancer Institute PDQ patient summary");
     }
-    if(!$("psum").innerHTML&&!$("pkp").innerHTML&&!$("pgen").innerHTML)$("psum").innerHTML='<p>A plain-language summary for this cancer type is not available yet. The links below lead to trusted information.</p>';
+    if(!$("psum").innerHTML&&!$("pkp").innerHTML&&!$("pgen").innerHTML)$("psum").innerHTML='<p>We are checking the treatment and study matches for this page. Use the official sources below for current information.</p>';
     const LL=[];
     P.forEach(x=>LL.push('<li>'+ext(x.patient,x.t)+' <span class="tnote">National Cancer Institute patient summary</span></li>'));
     if(m&&m.url)LL.push('<li>'+ext(m.url,m.title)+' <span class="tnote">MedlinePlus, National Library of Medicine</span></li>');
@@ -847,7 +847,7 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
   });
   if(location.hash==="#patient")setTimeout(()=>$("patient").scrollIntoView(),300);
   return fetch("feeds/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json();}).then(f=>{
-    items=(f.items||[]).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);fillLoc();SEEN=seenStore("type:"+T.k);setTimeout(()=>SEEN.add(items.map(x=>x.id)),1500);
+    items=(f.items||[]).filter(i=>!T.a.includes("pediatric")||i.kind!=="trial").sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:0);fillLoc();SEEN=seenStore("type:"+T.k);setTimeout(()=>SEEN.add(items.map(x=>x.id)),1500);
     if(f.updated){$("fupd").textContent="Updated daily, newest first. Last checked "+new Date(f.updated).toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric"})+".";}
     draw();
   }).catch(()=>{$("feed").innerHTML='<p class="empty">The first daily update for this cancer type has not run yet. Check back shortly.</p>';});
@@ -861,11 +861,11 @@ function fundRow(p){const meta=[p.pis.join(", "),p.org+(p.city?", "+p.city:"")+(
   return '<div class="it" data-pt="'+esc(p.title)+'" data-pm="'+esc(meta)+'" data-pu="'+esc(p.url)+'"><a href="'+esc(p.url)+'" target="_blank" rel="noopener"><i>Fiscal year '+esc(p.fy)+(money(p.amount)?" · "+money(p.amount):"")+' · '+esc(p.num)+'</i><b>'+esc(p.title)+'</b><span>'+esc(meta)+'</span></a><div class="acts">'+saveBtn({id:"nih:"+p.id,kind:"funded",title:p.title,url:p.url,meta,date:"",src:"NIH RePORTER"})+shareBtn(p.title,p.url,"NIH RePORTER")+'</div></div>';}
 const waitT=setInterval(()=>{if(!T)return;clearInterval(waitT);
   $("fundall").href="funded.html?t="+encodeURIComponent(T.k);
-  fetch("feeds/_fda.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=(f.items||[]).filter(x=>fdaMatch(T,x)).slice(0,5);
+  fetch("feeds/_fda.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const m=(f.items||[]).filter(()=>false).slice(0,5);
     if(m.length){$("fdabox").hidden=false;$("fdalist").innerHTML=m.map((x,n)=>itemRow(x,9000+n)).join("");}});
-  fetch("feeds/funded/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const sn=new Set(),m=(f.items||[]).filter(p=>{const c=(p.num||"").replace(/^\d/,"").replace(/-.*$/,"");if(sn.has(c))return false;sn.add(c);return true;}).slice(0,5);
+  fetch("feeds/funded/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{items:[]}).catch(()=>({items:[]})).then(f=>{const sn=new Set(),m=[].filter(p=>{const c=(p.num||"").replace(/^\d/,"").replace(/-.*$/,"");if(sn.has(c))return false;sn.add(c);return true;}).slice(0,5);
     if(m.length){$("fundbox").hidden=false;$("fundlist").innerHTML=m.map(fundRow).join("");}});
-  fetch("feeds/_seer.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(f=>{const s=(f.types||{})[T.k];if(!s)return jumpFix();
+  fetch("feeds/_seer.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(f=>{const s=null;if(!s)return jumpFix();
     const tiles=[];
     if(s.new)tiles.push([s.new[1],"New cases expected in the U.S. in "+s.new[0]]);
     if(s.deaths)tiles.push([s.deaths[1],"Deaths expected in the U.S. in "+s.deaths[0]]);
