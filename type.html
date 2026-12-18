@@ -227,6 +227,8 @@ h2.sec::after{content:"";display:block;width:160px;height:4px;margin-top:12px;ba
 @media(max-width:700px){.hero h1{font-size:26px;line-height:32px;padding:8px 16px 8px 20px}}
 @media(max-width:600px){h2.sec{font-size:30px;line-height:36px}}
 
+.psub{font-size:22px;line-height:30px;font-weight:400;margin:26px 0 8px}.psub2{font-size:18px;line-height:26px;font-weight:700;margin:16px 0 4px}
+#plearn li{margin:0 0 8px}
 .ptags{margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .ptag{display:inline-block;font-style:normal;font-size:12px;line-height:18px;padding:0 7px;border:1px solid #8a8a8a;border-radius:4px;color:#333;background:#fff}
 .ptag.top{border-color:#00629b;color:#00629b;font-weight:700}
@@ -321,8 +323,8 @@ body.printq .qsheet .qans{display:block;border-bottom:1px solid #000;min-height:
 <section class="box" id="keynums" aria-labelledby="knh" hidden><h2 class="sec" id="knh">Key Numbers</h2><div class="kn" id="knlist"></div><p class="src" id="knsrc"></p></section>
 <section class="box" id="patient" aria-labelledby="ph"><h2 class="sec" id="ph">For Patients: Plain-Language Summary</h2>
 <div id="pdef"></div><div id="psum"><p>Loading the plain-language summary…</p></div>
-<div id="pmore" hidden></div>
-<button type="button" class="lmore" id="pmoreBtn" hidden aria-expanded="false" aria-controls="pmore">Learn more</button>
+<div id="pkp"></div><div id="pgen"></div>
+<div id="plearnw"><h3 class="psub">Where to Learn More</h3><ul class="blist" id="plearn"></ul></div>
 <p class="src" id="psrc" style="margin-top:12px"></p></section>
 <section class="box" id="questions" aria-labelledby="qh"><h2 class="sec" id="qh">Questions to Ask Your Doctor</h2>
 <p>Tap the questions you want to ask. Each one goes on your own list below, with space for the doctor's answer. <b>Save to your phone and bring to your doctor.</b></p>
@@ -765,17 +767,37 @@ fetch("data/types.json").then(r=>r.json()).then(types=>{
     if(d)$("pdef").innerHTML='<p><b>'+esc(d.t.charAt(0).toUpperCase()+d.t.slice(1))+':</b> '+esc(d.d)+' <span class="tnote">(<a href="'+esc(d.u)+'" target="_blank" rel="noopener">NCI Dictionary of Cancer Terms</a>)</span></p>';}).catch(()=>{});
   const pdq=fetch("feeds/_pdq.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{types:{}}).catch(()=>({types:{}})).then(p=>(p.types||{})[T.k]||[]);
   fetch("feeds/patient/"+encodeURIComponent(T.k)+".json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(async p=>{
-    const m=p.mlp,P=await pdq;
-    const ptl=P.map(x=>'<li><a href="'+esc(x.patient)+'" target="_blank" rel="noopener">'+esc(x.t)+' (National Cancer Institute patient summary)</a></li>').join("");
+    const m=p.mlp,P=await pdq,src=[];
+    const ext=(u,t)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>';
+    const isQ=x=>!x.startsWith("• ")&&x.length<90&&/\?$/.test(x);
+    const split=a=>a.flatMap(x=>{const q=x.match(/^([^?•]{5,90}\?)(?=[A-Z0-9“"(])(.+)$/);return q?[q[1],q[2]]:[x];});
+    const body=a0=>{const a=split(a0);let h="",inl=false;a.forEach(x=>{const li=x.startsWith("• ");if(li&&!inl){h+='<ul class="blist">';inl=true;}if(!li&&inl){h+="</ul>";inl=false;}h+=isQ(x)?'<h3 class="psub">'+esc(x)+'</h3>':para(x);});return h+(inl?"</ul>":"");};
     if(m&&m.summary&&m.summary.length){
-      const first=[],rest=[];let n=0;m.summary.forEach(x=>{if(n<2&&!x.startsWith("• ")){first.push(x);n++;}else if(n<2&&x.startsWith("• ")&&first.length){first.push(x);}else rest.push(x);});
-      $("psum").innerHTML=paras(first);
-      $("pmore").innerHTML=paras(rest)+(ptl?'<p><b>Read more from the National Cancer Institute:</b></p><ul class="blist">'+ptl+'</ul>':"")+'<p><a href="'+esc(m.url)+'" target="_blank" rel="noopener">Read "'+esc(m.title)+'" on MedlinePlus</a></p>';
-      $("pmoreBtn").hidden=false;
-      $("psrc").textContent="Plain-language summary from MedlinePlus, National Library of Medicine: "+m.title+(m.broader?", a broader topic that includes "+T.n:"")+".";
-    }else{
-      $("psum").innerHTML=(ptl?'<p>Plain-language information for this cancer type:</p><ul class="blist">'+ptl+'</ul>':'')+'<p><a href="'+esc(T.info.url)+'" target="_blank" rel="noopener">'+esc(T.info.label)+'</a></p>';
+      $("psum").innerHTML=(m.broader?'<p class="tnote">From the MedlinePlus topic '+esc(m.title)+', which covers a broader group that includes '+esc(T.n)+'.</p>':'')+body(m.summary);
+      src.push("MedlinePlus, National Library of Medicine ("+m.title+")");
+    }else $("psum").innerHTML="";
+    if(p.pdq&&p.pdq.secs&&p.pdq.secs.length){
+      $("pkp").innerHTML='<h3 class="psub">Key Points from the National Cancer Institute</h3><p>From the patient summary '+ext(p.pdq.url,p.pdq.t)+':</p>'+
+        p.pdq.secs.map(s=>(s.h?'<h4 class="psub2">'+esc(s.h)+'</h4>':'')+'<ul class="blist">'+s.pts.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul>').join("");
+      src.push("National Cancer Institute PDQ patient summary");
     }
+    if(p.gen&&p.gen.paras&&p.gen.paras.length&&(!m||!m.summary||m.broader)){
+      $("pgen").innerHTML='<h3 class="psub">'+esc(p.gen.title)+'</h3>'+body(p.gen.paras);
+      src.push("MedlinePlus Genetics, National Library of Medicine");
+    }
+    if(!$("psum").innerHTML&&!$("pkp").innerHTML&&!$("pgen").innerHTML)$("psum").innerHTML='<p>A plain-language summary for this cancer type is not available yet. The links below lead to trusted information.</p>';
+    const LL=[];
+    P.forEach(x=>LL.push('<li>'+ext(x.patient,x.t)+' <span class="tnote">National Cancer Institute patient summary</span></li>'));
+    if(m&&m.url)LL.push('<li>'+ext(m.url,m.title)+' <span class="tnote">MedlinePlus, National Library of Medicine</span></li>');
+    if(p.gen&&p.gen.url)LL.push('<li>'+ext(p.gen.url,p.gen.title)+' <span class="tnote">MedlinePlus Genetics</span></li>');
+    (p.links||[]).forEach(x=>LL.push('<li>'+ext(x.u,T.n.replace(/\s*\([^)]*\)/g,"")+" information")+' <span class="tnote">'+esc(x.src)+'</span></li>'));
+    if(T.info&&T.info.url&&!LL.some(x=>x.includes(T.info.url)))LL.push('<li>'+ext(T.info.url,T.info.label)+'</li>');
+    LL.push('<li><a href="finder.html?t='+encodeURIComponent(T.k)+'">Find a clinical trial for '+esc(T.n)+' near you</a></li>');
+    LL.push('<li><a href="centers.html">Find a cancer center near you</a></li>');
+    LL.push('<li><a href="#questions">Questions to ask your doctor</a></li>');
+    LL.push('<li><a href="drugs.html">Look up a cancer drug and its side effects</a></li>');
+    $("plearn").innerHTML=LL.join("");
+    $("psrc").textContent=src.length?"Sources: "+src.join("; ")+". Information only, not medical advice.":"";
     const L=[];
     P.forEach(x=>{if(x.hp)L.push('<li><b>Treatment summary for health professionals (NCI PDQ)</b><a href="'+esc(x.hp)+'" target="_blank" rel="noopener">'+esc(x.t)+', health professional version</a></li>');});
     L.push('<li><b>Research grants</b><a href="grants.html?t='+encodeURIComponent(T.k)+'">Open research grants that mention '+esc(T.n)+'</a></li>');
@@ -820,7 +842,6 @@ const waitT=setInterval(()=>{if(!T)return;clearInterval(waitT);
     if(m.length){$("exnote").textContent="Researchers with the most "+T.n+" papers in PubMed over the past three years, based on "+f.papers+" recent journal articles.";
       $("exlist").innerHTML=m.map(expRow).join("");$("exall").href="experts.html?t="+encodeURIComponent(T.k);$("expbox").hidden=false;}jumpFix();});
 },200);
-$("pmoreBtn").addEventListener("click",()=>{const o=$("pmore").hidden;$("pmore").hidden=!o;$("pmoreBtn").textContent=o?"Show less":"Learn more";$("pmoreBtn").setAttribute("aria-expanded",o);});
 
 const QK="enclaveQuestions";
 const getQ=()=>{try{const q=JSON.parse(localStorage.getItem(QK)||"{}");return {qs:q.qs||[],ans:q.ans||{}};}catch(_){return {qs:[],ans:{}};}};

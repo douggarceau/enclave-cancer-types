@@ -395,7 +395,7 @@ def build_grants(budget=900):
 
 
 # ---------- plain-language summaries for patients (MedlinePlus) ----------
-PATIENT_VER = 2
+PATIENT_VER = 3
 BROADER = [(r"astrocytoma|glioma|glioblastoma|ependymoma|medulloblastoma|craniopharyngioma|choroid plexus|ganglioglioma|germinoma|oligodendroglioma|xanthoastrocytoma|neuroectodermal|pineoblastoma|teratoid|dysembryoplastic|gliomatosis", "childhood brain tumors", "brain"),
            (r"sarcoma|adamantinoma|desmoid|fibrous histiocytoma|nerve sheath|neurofibrosarcoma", "soft tissue sarcoma", "sarcoma"),
            (r"lymphoma", "non-hodgkin lymphoma", "lymphoma"), (r"hepatoblastoma", "liver cancer", "liver"),
@@ -419,18 +419,111 @@ def _mlp_search(term, ok):
     return None
 
 
-def build_patient(budget=600):
+def _slug(x):
+    import re
+    return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", x.lower())).strip("-")
+
+
+def _page_ok(url, must):
+    """True when the page loads and was not redirected away from the expected address."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; EnclaveCancerResources/1.0; +https://enclavecancer.com)"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            r.read(2048)
+            return r.status == 200 and must in r.geturl()
+    except Exception:
+        return False
+
+
+def _pdq_points(url):
+    """Key points from an NCI PDQ patient summary, grouped by section."""
+    import re, html as H
+    page = _fetch(url, timeout=40).decode("utf-8", "replace")
+    heads = [(m.start(), re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip()) for m in re.finditer(r"<h2[^>]*>(.*?)</h2>", page, re.S | re.I)]
+    secs = []
+    for m in re.finditer(r">\s*Key Points\s*<", page):
+        chunk = page[m.end():m.end() + 12000]
+        u = re.search(r"<ul[^>]*>(.*?)</ul>", chunk, re.S | re.I)
+        if not u:
+            continue
+        pts = [re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", "", li))).strip() for li in re.findall(r"<li[^>]*>(.*?)</li>", u.group(1), re.S | re.I)]
+        pts = [x for x in pts if 8 < len(x) < 400]
+        h = next((t for pos, t in reversed(heads) if pos < m.start()), "")
+        if pts:
+            if secs and secs[-1]["h"] == h:
+                secs[-1]["pts"] += [x for x in pts if x not in secs[-1]["pts"]]
+            else:
+                secs.append({"h": h, "pts": pts})
+    return secs[:8]
+
+
+def _genetics(t):
+    """Plain-language description from MedlinePlus Genetics, for inherited conditions and blood disorders."""
+    import re
+    base = re.sub(r"\s*\([^)]*\)", "", t["n"]).lower().replace("childhood ", "").replace("relapsed ", "").replace("rare ", "").strip()
+    cands = [_slug(base)]
+    extra = {"thalassemia": "beta-thalassemia", "systemic mastocytosis": "mastocytosis", "sickle cell disease": "sickle-cell-disease"}
+    if base in extra:
+        cands.insert(0, extra[base])
+    for c in cands:
+        try:
+            d = json.loads(_fetch("https://medlineplus.gov/download/genetics/condition/" + c + ".json", timeout=20).decode("utf-8"))
+        except Exception:
+            continue
+        found = []
+
+        def walk(o):
+            if isinstance(o, dict):
+                if o.get("text-role") == "description" and o.get("html"):
+                    found.append(o["html"])
+                for v in o.values():
+                    walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        walk(d)
+        if found:
+            return {"title": d.get("name") or base.title(), "url": d.get("ghr-page") or "https://medlineplus.gov/genetics/condition/" + c + "/",
+                    "paras": _strip(found[0])[:12]}
+    return None
+
+
+def _more_links(t):
+    import re
+    from concurrent.futures import ThreadPoolExecutor
+    base = re.sub(r"\s*\([^)]*\)", "", t["n"]).lower()
+    base = re.sub(r"^(rare |relapsed )", "", base).strip()
+    child = base.startswith("childhood ")
+    core = _slug(base.replace("childhood ", ""))
+    acs = [core] + ([core + "-in-children", "childhood-" + core] if child else [])
+    cnet = [core] + ([core + "-childhood", "childhood-" + core] if child else [])
+    jobs = [("American Cancer Society", "https://www.cancer.org/cancer/types/" + c + ".html", "/types/" + c) for c in acs] + \
+           [("Cancer.Net (American Society of Clinical Oncology)", "https://www.cancer.net/cancer-types/" + c, "/cancer-types/" + c) for c in cnet]
+    with ThreadPoolExecutor(6) as ex:
+        ok = list(ex.map(lambda j: _page_ok(j[1], j[2]), jobs))
+    out, seen = [], set()
+    for (src, url, _), good in zip(jobs, ok):
+        if good and src not in seen:
+            seen.add(src)
+            out.append({"src": src, "u": url})
+    return out
+
+
+def build_patient(budget=1500):
     import re
     import xml.etree.ElementTree as ET
     d = os.path.join(FEEDS, "patient")
     os.makedirs(d, exist_ok=True)
     t0 = time.time()
     done = 0
+    pp = os.path.join(FEEDS, "_pdq.json")
+    pdq_all = (json.load(open(pp, encoding="utf-8")).get("types") or {}) if os.path.exists(pp) else {}
+    pdq_cache = {}
     for t in TYPES:
         path = os.path.join(d, t["k"] + ".json")
         if os.path.exists(path):
             old = json.load(open(path, encoding="utf-8"))
-            if _age_days(old.get("fetched", "")) < 30 and (old.get("mlp") or PATIENT_VER <= old.get("v", 0)):
+            if _age_days(old.get("fetched", "")) < 30 and PATIENT_VER <= old.get("v", 0):
                 continue
         if time.time() - t0 > budget:
             break
@@ -446,7 +539,22 @@ def build_patient(budget=600):
                         if res:
                             res["broader"] = True
                         break
-            json.dump({"fetched": _now(), "v": PATIENT_VER, "type": t["n"], "mlp": res}, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            rec = {"fetched": _now(), "v": PATIENT_VER, "type": t["n"], "mlp": res}
+            P = (pdq_all.get(t["k"]) or [])
+            if P:
+                try:
+                    if P[0]["patient"] not in pdq_cache:
+                        pdq_cache[P[0]["patient"]] = _pdq_points(P[0]["patient"])
+                        time.sleep(0.3)
+                    if pdq_cache[P[0]["patient"]]:
+                        rec["pdq"] = {"t": P[0]["t"], "url": P[0]["patient"], "secs": pdq_cache[P[0]["patient"]]}
+                except Exception as e:
+                    print("pdq key points failed", t["n"], e, file=sys.stderr)
+            g = _genetics(t)
+            if g:
+                rec["gen"] = g
+            rec["links"] = _more_links(t)
+            json.dump(rec, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             done += 1
         except Exception as e:
             print("patient summary failed", t["n"], e, file=sys.stderr)
@@ -997,7 +1105,7 @@ def build_top5():
 
 
 STEPS = [("Paper details (papers, open-access lookups, retracted)", "build_paperinfo"), ("Pediatric news items", "build_pediatric"), ("Research grants (items, details fetched)", "build_grants"),
-         ("Plain-language summaries fetched", "build_patient"), ("NCI summaries matched", "build_pdq"),
+         ("NCI summaries matched", "build_pdq"), ("Plain-language summaries fetched", "build_patient"),
          ("Clinicians verified", "build_clinicians"), ("FDA approvals", "build_fda"), ("Doctor questions", "build_questions"), ("NIH-funded project lists refreshed", "build_funded"), ("Key numbers (SEER) matched", "build_seer"), ("Expert lists built", "build_experts"), ("Today's top five", "build_top5"), ("Glossary terms, new lookups", "build_glossary"), ("News reader feeds", "build_rss")]
 
 
