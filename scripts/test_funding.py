@@ -41,6 +41,36 @@ class ResearchTests(unittest.TestCase):
             saved = json.loads(pathlib.Path(d,"funded",self.h["k"]+".json").read_text())
             self.assertEqual([p["id"] for p in saved["items"]], ["3","2"])
 
+    def test_retry_author_sample(self):
+        import io, contextlib
+        import urllib.error
+        import urllib.parse
+        ids = [str(i) for i in range(123)]
+        sizes = []
+        def server(req, timeout):
+            if req.data is not None:
+                raise urllib.error.HTTPError(req.full_url, 400, "Rejected", {}, None)
+            query = urllib.parse.parse_qs(urllib.parse.urlsplit(req.full_url).query)
+            values = query["id"][0].split(",")
+            sizes.append(len(values))
+            records = "".join("<PubmedArticle><MedlineCitation><PMID>"+x+"</PMID></MedlineCitation></PubmedArticle>" for x in values)
+            return io.BytesIO(("<PubmedArticleSet>"+records+"</PubmedArticleSet>").encode())
+        with contextlib.redirect_stderr(io.StringIO()), patch.object(feeds.urllib.request,"urlopen",side_effect=server), patch.object(feeds.time,"sleep"):
+            records = feeds._expert_pubmed_records(ids)
+            self.assertEqual([r.findtext("MedlineCitation/PMID") for r in records], ids)
+            self.assertEqual(sizes, [50,50,23])
+
+    def test_partial_author_sample_preserves_previous_file(self):
+        import io, contextlib
+        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()), tempfile.TemporaryDirectory() as d, patch.object(feeds, "FEEDS", d), patch.object(feeds, "TYPES", [self.s]), patch.object(feeds.time, "sleep"), patch.object(feeds, "get", return_value={"esearchresult":{"idlist":["1","2"],"count":2}}), patch.object(feeds.urllib.request,"urlopen",side_effect=lambda *a,**kw: io.BytesIO(b"<PubmedArticleSet/>")):
+            dest = pathlib.Path(d,"experts",self.s["k"]+".json")
+            dest.parent.mkdir()
+            old = json.dumps({"v":2,"fetched":"2026-12-17T00:00Z","items":[]})
+            dest.write_text(old)
+            result = feeds.run_steps({"build_experts"})["build_experts"]
+            self.assertEqual(dest.read_text(), old)
+            self.assertEqual(result["pending"],[self.s["k"]])
+
     def test_expert_query(self):
         with tempfile.TemporaryDirectory() as d, patch.object(feeds, "FEEDS", d), \
                 patch.object(feeds, "TYPES", [self.h,self.s]), \

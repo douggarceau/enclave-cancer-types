@@ -1015,9 +1015,43 @@ def build_seer():
 
 
 # ---------- expert finder: researchers publishing most on each cancer type (PubMed) ----------
+def _expert_pubmed_records(ids):
+    """Fetch the full sample or leave the prior dated author list untouched."""
+    import xml.etree.ElementTree as ET
+
+    def request(batch, post):
+        time.sleep(0.4)
+        payload = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(batch), "retmode": "xml", **NCBI})
+        url = EUTILS + "efetch.fcgi"
+        req = urllib.request.Request(url if post else url + "?" + payload,
+                                     data=payload.encode() if post else None, headers=UA)
+        _last[0] = time.time()
+        with urllib.request.urlopen(req, timeout=90) as response:
+            root = ET.fromstring(response.read())
+        records = list(root.iter("PubmedArticle"))
+        actual = [item.findtext("MedlineCitation/PMID") for item in records]
+        if len(records) != len(batch) or set(actual) != set(batch):
+            raise ValueError("Incomplete PubMed author sample")
+        return records
+
+    try:
+        return request(ids, True)
+    except Exception as error:
+        print("Retrying PubMed author sample in batches:", type(error).__name__, file=sys.stderr)
+    time.sleep(3)
+    out = []
+    for start in range(0, len(ids), 50):
+        batch = ids[start:start+50]
+        try:
+            out.extend(request(batch, False))
+        except Exception:
+            time.sleep(5)
+            out.extend(request(batch, True))
+    return out
+
+
 def build_experts(budget=1500):
     import re
-    import xml.etree.ElementTree as ET
     d = os.path.join(FEEDS, "experts")
     os.makedirs(d, exist_ok=True)
     t0 = time.time()
@@ -1047,12 +1081,7 @@ def build_experts(budget=1500):
             total = int(s.get("esearchresult", {}).get("count", 0) or 0)
             people = {}
             if ids:
-                time.sleep(0.4)
-                req = urllib.request.Request(EUTILS + "efetch.fcgi", data=urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml", **NCBI}).encode(),
-                                             headers=UA)
-                with urllib.request.urlopen(req, timeout=180) as r:
-                    root = ET.fromstring(r.read())
-                for art in root.iter("PubmedArticle"):
+                for art in _expert_pubmed_records(ids):
                     pmid = art.findtext(".//PMID") or ""
                     y = art.findtext(".//PubDate/Year") or (art.findtext(".//PubDate/MedlineDate") or "")[:4]
                     auths = [a for a in art.findall(".//AuthorList/Author") if a.findtext("LastName")]
@@ -1189,6 +1218,14 @@ def run_steps(only=None):
         try:
             value = globals()[fn]()
             results[fn] = {"completed": _now(), "result": value}
+            if fn == "build_experts":
+                outdated = []
+                for topic in TYPES:
+                    with open(os.path.join(FEEDS, "experts", topic["k"] + ".json"), encoding="utf-8") as f:
+                        saved = json.load(f)
+                    if saved.get("v", 0) < 3 or _age_days(saved.get("fetched", "")) >= 30:
+                        outdated.append(topic["k"])
+                results[fn]["pending"] = outdated
             print(label + ":", value)
         except Exception as e:
             # No new data are committed if an uncaught stage failure occurs.
