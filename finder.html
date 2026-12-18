@@ -668,6 +668,7 @@ if(pb){$("printNote").textContent="The PDF lists the trials shown on this page."
 }
 
 let HERE=null;
+const mi=m=>m<1?"less than 1 mile away":"about "+Math.round(m).toLocaleString("en-US")+(Math.round(m)===1?" mile away":" miles away");
 const toRad=x=>x*Math.PI/180;
 const miles=(a,b,c,d)=>{const R=3958.8,dl=toRad(c-a),dn=toRad(d-b),h=Math.sin(dl/2)**2+Math.cos(toRad(a))*Math.cos(toRad(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h));};
 function useMyLocation(done){if(!navigator.geolocation){$("lstat").textContent="This browser cannot share your location. Type a city or postal code instead.";return;}
@@ -706,8 +707,8 @@ async function search(){const T=TYPES.find(x=>x.k===$("ftype").value);if(!T){$("
     $("fcount").textContent=RES.length+" trials";
     $("fnote").innerHTML=RES.length?"Trials taking patients now"+(HERE&&dist?" within "+dist+" miles of "+esc(HERE.name):"")+", nearest first.":"No trials taking patients matched. Try a wider distance or any age. You can also <a href=\""+ctgovLink(T,age)+"\" target=\"_blank\" rel=\"noopener\">search ClinicalTrials.gov directly</a>.";
     $("flist").innerHTML=RES.map(x=>{const u="https://clinicaltrials.gov/study/"+x.nct,n=x.near,l=n?n.l:null;
-      const ages=x.min||x.max?"Ages "+(x.min||"any")+" to "+(x.max||"no upper limit"):"";
-      const site=l?[l.facility,l.city,l.state,l.country].filter(Boolean).join(", ")+(n.m!==null?" · about "+Math.round(n.m).toLocaleString("en-US")+" miles away":""):"";
+      const ages=x.min&&x.max?"Ages "+x.min+" to "+x.max:x.max?"Ages up to "+x.max:x.min?"Ages "+x.min+" and older":"";
+      const site=l?[l.facility,l.city,l.state,l.country].filter(Boolean).join(", ")+(n.m!==null?" · "+mi(n.m):""):"";
       const meta=["Taking patients now",ages,x.ph].filter(Boolean).join(" · ");
       return '<div class="it" data-pt="'+esc(x.title)+'" data-pm="'+esc(meta+" | "+site)+'" data-pu="'+u+'"><a href="'+u+'" target="_blank" rel="noopener"><i>'+esc(meta)+'</i><b>'+esc(x.title)+'</b><span>'+esc(x.sum.slice(0,260))+(x.sum.length>260?"…":"")+'</span></a>'+
         (site?'<p class="dl"><b>Nearest site:</b> '+esc(site)+(x.sites>1?" ("+x.sites+" sites in all)":"")+'</p>':"")+

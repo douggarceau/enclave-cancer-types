@@ -664,12 +664,13 @@ const clean=t=>String(t||"").replace(/\s+/g," ").replace(/^\s*\d+(\.\d+)?\s+INDI
 function common(ar){const t=clean(ar);const m=t.match(/[^.]*most common[^.]*\(?[≥>]?\s*\d+\s*%\)?[^.]*\./i)||t.match(/[^.]*most common[^.]*\./i);return m?m[0].trim():"";}
 async function look(){const q=$("dq").value.trim();if(!q)return;$("dres").innerHTML="<p>Looking up "+esc(q)+"…</p>";
   const v='"'+q.replace(/"/g,"")+'"';
-  try{const r=await fetch("https://api.fda.gov/drug/label.json?limit=1&search="+encodeURIComponent("openfda.generic_name:"+v+" openfda.brand_name:"+v+" openfda.substance_name:"+v));
+  try{const r=await fetch("https://api.fda.gov/drug/label.json?limit=20&search="+encodeURIComponent("openfda.generic_name:"+v+" openfda.brand_name:"+v+" openfda.substance_name:"+v));
     if(r.status===404){$("dres").innerHTML='<p>No U.S. drug label was found for "'+esc(q)+'". Check the spelling, or try the generic name.</p>';return;}
-    if(!r.ok)throw 0;const d=(await r.json()).results[0],o=d.openfda||{};
+    if(!r.ok)throw 0;const R=(await r.json()).results||[],ql=q.toLowerCase(),gn=x=>((x.openfda||{}).generic_name||[""])[0].toLowerCase(),bn=x=>((x.openfda||{}).brand_name||[]).join(" ").toLowerCase();
+    const d=R.find(x=>gn(x)===ql)||R.find(x=>bn(x)===ql)||R.slice().sort((a,b)=>gn(a).length-gn(b).length)[0],o=d.openfda||{};
     const gen=(o.generic_name||[q])[0],brand=(o.brand_name||[]).join(", ");
     const use=clean((d.indications_and_usage||[""])[0]),side=common((d.adverse_reactions||[""])[0]),box=clean((d.boxed_warning||[""])[0]);
-    let def="";try{const g=await fetch("feeds/glossary/"+encodeURIComponent(gen.toLowerCase()[0])+".json").then(x=>x.ok?x.json():{});const e=g[gen.toLowerCase()];if(e)def='<p><b>In plain language:</b> '+esc(e.d)+' <span class="tnote">(NCI Dictionary of Cancer Terms)</span></p>';}catch(_){}
+    let def="";try{const g=await fetch("feeds/glossary/"+encodeURIComponent(gen.toLowerCase()[0])+".json").then(x=>x.ok?x.json():{});const e=g[gen.toLowerCase()]||g[ql];if(e)def='<p><b>In plain language:</b> '+esc(e.d)+' <span class="tnote">(NCI Dictionary of Cancer Terms)</span></p>';}catch(_){}
     const dm="https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query="+encodeURIComponent(gen);
     $("dres").innerHTML='<h2 class="sec">'+esc(gen.charAt(0)+gen.slice(1).toLowerCase())+'</h2>'+(brand?'<p><b>Brand name:</b> '+esc(brand)+(o.manufacturer_name?" ("+esc(o.manufacturer_name[0])+")":"")+'</p>':"")+def+
       (use?'<h3>What It Is Used For</h3><p>'+esc(use.slice(0,900))+(use.length>900?"…":"")+'</p>':"")+

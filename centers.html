@@ -663,6 +663,7 @@ if(pb){$("printNote").textContent="The PDF lists the cancer centers shown on thi
 }
 
 let HERE=null;
+const mi=m=>m<1?"less than 1 mile away":"about "+Math.round(m).toLocaleString("en-US")+(Math.round(m)===1?" mile away":" miles away");
 const toRad=x=>x*Math.PI/180;
 const miles=(a,b,c,d)=>{const R=3958.8,dl=toRad(c-a),dn=toRad(d-b),h=Math.sin(dl/2)**2+Math.cos(toRad(a))*Math.cos(toRad(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h));};
 function useMyLocation(done){if(!navigator.geolocation){$("lstat").textContent="This browser cannot share your location. Type a city or postal code instead.";return;}
@@ -677,7 +678,7 @@ let ALL=[],shown=15;
 function row(c){const d=HERE?miles(HERE.lat,HERE.lon,c.lat,c.lon):null;
   const where=[c.addr,c.city,c.st||"",c.country&&c.country!=="United States"?c.country:""].filter(Boolean).join(", ");
   const dir="https://www.google.com/maps/dir/?api=1&destination="+c.lat+","+c.lon;
-  return '<div class="it" data-pt="'+esc(c.n)+'" data-pm="'+esc(where+(c.phone?" | "+c.phone:""))+'" data-pu="'+esc(c.url)+'"><a href="'+esc(c.url)+'" target="_blank" rel="noopener"><i>'+(d!==null?"About "+Math.round(d).toLocaleString("en-US")+" miles away · ":"")+esc(c.us?c.type+" Cancer Center (NCI-designated)":c.country)+'</i><b>'+esc(c.n)+'</b><span>'+esc(where)+'</span></a>'+
+  return '<div class="it" data-pt="'+esc(c.n)+'" data-pm="'+esc(where+(c.phone?" | "+c.phone:""))+'" data-pu="'+esc(c.url)+'"><a href="'+esc(c.url)+'" target="_blank" rel="noopener"><i>'+(d!==null?mi(d).replace(/^a/,"A")+" · ":"")+esc(c.us?c.type+" Cancer Center (NCI-designated)":c.country)+'</i><b>'+esc(c.n)+'</b><span>'+esc(where)+'</span></a>'+
     '<div class="acts">'+(c.phone&&/\d{3}/.test(c.phone)?'<a class="ab" href="tel:'+c.phone.replace(/[^0-9+]/g,"")+'">Call '+esc(c.phone)+'</a>':c.phone?'<span class="dl">Phone: '+esc(c.phone)+'</span>':"")+
     '<a class="ab" href="'+dir+'" target="_blank" rel="noopener">Directions</a><a class="ab" href="'+esc(c.url)+'" target="_blank" rel="noopener">Website</a>'+shareBtn(c.n,c.url,c.us?"National Cancer Institute":"")+'</div></div>';}
 function draw(){const sh=$("cshow").value;
