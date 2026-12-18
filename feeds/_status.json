@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T11:46Z",
+"updated": "2026-12-18T12:32Z",
 "types": 151,
 "failed": 0,
 "retained": [],
@@ -12,7 +12,7 @@
 },
 "stages": {
 "build_paperinfo": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": [
 1441,
 0,
@@ -20,46 +20,46 @@
 ]
 },
 "build_pediatric": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": 400
 },
 "build_grants": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": [
 100,
 0
 ]
 },
 "build_pdq": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": 117
 },
 "build_patient": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": 0
 },
 "build_clinicians": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": 0
 },
 "build_fda": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:29Z",
 "result": 213
 },
 "build_questions": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:30Z",
 "result": 42
 },
 "build_funded": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:30Z",
 "result": 0
 },
 "build_seer": {
-"completed": "2026-12-18T11:44Z",
+"completed": "2026-12-18T12:30Z",
 "result": 55
 },
 "build_experts": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": 0,
 "pending": [
 "childhood-adrenal-tumors",
@@ -99,47 +99,42 @@
 ]
 },
 "build_top5": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": 5
 },
 "build_glossary": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": [
 1030,
 0
 ]
 },
 "build_patient_index": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": 151
 },
 "build_rss": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": 151
 },
 "registry": {
-"completed": "2026-12-18T11:46Z",
+"completed": "2026-12-18T12:32Z",
 "result": {
-"rebuilt": true,
-"version": "0.11.0",
-"verified": 137,
-"partial": 11,
-"quarantined": 3,
-"changed": 72,
-"requests": 990
+"rebuilt": false,
+"version": "0.11.0"
 }
 },
 "original": {
 "result": 3196,
-"completed": "2026-12-18T11:46Z"
+"completed": "2026-12-18T12:32Z"
 },
-"diagnosis_pages": {
-"result": 151,
-"completed": "2026-12-18T11:46Z"
+"sitemap": {
+"result": 3,
+"completed": "2026-12-18T12:32Z"
 }
 },
 "validation": {
-"checked": "2026-12-18T11:46:22+00:00",
+"checked": "2026-12-18T12:32:03+00:00",
 "checks": "passed",
 "counts": {
 "diagnoses": 151,
@@ -153,7 +148,7 @@
 "registryQuarantined": 3,
 "classified": 4215,
 "quarantined": 4,
-"pagesChecked": 169
+"pagesChecked": 3
 },
 "stale": []
 }
