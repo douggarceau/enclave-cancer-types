@@ -1,6 +1,6 @@
 {
 "name": "Childhood Polycythemia",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -30,12 +30,13 @@
 "pmid": "43139684"
 },
 "x": {
-"pt": [],
+"pt": [
+"Practice Guideline",
+"Review"
+],
 "ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
+"g": "Guideline or consensus statement",
+"l": []
 },
 "oa": "https://doi.org/10.1016/j.anpede.2026.504392"
 },
@@ -45,9 +46,10 @@
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
-"keyword:polycythemia"
+"keyword:polycythemia",
+"mesh:Polycythemia"
 ],
-"age": "title:neonatology"
+"age": "mesh:Infant, Newborn"
 }
 },
 {

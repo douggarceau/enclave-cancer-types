@@ -1,8 +1,55 @@
 {
 "name": "Multiple Myeloma",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43211779",
+"kind": "paper",
+"title": "Chemosensitization with the G-CSF Analog tbo-Filgrastim during Melphalan-Based Autologous Stem Cell Transplant for Newly Diagnosed Multiple Myeloma: A Randomized, Open-Label, Phase II Trial.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211779/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Transplantation and cellular therapy · 2026 Dec 18",
+"c": {
+"au": [
+"Slade MJ",
+"Fiala MA",
+"Fortier J",
+"Kesaraju A",
+"Schmidt AP",
+"Christopher M"
+],
+"more": true,
+"j": "Transplant Cell Ther",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.jtct.2026.12.028",
+"pmid": "43211779"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.jtct.2026.12.028"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma",
+"keyword:multiple myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43209976",
 "kind": "paper",
@@ -1479,9 +1526,9 @@
 "pt": [],
 "pmc": "PMC13877914",
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -1490,7 +1537,8 @@
 "ncit": "C3242",
 "rule": "specific-mention",
 "evidence": [
-"title:multiple myeloma"
+"title:multiple myeloma",
+"mesh:Multiple Myeloma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

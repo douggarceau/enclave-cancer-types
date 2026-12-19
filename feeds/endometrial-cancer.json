@@ -1,8 +1,53 @@
 {
 "name": "Endometrial Cancer",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43211751",
+"kind": "paper",
+"title": "Naringenin inhibits the proliferation and metastasis of endometrial cancer cells through butyrylcholinesterase.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211751/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Gene · 2026 Dec 18",
+"c": {
+"au": [
+"Jiang J",
+"Yang Y",
+"Wang D",
+"Fei X",
+"Wang Q"
+],
+"more": false,
+"j": "Gene",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "150528",
+"doi": "10.1016/j.gene.2026.150528",
+"pmid": "43211751"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
+"title:endometrial cancer",
+"keyword:endometrial cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43209124",
 "kind": "paper",
@@ -642,6 +687,52 @@
 "title:endometrial cancer",
 "title:endometrial cancer",
 "condition:endometrial cancer",
+"mesh:Endometrial Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43199058",
+"kind": "paper",
+"title": "Fatal spontaneous tumour lysis syndrome in a patient with advanced poorly differentiated uterine carcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43199058/",
+"date": "2026-12-16",
+"pediatricQuery": false,
+"meta": "BMJ case reports · 2026 Dec 16",
+"c": {
+"au": [
+"Nelis MA",
+"Posever N",
+"Mohl M",
+"Mertz M",
+"Beffa L"
+],
+"more": false,
+"j": "BMJ Case Rep",
+"y": "2026 Dec 16",
+"v": "19",
+"i": "12",
+"p": "",
+"doi": "10.1136/bcr-2026-275901",
+"pmid": "43199058"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7558",
+"rule": "specific-mention",
+"evidence": [
 "mesh:Endometrial Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

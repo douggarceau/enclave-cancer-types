@@ -1,8 +1,97 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43211991",
+"kind": "paper",
+"title": "Sodium-Glucose Cotransporter 2 Inhibitor Use and Incident Thyroid Cancer in Patients with Type 2 Diabetes: A Matched Cohort Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211991/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Clinical medicine (London, England) · 2026 Dec 19",
+"c": {
+"au": [
+"Li YH",
+"Lee IT"
+],
+"more": false,
+"j": "Clin Med (Lond)",
+"y": "2026 Dec 19",
+"v": "",
+"i": "",
+"p": "100692",
+"doi": "10.1016/j.clinme.2026.100692",
+"pmid": "43211991"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43210970",
+"kind": "paper",
+"title": "\"Redifferentiating\" the Resistant: A Scoping Review of Epigenetic Mechanisms and Therapeutic Translation in Radioiodine-Refractory Differentiated Thyroid Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210970/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Head & neck · 2026 Dec 18",
+"c": {
+"au": [
+"Gupta K",
+"Mehta V",
+"Di Cristofano A",
+"Bloomgarden N",
+"Smith RV"
+],
+"more": false,
+"j": "Head Neck",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/hed.70572",
+"pmid": "43210970"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43209007",
 "kind": "paper",
@@ -201,7 +290,8 @@
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
-"title:thyroid carcinoma"
+"title:thyroid carcinoma",
+"mesh:Thyroid Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

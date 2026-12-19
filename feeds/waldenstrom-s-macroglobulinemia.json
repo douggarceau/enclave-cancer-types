@@ -1,8 +1,56 @@
 {
 "name": "Waldenström's Macroglobulinemia",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43210340",
+"kind": "paper",
+"title": "Predicting the 3-year overall survival in patients with Waldenström Macroglobulinemia using machine learning algorithms.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210340/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Annals of hematology · 2026 Sep 29",
+"c": {
+"au": [
+"Huang X",
+"Zhang C",
+"Zhu Y",
+"Wang X",
+"Zhu J",
+"Zheng Z"
+],
+"more": true,
+"j": "Ann Hematol",
+"y": "2026 Sep 29",
+"v": "106",
+"i": "1",
+"p": "",
+"doi": "10.1007/s00277-026-07296-3",
+"pmid": "43210340"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1007/s00277-026-07296-3"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"keyword:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07173790",
 "kind": "trial",

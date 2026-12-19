@@ -1,8 +1,55 @@
 {
 "name": "Sickle Cell Disease",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43210788",
+"kind": "paper",
+"title": "Global Awareness and knowledge of sickle cell disease among adolescents: A systematic review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210788/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "PloS one · 2026",
+"c": {
+"au": [
+"Bhattacharjee S",
+"Begum J",
+"Ali SI",
+"Shetty RS"
+],
+"more": false,
+"j": "PLoS One",
+"y": "2026",
+"v": "21",
+"i": "12",
+"p": "e0364797",
+"doi": "10.1371/journal.pone.0364797",
+"pmid": "43210788"
+},
+"x": {
+"pt": [
+"Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+},
+"oa": "https://doi.org/10.1371/journal.pone.0364797"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"title:sickle cell disease",
+"mesh:Anemia, Sickle Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43208364",
 "kind": "paper",
@@ -123,6 +170,52 @@
 "minAge": "18 Years",
 "maxAge": "100 Years",
 "meta": "NCT01633021 · Completed · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Anemia, Sickle Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43204587",
+"kind": "paper",
+"title": "Lesion-level inflammatory, histopathological, and microbial characteristics are associated with ulcer burden in sickle cell leg ulcers.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43204587/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "PloS one · 2026",
+"c": {
+"au": [
+"Oliveira GF",
+"Costa BS",
+"Jesus GB",
+"Lima JG",
+"Oliveira YS",
+"Xavier LM"
+],
+"more": true,
+"j": "PLoS One",
+"y": "2026",
+"v": "21",
+"i": "12",
+"p": "e0364253",
+"doi": "10.1371/journal.pone.0364253",
+"pmid": "43204587"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13880856",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C34383",
@@ -1470,7 +1563,8 @@
 "ncit": "C34383",
 "rule": "specific-mention",
 "evidence": [
-"keyword:sickle cell disease"
+"keyword:sickle cell disease",
+"mesh:Anemia, Sickle Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

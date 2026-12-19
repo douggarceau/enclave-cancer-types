@@ -1,6 +1,6 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -242,6 +242,57 @@
 }
 },
 {
+"id": "pmid:43204984",
+"kind": "paper",
+"title": "Trustworthy multilevel information fusion for glioma prognosis: A systematic survey and meta-analysis of data, architectures, evaluation, and clinical translation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43204984/",
+"date": "2026-12-17",
+"pediatricQuery": false,
+"meta": "Artificial intelligence in medicine · 2027 Feb",
+"c": {
+"au": [
+"Chen Y",
+"Yan X",
+"Wang Y",
+"Tian M",
+"Qian Q",
+"Liao Y"
+],
+"more": true,
+"j": "Artif Intell Med",
+"y": "2027 Feb",
+"v": "184",
+"i": "",
+"p": "103597",
+"doi": "10.1016/j.artmed.2026.103597",
+"pmid": "43204984"
+},
+"x": {
+"pt": [
+"Systematic Review",
+"Meta-Analysis",
+"Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43204791",
 "kind": "paper",
 "title": "Teaching NeuroImage: Language Network-Guided Multimodal Resection of a Complex Perisylvian Glioma.",
@@ -475,7 +526,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:brain tumors",
-"keyword:brain tumor"
+"keyword:brain tumor",
+"mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1405,9 +1457,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -1416,7 +1468,8 @@
 "ncit": "C2907",
 "rule": "specific-mention",
 "evidence": [
-"keyword:glioma"
+"keyword:glioma",
+"mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

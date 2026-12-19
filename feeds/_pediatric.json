@@ -1,6 +1,109 @@
 {
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "items": [
+{
+"id": "pmid:43210983",
+"kind": "paper",
+"title": "Comment on: Timing of Eltrombopag Initiation and Treatment-Free Remission in Children With Persistent and Chronic Immune Thrombocytopenia: A Retrospective Tertiary-Center Cohort Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210983/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Pediatric blood & cancer · 2026 Dec 18",
+"c": {
+"au": [
+"Rodriguez López M",
+"Sar Fuentes P",
+"Calviño Suárez M"
+],
+"more": false,
+"j": "Pediatr Blood Cancer",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/1545-5017.70962",
+"pmid": "43210983"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia"
+],
+"age": "title:children"
+},
+"types": [
+{
+"k": "childhood-immune-thrombocytopenia-itp",
+"n": "Childhood Immune Thrombocytopenia (ITP)"
+}
+]
+},
+{
+"id": "pmid:43210753",
+"kind": "paper",
+"title": "Clinical Improvement of Familial Mediterranean Fever Following Hematopoietic Stem Cell Transplantation in a Child with Fanconi Anemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43210753/",
+"date": "2026-12-18",
+"pediatricQuery": true,
+"meta": "Modern rheumatology case reports · 2026 Dec 18",
+"c": {
+"au": [
+"Emreol HE",
+"Sag E",
+"Ozen S"
+],
+"more": false,
+"j": "Mod Rheumatol Case Rep",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1093/mrcr/rxag128",
+"pmid": "43210753"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C94810",
+"rule": "specific-mention",
+"evidence": [
+"title:fanconi anemia",
+"keyword:fanconi anemia"
+],
+"age": "title:child"
+},
+"types": [
+{
+"k": "bone-marrow-failure-in-children",
+"n": "Bone Marrow Failure in Children"
+},
+{
+"k": "fanconi-anemia",
+"n": "Fanconi Anemia"
+}
+]
+},
 {
 "id": "pmid:43207293",
 "kind": "paper",
@@ -9866,9 +9969,10 @@
 "ncit": "C9095",
 "rule": "specific-mention",
 "evidence": [
-"title:burkitt lymphoma"
+"title:burkitt lymphoma",
+"mesh:Burkitt Lymphoma"
 ],
-"age": "abstract:children"
+"age": "mesh:Child"
 },
 "types": [
 {
@@ -15478,12 +15582,13 @@
 "pmid": "43139684"
 },
 "x": {
-"pt": [],
+"pt": [
+"Practice Guideline",
+"Review"
+],
 "ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
+"g": "Guideline or consensus statement",
+"l": []
 },
 "oa": "https://doi.org/10.1016/j.anpede.2026.504392"
 },
@@ -15493,9 +15598,10 @@
 "rule": "specific-mention",
 "evidence": [
 "title:polycythemia",
-"keyword:polycythemia"
+"keyword:polycythemia",
+"mesh:Polycythemia"
 ],
-"age": "title:neonatology"
+"age": "mesh:Infant, Newborn"
 },
 "types": [
 {
@@ -20247,7 +20353,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:medulloblastoma",
-"keyword:medulloblastoma"
+"keyword:medulloblastoma",
+"mesh:Medulloblastoma"
 ],
 "age": "abstract:pediatric"
 },
@@ -20358,84 +20465,6 @@
 {
 "k": "childhood-pancreatic-tumors",
 "n": "Childhood Pancreatic Tumors"
-}
-]
-},
-{
-"id": "nct:NCT07967115",
-"kind": "trial",
-"title": "Global Physician Survey on Hepatocellular Carcinoma: Real-World Care, Outcomes, and Practice.",
-"url": "https://clinicaltrials.gov/study/NCT07967115",
-"date": "2026-12-01",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United States|North Carolina"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07967115 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "registry age group:CHILD"
-},
-"types": [
-{
-"k": "childhood-hepatocellular-carcinoma",
-"n": "Childhood Hepatocellular Carcinoma"
-}
-]
-},
-{
-"id": "nct:NCT06357377",
-"kind": "trial",
-"title": "A Study of the Safety, Dosing, and Delivery of NEO100 in Patients With Pediatric Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06357377",
-"date": "2026-12-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "5 Years",
-"maxAge": "18 Years",
-"meta": "NCT06357377 · Study recruiting · Age range: 5 Years to 18 Years · Registered condition: Choroid Plexus Carcinoma, Childhood",
-"matchedCondition": "Choroid Plexus Carcinoma, Childhood",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3473",
-"rule": "specific-mention",
-"evidence": [
-"condition:choroid plexus carcinoma",
-"title:verified diagnosis pattern"
-],
-"age": "registry age group:CHILD"
-},
-"types": [
-{
-"k": "childhood-choroid-plexus-tumor",
-"n": "Childhood Choroid Plexus Tumor"
-},
-{
-"k": "childhood-spinal-cord-tumor",
-"n": "Childhood Spinal Cord Tumor"
 }
 ]
 }

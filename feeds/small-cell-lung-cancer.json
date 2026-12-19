@@ -1,8 +1,59 @@
 {
 "name": "Small Cell Lung Cancer",
-"updated": "2026-12-18T21:50Z",
+"updated": "2026-12-19T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43211643",
+"kind": "paper",
+"title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43211643/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Cell genomics · 2026 Dec 18",
+"c": {
+"au": [
+"Arora S",
+"Suresh L",
+"Thirimanne NH",
+"Glatzer G",
+"Jensen M",
+"Fatherree JP"
+],
+"more": true,
+"j": "Cell Genom",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "101491",
+"doi": "10.1016/j.xgen.2026.101491",
+"pmid": "43211643"
+},
+"x": {
+"pt": [
+"Published Erratum"
+],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "correction-notice",
+"about": "43025418",
+"oa": "https://doi.org/10.1016/j.xgen.2026.101491"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43208439",
 "kind": "paper",
