@@ -1,6 +1,6 @@
 {
 "name": "Breast Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -30,11 +30,13 @@
 "pmid": "43209128"
 },
 "x": {
-"pt": [],
+"pt": [
+"Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Narrative review",
 "l": [
-"Study type not yet indexed by PubMed."
+"Summarizes other work; not a systematic search."
 ]
 },
 "oa": "https://doi.org/10.3892/or.2026.9245"
@@ -45,7 +47,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
-"keyword:breast cancer"
+"keyword:breast cancer",
+"mesh:Breast Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1122,6 +1125,7 @@
 "pt": [
 "Published Erratum"
 ],
+"pmc": "PMC13883225",
 "ev": {
 "g": "Research article",
 "l": [
@@ -1129,8 +1133,52 @@
 ]
 },
 "nk": "correction-notice",
-"about": "24402230",
-"oa": "https://doi.org/10.3892/or.2026.9238"
+"about": "24402230"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"keyword:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43143004",
+"kind": "paper",
+"title": "Design, synthesis, anti-breast cancer activity and molecular modeling study of new lipid hybrid molecules supported by network pharmacology.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143004/",
+"date": "2026-12-05",
+"pediatricQuery": false,
+"meta": "Bioorganic & medicinal chemistry · 2027 Feb",
+"c": {
+"au": [
+"Mohamadin HA",
+"El-Sayed SM",
+"Hassan AHE",
+"El-Subbagh HI"
+],
+"more": false,
+"j": "Bioorg Med Chem",
+"y": "2027 Feb",
+"v": "145",
+"i": "",
+"p": "118873",
+"doi": "10.1016/j.bmc.2026.118873",
+"pmid": "43143004"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.2139/ssrn.7624424"
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

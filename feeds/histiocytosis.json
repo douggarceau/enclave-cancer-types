@@ -1,8 +1,55 @@
 {
 "name": "Histiocytosis",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43214512",
+"kind": "paper",
+"title": "Retrieval-augmented multimodal large language model for differentiating Birt-Hogg-Dubé syndrome from other diffuse cystic lung diseases on chest CT: a two-centre retrospective cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214512/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "EClinicalMedicine · 2026 Dec",
+"c": {
+"au": [
+"Chen X",
+"Li H",
+"Wang R",
+"Peng Y",
+"Jia Q",
+"Gao L"
+],
+"more": true,
+"j": "EClinicalMedicine",
+"y": "2026 Dec",
+"v": "102",
+"i": "",
+"p": "104387",
+"doi": "10.1016/j.eclinm.2026.104387",
+"pmid": "43214512"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13883204",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07961343",
 "kind": "trial",

@@ -1,8 +1,56 @@
 {
 "name": "Multiple Myeloma",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43214415",
+"kind": "paper",
+"title": "Extramedullary plasmacytoma with intracranial and orbital extension: A rare manifestation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214415/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "Radiology case reports · 2027 Jan-Feb",
+"c": {
+"au": [
+"Li J",
+"Morkos K",
+"Nambiar M",
+"Fedele P",
+"Gauden AJ",
+"Jong I"
+],
+"more": true,
+"j": "Radiol Case Rep",
+"y": "2027 Jan-Feb",
+"v": "22",
+"i": "1-2",
+"p": "190-193",
+"doi": "10.1016/j.radcr.2026.11.044",
+"pmid": "43214415"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13883021",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"keyword:multiple myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43211779",
 "kind": "paper",
@@ -1163,13 +1211,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13881978",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1186/s11671-026-05254-6"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -2051,6 +2099,54 @@
 "evidence": [
 "title:multiple myeloma",
 "keyword:multiple myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43078705",
+"kind": "paper",
+"title": "Ataxia and Balance Disorders Associated With GPRC5D-Directed Therapies in Relapsed/Refractory Multiple Myeloma: A Case Series With Practical Recommendations for Management.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43078705/",
+"date": "2026-11-24",
+"pediatricQuery": false,
+"meta": "Clinical lymphoma, myeloma & leukemia · 2027 Jan",
+"c": {
+"au": [
+"Byun JM",
+"Hungria V",
+"van de Donk NWCJ",
+"Searle E",
+"Bal S",
+"Ye JC"
+],
+"more": true,
+"j": "Clin Lymphoma Myeloma Leuk",
+"y": "2027 Jan",
+"v": "27",
+"i": "1",
+"p": "50-57",
+"doi": "10.1016/j.clml.2026.10.019",
+"pmid": "43078705"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.1016/j.clml.2026.10.019"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

@@ -1,8 +1,55 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43214400",
+"kind": "paper",
+"title": "CD109 downregulation in melanoma attenuates responses to immune checkpoint inhibitors by inducing resistance to tumor-infiltrating lymphocytes during the effector phase.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214400/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "JID innovations : skin science from molecules to population health · 2027 Jan",
+"c": {
+"au": [
+"Saeki Y",
+"Kawashima S",
+"Aoyama K",
+"Saito N",
+"Oikawa A",
+"Honobe-Tabuchi A"
+],
+"more": true,
+"j": "JID Innov",
+"y": "2027 Jan",
+"v": "7",
+"i": "1",
+"p": "100556",
+"doi": "10.1016/j.xjidi.2026.100556",
+"pmid": "43214400"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13883082",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07476326",
 "kind": "trial",

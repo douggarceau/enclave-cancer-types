@@ -1,8 +1,53 @@
 {
 "name": "Biliary Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43216061",
+"kind": "paper",
+"title": "Neoadjuvant therapy for perihilar cholangiocarcinoma: current evidence, patient selection, and future directions.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216061/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "Medical oncology (Northwood, London, England) · 2026 Dec 19",
+"c": {
+"au": [
+"Liu J",
+"Mi Q",
+"Wang Y"
+],
+"more": false,
+"j": "Med Oncol",
+"y": "2026 Dec 19",
+"v": "44",
+"i": "1",
+"p": "",
+"doi": "10.1007/s12032-026-03580-4",
+"pmid": "43216061"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C156781",
+"rule": "specific-mention",
+"evidence": [
+"title:cholangiocarcinoma",
+"keyword:cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43210728",
 "kind": "paper",
@@ -24,6 +69,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13885506",
 "ev": {
 "g": "Research article",
 "l": [
@@ -31,8 +77,7 @@
 ]
 },
 "nk": "retraction-notice",
-"about": "40758712",
-"oa": "https://doi.org/10.1371/journal.pone.0364609"
+"about": "40758712"
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

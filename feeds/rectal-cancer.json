@@ -1,6 +1,6 @@
 {
 "name": "Rectal Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -201,9 +201,9 @@
 "pt": [],
 "pmc": "PMC13879206",
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -213,7 +213,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:rectal cancer",
-"keyword:rectal cancer"
+"keyword:rectal cancer",
+"mesh:Rectal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1500,6 +1501,51 @@
 "evidence": [
 "title:rectal cancer",
 "keyword:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43110143",
+"kind": "paper",
+"title": "Radiotherapy quality control and the impact on locoregional recurrences in patients with rectal cancer treated with TNT or chemoradiotherapy in the RAPIDO trial.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110143/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology · 2027 Jan",
+"c": {
+"au": [
+"Tanaka MD",
+"Prata I",
+"Schipaanboord BWK",
+"Conijn S",
+"van Etten B",
+"Hospers GAP"
+],
+"more": true,
+"j": "Radiother Oncol",
+"y": "2027 Jan",
+"v": "226",
+"i": "",
+"p": "111878",
+"doi": "10.1016/j.radonc.2026.111878",
+"pmid": "43110143"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

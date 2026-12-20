@@ -1,8 +1,52 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43214820",
+"kind": "paper",
+"title": "YAP1-2α-TAZ heterodimerization promotes BRD4-associated LLPS-like assembly at candidate super enhancers and cancer cell malignancy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214820/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "IScience · 2027 Jan 18",
+"c": {
+"au": [
+"Ooki T",
+"Hayashi T",
+"Yamamoto Y",
+"Hatakeyama M"
+],
+"more": false,
+"j": "iScience",
+"y": "2027 Jan 18",
+"v": "30",
+"i": "1",
+"p": "118469",
+"doi": "10.1016/j.isci.2026.118469",
+"pmid": "43214820"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13885131",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07872644",
 "kind": "trial",
@@ -1096,7 +1140,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian cancer",
-"keyword:ovarian cancer"
+"keyword:ovarian cancer",
+"mesh:Ovarian Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

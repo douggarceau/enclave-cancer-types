@@ -1,8 +1,143 @@
 {
 "name": "Prostate Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43214566",
+"kind": "paper",
+"title": "Re: Kazuki Iida, Kojiro Tashiro, Fumihiko Urabe, et al. Large-scale Genomic Landscape and Clinical Outcomes of De Novo and Treatment-emergent Neuroendocrine Prostate Cancer. Eur Urol Open Sci 2026;90:57-68: Interpreting genomic similarities in neuroendocrine prostate cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214566/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "European urology open science · 2027 Jan",
+"c": {
+"au": [
+"Abel ML",
+"Sowalsky AG"
+],
+"more": false,
+"j": "Eur Urol Open Sci",
+"y": "2027 Jan",
+"v": "95",
+"i": "",
+"p": "52-53",
+"doi": "10.1016/j.euros.2026.11.007",
+"pmid": "43214566"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"pmc": "PMC13883274",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"title:prostate cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43214525",
+"kind": "paper",
+"title": "Effectiveness of abiraterone acetate without androgen deprivation therapy in metastatic prostate cancer: A case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214525/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "Oncology letters · 2027 Jan",
+"c": {
+"au": [
+"Elçiçek ÖF",
+"Çavdar E"
+],
+"more": false,
+"j": "Oncol Lett",
+"y": "2027 Jan",
+"v": "33",
+"i": "1",
+"p": "45",
+"doi": "10.3892/ol.2026.15981",
+"pmid": "43214525"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13883227",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43214490",
+"kind": "paper",
+"title": "Re: Yuxuan Tian, Zhijian Liu, Shuyuan Chen, et al. PRECISE Assessment of Sequential Biparametric MRI and Clinically Significant Prostate Cancer in Biopsy-naive Men: A Retrospective Cohort Study. Eur Urol Open Sci 2026;93:26-34.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43214490/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "European urology open science · 2027 Jan",
+"c": {
+"au": [
+"Tan Z",
+"Wu M",
+"Dai L"
+],
+"more": false,
+"j": "Eur Urol Open Sci",
+"y": "2027 Jan",
+"v": "95",
+"i": "",
+"p": "54-55",
+"doi": "10.1016/j.euros.2026.11.008",
+"pmid": "43214490"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"pmc": "PMC13883260",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43209126",
 "kind": "paper",
@@ -28,11 +163,13 @@
 "pmid": "43209126"
 },
 "x": {
-"pt": [],
+"pt": [
+"Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Narrative review",
 "l": [
-"Study type not yet indexed by PubMed."
+"Summarizes other work; not a systematic search."
 ]
 },
 "oa": "https://doi.org/10.3892/mmr.2026.14104"
@@ -42,7 +179,8 @@
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
-"keyword:prostate cancer"
+"keyword:prostate cancer",
+"mesh:Prostatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

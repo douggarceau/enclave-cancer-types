@@ -1,8 +1,95 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43216464",
+"kind": "paper",
+"title": "Initial EGFR TKI-Based treatment for unresectable stage III EGFR-mutant NSCLC (KCSG-LU25-04): a multicenter retrospective comparative study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43216464/",
+"date": "2026-12-19",
+"pediatricQuery": false,
+"meta": "Lung cancer (Amsterdam, Netherlands) · 2026 Dec 11",
+"c": {
+"au": [
+"Kim J",
+"Ahn BC",
+"Seo J",
+"Park KU",
+"Kang EJ",
+"Cho JH"
+],
+"more": true,
+"j": "Lung Cancer",
+"y": "2026 Dec 11",
+"v": "223",
+"i": "",
+"p": "109731",
+"doi": "10.1016/j.lungcan.2026.109731",
+"pmid": "43216464"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.2139/ssrn.7382927"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc",
+"keyword:egfr-mutant nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43212260",
+"kind": "paper",
+"title": "SYNSTAR01 - EGFR-targeted ADC SYS6010 shines bright in TKI-pretreated EGFR-mutant NSCLC.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43212260/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Nature reviews. Clinical oncology · 2026 Dec 18",
+"c": {
+"au": [
+"Killock D"
+],
+"more": false,
+"j": "Nat Rev Clin Oncol",
+"y": "2026 Dec 18",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1038/s41571-026-01248-6",
+"pmid": "43212260"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT04181060",
 "kind": "trial",

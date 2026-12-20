@@ -1,6 +1,6 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -73,11 +73,13 @@
 "pmid": "43209140"
 },
 "x": {
-"pt": [],
+"pt": [
+"Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Narrative review",
 "l": [
-"Study type not yet indexed by PubMed."
+"Summarizes other work; not a systematic search."
 ]
 },
 "oa": "https://doi.org/10.3892/mmr.2026.14099"
@@ -88,7 +90,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:oral cancer",
-"keyword:oral cancer"
+"keyword:oral cancer",
+"mesh:Mouth Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

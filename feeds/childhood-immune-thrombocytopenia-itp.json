@@ -1,6 +1,6 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -75,13 +75,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13881914",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1007/s00277-026-07174-y"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -123,10 +123,11 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13881962",
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -135,9 +136,10 @@
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
-"keyword:immune thrombocytopenia"
+"keyword:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
 ],
-"age": "title:pediatric"
+"age": "mesh:Adolescent"
 }
 },
 {

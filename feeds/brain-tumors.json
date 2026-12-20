@@ -1,6 +1,6 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-19T10:22Z",
+"updated": "2026-12-20T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1146,6 +1146,95 @@
 "rule": "specific-mention",
 "evidence": [
 "title:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43103517",
+"kind": "paper",
+"title": "Chronic STING agonism induces adaptive signaling reprogramming and CXCL10 loss in glioblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43103517/",
+"date": "2026-11-27",
+"pediatricQuery": false,
+"meta": "Life sciences · 2027 Jan 15",
+"c": {
+"au": [
+"Bai X",
+"Zheng H",
+"An Y",
+"Zhong M",
+"Yuan Q",
+"Zhu J"
+],
+"more": true,
+"j": "Life Sci",
+"y": "2027 Jan 15",
+"v": "409",
+"i": "",
+"p": "124814",
+"doi": "10.1016/j.lfs.2026.124814",
+"pmid": "43103517"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43078198",
+"kind": "paper",
+"title": "A cross-modal hierarchical refinement network with uncertainty-guided multi-task learning for brain tumour segmentation, grading, and subtype classification.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43078198/",
+"date": "2026-11-24",
+"pediatricQuery": false,
+"meta": "Neuroscience · 2027 Jan 9",
+"c": {
+"au": [
+"Hussain SS",
+"Sachdeva J",
+"Ahuja CK"
+],
+"more": false,
+"j": "Neuroscience",
+"y": "2027 Jan 9",
+"v": "620",
+"i": "",
+"p": "380-394",
+"doi": "10.1016/j.neuroscience.2026.11.026",
+"pmid": "43078198"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"keyword:brain tumor",
+"keyword:glioma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
