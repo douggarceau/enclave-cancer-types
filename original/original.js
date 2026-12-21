@@ -41,6 +41,9 @@ function change(t,v){
 /* Adult and childhood collections: id -> set of diagnosis ids (built in start()). */
 let sets={},sections=[],held={};
 const topicMatch=(n,key)=>key==='all'||(sets[key]?n.topics.some(k=>sets[key].has(k)):n.topics.includes(key));
+const extraAliases={'childhood-low-grade-gliomas':['pediatric low-grade glioma','pediatric low-grade gliomas','pLGG']};
+const typeNames=c=>[c.label,...(c.aliases||[]),...(extraAliases[c.id]||[])];
+const typeExact=(c,text)=>typeNames(c).some(n=>fold(n)===text||fold(n.replace(/\s*\([^)]*\)/g,''))===text);
 const isChild=c=>c.population==='pediatric';
 const inView=r=>(view==='all'||r.channels.includes(view))&&r.date>=new Date(Date.now()-(period-1)*864e5).toISOString().slice(0,10);
 const countFor=id=>news.filter(r=>topicMatch(r,id)&&inView(r)).length.toLocaleString('en-US');
@@ -139,7 +142,7 @@ function findTypes(query){
   const qt=qf.split(' '),scored=[];
   for(const c of topics.flatMap(t=>t.children)){
     let best=0;
-    for(const name of [c.label,...(c.aliases||[])]){
+    for(const name of typeNames(c)){
       const f=fold(name),words=f.split(' ');
       if(f===qf||fold(name.replace(/\s*\([^)]*\)/g,''))===qf){best=Math.max(best,100);continue}
       if(!qt.includes('non')&&words.some((w,i)=>words[i-1]==='non'&&qt.includes(w)))continue;
@@ -295,21 +298,23 @@ function searchAll(text){
   const tokens=fold(text).split(' ').filter(Boolean);
   const has=str=>tokens.every(t=>str.includes(t));
   const types=findTypes(text);
-  const exact=types.find(c=>[c.label,c.label.replace(/\s*\([^)]*\)/g,''),...(c.aliases||[])].some(n=>fold(n)===fold(text)));
-  const updates=news.filter(n=>has(n.search)).sort((a,b)=>has(fold(b.title))-has(fold(a.title))||b.date.localeCompare(a.date));
+  const exactTypes=types.filter(c=>typeExact(c,fold(text)));
+  const exact=exactTypes.length===1?exactTypes[0]:null;
+  const updates=news.filter(n=>exact?topicMatch(n,exact.id):has(n.search)).sort((a,b)=>has(fold(b.title))-has(fold(a.title))||b.date.localeCompare(a.date));
   const facilities=sites.filter(x=>has(x.search));
   const meets=(confs||[]).filter(c=>has(c.search));
   const links=res?res.groups.flatMap(g=>g.links).filter(l=>has(fold(l.t+' '+l.src))):[];
   return {tokens,types,exact,updates,facilities,meets,links}
 }
-function showUpdates(text){
-  change('all','all');
-  q=$('oQuery').value=text;limit=18;draw();
+function showUpdates(text,exact){
+  period=365;$('oDays').value='365';
+  change(exact?.id||'all','all');
+  if(!exact){q=$('oQuery').value=text;limit=18;draw()}
   $('oNews').scrollIntoView({block:'start'})
 }
 function showFacilities(text){
   show('home');tabs('home');
-  $('dQuery').value=text;directorySize=12;kind=$('dKind').value;directory();
+  $('dQuery').value=text;$('dCountry').value=$('dKind').value=kind='';directorySize=12;directory();
   const m=$('facilityMenu');m.open=true;m.scrollIntoView({block:'start'})
 }
 function searchBar(){
@@ -323,7 +328,7 @@ function searchBar(){
     if(found.updates.length){
       parts.push(make('h4','Research and trial updates'));
       for(const n of found.updates.slice(0,5)){const a=link(n.title,n.url);a.append(make('small',n.label+' · '+asDate(n.date)));parts.push(a)}
-      if(found.updates.length>5)parts.push(more('Show all '+found.updates.length.toLocaleString('en-US')+' matching updates',()=>showUpdates(text)))
+      if(found.updates.length>5)parts.push(more('Show all '+found.updates.length.toLocaleString('en-US')+' matching updates',()=>showUpdates(text,found.exact)))
     }
     if(found.facilities.length){
       parts.push(make('h4','Worldwide facilities'));
