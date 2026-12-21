@@ -1,6 +1,6 @@
 {
 "name": "Hepatocellular Carcinoma (HCC)",
-"updated": "2026-12-20T10:22Z",
+"updated": "2026-12-21T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -999,6 +999,53 @@
 }
 },
 {
+"id": "pmid:43148815",
+"kind": "paper",
+"title": "Salmeterol suppresses hepatocellular carcinoma progression by targeting XPR1: From virtual screening to in vivo validation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148815/",
+"date": "2026-12-07",
+"pediatricQuery": false,
+"meta": "European journal of pharmacology · 2027 Jan 12",
+"c": {
+"au": [
+"Liu LZ",
+"Liao ZQ",
+"Zhou KD",
+"Bai XX",
+"Zhang YY",
+"Zhang CB"
+],
+"more": true,
+"j": "Eur J Pharmacol",
+"y": "2027 Jan 12",
+"v": "1041",
+"i": "",
+"p": "179653",
+"doi": "10.1016/j.ejphar.2026.179653",
+"pmid": "43148815"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3099",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43146256",
 "kind": "paper",
 "title": "Sequential combined crizotinib and camrelizumab in MET-amplified hepatocellular carcinoma.",
@@ -1133,6 +1180,54 @@
 "evidence": [
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43103656",
+"kind": "paper",
+"title": "Senescence-driven immune dysfunction in hepatobiliary cancer: From microenvironmental mechanisms to therapeutic insights.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43103656/",
+"date": "2026-11-27",
+"pediatricQuery": false,
+"meta": "Cancer letters · 2027 Jan 28",
+"c": {
+"au": [
+"Deng J",
+"Li K",
+"Gao Q",
+"Cao Z",
+"Zhang T",
+"Sun K"
+],
+"more": true,
+"j": "Cancer Lett",
+"y": "2027 Jan 28",
+"v": "666",
+"i": "",
+"p": "219016",
+"doi": "10.1016/j.canlet.2026.219016",
+"pmid": "43103656"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/j.canlet.2026.219016"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3099",
+"rule": "specific-mention",
+"evidence": [
 "mesh:Carcinoma, Hepatocellular"
 ],
 "age": "not required (adult or all-age diagnosis)"

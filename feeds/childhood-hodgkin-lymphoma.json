@@ -1,6 +1,6 @@
 {
 "name": "Childhood Hodgkin Lymphoma",
-"updated": "2026-12-20T10:22Z",
+"updated": "2026-12-21T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1099,6 +1099,53 @@
 "title:verified diagnosis pattern"
 ],
 "age": "mesh:Adolescent"
+}
+},
+{
+"id": "pmid:42802099",
+"kind": "paper",
+"title": "Real-world outcomes of nivolumab-AVD and brentuximab vedotin-AVD in paediatric and adult advanced-stage Hodgkin lymphoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42802099/",
+"date": "2026-09-27",
+"pediatricQuery": true,
+"meta": "British journal of haematology · 2026 Dec",
+"c": {
+"au": [
+"Chohan KL",
+"Feng L",
+"Cochran H",
+"Rosenberg M",
+"Isenalumhe L",
+"Yilmaz E"
+],
+"more": true,
+"j": "Br J Haematol",
+"y": "2026 Dec",
+"v": "209",
+"i": "6",
+"p": "2470-2479",
+"doi": "10.1111/bjh.70854",
+"pmid": "42802099"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "title:pediatric"
 }
 },
 {

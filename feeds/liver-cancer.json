@@ -1,6 +1,6 @@
 {
 "name": "Liver Cancer",
-"updated": "2026-12-20T10:22Z",
+"updated": "2026-12-21T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1154,6 +1154,105 @@
 "title:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma",
 "keyword:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43103656",
+"kind": "paper",
+"title": "Senescence-driven immune dysfunction in hepatobiliary cancer: From microenvironmental mechanisms to therapeutic insights.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43103656/",
+"date": "2026-11-27",
+"pediatricQuery": false,
+"meta": "Cancer letters · 2027 Jan 28",
+"c": {
+"au": [
+"Deng J",
+"Li K",
+"Gao Q",
+"Cao Z",
+"Zhang T",
+"Sun K"
+],
+"more": true,
+"j": "Cancer Lett",
+"y": "2027 Jan 28",
+"v": "666",
+"i": "",
+"p": "219016",
+"doi": "10.1016/j.canlet.2026.219016",
+"pmid": "43103656"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/j.canlet.2026.219016"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Liver Neoplasms",
+"mesh:Carcinoma, Hepatocellular",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43072269",
+"kind": "paper",
+"title": "Development of TrxR inhibitors as potential chemoimmunotherapeutic agents for liver cancer treatment.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43072269/",
+"date": "2026-11-23",
+"pediatricQuery": false,
+"meta": "European journal of medicinal chemistry · 2027 Jan 15",
+"c": {
+"au": [
+"Xu Z",
+"Fan Z",
+"Zhong W",
+"Wang X",
+"Reithofer MR",
+"Di Trapani G"
+],
+"more": true,
+"j": "Eur J Med Chem",
+"y": "2027 Jan 15",
+"v": "322",
+"i": "",
+"p": "119473",
+"doi": "10.1016/j.ejmech.2026.119473",
+"pmid": "43072269"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer",
+"keyword:liver cancer",
+"mesh:Liver Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
