@@ -1,6 +1,108 @@
 {
-"updated": "2026-12-21T10:23Z",
+"updated": "2026-12-21T11:13Z",
 "items": [
+{
+"id": "pmid:43219746",
+"kind": "paper",
+"title": "Cervical alveolar soft-part sarcoma (ASPS) mimicking a prolapsed submucosal leiomyoma with long-term survival after uterus-preserving partial trachelectomy: a case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219746/",
+"date": "2026-12-21",
+"pediatricQuery": true,
+"meta": "Gynecologic oncology reports · 2026 Dec",
+"c": {
+"au": [
+"Anggraeni TD",
+"Purwoto G"
+],
+"more": false,
+"j": "Gynecol Oncol Rep",
+"y": "2026 Dec",
+"v": "68",
+"i": "",
+"p": "102270",
+"doi": "10.1016/j.gore.2026.102270",
+"pmid": "43219746"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13889522",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8092",
+"rule": "specific-mention",
+"evidence": [
+"title:alveolar soft-part sarcoma",
+"title:ASPS",
+"keyword:alveolar soft-part sarcoma"
+],
+"age": "abstract:adolescent"
+},
+"types": [
+{
+"k": "childhood-alveolar-soft-part-sarcoma-asps",
+"n": "Childhood Alveolar Soft Part Sarcoma (ASPS)"
+}
+]
+},
+{
+"id": "pmid:43219188",
+"kind": "paper",
+"title": "Honokiol Promotes G0/G1 Cell-Cycle Arrest and Apoptosis in WERI-Rb1 Retinoblastoma Cells.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219188/",
+"date": "2026-12-21",
+"pediatricQuery": true,
+"meta": "Anti-cancer agents in medicinal chemistry · 2026 Dec 17",
+"c": {
+"au": [
+"Dong L",
+"Bai J",
+"Li Y",
+"Wang J"
+],
+"more": false,
+"j": "Anticancer Agents Med Chem",
+"y": "2026 Dec 17",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.2174/0118715206537759261209114142",
+"pmid": "43219188"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"keyword:retinoblastoma"
+],
+"age": "abstract:childhood"
+},
+"types": [
+{
+"k": "childhood-retinoblastoma",
+"n": "Childhood Retinoblastoma"
+}
+]
+},
 {
 "id": "pmid:43217457",
 "kind": "paper",
@@ -20431,82 +20533,6 @@
 {
 "k": "childhood-meningioma",
 "n": "Childhood Meningioma"
-}
-]
-},
-{
-"id": "nct:NCT04968990",
-"kind": "trial",
-"title": "Treatment of Newly Diagnosed Patient's With Wilm's Tumor Requiring Abdominal Radiation Delivered With Proton Beam Irradiation",
-"url": "https://clinicaltrials.gov/study/NCT04968990",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT04968990 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C27730",
-"rule": "specific-mention",
-"evidence": [
-"condition:wilms tumor",
-"mesh:Wilms Tumor"
-],
-"age": "registry age group:CHILD"
-},
-"types": [
-{
-"k": "childhood-wilms-tumor",
-"n": "Childhood Wilms Tumor"
-}
-]
-},
-{
-"id": "nct:NCT03128359",
-"kind": "trial",
-"title": "High Dose Cyclophosphamide, Tacrolimus, and Mycophenolate Mofetil in Preventing Graft Versus Host Disease in Patients With Hematological Malignancies Undergoing Myeloablative or Reduced Intensity Donor Stem Cell Transplant",
-"url": "https://clinicaltrials.gov/study/NCT03128359",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "5 Years",
-"maxAge": "75 Years",
-"meta": "NCT03128359 · Completed · Age range: 5 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7320",
-"rule": "specific-mention",
-"evidence": [
-"condition:chronic myelogenous leukemia",
-"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
-],
-"age": "registry age group:CHILD"
-},
-"types": [
-{
-"k": "childhood-chronic-myeloid-leukemia-cml",
-"n": "Childhood Chronic Myeloid Leukemia (CML)"
-},
-{
-"k": "childhood-diffuse-large-b-cell-lymphoma",
-"n": "Childhood Diffuse Large B-cell Lymphoma"
 }
 ]
 }

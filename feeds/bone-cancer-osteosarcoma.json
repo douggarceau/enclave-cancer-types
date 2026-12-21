@@ -1,8 +1,55 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-21T10:22Z",
+"updated": "2026-12-21T11:13Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43219684",
+"kind": "paper",
+"title": "Symptomatic tibial tug lesion at the soleus origin in a patient with osteopoikilosis mimicking melorheostosis or parosteal osteosarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219684/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Radiology case reports · 2027 Mar",
+"c": {
+"au": [
+"Slowik CP",
+"Brien EW",
+"Balzer BL",
+"Giaconi JC",
+"Matcuk GR"
+],
+"more": false,
+"j": "Radiol Case Rep",
+"y": "2027 Mar",
+"v": "22",
+"i": "3",
+"p": "321-327",
+"doi": "10.1016/j.radcr.2026.11.069",
+"pmid": "43219684"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13889463",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43216358",
 "kind": "paper",
@@ -821,6 +868,52 @@
 "evidence": [
 "condition:osteosarcoma",
 "mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43149501",
+"kind": "paper",
+"title": "Mo2TiC2Tx MXene-Reinforced 3D-Printed Hydroxyapatite/Sodium Alginate/Chitosan Aerogel Scaffolds with Photothermal Antibacterial and Anti-osteosarcoma Activities.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149501/",
+"date": "2026-12-07",
+"pediatricQuery": false,
+"meta": "ACS applied bio materials · 2026 Dec 21",
+"c": {
+"au": [
+"Saikia M",
+"Kurungottu P",
+"Ts M",
+"R U VPN",
+"Ramasamy S",
+"Selvin J"
+],
+"more": true,
+"j": "ACS Appl Bio Mater",
+"y": "2026 Dec 21",
+"v": "9",
+"i": "24",
+"p": "12112-12131",
+"doi": "10.1021/acsabm.6c01764",
+"pmid": "43149501"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
