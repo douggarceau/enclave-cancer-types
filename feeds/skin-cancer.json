@@ -1,8 +1,136 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43223732",
+"kind": "paper",
+"title": "Demonstrated effectiveness and convenience of CivaDerm for non-melanoma skin cancers.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223732/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Brachytherapy · 2026 Dec 21",
+"c": {
+"au": [
+"Perez K",
+"Paschal G",
+"Scarantino C"
+],
+"more": false,
+"j": "Brachytherapy",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.brachy.2026.10.006",
+"pmid": "43223732"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancers",
+"keyword:skin cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08004295",
+"kind": "trial",
+"title": "Study of Pidnarulex (CX-5461) Plus Tislelizumab in Advanced or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08004295",
+"date": "2026-12-21",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08004295 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"condition:skin cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04616248",
+"kind": "trial",
+"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04616248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"condition:cutaneous squamous cell carcinoma",
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00040352",
+"kind": "trial",
+"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT00040352",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "99 Years",
+"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Skin Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43218019",
 "kind": "paper",
@@ -193,38 +321,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Skin Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04362722",
-"kind": "trial",
-"title": "Intratumoral Administration of Daromun in Non-melanoma Skin Cancer Patients",
-"url": "https://clinicaltrials.gov/study/NCT04362722",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"Germany|Tübingen",
-"Germany|",
-"Poland|",
-"Switzerland|Switzerland",
-"Switzerland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT04362722 · Completed · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:skin cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -592,126 +688,6 @@
 }
 },
 {
-"id": "nct:NCT07602842",
-"kind": "trial",
-"title": "A Study of IDP-001 in Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07602842",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Indiana",
-"United States|New York",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07602842 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"condition:cutaneous squamous cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07251413",
-"kind": "trial",
-"title": "Cemiplimab Plus Imiquimod and Laser Therapy As Neoadjuvant Treatment In Cutaneous Basal Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07251413",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Spain|Barcelona",
-"Spain|Madrid",
-"Spain|Zaragoza"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07251413 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:basal cell carcinoma",
-"condition:basal cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06585410",
-"kind": "trial",
-"title": "Study of Intralesional Cemiplimab in Adult Patients With Early Stage Cutaneous Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT06585410",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06585410 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:cutaneous squamous cell carcinoma",
-"condition:cutaneous squamous cell carcinoma",
-"mesh:Skin Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43186545",
 "kind": "paper",
 "title": "Artificial intelligence and Raman spectroscopy for non-invasive skin cancer diagnosis: A systematic review, reproducibility roadmap, and the case for physics-informed synthetic data.",
@@ -733,11 +709,13 @@
 "pmid": "43186545"
 },
 "x": {
-"pt": [],
+"pt": [
+"Systematic Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Systematic review or meta-analysis",
 "l": [
-"Study type not yet indexed by PubMed."
+"Only as reliable as the studies it combines."
 ]
 }
 },
@@ -747,7 +725,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer",
-"keyword:skin cancer"
+"keyword:skin cancer",
+"mesh:Skin Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

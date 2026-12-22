@@ -1,6 +1,6 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -46,6 +46,35 @@
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04616248",
+"kind": "trial",
+"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04616248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -681,33 +710,6 @@
 }
 },
 {
-"id": "nct:NCT07995429",
-"kind": "trial",
-"title": "99mTc-DFT Imaging for Diagnosing Folate Receptor-Positive Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07995429",
-"date": "2026-12-15",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "85 Years",
-"meta": "NCT07995429 · Not yet recruiting · Age range: 18 Years to 85 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"condition:osteosarcoma",
-"mesh:Osteosarcoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07801222",
 "kind": "trial",
 "title": "A Study to Assess Safety and Efficacy of SOT106 in Patients With LRRC15-positive Advanced Unresectable or Metastatic Osteosarcoma or Soft Tissue Sarcoma",
@@ -913,7 +915,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
-"keyword:osteosarcoma"
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1267,58 +1270,48 @@
 }
 },
 {
-"id": "nct:NCT06165419",
+"id": "nct:NCT04616560",
 "kind": "trial",
-"title": "Definitive Radiation for High-Risk Spine Metastases",
-"url": "https://clinicaltrials.gov/study/NCT06165419",
+"title": "Trastuzumab Deruxtecan (DS-8201a) for the Treatment of Recurrent or Refractory Osteosarcoma, Wilms Tumor, and Desmoplastic Small Round Cell Tumor",
+"url": "https://clinicaltrials.gov/study/NCT04616560",
 "date": "2026-11-18",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06165419 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Bone Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04515459",
-"kind": "trial",
-"title": "Efficacy of Pre-operative Prehabilitation in Patients With Limb Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT04515459",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
+"United States|California",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington"
 ],
 "ageGroups": [
 "CHILD",
-"ADULT",
-"OLDER_ADULT"
+"ADULT"
 ],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT04515459 · Study recruiting · Age range: 16 Years or older",
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Bone Neoplasms"
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

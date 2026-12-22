@@ -1,8 +1,46 @@
 {
 "name": "Marginal Zone Lymphoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT03162536",
+"kind": "trial",
+"title": "A Study of Nemtabrutinib (MK-1026) in Participants With Relapsed or Refractory Hematologic Malignancies (ARQ 531-101/MK-1026-001)",
+"url": "https://clinicaltrials.gov/study/NCT03162536",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03162536 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"condition:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43213044",
 "kind": "paper",
@@ -682,46 +720,6 @@
 "evidence": [
 "title:marginal zone lymphoma",
 "keyword:marginal zone lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04830137",
-"kind": "trial",
-"title": "A Study of NX-2127 in Adults With Relapsed/Refractory B-cell Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT04830137",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Illinois",
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04830137 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"condition:marginal zone lymphoma",
-"condition:MZL",
-"mesh:Lymphoma, B-Cell, Marginal Zone"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1469,10 +1467,10 @@
 }
 },
 {
-"id": "nct:NCT06569680",
+"id": "nct:NCT06796998",
 "kind": "trial",
-"title": "Mosunetuzumab in Patients With Newly Diagnosed Extranodal Marginal Zone Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06569680",
+"title": "Epcoritamab in Patients With Newly Diagnosed Marginal Zone Lymphoma (MZL)",
+"url": "https://clinicaltrials.gov/study/NCT06796998",
 "date": "2026-10-15",
 "label": "Trial update",
 "st": "RECRUITING",
@@ -1485,13 +1483,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06569680 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06796998 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C4341",
 "rule": "specific-mention",
 "evidence": [
 "title:marginal zone lymphoma",
+"title:MZL",
+"condition:marginal zone lymphoma",
 "condition:marginal zone lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"

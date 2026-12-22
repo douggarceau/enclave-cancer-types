@@ -1,8 +1,51 @@
 {
 "name": "Esophageal Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43222537",
+"kind": "paper",
+"title": "Adherence Gap: Most Guideline-Eligible Patients Do Not Receive Barrett's Esophagus Screening.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222537/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Clinical and translational gastroenterology · 2026 Dec 21",
+"c": {
+"au": [
+"Fan KD",
+"Salas J",
+"Kim M"
+],
+"more": false,
+"j": "Clin Transl Gastroenterol",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.14309/ctg.0000000000001142",
+"pmid": "43222537"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.14309/ctg.0000000000001142"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal adenocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219176",
 "kind": "paper",
@@ -45,6 +88,228 @@
 "evidence": [
 "title:esophageal squamous cell carcinoma",
 "keyword:esophageal squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07814248",
+"kind": "trial",
+"title": "A Phase 1, First-in-Human (FIH), Open-Label, Dose-Escalation and Dose Expansion Study of the Peptide Drug Conjugate (PDC), TS-104, as a Monotherapy in Subjects With Select Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07814248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Missouri",
+"United States|Nevada",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07814248 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07692204",
+"kind": "trial",
+"title": "A Dose Optimization/Expansion Study of SAR445877 in Adult Chinese Participants With Advanced Gastric or Gastroesophageal Junction Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07692204",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07692204 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal carcinoma",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07437898",
+"kind": "trial",
+"title": "Neoadjuvant Adebrelimab Plus Chemotherapy for Esophageal Cancer: A Clinical Study",
+"url": "https://clinicaltrials.gov/study/NCT07437898",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Fujian"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07437898 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"condition:esophageal squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06203600",
+"kind": "trial",
+"title": "Adding Nivolumab to Usual Treatment for People With Advanced Stomach or Esophageal Cancer, PARAMUNE Trial",
+"url": "https://clinicaltrials.gov/study/NCT06203600",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06203600 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"condition:esophageal adenocarcinoma",
+"condition:esophageal adenocarcinoma",
+"condition:esophageal adenocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04513418",
+"kind": "trial",
+"title": "Effects of Preoperative Enteral Immunonutrition for Esophageal Cancer Patients Given Neoadjuvant Chemoradiotherapy",
+"url": "https://clinicaltrials.gov/study/NCT04513418",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Shanghai Municipality",
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT04513418 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00342654",
+"kind": "trial",
+"title": "Nutrition Intervention Trials in Linxian Follow-up Study",
+"url": "https://clinicaltrials.gov/study/NCT00342654",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT00342654 · Completed · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -483,34 +748,6 @@
 }
 },
 {
-"id": "nct:NCT07353541",
-"kind": "trial",
-"title": "Standardized Management of Esophageal Fistula in Esophageal Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07353541",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07353541 · Not yet recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"title:esophageal squamous cell carcinoma",
-"condition:esophageal squamous cell carcinoma",
-"condition:ESCC"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06293898",
 "kind": "trial",
 "title": "Open Label Study to Evaluate BL-M07D1 in HER2 Expressing Malignant Solid Tumors",
@@ -547,115 +784,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05152147",
-"kind": "trial",
-"title": "A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and Esophageal Cancers",
-"url": "https://clinicaltrials.gov/study/NCT05152147",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Argentina|",
-"Australia|",
-"Belgium|",
-"Brazil|",
-"Canada|",
-"Chile|Region Metropolitan",
-"Chile|Santiago Metropolitan",
-"Chile|",
-"China|",
-"Estonia|",
-"France|Gironde",
-"France|",
-"Georgia|",
-"Germany|Hesse",
-"Greece|",
-"Guatemala|",
-"India|",
-"Ireland|",
-"Italy|",
-"Japan|Chiba",
-"Japan|Gihu",
-"Japan|Gunma",
-"Japan|Hyôgo",
-"Japan|Ibaraki",
-"Japan|Kagawa-ken",
-"Japan|Kanagawa",
-"Japan|Kumamoto",
-"Japan|Kyoto-shi",
-"Japan|Miyagi",
-"Japan|Okayama-ken",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|",
-"Malaysia|",
-"Mexico|",
-"Netherlands|",
-"Poland|",
-"Portugal|",
-"Romania|",
-"Serbia|",
-"Singapore|",
-"South Africa|",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"Ukraine|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05152147 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"title:esophageal cancers",
-"condition:esophageal adenocarcinoma",
 "mesh:Esophageal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -833,36 +961,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02213497",
-"kind": "trial",
-"title": "Dose Escalation of Neoadjuvant Proton Beam Radiotherapy With Concurrent Chemotherapy in Locally Advanced Esophageal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT02213497",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02213497 · Terminated · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"title:esophageal cancer",
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1258,35 +1356,6 @@
 }
 },
 {
-"id": "nct:NCT07989917",
-"kind": "trial",
-"title": "Perioperative Continuous Glucose Monitoring During Major Thoracic Surgery",
-"url": "https://clinicaltrials.gov/study/NCT07989917",
-"date": "2026-12-11",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Slovenia|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07989917 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07625930",
 "kind": "trial",
 "title": "RESTAGE (REpurposing STAtins to Improve Outcomes in GastroEsophageal Cancer) Trial",
@@ -1437,48 +1506,6 @@
 }
 },
 {
-"id": "nct:NCT06995898",
-"kind": "trial",
-"title": "The Vanguard Study: Testing a New Way to Screen for Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06995898",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Hawaii",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "45 Years",
-"maxAge": "75 Years",
-"meta": "NCT06995898 · Study recruiting · Age range: 45 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"condition:esophageal carcinoma",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04214119",
 "kind": "trial",
 "title": "EsophaCap for the Detection of Early Esophageal Carcinoma",
@@ -1552,54 +1579,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:esophageal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03526835",
-"kind": "trial",
-"title": "A Study of Bispecific Antibody MCLA-158 in Patients With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03526835",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"Belgium|",
-"France|",
-"Italy|",
-"Netherlands|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03526835 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

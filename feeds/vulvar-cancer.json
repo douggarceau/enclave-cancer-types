@@ -1,6 +1,6 @@
 {
 "name": "Vulvar Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -574,6 +574,35 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06871787",
+"kind": "trial",
+"title": "Near-Infrared Fluorescence Imaging With Indocyanine Green to Evaluate Bowel Anastomoses in Gynecologic Oncology Surgery",
+"url": "https://clinicaltrials.gov/study/NCT06871787",
+"date": "2026-11-18",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"Turkey (Türkiye)|Istanbul"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06871787 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
 "mesh:Vulvar Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

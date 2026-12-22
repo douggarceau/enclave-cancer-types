@@ -1,8 +1,87 @@
 {
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
 "items": [
+{
+"dx": "anal-cancer",
+"id": "pmid:43223821",
+"title": "[HPV vaccination and cancer prevention: Efficacy data, safety profile, and future directions].",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:anal cancer",
+"abstract:anal cancers"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "ovarian-cancer",
+"id": "pmid:43223482",
+"title": "Targeting folate receptor 1 by drug-Fc conjugates to improve penetration and regress ovarian tumors.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:ovarian cancer",
+"abstract:ovarian cancer"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "multiple-myeloma",
+"id": "pmid:43223101",
+"title": "Protective effects of naringin against bortezomib-induced peripheral neuropathy in rats: Associations with oxidative stress, inflammation, apoptosis, and endoplasmic reticulum stress.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:multiple myeloma"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "mesothelioma",
+"id": "pmid:43222866",
+"title": "Harnessing the gut microbiome to improve immunotherapy outcomes in thoracic malignancies: a systematic review and meta-analysis.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:mesothelioma"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "esophageal-cancer",
+"id": "pmid:43222503",
+"title": "Neural Decoding of Pain from Routine FDG-PET Using Interpretable Machine Learning.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:esophageal cancer"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "skin-cancer",
+"id": "pmid:43222142",
+"title": "[CAR T cell therapy in dermatology].",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:skin cancer"
+],
+"date": "2026-12-21"
+},
+{
+"dx": "childhood-melanoma",
+"id": "pmid:43221988",
+"title": "Anti-MDA5 antibody-positive dermatomyositis diagnosed postpartum following respiratory manifestations during pregnancy and complicated by severe fetal growth restriction and fetal hydrops: A case repo",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:melanoma"
+],
+"date": "2026-12-21"
+},
 {
 "dx": "histiocytosis",
 "id": "pmid:43219848",
@@ -110,16 +189,29 @@
 "date": "2026-12-21"
 },
 {
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43217824",
-"title": "[Radiologically relevant changes in TNM 9 for head and neck cancers: the added value of multiparametric MRI].",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"dx": "chronic-myelogenous-leukemia-cml",
+"id": "nct:NCT07166419",
+"title": "Anti-CD19/20/22 Chimeric Antigen Receptor T Cells (TriCAR19.20.22 T Cells) for the Treatment of Relapsed or Refractory Non-Hodgkin Lymphoma, Acute Lymphoblastic Leukemia, and Chronic Lymphocytic Leuke",
+"rule": "subtype-conflict",
+"why": "title names chronic-lymphocytic-leukemia-cll; this diagnosis appears only elsewhere",
 "evidence": [
-"abstract:oral cavity cancers",
-"abstract:oral cavity cancer"
+"condition:chronic myeloid leukemia, bcr-abl1 positive",
+"condition:chronic myeloid leukemia, bcr-abl1 positive",
+"condition:chronic myeloid leukemia, bcr-abl1 positive",
+"mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
 ],
-"date": "2026-12-20"
+"date": "2026-12-21"
+},
+{
+"dx": "non-small-cell-lung-cancer",
+"id": "nct:NCT04988295",
+"title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally",
+"rule": "subtype-conflict",
+"why": "title names small-cell-lung-cancer; this diagnosis appears only elsewhere",
+"evidence": [
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"date": "2026-12-21"
 },
 {
 "dx": "bone-cancer-osteosarcoma",
@@ -334,31 +426,6 @@
 "date": "2026-12-19"
 },
 {
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43212589",
-"title": "Arecoline induced epigenetic regulation of miR-378a-5p/CPT1A-mediated lipid droplet metabolism in oral squamous cell carcinoma.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer",
-"abstract:oral cancer",
-"abstract:OSCC",
-"abstract:OSCC"
-],
-"date": "2026-12-18"
-},
-{
-"dx": "multiple-myeloma",
-"id": "pmid:43212310",
-"title": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:multiple myeloma"
-],
-"date": "2026-12-18"
-},
-{
 "dx": "childhood-acute-lymphoblastic-leukemia-all",
 "id": "pmid:43212243",
 "title": "Implementing TPMT/NUDT15 Pharmacogenomic Testing for Thiopurine Dosing: Practices and Lessons from Pediatric Oncology.",
@@ -390,19 +457,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:osteosarcoma"
-],
-"date": "2026-12-18"
-},
-{
-"dx": "non-small-cell-lung-cancer",
-"id": "pmid:43211628",
-"title": "[Current Aspects of Treatment Decision-Making in Oligometastatic Cancer].",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:non-small cell lung cancer",
-"abstract:nsclc",
-"abstract:NSCLC"
 ],
 "date": "2026-12-18"
 },
@@ -525,17 +579,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:adrenocortical carcinoma"
-],
-"date": "2026-12-18"
-},
-{
-"dx": "melanoma",
-"id": "nct:NCT04362722",
-"title": "Intratumoral Administration of Daromun in Non-melanoma Skin Cancer Patients",
-"rule": "context",
-"why": "mentioned only in a negated or excluded context",
-"evidence": [
-"title:melanoma (prefixed by non-)"
 ],
 "date": "2026-12-18"
 },
@@ -719,18 +762,6 @@
 "date": "2026-12-17"
 },
 {
-"dx": "endometrial-cancer",
-"id": "pmid:43200578",
-"title": "Screening and early detection of gynecologic cancers in women with hereditary cancer syndromes.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:endometrial cancers",
-"abstract:endometrial cancer"
-],
-"date": "2026-12-17"
-},
-{
 "dx": "throat-laryngeal-cancer",
 "id": "pmid:43199812",
 "title": "Assessing the Risk and Timing of Cetuximab-Associated Cardiotoxicity in Head and Neck Cancer: A Retrospective Analysis of the FAERS Database.",
@@ -750,17 +781,6 @@
 "evidence": [
 "abstract:chronic myeloid leukemia",
 "abstract:CML"
-],
-"date": "2026-12-16"
-},
-{
-"dx": "endometrial-cancer",
-"id": "pmid:43199448",
-"title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:endometrial cancer"
 ],
 "date": "2026-12-16"
 },
@@ -1717,17 +1737,6 @@
 "date": "2026-12-11"
 },
 {
-"dx": "breast-cancer",
-"id": "pmid:43170154",
-"title": "Emerging insights into TRIM35 as a novel target for cancer therapy: Proliferation, metabolism and immune modulation (Review).",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:breast cancer"
-],
-"date": "2026-12-11"
-},
-{
 "dx": "hepatocellular-carcinoma-hcc",
 "id": "pmid:43170154",
 "title": "Emerging insights into TRIM35 as a novel target for cancer therapy: Proliferation, metabolism and immune modulation (Review).",
@@ -1829,17 +1838,6 @@
 "date": "2026-12-11"
 },
 {
-"dx": "breast-cancer",
-"id": "pmid:43168984",
-"title": "Investigating bone metastases: imaging and analytics perspectives.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:breast cancer"
-],
-"date": "2026-12-11"
-},
-{
 "dx": "adult-bone-marrow-failure-syndromes",
 "id": "pmid:43168904",
 "title": "Conservation of the Fanconi Anemia Genome Maintenance Pathway in the Model Nematode Caenorhabditis elegans.",
@@ -1858,17 +1856,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:non-hodgkin lymphoma"
-],
-"date": "2026-12-11"
-},
-{
-"dx": "egfr-mutant-lung-cancer",
-"id": "pmid:43168808",
-"title": "Targeting HDAC1 Overcomes Osimertinib Resistance and Triggers Immune Remodeling in Non-Small-Cell Lung Cancer via the STAT3-CSN3-PD-L1 Axis.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:egfr-mutant nsclc"
 ],
 "date": "2026-12-11"
 },
@@ -1895,17 +1882,6 @@
 "date": "2026-12-11"
 },
 {
-"dx": "melanoma",
-"id": "pmid:43167559",
-"title": "Extracellular DNA as a Key DAMP in Inflammaging: Molecular Mechanisms and Clinical Implications.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma"
-],
-"date": "2026-12-10"
-},
-{
 "dx": "childhood-ewing-sarcoma",
 "id": "pmid:43167232",
 "title": "Growth Differentiation Factor 15 (GDF15) Tumor Expression as a Potential Prognostic Biomarker in Pediatric Brain and Solid Tumors.",
@@ -1913,6 +1889,17 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:ewing sarcoma"
+],
+"date": "2026-12-10"
+},
+{
+"dx": "skin-cancer",
+"id": "pmid:43166885",
+"title": "The Single-Stage Paramedian Forehead Flap: A Systematic Review.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:basal cell carcinoma"
 ],
 "date": "2026-12-10"
 },
@@ -2047,17 +2034,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:pilocytic astrocytoma"
-],
-"date": "2026-12-09"
-},
-{
-"dx": "myeloproliferative-neoplasms-mpns",
-"id": "pmid:43161287",
-"title": "Combined targeting of KDM4 histone demethylases reduces JAK2(V617F)-driven myeloproliferation.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:myeloproliferative neoplasms"
 ],
 "date": "2026-12-09"
 },
@@ -2207,17 +2183,6 @@
 "date": "2026-12-09"
 },
 {
-"dx": "t-cell-lymphoma",
-"id": "pmid:43153285",
-"title": "Gut microbiome dysbiosis and multi-omics approaches to gastrointestinal malignancy risk in Celiac disease: emerging applications of artificial intelligence.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:t-cell lymphoma"
-],
-"date": "2026-12-08"
-},
-{
 "dx": "myelodysplastic-syndromes-mds",
 "id": "pmid:43152821",
 "title": "Research Progress on TP53 Mutations in Myeloid Neoplasms.",
@@ -2311,17 +2276,6 @@
 "evidence": [
 "abstract:neuroblastoma",
 "abstract:neuroblastoma"
-],
-"date": "2026-12-07"
-},
-{
-"dx": "childhood-melanoma",
-"id": "pmid:43146573",
-"title": "Cancer Burden in 18 Pacific Island Countries and Territories From 1990 to 2021: Trends, Socio-Demographic Associations, and Age-Period-Cohort Analysis From the Global Burden of Disease Study 2021.",
-"rule": "context",
-"why": "mentioned only in a negated or excluded context",
-"evidence": [
-"abstract:melanoma (prefixed by non-)"
 ],
 "date": "2026-12-07"
 },
@@ -3227,17 +3181,6 @@
 "date": "2026-11-28"
 },
 {
-"dx": "adrenocortical-carcinoma",
-"id": "pmid:43104882",
-"title": "Clinical features of cortisol- and androgen-secreting adrenocortical adenomas: a systematic review of published cases with an illustrative case.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:adrenocortical carcinoma"
-],
-"date": "2026-11-28"
-},
-{
 "dx": "testicular-cancer",
 "id": "pmid:43102019",
 "title": "Allostatic Load and Major Adverse Cardiovascular Events in Patients With Cancer: A Veterans Affairs Study.",
@@ -3314,17 +3257,6 @@
 "evidence": [
 "abstract:paraganglioma",
 "abstract:pheochromocytoma"
-],
-"date": "2026-11-26"
-},
-{
-"dx": "childhood-retinoblastoma",
-"id": "pmid:43096157",
-"title": "Screening Whole-Body MRI in Cancer Predisposition Syndromes: Imaging Strategies, Diagnostic Yield, and Clinical Impact.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:retinoblastoma"
 ],
 "date": "2026-11-26"
 },
@@ -3439,17 +3371,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:hepatoblastoma"
-],
-"date": "2026-11-26"
-},
-{
-"dx": "adrenocortical-carcinoma",
-"id": "pmid:43087859",
-"title": "From Family History to Structural Insight: The TP53 c.1024C>T [p.(Arg342*)] Variant in Li-Fraumeni Syndrome.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:adrenocortical carcinoma"
 ],
 "date": "2026-11-26"
 },
@@ -3589,6 +3510,18 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:non-hodgkin lymphoma"
+],
+"date": "2026-11-24"
+},
+{
+"dx": "anal-cancer",
+"id": "pmid:43078603",
+"title": "Barriers to and facilitators of anal pre-cancer screening among men-who-have-sex-with-men living with HIV: a qualitative study.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:anal cancer",
+"abstract:anal cancer"
 ],
 "date": "2026-11-24"
 },

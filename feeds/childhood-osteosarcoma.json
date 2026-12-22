@@ -1,6 +1,6 @@
 {
 "name": "Childhood Osteosarcoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -363,47 +363,44 @@
 }
 },
 {
-"id": "nct:NCT06541262",
+"id": "nct:NCT04851119",
 "kind": "trial",
-"title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06541262",
+"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04851119",
 "date": "2026-12-14",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "SUSPENDED",
 "loc": [
 "United States|Alabama",
-"United States|Arizona",
 "United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Kentucky",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Massachusetts",
 "United States|Michigan",
+"United States|Minnesota",
 "United States|Missouri",
-"United States|New Jersey",
+"United States|New York",
+"United States|Ohio",
 "United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Wisconsin",
-"Canada|Quebec"
+"United States|Washington"
 ],
 "ageGroups": [
 "CHILD",
 "ADULT"
 ],
-"minAge": "",
+"minAge": "12 Months",
 "maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
-"condition:osteosarcoma",
 "mesh:Osteosarcoma"
 ],
 "age": "registry age group:CHILD"
@@ -922,12 +919,12 @@
 "pmid": "43102154"
 },
 "x": {
-"pt": [],
+"pt": [
+"Randomized Controlled Trial"
+],
 "ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
+"g": "Randomized or phase 3 trial",
+"l": []
 }
 },
 "cls": {
@@ -936,9 +933,10 @@
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
-"keyword:osteosarcoma"
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
 ],
-"age": "title:adolescent"
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1248,36 +1246,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Osteosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05726383",
-"kind": "trial",
-"title": "Iscador® P (Mistletoe) Immunotherapy for Recurrent Resectable Osteogenic Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT05726383",
-"date": "2026-11-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "30 Years",
-"meta": "NCT05726383 · Study recruiting · Age range: 8 Years to 30 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C6585",
-"rule": "specific-mention",
-"evidence": [
-"title:osteogenic sarcoma",
-"condition:osteogenic sarcoma"
 ],
 "age": "registry age group:CHILD"
 }

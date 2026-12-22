@@ -1,6 +1,6 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1042,26 +1042,30 @@
 }
 },
 {
-"id": "nct:NCT04070612",
+"id": "nct:NCT04070599",
 "kind": "trial",
-"title": "National Prospective Cohort for Monitoring Children With Severe Autoimmune Cytopenia.",
-"url": "https://clinicaltrials.gov/study/NCT04070612",
+"title": "Initial Hemato-immunological Profile on the Evolution of Immunological Thrombopenic Purpura.",
+"url": "https://clinicaltrials.gov/study/NCT04070599",
 "date": "2026-06-18",
 "label": "Trial update",
 "st": "COMPLETED",
-"loc": [],
+"loc": [
+"France|"
+],
 "ageGroups": [
 "CHILD",
-"ADULT"
+"ADULT",
+"OLDER_ADULT"
 ],
-"minAge": "",
-"maxAge": "18 Years",
-"meta": "NCT04070612 · Completed · Age range: up to 18 Years",
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT04070599 · Completed · Age range: 2 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3446",
 "rule": "specific-mention",
 "evidence": [
+"condition:immune thrombocytopenic purpura",
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
 ],
 "age": "registry age group:CHILD"

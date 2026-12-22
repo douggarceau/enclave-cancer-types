@@ -1,8 +1,42 @@
 {
 "name": "Childhood Spinal Cord Tumor",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04732065",
+"kind": "trial",
+"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04732065",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Georgia",
+"United States|Michigan",
+"United States|Pennsylvania",
+"Netherlands|",
+"Switzerland|Canton of Zurich"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "21 Years",
+"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9234",
+"rule": "specific-mention",
+"evidence": [
+"condition:spinal cord glioma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT00060541",
 "kind": "trial",
@@ -297,40 +331,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Spinal Cord Neoplasms"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT04732065",
-"kind": "trial",
-"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04732065",
-"date": "2026-06-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Michigan",
-"United States|Pennsylvania",
-"Netherlands|",
-"Switzerland|Canton of Zurich"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "21 Years",
-"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9234",
-"rule": "specific-mention",
-"evidence": [
-"condition:spinal cord glioma"
 ],
 "age": "registry age group:CHILD"
 }

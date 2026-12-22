@@ -1,8 +1,37 @@
 {
 "name": "Childhood Germinoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT01445288",
+"kind": "trial",
+"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT01445288",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "21 Years",
+"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C27406",
+"rule": "specific-mention",
+"evidence": [
+"condition:germinoma",
+"mesh:Germinoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT02537548",
 "kind": "trial",
@@ -40,35 +69,6 @@
 "title:seminoma",
 "condition:seminoma",
 "condition:seminoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT01445288",
-"kind": "trial",
-"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01445288",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Month",
-"maxAge": "21 Years",
-"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C27406",
-"rule": "specific-mention",
-"evidence": [
-"condition:germinoma",
-"mesh:Germinoma"
 ],
 "age": "registry age group:CHILD"
 }

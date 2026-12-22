@@ -1,8 +1,920 @@
 {
 "name": "Non-Small Cell Lung Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43220107",
+"kind": "paper",
+"title": "Solvatomorphism of osimertinib: crystal structures of four solvates.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43220107/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Acta crystallographica. Section C, Structural chemistry · 2027 Jan 1",
+"c": {
+"au": [
+"Yu K",
+"Shi D",
+"Wang K",
+"Liu J",
+"Dai C",
+"Hu X"
+],
+"more": false,
+"j": "Acta Crystallogr C Struct Chem",
+"y": "2027 Jan 1",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1107/S205322962601301X",
+"pmid": "43220107"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"keyword:non-small cell lung cancer",
+"keyword:egfr-mutated non-small cell lung cancer",
+"keyword:nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07980297",
+"kind": "trial",
+"title": "A Study of [225Ac]Ac-DWJ155 and [68Ga]Ga-DWJ155 in Participants With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07980297",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07980297 · Not yet recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"condition:nsclc",
+"condition:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07975721",
+"kind": "trial",
+"title": "A Study to Investigate the Efficacy and Safety of (S)-Pindolol Benzoate (ACM-001.1) in Patients With Cancer Cachexia Due to Non-Small-Cell Lung Cancer (NSCLC).",
+"url": "https://clinicaltrials.gov/study/NCT07975721",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"Germany|",
+"Serbia|",
+"Slovenia|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07975721 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small-cell lung cancer",
+"title:nsclc",
+"title:NSCLC",
+"condition:non small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07852247",
+"kind": "trial",
+"title": "SBRT for Ultra-Central NonSmall Cell Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07852247",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|District of Columbia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07852247 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nonsmall cell lung cancer",
+"condition:nonsmall cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07814248",
+"kind": "trial",
+"title": "A Phase 1, First-in-Human (FIH), Open-Label, Dose-Escalation and Dose Expansion Study of the Peptide Drug Conjugate (PDC), TS-104, as a Monotherapy in Subjects With Select Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07814248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Missouri",
+"United States|Nevada",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07814248 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:nsclc",
+"condition:non-small cell lung cancer",
+"condition:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07783009",
+"kind": "trial",
+"title": "An Expanded Access Program to Provide Divarasib to Participants With Previously Treated KRAS G12c-Positive Advanced or Metastatic Non-Small Cell Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07783009",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "AVAILABLE",
+"loc": [
+"United States|Alaska",
+"United States|Colorado",
+"United States|Montana",
+"United States|Tennessee"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07783009 · Available · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07660055",
+"kind": "trial",
+"title": "Study of [177Lu]Lu-DWJ155 and [68Ga]Ga-DWJ155 in Patients With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07660055",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Nebraska",
+"United States|New York",
+"Australia|New South Wales",
+"Canada|Quebec",
+"Germany|",
+"Japan|Chiba"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07660055 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"condition:nsclc",
+"condition:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07586202",
+"kind": "trial",
+"title": "A Study of Neoadjuvant Amivantamab With Either Lazertinib or Chemotherapy in Participants With Resectable EGFR-Mutated NSCLC",
+"url": "https://clinicaltrials.gov/study/NCT07586202",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Oregon",
+"United States|Utah",
+"United States|Virginia",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|",
+"South Korea|",
+"Spain|",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07586202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"title:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07405190",
+"kind": "trial",
+"title": "Ivonescimab Alone And With Carboplatin/Pemetrexed For NSCLC",
+"url": "https://clinicaltrials.gov/study/NCT07405190",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07405190 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"title:NSCLC",
+"condition:nsclc",
+"condition:NSCLC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07388524",
+"kind": "trial",
+"title": "Testing the Impact of an Anti-Cancer Drug, Atezolizumab, After Surgery to Prevent Early Stage Non-small Cell Lung Cancer From Returning, AASI-NSCLC Trial",
+"url": "https://clinicaltrials.gov/study/NCT07388524",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|California",
+"United States|Delaware",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Washington",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"title:nsclc",
+"condition:lung non-small cell carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07286149",
+"kind": "trial",
+"title": "A Clinical Study of MK-1084 With Other Treatments for Non-small Cell Lung Cancer (MK-3475-01F)",
+"url": "https://clinicaltrials.gov/study/NCT07286149",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Illinois",
+"United States|Oregon",
+"Brazil|Rio Grande do Sul",
+"Brazil|São Paulo",
+"Chile|Region M. de Santiago",
+"China|Guangdong",
+"China|Yunnan",
+"Germany|Baden-Wurttemberg",
+"Greece|Attica",
+"Greece|",
+"Hong Kong|",
+"Israel|",
+"Italy|Forli-Cesena",
+"South Korea|",
+"Spain|Barcelona",
+"Spain|Madrid",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07286149 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07259226",
+"kind": "trial",
+"title": "Optimal Methods to Characterize ADC Resistance in Solid Tumors and Identify Clinically Useful Biomarkers",
+"url": "https://clinicaltrials.gov/study/NCT07259226",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07259226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non small cell lung cancer",
+"condition:nsclc",
+"condition:NSCLC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06835569",
+"kind": "trial",
+"title": "A Study to Learn About Study Medicine ALTA3263 in Adults With Advanced Solid Tumors With KRAS Mutations",
+"url": "https://clinicaltrials.gov/study/NCT06835569",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|North Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06835569 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:nsclc",
+"condition:non-small cell lung cancer",
+"condition:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06096844",
+"kind": "trial",
+"title": "Chemotherapy Combined With Immunotherapy Versus Immunotherapy Alone for Older Adults With Stage IIIB-IV Lung Cancer, The ACHIEVE Trial",
+"url": "https://clinicaltrials.gov/study/NCT06096844",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Hampshire",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Texas",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"OLDER_ADULT"
+],
+"minAge": "70 Years",
+"maxAge": "",
+"meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:lung non-small cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05914116",
+"kind": "trial",
+"title": "A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05914116",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Florida",
+"United States|Georgia",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Nevada",
+"United States|New York",
+"United States|Ohio",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Western Australia",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Guangxi",
+"China|Hebei",
+"China|Heilongjiang",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Liaoning",
+"China|Nanjing",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Shanxi",
+"China|Sichuan",
+"China|Tianjin Municipality",
+"China|Zhejiang",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05914116 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05176483",
+"kind": "trial",
+"title": "Study of Zanzalintinib in Combination With Immuno-Oncology or Other Agents in Participants With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05176483",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Wisconsin",
+"Australia|",
+"Austria|",
+"Belgium|",
+"France|",
+"Germany|",
+"Israel|",
+"Italy|",
+"New Zealand|",
+"Poland|",
+"Spain|",
+"Switzerland|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05176483 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"condition:nsclc",
+"condition:NSCLC",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04267848",
+"kind": "trial",
+"title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
+"url": "https://clinicaltrials.gov/study/NCT04267848",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer",
+"condition:lung non-small cell carcinoma",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04181060",
+"kind": "trial",
+"title": "Osimertinib With or Without Bevacizumab as Initial Treatment for Patients With EGFR-Mutant Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04181060",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02864992",
+"kind": "trial",
+"title": "Tepotinib Phase II in NSCLC Harboring MET Alterations (VISION)",
+"url": "https://clinicaltrials.gov/study/NCT02864992",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Austria|",
+"Belgium|",
+"China|",
+"France|Gironde",
+"France|Haute Garonne",
+"France|Loire Atlantique",
+"France|Maine Et Loire",
+"France|Morbihan",
+"France|Nord",
+"France|Pyrenees Atlantiques",
+"France|Vendee",
+"France|",
+"Germany|Saxony",
+"Germany|",
+"Israel|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"South Korea|",
+"Spain|",
+"Switzerland|",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02864992 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:nsclc",
+"title:NSCLC",
+"condition:non-small cell lung cancer",
+"condition:nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02682667",
+"kind": "trial",
+"title": "Biospecimen Procurement for Center for Immuno-Oncology Immunotherapy Protocols",
+"url": "https://clinicaltrials.gov/study/NCT02682667",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT02682667 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43216817",
 "kind": "paper",
@@ -44,7 +956,8 @@
 "evidence": [
 "title:nsclc",
 "title:NSCLC",
-"keyword:non-small cell lung cancer"
+"keyword:non-small cell lung cancer",
+"mesh:Carcinoma, Non-Small-Cell Lung"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -144,37 +1057,6 @@
 }
 },
 {
-"id": "nct:NCT08003970",
-"kind": "trial",
-"title": "Efficacy and Safety of LK101 Injection in Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT08003970",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT08003970 · Not yet recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"condition:nsclc",
-"condition:non-small cell lung cancer",
-"condition:NSCLC",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07705334",
 "kind": "trial",
 "title": "A Study of SHY-ONC6, a Novel Proteasome Inhibitor, in Adults With Advanced or Metastatic Solid Tumors",
@@ -201,70 +1083,6 @@
 "condition:nsclc",
 "condition:non-small cell lung cancer",
 "condition:NSCLC",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07680790",
-"kind": "trial",
-"title": "Study of Izalontamab Brengitecan (BMS-986507) in Combination With Osimertinib Versus Osimertinib Monotherapy or Osimertinib in Combination With Platinum-based Chemotherapy for EGFRmt Non-small Cell Lung Cancer (IZABRIGHT-Lung02)",
-"url": "https://clinicaltrials.gov/study/NCT07680790",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Colorado",
-"United States|Florida",
-"United States|Maryland",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|West Virginia",
-"Argentina|Córdoba Province",
-"Argentina|",
-"Australia|Western Australia",
-"Brazil|Espírito Santo",
-"Brazil|Estado de Bahia",
-"Brazil|Rio Grande do Sul",
-"Brazil|Santa Catarina",
-"Brazil|São Paulo",
-"Brazil|",
-"Canada|Quebec",
-"France|Bouches-Du-Rhône",
-"France|Nan",
-"France|",
-"France|Île-de-France Region",
-"Germany|Baden-Wurttemberg",
-"Germany|Bavaria",
-"Germany|North Rhine-Westphalia",
-"Germany|Schleswig-Holstein",
-"Italy|BG",
-"Italy|Turin",
-"Italy|",
-"Spain|Seville",
-"Spain|",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07680790 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -315,410 +1133,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:non-small cell lung cancer",
-"condition:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07388524",
-"kind": "trial",
-"title": "Testing the Impact of an Anti-Cancer Drug, Atezolizumab, After Surgery to Prevent Early Stage Non-small Cell Lung Cancer From Returning, AASI-NSCLC Trial",
-"url": "https://clinicaltrials.gov/study/NCT07388524",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|California",
-"United States|Delaware",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07388524 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"title:nsclc",
-"condition:lung non-small cell carcinoma",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07286149",
-"kind": "trial",
-"title": "A Clinical Study of MK-1084 With Other Treatments for Non-small Cell Lung Cancer (MK-3475-01F)",
-"url": "https://clinicaltrials.gov/study/NCT07286149",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Illinois",
-"United States|Oregon",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"Chile|Region M. de Santiago",
-"China|Guangdong",
-"China|Yunnan",
-"Germany|Baden-Wurttemberg",
-"Greece|Attica",
-"Greece|Thessaloniki",
-"Hong Kong|",
-"Israel|",
-"Italy|Forli-Cesena",
-"South Korea|Seoul",
-"Spain|Barcelona",
-"Spain|Madrid",
-"Spain|Sevilla"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07286149 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07230691",
-"kind": "trial",
-"title": "A Study of Clinical Outcomes in Participants With EGFR Mutated Advanced Non-Small Cell Lung Cancer (NSCLC) in a Real-World Setting",
-"url": "https://clinicaltrials.gov/study/NCT07230691",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Austria|",
-"Belgium|",
-"Czechia|",
-"Germany|",
-"Israel|",
-"Italy|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07230691 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"title:nsclc",
-"title:NSCLC",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07229313",
-"kind": "trial",
-"title": "A Study of KIVU-107 in Participants With Locally Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07229313",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Nebraska",
-"United States|New York",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07227025",
-"kind": "trial",
-"title": "A Study of Amivantamab and Olomorasib Combination Therapy in Participants With Metastatic Non-Small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07227025",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Virginia",
-"Canada|Ontario",
-"China|",
-"South Korea|",
-"Turkey (Türkiye)|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07227025 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07185997",
-"kind": "trial",
-"title": "Study to Evaluate Efficacy and Safety of Firmonertinib Compared With Investigator's Choice of EGFR Inhibitor as First-Line Treatment in Participants Who Have Locally Advanced or Metastatic NSCLC With EGFR P-Loop and Alpha C-Helix Compressing (PACC) Uncommon Mutations",
-"url": "https://clinicaltrials.gov/study/NCT07185997",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Illinois",
-"United States|Michigan",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Ontario",
-"China|Anhui",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Guangxi",
-"China|Hebei",
-"China|Heilongjiang",
-"China|Henan",
-"China|Hubei",
-"China|Hunan",
-"China|Inner Mongolia",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Liaoning",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Shanxi",
-"China|Sichuan",
-"China|Tianjin Municipality",
-"China|Yunnan",
-"China|Zhejiang",
-"France|Auvergne-Rhône-Alpes",
-"France|Bouches-du-Rhone",
-"France|Calvados",
-"France|Occitanie",
-"France|",
-"Greece|",
-"Hong Kong|Hong Kong",
-"Hong Kong|New Territories",
-"Hong Kong|",
-"Italy|",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Fukuoka",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Miyagi",
-"Japan|Niigata",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Malaysia|Selangor",
-"Malaysia|WP Kuala Lumpur",
-"Singapore|",
-"South Korea|Gyeonggi-do",
-"South Korea|Jeollanam-do",
-"South Korea|",
-"Spain|Balearic Islands",
-"Spain|",
-"Taiwan|",
-"Thailand|Bangkok",
-"Thailand|Changwat Songkhla",
-"Thailand|",
-"Turkey (Türkiye)|Ankara",
-"Turkey (Türkiye)|",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07185997 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:nsclc",
-"title:NSCLC",
-"condition:non-small-cell lung cancer",
-"condition:non-small-cell lung cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07100080",
-"kind": "trial",
-"title": "Study of Izalontamab Brengitecan (BMS-986507) Versus Platinum-based Chemotherapy With or Without Amivantamab for EGFR-mutated Non-small Cell Lung Cancer After Failure of EGFR TKI Therapy (IZABRIGHT-Lung01)",
-"url": "https://clinicaltrials.gov/study/NCT07100080",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|Nevada",
-"United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"Argentina|Buenos Aires",
-"Argentina|Buenos Aires F.D.",
-"Argentina|",
-"Belgium|Antwerpen",
-"Belgium|Bruxelles-Capitale, Région de",
-"Belgium|Namur",
-"Belgium|Oost-Vlaanderen",
-"Canada|Alberta",
-"Canada|Ontario",
-"Chile|Santiago Metropolitan",
-"China|Fujian",
-"China|Guangdong",
-"China|Hubei",
-"China|Shanxi",
-"France|Alsace",
-"France|Haute-Garonne",
-"France|Loire-Atlantique",
-"France|Rhône",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|North Rhine-Westphalia",
-"Germany|Schleswig-Holstein",
-"Germany|",
-"Greece|Attikí",
-"Greece|Kentrikí Makedonía",
-"Italy|Emilia-Romagna",
-"Italy|Friuli Venezia Giulia",
-"Italy|Piedmont",
-"Italy|Torino",
-"Italy|",
-"Japan|Hokkaido",
-"Japan|Miyagi",
-"Japan|Osaka",
-"Japan|Shizuoka",
-"Japan|Tokyo",
-"Netherlands|Gelderland",
-"Netherlands|North Holland",
-"Norway|Buskerud",
-"Norway|Hordaland",
-"Norway|",
-"Poland|",
-"Romania|Bucharest",
-"Romania|Dolj",
-"Romania|",
-"Singapore|",
-"Spain|Barcelona [Barcelona]",
-"Spain|Catalunya [Cataluña]",
-"Spain|Madrid, Comunidad de",
-"Spain|",
-"Switzerland|Canton of Aargau",
-"Switzerland|Canton of St. Gallen",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07100080 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"title:egfr-mutated non-small cell lung cancer",
 "condition:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
 ],
@@ -1069,239 +1483,6 @@
 }
 },
 {
-"id": "nct:NCT06667908",
-"kind": "trial",
-"title": "A Study of JNJ-90301900 in Combination With Chemoradiation Followed by Consolidation Immunotherapy for Non-Small Cell Lung Cancer (NSCLC)",
-"url": "https://clinicaltrials.gov/study/NCT06667908",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Vermont",
-"Australia|",
-"Brazil|",
-"China|",
-"France|",
-"Hong Kong|",
-"Netherlands|",
-"Spain|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06667908 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"title:nsclc",
-"title:NSCLC",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06627647",
-"kind": "trial",
-"title": "A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous NSCLC",
-"url": "https://clinicaltrials.gov/study/NCT06627647",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Argentina|",
-"Australia|",
-"Belgium|",
-"Brazil|",
-"Canada|New Brunswick",
-"Canada|Ontario",
-"Canada|Quebec",
-"China|",
-"France|",
-"Germany|",
-"Hungary|",
-"India|",
-"Italy|",
-"Japan|",
-"Malaysia|",
-"Netherlands|",
-"Poland|",
-"Puerto Rico|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"United Kingdom|",
-"Vietnam|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06627647 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:nsclc",
-"title:NSCLC",
-"condition:non-small cell lung cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06116786",
-"kind": "trial",
-"title": "A Study of JNJ-86974680 in Participants With Advanced Non-small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06116786",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Georgia",
-"United States|New Jersey",
-"United States|New York",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Virginia",
-"Germany|",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06116786 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06096844",
-"kind": "trial",
-"title": "Chemotherapy Combined With Immunotherapy Versus Immunotherapy Alone for Older Adults With Stage IIIB-IV Lung Cancer, The ACHIEVE Trial",
-"url": "https://clinicaltrials.gov/study/NCT06096844",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Texas",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"OLDER_ADULT"
-],
-"minAge": "70 Years",
-"maxAge": "",
-"meta": "NCT06096844 · Study recruiting · Age range: 70 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"condition:lung non-small cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05498428",
 "kind": "trial",
 "title": "A Study of Amivantamab in Participants With Advanced or Metastatic Solid Tumors Including Epidermal Growth Factor Receptor (EGFR)-Mutated Non-Small Cell Lung Cancer",
@@ -1345,96 +1526,6 @@
 "evidence": [
 "title:non-small cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05388669",
-"kind": "trial",
-"title": "A Study of Lazertinib With Subcutaneous Amivantamab Compared With Intravenous Amivantamab in Participants With Epidermal Growth Factor Receptor (EGFR)-Mutated Advanced or Metastatic Non-small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05388669",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Kansas",
-"United States|Michigan",
-"United States|New Jersey",
-"United States|New York",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Virginia",
-"Argentina|",
-"Australia|",
-"Brazil|",
-"Canada|Ontario",
-"China|",
-"France|",
-"Germany|",
-"Israel|",
-"Italy|",
-"Japan|",
-"Malaysia|",
-"Poland|",
-"Portugal|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05388669 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"condition:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05361564",
-"kind": "trial",
-"title": "A Window of Opportunity Study for Investigating Drug Tolerant Persister (DTP) to Preoperative Brigatinib in Resectable Non-small Cell Lung Cancer (NSCLC) Harboring ALK Fusions.",
-"url": "https://clinicaltrials.gov/study/NCT05361564",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "",
-"meta": "NCT05361564 · Completed · Age range: 20 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"title:nsclc",
-"title:NSCLC",
-"condition:non-small cell lung cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1489,196 +1580,6 @@
 "evidence": [
 "title:non-small cell lung cancer",
 "condition:non-small cell lung cancer",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04267848",
-"kind": "trial",
-"title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
-"url": "https://clinicaltrials.gov/study/NCT04267848",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04267848 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"condition:lung non-small cell carcinoma",
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04181060",
-"kind": "trial",
-"title": "Osimertinib With or Without Bevacizumab as Initial Treatment for Patients With EGFR-Mutant Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04181060",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:egfr-mutant lung cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02609776",
-"kind": "trial",
-"title": "Study of Amivantamab, a Human Bispecific EGFR and cMet Antibody, in Participants With Advanced Non-Small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT02609776",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Virginia",
-"Australia|",
-"Canada|Ontario",
-"China|",
-"France|",
-"Japan|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02609776 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2926",
-"rule": "specific-mention",
-"evidence": [
-"title:non-small cell lung cancer",
-"condition:non-small-cell lung cancer",
 "mesh:Carcinoma, Non-Small-Cell Lung"
 ],
 "age": "not required (adult or all-age diagnosis)"

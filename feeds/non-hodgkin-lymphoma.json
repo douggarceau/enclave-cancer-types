@@ -1,8 +1,186 @@
 {
 "name": "Non-Hodgkin Lymphoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07989202",
+"kind": "trial",
+"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT07989202",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Israel|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma",
+"condition:follicular lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Follicular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07790913",
+"kind": "trial",
+"title": "Obesity Treatment With Phentermine-Topiramate ER in AYA Surviving Leukemia and Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07790913",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Tennessee"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "24 Years",
+"meta": "NCT07790913 · Study recruiting · Age range: 12 Years to 24 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07166419",
+"kind": "trial",
+"title": "Anti-CD19/20/22 Chimeric Antigen Receptor T Cells (TriCAR19.20.22 T Cells) for the Treatment of Relapsed or Refractory Non-Hodgkin Lymphoma, Acute Lymphoblastic Leukemia, and Chronic Lymphocytic Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT07166419",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07166419 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06209619",
+"kind": "trial",
+"title": "CC-99282 + Rituximab Early Post CART for Non-Hodgkin's Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT06209619",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06209619 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:follicular lymphoma",
+"condition:non-hodgkin lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05294367",
+"kind": "trial",
+"title": "Dietary and Topical Magnesium Replacement or Supplementation in Patients With Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT05294367",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Minnesota"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05294367 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"condition:non-hodgkin lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03114865",
+"kind": "trial",
+"title": "A Study of Blinatumomab in Patients With Pre B-cell ALL and B-cell NHL as Post-allo-HSCT Remission Maintenance",
+"url": "https://clinicaltrials.gov/study/NCT03114865",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03114865 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7704",
+"rule": "specific-mention",
+"evidence": [
+"title:NHL",
+"condition:non hodgkin lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43208836",
 "kind": "paper",
@@ -371,65 +549,6 @@
 "evidence": [
 "title:non-hodgkin lymphoma",
 "title:t cell non-hodgkin lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06446128",
-"kind": "trial",
-"title": "A Dose Escalating Study of CD19/CD22/BCMA CAR-T Therapy in Relapsed or Refractory B Cell Non-Hodgkin Lymphoma(NHL)",
-"url": "https://clinicaltrials.gov/study/NCT06446128",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06446128 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"title:non-hodgkin lymphoma",
-"title:NHL",
-"condition:non-hodgkin lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04288726",
-"kind": "trial",
-"title": "Allogeneic CD30.CAR-EBVSTs in Patients With Relapsed or Refractory CD30-Positive Lymphomas",
-"url": "https://clinicaltrials.gov/study/NCT04288726",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "75 Years",
-"meta": "NCT04288726 · Active, not recruiting · Age range: 12 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"condition:t-cell lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -906,104 +1025,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-hodgkin lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07989202",
-"kind": "trial",
-"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07989202",
-"date": "2026-12-11",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Israel|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"condition:non-hodgkin lymphoma",
-"condition:follicular lymphoma",
-"condition:mantle cell lymphoma",
-"mesh:Lymphoma, Follicular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06536049",
-"kind": "trial",
-"title": "Epcoritamab Plus Ibrutinib for the Treatment of Relapsed or Refractory Aggressive B-Cell Non-Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06536049",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota",
-"United States|Ohio",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06536049 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"title:non-hodgkin lymphoma",
-"condition:follicular lymphoma",
-"condition:non-hodgkin lymphoma",
-"condition:follicular lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06015880",
-"kind": "trial",
-"title": "Testing the Combination of Anti-cancer Drugs Mosunetuzumab, Polatuzumab Vedotin, and Lenalidomide for the Treatment of Relapsed/Refractory Diffuse Large B-Cell Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06015880",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Illinois",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06015880 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7704",
-"rule": "specific-mention",
-"evidence": [
-"condition:non-hodgkin lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

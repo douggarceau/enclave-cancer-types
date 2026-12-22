@@ -1,8 +1,125 @@
 {
 "name": "Rectal Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43219994",
+"kind": "paper",
+"title": "Fluorescence Labeling of Metastatic Lymph Nodes for Rectal Cancer in Mouse Model Using Humanized Anti-CEA Antibody: Potential for Intraoperative Staging and Fluorescence Guided Surgery.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219994/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Diseases of the colon and rectum · 2026 Dec 21",
+"c": {
+"au": [
+"Liu S",
+"Cox KE",
+"Amirfakhri S",
+"Saleh ADP",
+"Lwin TM",
+"Hoffman RM"
+],
+"more": true,
+"j": "Dis Colon Rectum",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/DCR.0000000000004577",
+"pmid": "43219994"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer",
+"keyword:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43219990",
+"kind": "paper",
+"title": "Vessel-Preserving Laparoscopic Lateral Lymph Node Dissection for a Large Lateral Pelvic Lymph Node Adjacent to the External Iliac Vein.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219990/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Diseases of the colon and rectum · 2026 Dec 21",
+"c": {
+"au": [
+"Tomita D",
+"Hiramatsu K",
+"Kobashi S",
+"Toda S",
+"Ueno M",
+"Kuroyanagi H"
+],
+"more": false,
+"j": "Dis Colon Rectum",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/DCR.0000000000004446",
+"pmid": "43219990"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"keyword:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08004334",
+"kind": "trial",
+"title": "A Study of Concentrated Growth Factor Injection for Fecal Incontinence After Intersphincteric Resection for Low Rectal Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08004334",
+"date": "2026-12-21",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT08004334 · Not yet recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43218115",
 "kind": "paper",
@@ -744,36 +861,6 @@
 }
 },
 {
-"id": "nct:NCT05646511",
-"kind": "trial",
-"title": "TNT of SCRT+CAPOX vs SCRT+CAPOXIRI for Locally Advanced Rectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05646511",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Japan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05646511 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"title:rectal cancer",
-"condition:rectal cancer",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05228431",
 "kind": "trial",
 "title": "Modified Sandwich Therapeutic Regimen for Locally Advanced Rectal Cancer",
@@ -1489,6 +1576,70 @@
 }
 },
 {
+"id": "nct:NCT07143487",
+"kind": "trial",
+"title": "Family Communications After Genetic Testing",
+"url": "https://clinicaltrials.gov/study/NCT07143487",
+"date": "2026-12-02",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07143487 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"condition:rectal adenocarcinoma",
+"condition:rectal cancer",
+"condition:rectal cancer",
+"condition:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT06530303",
 "kind": "trial",
 "title": "Biological Tumor Infiltrating Lymphocytes Therapy With Immunotherapy for Colon and Rectum Cancer",
@@ -1514,35 +1665,6 @@
 "evidence": [
 "title:rectum cancer",
 "condition:rectum cancer",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06263088",
-"kind": "trial",
-"title": "EQUITY GI: A Prospective Study to Enhance Quality, Inclusivity, and Trial Participation in Black Patients With Gastrointestinal Cancer.",
-"url": "https://clinicaltrials.gov/study/NCT06263088",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06263088 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"condition:rectal cancer",
 "mesh:Rectal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1624,12 +1746,12 @@
 "pmid": "43110143"
 },
 "x": {
-"pt": [],
+"pt": [
+"Randomized Controlled Trial"
+],
 "ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
+"g": "Randomized or phase 3 trial",
+"l": []
 }
 },
 "cls": {
@@ -1637,7 +1759,8 @@
 "ncit": "C9382",
 "rule": "specific-mention",
 "evidence": [
-"title:rectal cancer"
+"title:rectal cancer",
+"mesh:Rectal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

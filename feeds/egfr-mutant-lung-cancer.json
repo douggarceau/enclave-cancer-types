@@ -1,8 +1,162 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43223349",
+"kind": "paper",
+"title": "Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223349/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer · 2026 Dec 21",
+"c": {
+"au": [
+"Cho BC",
+"Tomasini P",
+"Wang Y",
+"Spira AI",
+"Cui J",
+"Felip E"
+],
+"more": true,
+"j": "J Thorac Oncol",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "106332",
+"doi": "10.1016/j.jtho.2026.106332",
+"pmid": "43223349"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"keyword:egfr-mutant nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43222645",
+"kind": "paper",
+"title": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in EGFR-mutant non-small cell lung cancer with controlled CNS metastases: EPONA (TORG1938) randomized phase II trial.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222645/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology · 2026 Dec 21",
+"c": {
+"au": [
+"Okuma Y",
+"Nomura S",
+"Murakami S",
+"Watanabe H",
+"Takemoto S",
+"Takeyasu Y"
+],
+"more": true,
+"j": "J Clin Oncol",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "101200JCO2602795",
+"doi": "10.1200/JCO-26-02795",
+"pmid": "43222645"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04181060",
+"kind": "trial",
+"title": "Osimertinib With or Without Bevacizumab as Initial Treatment for Patients With EGFR-Mutant Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04181060",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43216464",
 "kind": "paper",
@@ -86,70 +240,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:egfr-mutant nsclc"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04181060",
-"kind": "trial",
-"title": "Osimertinib With or Without Bevacizumab as Initial Treatment for Patients With EGFR-Mutant Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04181060",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04181060 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C227199",
-"rule": "specific-mention",
-"evidence": [
-"title:egfr-mutant lung cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

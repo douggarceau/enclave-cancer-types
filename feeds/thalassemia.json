@@ -1,8 +1,85 @@
 {
 "name": "Thalassemia",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43223830",
+"kind": "paper",
+"title": "The Application Progress, Advantages and Challenges of Third-Generation Sequencing Technology in Thalassemia Detection in China.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223830/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Hemoglobin · 2026 Dec 21",
+"c": {
+"au": [
+"Song Y",
+"Hou D",
+"Zhou Y",
+"Wang G",
+"Liu Y",
+"Su F"
+],
+"more": true,
+"j": "Hemoglobin",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "1-13",
+"doi": "10.1080/03630269.2026.2778438",
+"pmid": "43223830"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"keyword:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07177300",
+"kind": "trial",
+"title": "Effectiveness of Nontraditional Hydroxyurea Algorithms: Novel and Clinical Evaluations (ENHANCE)",
+"url": "https://clinicaltrials.gov/study/NCT07177300",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "",
+"meta": "NCT07177300 · Study recruiting · Age range: 6 Months or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43212108",
 "kind": "paper",
@@ -1159,34 +1236,6 @@
 "condition:thalassemia",
 "condition:thalassemia",
 "mesh:Thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07207577",
-"kind": "trial",
-"title": "Evaluation of Physiological and Psychological Factors Involved in Exercise Intolerance in Patients With β-TTD",
-"url": "https://clinicaltrials.gov/study/NCT07207577",
-"date": "2026-10-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07207577 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"condition:thalassemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

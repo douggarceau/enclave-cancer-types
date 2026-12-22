@@ -1,8 +1,240 @@
 {
 "name": "Hodgkin Lymphoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43222182",
+"kind": "paper",
+"title": "[Hodgkin lymphoma: cytology of lymph node imprints and immunophenotyping of cell suspensions].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222182/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Annales de biologie clinique · 2026 Dec 21",
+"c": {
+"au": [
+"Chtourou S",
+"Sartelet H",
+"Feugier P",
+"Broseus J",
+"Lesesve JF"
+],
+"more": false,
+"j": "Ann Biol Clin (Paris)",
+"y": "2026 Dec 21",
+"v": "84",
+"i": "6",
+"p": "588-606",
+"doi": "10.1684/abc.2026.2083",
+"pmid": "43222182"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07572123",
+"kind": "trial",
+"title": "Evaluating the Addition of Maintenance Immunotherapy Compared to the Usual Treatment of Chemotherapy and Autologous Stem Cell Transplant Alone for High-risk Patients With Relapsed or Refractory Hodgkin Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07572123",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "75 Years",
+"meta": "NCT07572123 · Study recruiting · Age range: 5 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05723055",
+"kind": "trial",
+"title": "Evaluating Combination of Nivolumab and Axatilimab in Patients With Relapsed/Refractory Classical Hodgkin Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT05723055",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Michigan",
+"United States|Utah"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05723055 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"mesh:Hodgkin Disease",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05675410",
+"kind": "trial",
+"title": "A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab",
+"url": "https://clinicaltrials.gov/study/NCT05675410",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|Saskatchewan",
+"Canada|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "60 Years",
+"meta": "NCT05675410 · Study recruiting · Age range: 5 Years to 60 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05244642",
+"kind": "trial",
+"title": "A Phase III Study to Evaluate the Efficacy and Safety of Penpulimab in the Relapsed and Refractory Classical Hodgkin's Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT05244642",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"China|Guangdong",
+"China|Henan",
+"China|Hunan",
+"China|Shandong",
+"China|Tianjin Municipality",
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05244642 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"condition:hodgkin disease",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43211731",
 "kind": "paper",
@@ -406,93 +638,6 @@
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
 "mesh:Hodgkin Disease",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05675410",
-"kind": "trial",
-"title": "A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab",
-"url": "https://clinicaltrials.gov/study/NCT05675410",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|Saskatchewan",
-"Canada|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "5 Years",
-"maxAge": "60 Years",
-"meta": "NCT05675410 · Study recruiting · Age range: 5 Years to 60 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7702",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -953,36 +1098,6 @@
 }
 },
 {
-"id": "nct:NCT04067037",
-"kind": "trial",
-"title": "Camrelizumab Combined With AVD in the First-line Treatment for Patients With Advanced Classical Hodgkin's Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT04067037",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|Henan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT04067037 · Completed · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7702",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04871607",
 "kind": "trial",
 "title": "Yttrium-90 Labeled Anti-CD25 Monoclonal Antibody Combined With BEAM Chemotherapy Conditioning for the Treatment of Primary Refractory or Relapsed Hodgkin Lymphoma",
@@ -1056,39 +1171,6 @@
 "evidence": [
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06487624",
-"kind": "trial",
-"title": "An Engineered Sirpα Fused to Anti-Pd-L1 And Tgf-β Fusion Protein (HCB301) in Subjects With Selected Advanced Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06487624",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|South Carolina",
-"China|",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06487624 · Suspended · Age range: 18 Years or older · Registered condition: Refractory Hodgkin Lymphoma",
-"matchedCondition": "Refractory Hodgkin Lymphoma",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7702",
-"rule": "specific-mention",
-"evidence": [
-"condition:hodgkin lymphoma",
-"mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1569,73 +1651,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06745076",
-"kind": "trial",
-"title": "Personalized Reduction of Chemotherapy Intensity Through ctDNA Evaluation for the Treatment of Patients With Advanced Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06745076",
-"date": "2026-09-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New York",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06745076 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7702",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05039073",
-"kind": "trial",
-"title": "Brentuximab Vedotin and Nivolumab for the Treatment of Relapsed/Refractory Classic Hodgkin Lymphoma Previously Treated With Brentuximab Vedotin or Checkpoint Inhibitors",
-"url": "https://clinicaltrials.gov/study/NCT05039073",
-"date": "2026-09-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT05039073 · Study recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7702",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
 "condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
 ],

@@ -1,8 +1,356 @@
 {
 "name": "Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43222890",
+"kind": "paper",
+"title": "Development and temporal validation of a LASSO-Cox prognostic model for risk stratification of paediatric T-cell acute lymphoblastic leukemia: A single-center cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222890/",
+"date": "2026-12-21",
+"pediatricQuery": true,
+"meta": "Leukemia research · 2026 Dec 16",
+"c": {
+"au": [
+"Liu X",
+"Zou Y",
+"Chen Y",
+"Liu C",
+"Zhang J",
+"Chen X"
+],
+"more": true,
+"j": "Leuk Res",
+"y": "2026 Dec 16",
+"v": "172",
+"i": "",
+"p": "108390",
+"doi": "10.1016/j.leukres.2026.108390",
+"pmid": "43222890"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "nct:NCT07790913",
+"kind": "trial",
+"title": "Obesity Treatment With Phentermine-Topiramate ER in AYA Surviving Leukemia and Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07790913",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Tennessee"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "24 Years",
+"meta": "NCT07790913 · Study recruiting · Age range: 12 Years to 24 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT06317662",
+"kind": "trial",
+"title": "Testing the Addition of the Anti-cancer Drug Venetoclax and/or the Anti-cancer Immunotherapy Blinatumomab to the Usual Chemotherapy Treatment for Infants With Newly Diagnosed KMT2A-rearranged or KMT2A-non-rearranged Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT06317662",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD"
+],
+"minAge": "",
+"maxAge": "365 Days",
+"meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT06124157",
+"kind": "trial",
+"title": "A Study Testing the Combination of Dasatinib or Imatinib to Chemotherapy Treatment With Blinatumomab for Children, Adolescents, and Young Adults With Philadelphia Chromosome Positive (Ph+) or ABL-Class Philadelphia Chromosome-Like (Ph-Like) B-cell Acute Lymphoblastic Leukemia (B-ALL)",
+"url": "https://clinicaltrials.gov/study/NCT06124157",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Canada|Alberta",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "366 Days",
+"maxAge": "46 Years",
+"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05512169",
+"kind": "trial",
+"title": "Pharmacogenomic Association Study in Indian Children With Acute Lymphoblastic Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT05512169",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"India|New Delhi",
+"India|Puducherry"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "18 Years",
+"meta": "NCT05512169 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT02862652",
+"kind": "trial",
+"title": "Role of the Microparticles and of Tissue Factor in the Pro-thrombotic Phenotype and the Thromboembolic Complications During the Acute Lymphoblastic Leukemia in Children.",
+"url": "https://clinicaltrials.gov/study/NCT02862652",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"France|France"
+],
+"ageGroups": [
+"CHILD"
+],
+"minAge": "",
+"maxAge": "16 Years",
+"meta": "NCT02862652 · Completed · Age range: up to 16 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01949129",
+"kind": "trial",
+"title": "Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia",
+"url": "https://clinicaltrials.gov/study/NCT01949129",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Argentina|",
+"Australia|",
+"Austria|",
+"Belarus|",
+"Belgium|",
+"Canada|",
+"Chile|",
+"Croatia|",
+"Czechia|",
+"Denmark|",
+"Finland|",
+"France|",
+"Germany|Gießen",
+"Germany|",
+"Greece|",
+"Hungary|",
+"Israel|",
+"Italy|",
+"Malaysia|",
+"Mexico|",
+"Netherlands|",
+"New Zealand|",
+"Norway|",
+"Poland|",
+"Romania|",
+"Saudi Arabia|",
+"Slovakia|",
+"Slovenia|",
+"Spain|",
+"Sweden|",
+"Switzerland|",
+"Turkey (Türkiye)|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "18 Years",
+"meta": "NCT01949129 · Active, not recruiting · Age range: 1 Month to 18 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT06395103",
 "kind": "trial",
@@ -118,76 +466,6 @@
 "evidence": [
 "condition:pediatric all",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06317662",
-"kind": "trial",
-"title": "Testing the Addition of the Anti-cancer Drug Venetoclax and/or the Anti-cancer Immunotherapy Blinatumomab to the Usual Chemotherapy Treatment for Infants With Newly Diagnosed KMT2A-rearranged or KMT2A-non-rearranged Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT06317662",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "",
-"maxAge": "365 Days",
-"meta": "NCT06317662 · Study recruiting · Age range: up to 365 Days",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia"
 ],
 "age": "registry age group:CHILD"
 }
@@ -501,90 +779,6 @@
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06124157",
-"kind": "trial",
-"title": "A Study Testing the Combination of Dasatinib or Imatinib to Chemotherapy Treatment With Blinatumomab for Children, Adolescents, and Young Adults With Philadelphia Chromosome Positive (Ph+) or ABL-Class Philadelphia Chromosome-Like (Ph-Like) B-cell Acute Lymphoblastic Leukemia (B-ALL)",
-"url": "https://clinicaltrials.gov/study/NCT06124157",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "366 Days",
-"maxAge": "46 Years",
-"meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia"
 ],
 "age": "registry age group:CHILD"
 }
@@ -1336,36 +1530,6 @@
 }
 },
 {
-"id": "nct:NCT07969494",
-"kind": "trial",
-"title": "Rewiring Diagnostic Paths Through Multi-omics and Bioinformatic Analysis",
-"url": "https://clinicaltrials.gov/study/NCT07969494",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|Italy"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07969494 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT07884474",
 "kind": "trial",
 "title": "Feasibility and Acceptability of Remote Saliva Collection",
@@ -1432,34 +1596,6 @@
 "evidence": [
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06863259",
-"kind": "trial",
-"title": "Study of Inotuzumab Ozogamicin, Venetoclax, and Dexamethasone for Relapsed B-cell ALL",
-"url": "https://clinicaltrials.gov/study/NCT06863259",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT06863259 · Study recruiting · Age range: 1 Year to 39 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3168",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia"
 ],
 "age": "registry age group:CHILD"
 }

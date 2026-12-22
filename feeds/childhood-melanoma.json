@@ -1,8 +1,91 @@
 {
 "name": "Childhood Melanoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04417621",
+"kind": "trial",
+"title": "Study of Efficacy and Safety of LXH254 Combinations in Patients With Previously Treated Unresectable or Metastatic Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT04417621",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Massachusetts",
+"United States|Minnesota",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|Texas",
+"Argentina|Buenos Aires",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Western Australia",
+"Belgium|",
+"France|",
+"Germany|Saxony",
+"Germany|",
+"Israel|",
+"Italy|MI",
+"Italy|",
+"Netherlands|Limburg",
+"Norway|Norway",
+"Switzerland|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT04417621 · Active, not recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00040352",
+"kind": "trial",
+"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT00040352",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "99 Years",
+"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43207293",
 "kind": "paper",
@@ -932,37 +1015,6 @@
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00040352",
-"kind": "trial",
-"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT00040352",
-"date": "2026-10-29",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Weeks",
-"maxAge": "99 Years",
-"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C131506",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
 ],

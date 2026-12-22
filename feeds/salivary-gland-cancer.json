@@ -1,8 +1,36 @@
 {
 "name": "Salivary Gland Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07682675",
+"kind": "trial",
+"title": "Study to Evaluate the Efficacy of Zanzalintinib in the Treatment of Relapsed or Metastatic Adenoid Cystic Carcinomas of the Head and Neck",
+"url": "https://clinicaltrials.gov/study/NCT07682675",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07682675 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of the salivary gland"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT04325828",
 "kind": "trial",
@@ -492,45 +520,6 @@
 "evidence": [
 "title:salivary gland cancer",
 "keyword:salivary gland carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04704661",
-"kind": "trial",
-"title": "Testing the Combination of Two Anti-cancer Drugs, DS-8201a and AZD6738, for The Treatment of Advanced Solid Tumors Expressing the HER2 Protein or Gene, The DASH Trial",
-"url": "https://clinicaltrials.gov/study/NCT04704661",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Utah"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04704661 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9272",
-"rule": "specific-mention",
-"evidence": [
-"condition:salivary gland carcinoma",
-"mesh:Salivary Gland Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

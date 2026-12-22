@@ -1,8 +1,56 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43223525",
+"kind": "paper",
+"title": "Infiltrative Cardiac Melanoma Causing Third-Degree Atrioventricular Block in a Dog.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223525/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Journal of the American Animal Hospital Association · 2027 Jan 1",
+"c": {
+"au": [
+"Melhorn H",
+"Flocken A",
+"Karlin E",
+"Rozanski E",
+"Lopez K",
+"Needle D"
+],
+"more": true,
+"j": "J Am Anim Hosp Assoc",
+"y": "2027 Jan 1",
+"v": "63",
+"i": "1",
+"p": "28-30",
+"doi": "10.5326/JAAHA-MS-7573",
+"pmid": "43223525"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219218",
 "kind": "paper",
@@ -42,7 +90,395 @@
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
-"title:melanoma"
+"title:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08004776",
+"kind": "trial",
+"title": "Evaluating the Use of Ipilimumab and Nivolumab Versus Nivolumab and BMS-986016 (Relatlimab) for Patients With Advanced Melanoma Followed by Surgery",
+"url": "https://clinicaltrials.gov/study/NCT08004776",
+"date": "2026-12-21",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08004776 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08004295",
+"kind": "trial",
+"title": "Study of Pidnarulex (CX-5461) Plus Tislelizumab in Advanced or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08004295",
+"date": "2026-12-21",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08004295 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06587451",
+"kind": "trial",
+"title": "Integrated Pharmacokinetics (PK)/Efficacy, Safety, and Immunogenicity Study to Demonstrate Similarity of JPB898, a Proposed Biosimilar to Nivolumab, to Opdivo® in Combination With Yervoy®",
+"url": "https://clinicaltrials.gov/study/NCT06587451",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"Chile|",
+"Georgia|",
+"Greece|",
+"Italy|",
+"Lithuania|",
+"Malaysia|",
+"Philippines|",
+"Poland|",
+"Portugal|",
+"South Korea|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06587451 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05914116",
+"kind": "trial",
+"title": "A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05914116",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Florida",
+"United States|Georgia",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Nevada",
+"United States|New York",
+"United States|Ohio",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Western Australia",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Guangxi",
+"China|Hebei",
+"China|Heilongjiang",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Liaoning",
+"China|Nanjing",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Shanxi",
+"China|Sichuan",
+"China|Tianjin Municipality",
+"China|Zhejiang",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05914116 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05868707",
+"kind": "trial",
+"title": "OH2 Injection in Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT05868707",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality",
+"China|Fujian",
+"China|Henan",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jilin",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Sichuan",
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05868707 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05136196",
+"kind": "trial",
+"title": "BiCaZO: A Study Combining Two Immunotherapies (Cabozantinib and Nivolumab) to Treat Patients With Advanced Melanoma or Squamous Cell Head and Neck Cancer, an immunoMATCH Pilot Study",
+"url": "https://clinicaltrials.gov/study/NCT05136196",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|South Dakota",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04645680",
+"kind": "trial",
+"title": "Diet and Immune Effects Trial: DIET- A Randomized Double Blinded Dietary Intervention Study in Patients With Metastatic Melanoma Receiving Immunotherapy",
+"url": "https://clinicaltrials.gov/study/NCT04645680",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04645680 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04616248",
+"kind": "trial",
+"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04616248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03340129",
+"kind": "trial",
+"title": "Anti-PD 1 Brain Collaboration + Radiotherapy Extension (ABC-X Study)",
+"url": "https://clinicaltrials.gov/study/NCT03340129",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Italy|Napoli"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT03340129 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00040352",
+"kind": "trial",
+"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT00040352",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "99 Years",
+"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -167,202 +603,6 @@
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06054555",
-"kind": "trial",
-"title": "A Study to Evaluate ABP 206 Compared With OPDIVO® (Nivolumab) in Subjects With Unresectable or Metastatic Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT06054555",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Indiana",
-"United States|Louisiana",
-"United States|Missouri",
-"United States|New York",
-"Argentina|Ciudad Autónoma de Buenos Aire",
-"Argentina|Río Negro Province",
-"Argentina|Santa Fe Province",
-"Bosnia and Herzegovina|Kanton Sarajevo",
-"Bosnia and Herzegovina|Republika Srpska",
-"Bosnia and Herzegovina|Tuzlanski Kanton",
-"Bosnia and Herzegovina|Zeničko-dobojski Kanton",
-"Canada|New Brunswick",
-"Chile|Araucania",
-"Chile|Coquimbo Region",
-"Chile|Santiago Metropolitan",
-"Chile|Valparaiso",
-"Croatia|City of Zagreb",
-"Croatia|Osjecko-baranjska Županija",
-"Czechia|Moravian-Silesian Region",
-"Czechia|Praha 2",
-"Estonia|Tartu",
-"France|Haute-Vienne",
-"France|Ille-et-Vilaine",
-"France|Nord",
-"Georgia|Adjara",
-"Georgia|K'alak'i T'bilisi",
-"Germany|Hesse",
-"Germany|North Rhine-Westphalia",
-"Italy|Alessandria",
-"Italy|Bari",
-"Italy|Bergamo",
-"Italy|Cremona",
-"Italy|Firenze",
-"Italy|Forli",
-"Italy|Messina",
-"Italy|Milano",
-"Italy|Napoli",
-"Italy|Pavia",
-"Italy|Reggio Emilia",
-"Italy|Roma",
-"Italy|Siena",
-"Italy|Varese",
-"Jordan|'Ammān",
-"Jordan|Irbid Governorate",
-"Jordan|",
-"Lebanon|Beirut",
-"Lebanon|Loubnâne Ech Chemâli",
-"Lebanon|Loubnâne Ej Jnoûbi",
-"Lithuania|Vilnius County",
-"Malaysia|Pahang",
-"Malaysia|Sarawak",
-"Malaysia|Selangor",
-"Malaysia|Terengganu",
-"Malaysia|Wilayah Persekutuan Kuala Lump",
-"Mexico|Aguascalientes",
-"Mexico|Guanajuato",
-"Mexico|Jalisco",
-"Mexico|Mexico City",
-"Mexico|México",
-"Mexico|Nuevo León",
-"Mexico|Oaxaca",
-"Mexico|Puebla",
-"Mexico|San Luis Potosí",
-"Mexico|Sinaloa",
-"Mexico|State of Mexico",
-"Mexico|Yucatán",
-"Moldova|Moldova, Republic of",
-"Netherlands|North Brabant",
-"Philippines|Benguet",
-"Philippines|Cebu",
-"Philippines|Iloilo",
-"Philippines|Metropolitan Manila",
-"Philippines|Misamis Oriental",
-"Philippines|National Capital Region",
-"Philippines|Negros Occidental",
-"Portugal|Lisbon District",
-"Portugal|Porto District",
-"Portugal|Setúbal District",
-"Portugal|",
-"Romania|Bucharest",
-"Romania|Cluj",
-"Romania|Dolj",
-"Romania|Prahova",
-"Romania|Sibiu County",
-"Romania|Timiș County",
-"Romania|",
-"Serbia|Vojvodina",
-"Serbia|Šumadijski Okrug",
-"South Africa|Gauteng",
-"South Africa|KwaZulu-Natal",
-"South Africa|Western Cape",
-"South Korea|Busan Gwang'Yeogsi [Pusan-Kwan",
-"South Korea|Gyeonggido [Kyonggi-do]",
-"South Korea|Seoul Teugbyeolsi [Seoul-T'Ukp",
-"Spain|Andalusia",
-"Spain|Barcelona",
-"Spain|Cáceres",
-"Spain|Madrid",
-"Spain|Murcia, Región de",
-"Spain|Málaga",
-"Spain|Sevilla",
-"Spain|Valencia",
-"Taiwan|Changhua",
-"Taiwan|Taichung Municipality",
-"Taiwan|Taipei",
-"Thailand|Changwat Khon Kaen",
-"Thailand|Changwat Songkhla",
-"Thailand|Chiang Mai",
-"Thailand|Krung Thep Maha Nakhon [Bangko",
-"Turkey (Türkiye)|Adana",
-"Turkey (Türkiye)|Ankara",
-"Turkey (Türkiye)|Bursa",
-"Turkey (Türkiye)|Gaziantep",
-"Turkey (Türkiye)|Istanbul",
-"Turkey (Türkiye)|İzmir",
-"Turkey (Türkiye)|Kocaeli",
-"Turkey (Türkiye)|Konya",
-"Turkey (Türkiye)|Sakarya",
-"Turkey (Türkiye)|Samsun",
-"Turkey (Türkiye)|Tekirdağ",
-"Ukraine|Kyïv",
-"Vietnam|Ha Noi, Thu Do",
-"Vietnam|Ho Chi Minh, Thanh Pho [Sai Go"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT06054555 · Active, not recruiting · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05812027",
-"kind": "trial",
-"title": "A Screening Study to Collect Samples for TAA, HLA & HLA Loss of Heterozygosity in Patients With Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05812027",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05812027 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -543,34 +783,6 @@
 "condition:melanoma",
 "condition:melanoma",
 "mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03315975",
-"kind": "trial",
-"title": "Flu Vaccine Responses in the Setting of Melanoma Treatment",
-"url": "https://clinicaltrials.gov/study/NCT03315975",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03315975 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -901,77 +1113,6 @@
 }
 },
 {
-"id": "nct:NCT05655312",
-"kind": "trial",
-"title": "MC1R-targeted Alpha-particle Monotherapy and Combination Therapy Trial With Nivolumab in Adults With Advanced Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT05655312",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "90 Years",
-"meta": "NCT05655312 · Study recruiting · Age range: 18 Years to 90 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04903119",
-"kind": "trial",
-"title": "Nilotinib Plus Dabrafenib/Trametinib or Encorafenib/Binimetinib in Metastatic Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT04903119",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Kentucky",
-"United States|Tennessee"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04903119 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43169941",
 "kind": "paper",
 "title": "A case of germline CDKN2A (p14ARF) mutation-associated thoracic glioma.",
@@ -1014,67 +1155,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06022029",
-"kind": "trial",
-"title": "A Dose Escalation and Dose Expansion Study of Intratumoral ONM-501 Alone and in Combination With Cemiplimab in Patients With Advanced Solid Tumors and Lymphomas.",
-"url": "https://clinicaltrials.gov/study/NCT06022029",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Australia|New South Wales",
-"Australia|Queensland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06022029 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05370807",
-"kind": "trial",
-"title": "A Clinical Trial of Regorafenib in Patients With Pretreated Advanced Melanoma: Definition of 1 Additional Patient Cohorts: - Cohort D: Regorafenib in Pretreated KIT-mutant Melanoma Patients",
-"url": "https://clinicaltrials.gov/study/NCT05370807",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Belgium|Brussels Capital"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05370807 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

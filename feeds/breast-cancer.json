@@ -1,8 +1,192 @@
 {
 "name": "Breast Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43219965",
+"kind": "paper",
+"title": "Everolimus inhibits mTORC1 signaling, promotes TFEB nuclear translocation and activates ER-phagy in triple-negative breast cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219965/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Pakistan journal of pharmaceutical sciences · 2027 Mar 1",
+"c": {
+"au": [
+"Da X",
+"Zhang B",
+"Lv J",
+"Xu J"
+],
+"more": false,
+"j": "Pak J Pharm Sci",
+"y": "2027 Mar 1",
+"v": "40",
+"i": "3",
+"p": "1093-1109",
+"doi": "10.36721/PJPS/2026.40.16992.1",
+"pmid": "43219965"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.36721/pjps/2026.40.16992.1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"keyword:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43219948",
+"kind": "paper",
+"title": "Comprehensive analysis of the therapeutic effect of lipid-coated hybrid nanoparticles for breast cancer therapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219948/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Pakistan journal of pharmaceutical sciences · 2027 Mar 1",
+"c": {
+"au": [
+"Arshad T",
+"Omer MO",
+"Sharif A",
+"Sattar A",
+"Ahmad A",
+"Tariq I"
+],
+"more": true,
+"j": "Pak J Pharm Sci",
+"y": "2027 Mar 1",
+"v": "40",
+"i": "3",
+"p": "961-979",
+"doi": "10.36721/PJPS/2026.40.16941.1",
+"pmid": "43219948"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.36721/pjps/2026.40.16941.1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"keyword:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43219937",
+"kind": "paper",
+"title": "Determination of cytotoxic effect of Curcuma longa extract on MDA-MB-231 and MCF-10A cell lines.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219937/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Pakistan journal of pharmaceutical sciences · 2027 Mar 1",
+"c": {
+"au": [
+"Arshad H",
+"Rehman IU",
+"Muneeb M",
+"Mahmood A",
+"Riaz AR",
+"Khan SU"
+],
+"more": false,
+"j": "Pak J Pharm Sci",
+"y": "2027 Mar 1",
+"v": "40",
+"i": "3",
+"p": "839-858",
+"doi": "10.36721/PJPS/2026.40.14705.1",
+"pmid": "43219937"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.36721/pjps/2026.40.14705.1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"keyword:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43219931",
+"kind": "paper",
+"title": "Prophylactic use of granulocyte colony-stimulating factor in breast cancer chemotherapy in china: A retrospective observational study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219931/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Pakistan journal of pharmaceutical sciences · 2027 Mar 1",
+"c": {
+"au": [
+"Hu L",
+"Yin H",
+"Wang X"
+],
+"more": false,
+"j": "Pak J Pharm Sci",
+"y": "2027 Mar 1",
+"v": "40",
+"i": "3",
+"p": "1007-1013",
+"doi": "10.36721/PJPS/2026.40.16111.1",
+"pmid": "43219931"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.36721/pjps/2026.40.16111.1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219664",
 "kind": "paper",
@@ -141,6 +325,1005 @@
 }
 },
 {
+"id": "nct:NCT08005218",
+"kind": "trial",
+"title": "Testing the Operability and Transferability of a Feasibility Tested Web-based Intervention to Support Pain and Self-management Following Surgery for Breast Cancer: the ePainQ Study",
+"url": "https://clinicaltrials.gov/study/NCT08005218",
+"date": "2026-12-21",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"United Kingdom|West Yorkshire"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08005218 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07983027",
+"kind": "trial",
+"title": "Prospective Silent Validation of SUNRISE AI for Breast Cancer Detection Using Non-Contrast Breast MRI",
+"url": "https://clinicaltrials.gov/study/NCT07983027",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Shandong",
+"China|Zhejiang",
+"China|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07983027 · Not yet recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07980297",
+"kind": "trial",
+"title": "A Study of [225Ac]Ac-DWJ155 and [68Ga]Ga-DWJ155 in Participants With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07980297",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07980297 · Not yet recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:TNBC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07962630",
+"kind": "trial",
+"title": "Combination of Immune Checkpoint Inhibition and Microbiota-Derived Postbiotic in Triple-Negative Breast Cancer (PostbioMammary).",
+"url": "https://clinicaltrials.gov/study/NCT07962630",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Italy|Milano",
+"Italy|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07962630 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"condition:TNBC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07848984",
+"kind": "trial",
+"title": "Chinese Herbal Acupoint Application Combined With Triple Antiemetic Therapy for Prevention of Chemotherapy-Induced Nausea and Vomiting in Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07848984",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07848984 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07806266",
+"kind": "trial",
+"title": "EORTC Metastatic Breast Cancer Module Development",
+"url": "https://clinicaltrials.gov/study/NCT07806266",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Canada|",
+"France|",
+"Germany|",
+"Italy|",
+"Japan|",
+"Jordan|",
+"Netherlands|",
+"Slovakia|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07806266 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07745946",
+"kind": "trial",
+"title": "The Effect of Virtual Reality Glasses and Breathing Exercise on Anxiety",
+"url": "https://clinicaltrials.gov/study/NCT07745946",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Turkey (Türkiye)|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07745946 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07660055",
+"kind": "trial",
+"title": "Study of [177Lu]Lu-DWJ155 and [68Ga]Ga-DWJ155 in Patients With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07660055",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Nebraska",
+"United States|New York",
+"Australia|New South Wales",
+"Canada|Quebec",
+"Germany|",
+"Japan|Chiba"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07660055 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07443943",
+"kind": "trial",
+"title": "A Dietary Supplement (Resistant Potato Starch) for Reducing Musculoskeletal Symptoms in Individuals Planning to Receive Aromatase Inhibitor Therapy, AIMSS-RPS Trial",
+"url": "https://clinicaltrials.gov/study/NCT07443943",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Michigan"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07443943 · Active, not recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07259226",
+"kind": "trial",
+"title": "Optimal Methods to Characterize ADC Resistance in Solid Tumors and Identify Clinically Useful Biomarkers",
+"url": "https://clinicaltrials.gov/study/NCT07259226",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07259226 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07140172",
+"kind": "trial",
+"title": "Axillary Radiotherapy or Axillary Lymph Node Dissection in Patients With Clinically Node- Positive Breast Cancer Undergoing Upfront Tailored Axillary Surgery",
+"url": "https://clinicaltrials.gov/study/NCT07140172",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland",
+"United States|Pennsylvania",
+"Austria|",
+"Canada|",
+"Croatia|",
+"Germany|",
+"Ireland|",
+"Latvia|",
+"Switzerland|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07140172 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07007559",
+"kind": "trial",
+"title": "ASPEN-09-03: A Study of Evorpacept in Combination With Trastuzumab and Chemotherapy in Metastatic HER2-Positive Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07007559",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Illinois",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Canada|Ontario",
+"France|",
+"Italy|AN",
+"Italy|GE",
+"Italy|",
+"Singapore|",
+"South Korea|",
+"Spain|Andalusia",
+"Spain|Basque Country",
+"Spain|Catalonia",
+"Spain|",
+"United Kingdom|Greater London",
+"United Kingdom|Wales",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07007559 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06867484",
+"kind": "trial",
+"title": "Breast Re-irradiation After Second Ipsilateral Lumpectomy",
+"url": "https://clinicaltrials.gov/study/NCT06867484",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "40 Years",
+"maxAge": "",
+"meta": "NCT06867484 · Study recruiting · Age range: 40 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06726148",
+"kind": "trial",
+"title": "Study of ECI830 Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer and in Patients With Other Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06726148",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"Australia|Victoria",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|Jiangsu",
+"China|Shanxi",
+"Czechia|",
+"Denmark|",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Germany|",
+"Israel|",
+"Italy|MI",
+"Italy|MO",
+"Japan|Tokyo",
+"Singapore|",
+"South Korea|Seoul",
+"Spain|",
+"Taiwan|",
+"United Kingdom|Oxford"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT06726148 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06617455",
+"kind": "trial",
+"title": "Fezolinetant for the Improvement of Vasomotor Symptoms in Breast Cancer Patients Taking Endocrine Therapy, VENT Trial",
+"url": "https://clinicaltrials.gov/study/NCT06617455",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|Michigan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06617455 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06380751",
+"kind": "trial",
+"title": "Saruparib (AZD5305) Plus Camizestrant or Plus Endocrine Therapy, Compared With CDK4/6 Inhibitor Plus Endocrine Therapy or Plus Camizestrant in HR-Positive, HER2-Negative (IHC 0, 1+, 2+/ ISH Non-amplified), BRCA1, BRCA2, or PALB2m Advanced Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06380751",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"Argentina|",
+"Australia|",
+"Austria|",
+"Brazil|",
+"Bulgaria|",
+"Chile|",
+"China|",
+"Czechia|",
+"France|",
+"Germany|",
+"Hong Kong|",
+"Hungary|",
+"India|",
+"Israel|",
+"Italy|",
+"Japan|",
+"Malaysia|",
+"Poland|",
+"Portugal|",
+"Puerto Rico|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"Thailand|",
+"Turkey (Türkiye)|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06380751 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06121453",
+"kind": "trial",
+"title": "Adherence Intervention in Patients With Metastatic Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06121453",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT06121453 · Study recruiting · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06058377",
+"kind": "trial",
+"title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06058377",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06058377 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05768932",
+"kind": "trial",
+"title": "BAL0891 in Patients With Advanced Solid Tumors or Relapsed or Refractory Acute Myeloid Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT05768932",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Michigan",
+"United States|New York",
+"United States|Texas",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05768932 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:TNBC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05704829",
+"kind": "trial",
+"title": "NeoAdjuvant Therapy With Trastuzumab-deruxtecan Versus Chemotherapy+Trastuzumab+Pertuzumab in HER2+ Early Breast Cancer",
+"url": "https://clinicaltrials.gov/study/NCT05704829",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Germany|Baden-Wurttemberg",
+"Germany|Bavaria",
+"Germany|Free and Hanseatic City of Hamburg",
+"Germany|Hesse",
+"Germany|Lower Saxony",
+"Germany|North Rhine-Westphalia",
+"Germany|Rhineland-Palatinate",
+"Germany|Saxony",
+"Germany|State of Berlin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05704829 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05564377",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
+"url": "https://clinicaltrials.gov/study/NCT05564377",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|Florida",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT05564377 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:breast cancer",
+"condition:breast carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04616248",
+"kind": "trial",
+"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04616248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"condition:breast carcinoma",
+"condition:breast cancer",
+"condition:breast carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03762733",
+"kind": "trial",
+"title": "Tissue Acquisition and Genomics Analysis of Breast Cancer and Other Gynecologic Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT03762733",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"title:breast cancer",
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01174121",
+"kind": "trial",
+"title": "Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01174121",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast carcinoma",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00451022",
+"kind": "trial",
+"title": "Follow-Up Study of Subjects Previously Enrolled in Poxviral Vector Gene Transfer Studies",
+"url": "https://clinicaltrials.gov/study/NCT00451022",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00034216",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer",
+"url": "https://clinicaltrials.gov/study/NCT00034216",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00034216 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4872",
+"rule": "specific-mention",
+"evidence": [
+"condition:breast cancer",
+"mesh:Breast Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43209128",
 "kind": "paper",
 "title": "Advances in neratinib for the treatment of HER2‑positive breast cancer (Review).",
@@ -239,795 +1422,6 @@
 }
 },
 {
-"id": "nct:NCT08002553",
-"kind": "trial",
-"title": "Impact of Artificial Intelligence-based 3D Modelling of Breast Cancer on the Experience of Surgical Decision Making by Patients and Surgeons",
-"url": "https://clinicaltrials.gov/study/NCT08002553",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08002553 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07840599",
-"kind": "trial",
-"title": "Fit2ThriveMB: Optimization of a Physical Activity Promotion Intervention for Metastatic Breast Cancer Patients",
-"url": "https://clinicaltrials.gov/study/NCT07840599",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07840599 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07705334",
-"kind": "trial",
-"title": "A Study of SHY-ONC6, a Novel Proteasome Inhibitor, in Adults With Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07705334",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07705334 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"condition:breast cancer",
-"condition:TNBC",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07604571",
-"kind": "trial",
-"title": "Study of IEV407 as Single Agent or in Combination in Patients With Advanced HR+/HER2- Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07604571",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Connecticut",
-"United States|Kansas",
-"United States|Texas",
-"Canada|Ontario",
-"France|",
-"Germany|",
-"Italy|AN",
-"Japan|Osaka",
-"Netherlands|South Holland",
-"Singapore|",
-"South Korea|Seoul",
-"Spain|",
-"United Kingdom|Oxford"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07604571 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07560124",
-"kind": "trial",
-"title": "A Study of AK138D1 Alone or in Combination With Ivonescimab in Advanced Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07560124",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality",
-"China|Heilongjiang",
-"China|Sichuan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07560124 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07524855",
-"kind": "trial",
-"title": "A Study of JNJ-101684362 (HLD-0117) in Patients With Metastatic Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07524855",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Massachusetts",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"Australia|",
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07524855 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07517224",
-"kind": "trial",
-"title": "Assessing the Effect of an Aerobic Exercise Program on Vascular Function in Women With Non-Metastatic Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07517224",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT07517224 · Study recruiting · Age range: 18 Years to 70 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07391774",
-"kind": "trial",
-"title": "Testing Whether Hormone Therapy With Ribociclib is as Effective as Chemotherapy Followed by Hormone Therapy With Ribociclib for the Treatment of High Anatomic Stage Breast Cancer With Low Recurrence Risk, The RxFINE-Low Trial",
-"url": "https://clinicaltrials.gov/study/NCT07391774",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07391774 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07367178",
-"kind": "trial",
-"title": "Study of Sacituzumab Govitecan With Atropine to Improve Tolerability in Advanced TNBC and HR+/HER2- Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07367178",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Portugal|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07367178 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"title:TNBC",
-"condition:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07229313",
-"kind": "trial",
-"title": "A Study of KIVU-107 in Participants With Locally Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07229313",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Nebraska",
-"United States|New York",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07054190",
-"kind": "trial",
-"title": "A Study to Test Inavolisib Treatments in Participants With Early-Stage, PIK3CA-Mutated Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07054190",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|West Virginia",
-"Argentina|",
-"Brazil|Goiás",
-"Brazil|Pernambuco",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"Canada|British Columbia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Germany|",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07054190 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06908928",
-"kind": "trial",
-"title": "A Dose Randomization Study of Bulumtatug Fuvedotin in TNBC Patients Previously Treated With ADCs",
-"url": "https://clinicaltrials.gov/study/NCT06908928",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Illinois",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06908928 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:TNBC",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06590857",
-"kind": "trial",
-"title": "Trial of 225Ac-DOTATATE (RYZ101) in Subjects With ER+, HER2-negative Unresectable or Metastatic Breast Cancer Expressing SSTRs.",
-"url": "https://clinicaltrials.gov/study/NCT06590857",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Indiana",
-"United States|Minnesota",
-"United States|Nebraska",
-"United States|New York",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Canada|British Columbia"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT06590857 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06265558",
-"kind": "trial",
-"title": "Prevention of Postoperative Complications by Negative Pressure Therapy After Complex Breast Cancer Surgery",
-"url": "https://clinicaltrials.gov/study/NCT06265558",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|GARD",
-"France|Hérault",
-"France|Maine et Loire"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06265558 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06176261",
-"kind": "trial",
-"title": "DATO-BASE: DATOpotamab-deruxtecan for Breast Cancer Brain metAstaSEs",
-"url": "https://clinicaltrials.gov/study/NCT06176261",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Massachusetts",
-"United States|North Carolina",
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06176261 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"condition:breast carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06058377",
-"kind": "trial",
-"title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06058377",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06058377 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"condition:breast carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05930483",
-"kind": "trial",
-"title": "Remotely Delivered, Community-Aligned Weight Loss Interventions Among Breast Cancer Survivors, ¡Vida! Trial",
-"url": "https://clinicaltrials.gov/study/NCT05930483",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05930483 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05927779",
-"kind": "trial",
-"title": "Study of TFX06 in Women With Advanced Breast Cancer.",
-"url": "https://clinicaltrials.gov/study/NCT05927779",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Anhui",
-"China|Hebei",
-"China|Henan",
-"China|Shandong",
-"China|Tianjin Municipality",
-"China|Zhejiang"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05927779 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05646862",
-"kind": "trial",
-"title": "A Study Evaluating the Efficacy and Safety of Inavolisib Plus Fulvestrant Compared With Alpelisib Plus Fulvestrant in Participants With HR-Positive, HER2-Negative, PIK3CA Mutated, Locally Advanced or Metastatic Breast Cancer Post CDK4/6i and Endocrine Combination Therapy",
-"url": "https://clinicaltrials.gov/study/NCT05646862",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia",
-"United States|Massachusetts",
-"Brazil|Paraná",
-"Brazil|São Paulo",
-"New Zealand|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05646862 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04469296",
-"kind": "trial",
-"title": "Diet Modification in pAtients With Luminal Early Breast Cancer Candidate for Primary Surgery",
-"url": "https://clinicaltrials.gov/study/NCT04469296",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|Herault"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT04469296 · Study recruiting · Age range: 18 Years to 80 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03417544",
-"kind": "trial",
-"title": "Atezolizumab + Pertuzumab + Trastuzumab In CNS Mets In BC",
-"url": "https://clinicaltrials.gov/study/NCT03417544",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Illinois",
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03417544 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"condition:breast cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43206352",
 "kind": "paper",
 "title": "Hyperthermia therapy of the intact breast in breast cancer treatment: a scoping review of clinical experience, technology development, quality assurance, and future directions.",
@@ -1071,71 +1465,6 @@
 "evidence": [
 "title:breast cancer",
 "keyword:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07424547",
-"kind": "trial",
-"title": "Phase I Study of SYS6043 in Patients With Advanced/Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07424547",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Michigan",
-"United States|Nevada",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07424547 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"condition:breast cancer",
-"mesh:Breast Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04543799",
-"kind": "trial",
-"title": "Evaluation of Sleep Quality in Prostate Cancer Patients Undergoing Treatment With Hormonal Therapeutic Approaches and in Patients With Full-resected Early Breast Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04543799",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Switzerland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04543799 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4872",
-"rule": "specific-mention",
-"evidence": [
-"title:breast cancer",
-"condition:breast cancer",
 "mesh:Breast Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1323,7 +1652,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:breast cancer",
-"keyword:breast cancer"
+"keyword:breast cancer",
+"mesh:Breast Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

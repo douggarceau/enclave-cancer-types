@@ -1,8 +1,67 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07990177",
+"kind": "trial",
+"title": "Predictors of Hypocalcemia After Thyroidectomy and a Novel Predictive Score",
+"url": "https://clinicaltrials.gov/study/NCT07990177",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Egypt|Minya Governorate"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07990177 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01660984",
+"kind": "trial",
+"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01660984",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Months",
+"maxAge": "",
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43214652",
 "kind": "paper",
@@ -415,7 +474,8 @@
 "ncit": "C4815",
 "rule": "specific-mention",
 "evidence": [
-"title:thyroid cancer"
+"title:thyroid cancer",
+"mesh:Thyroid Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -569,35 +629,6 @@
 "title:thyroid carcinoma",
 "condition:thyroid cancer",
 "condition:thyroid cancer",
-"condition:thyroid cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01837745",
-"kind": "trial",
-"title": "Differentiated Thyroid Cancer: is There a Need for Radioiodine Ablation in Low Risk Patients?",
-"url": "https://clinicaltrials.gov/study/NCT01837745",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"France|Val de Marne"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01837745 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4815",
-"rule": "specific-mention",
-"evidence": [
-"title:thyroid cancer",
 "condition:thyroid cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1228,34 +1259,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06356272",
-"kind": "trial",
-"title": "Oropharynx (OPX) Biomarker Trial",
-"url": "https://clinicaltrials.gov/study/NCT06356272",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06356272 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4815",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Thyroid Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

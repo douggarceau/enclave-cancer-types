@@ -1,6 +1,6 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -29,6 +29,7 @@
 "x": {
 "pt": [],
 "pmc": "PMC13888601",
+"emb": "2028-02-01",
 "ev": {
 "g": "Laboratory or animal study",
 "l": [
@@ -42,6 +43,124 @@
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07823322",
+"kind": "trial",
+"title": "A Study to Evaluate INCA33890 in the Treatment of Circulating Tumor DNA-Positive Stage II/III Microsatellite Stable Colorectal Cancer After Curative Resection and Chemotherapy",
+"url": "https://clinicaltrials.gov/study/NCT07823322",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Texas",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07823322 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07060443",
+"kind": "trial",
+"title": "Fluorescence Lymph Node Mapping for Colon Cancer Surgery",
+"url": "https://clinicaltrials.gov/study/NCT07060443",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"South Korea|Daegu",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "19 Years",
+"maxAge": "85 Years",
+"meta": "NCT07060443 · Study recruiting · Age range: 19 Years to 85 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00451022",
+"kind": "trial",
+"title": "Follow-Up Study of Subjects Previously Enrolled in Poxviral Vector Gene Transfer Studies",
+"url": "https://clinicaltrials.gov/study/NCT00451022",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00034216",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer",
+"url": "https://clinicaltrials.gov/study/NCT00034216",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00034216 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -425,66 +544,6 @@
 }
 },
 {
-"id": "nct:NCT08000018",
-"kind": "trial",
-"title": "Acupuncture for Enhanced Recovery After FOLFOX Chemotherapy Among Patients With Stage II or III Colon Cancer, ERAC-A Trial",
-"url": "https://clinicaltrials.gov/study/NCT08000018",
-"date": "2026-12-17",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08000018 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"title:colon cancer",
-"condition:colon adenocarcinoma",
-"condition:colon cancer",
-"condition:colon cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07999511",
-"kind": "trial",
-"title": "Sintilimab Plus Ipilimumab N01 With Chemotherapy After Short-Course Radiotherapy for Microsatellite-Stable Locally Advanced Rectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07999511",
-"date": "2026-12-17",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"China|Jiangsu"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07999511 · Not yet recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"condition:colon cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06490536",
 "kind": "trial",
 "title": "The Sagittarius Trial",
@@ -522,36 +581,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:colon cancer",
-"condition:colon cancer",
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02448173",
-"kind": "trial",
-"title": "A Multicenter Study of Active Specific Immunotherapy With OncoVax® in Patients With Stage II Colon Cancer",
-"url": "https://clinicaltrials.gov/study/NCT02448173",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02448173 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"title:colon cancer",
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
 ],
@@ -676,35 +705,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:colon cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00451022",
-"kind": "trial",
-"title": "Follow-Up Study of Subjects Previously Enrolled in Poxviral Vector Gene Transfer Studies",
-"url": "https://clinicaltrials.gov/study/NCT00451022",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"condition:colon cancer",
-"mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1060,34 +1060,6 @@
 }
 },
 {
-"id": "nct:NCT07230639",
-"kind": "trial",
-"title": "Node-Sparing Hypofractionated Radiotherapy Plus Chemotherapy and PD-1 Inhibitor in pMMR/MSS High-Risk Locally Advanced Colon Cancer: A Prospective, Randomized, Phase II Trial",
-"url": "https://clinicaltrials.gov/study/NCT07230639",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07230639 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"title:colon cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07222800",
 "kind": "trial",
 "title": "Symbiotic-GI-03: A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Adult Participants With Metastatic Colorectal Cancer",
@@ -1281,85 +1253,6 @@
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07897721",
-"kind": "trial",
-"title": "A Study to Learn About the Study Medicine Called PF-08165784 in People With PIK3CA-Mutated Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07897721",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|Michigan",
-"United States|New York",
-"United States|Texas",
-"United States|Utah",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07897721 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07127874",
-"kind": "trial",
-"title": "A Study of PHN-012 in Patients With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07127874",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"South Korea|Gangnam-gu",
-"South Korea|Gyeonggi-do",
-"South Korea|Jongno-gu",
-"South Korea|Seodaemun-gu",
-"South Korea|Seoucho-gu",
-"South Korea|Songpa-gu",
-"Spain|Community of Catalonia",
-"Spain|Madrid",
-"Spain|Valencia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07127874 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"condition:colon cancer",
 "mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

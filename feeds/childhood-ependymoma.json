@@ -1,8 +1,72 @@
 {
 "name": "Childhood Ependymoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04732065",
+"kind": "trial",
+"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04732065",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Georgia",
+"United States|Michigan",
+"United States|Pennsylvania",
+"Netherlands|",
+"Switzerland|Canton of Zurich"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "21 Years",
+"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"condition:ependymoma",
+"mesh:Ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01445288",
+"kind": "trial",
+"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT01445288",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "21 Years",
+"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"condition:ependymoma",
+"mesh:Ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT08002969",
 "kind": "trial",
@@ -233,35 +297,6 @@
 "condition:ependymoma",
 "condition:childhood ependymoma",
 "condition:ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT01445288",
-"kind": "trial",
-"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01445288",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Month",
-"maxAge": "21 Years",
-"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"condition:ependymoma",
-"mesh:Ependymoma"
 ],
 "age": "registry age group:CHILD"
 }
@@ -1064,41 +1099,6 @@
 "condition:ependymoma",
 "condition:ependymoma",
 "condition:ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT04732065",
-"kind": "trial",
-"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04732065",
-"date": "2026-06-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Michigan",
-"United States|Pennsylvania",
-"Netherlands|",
-"Switzerland|Canton of Zurich"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "21 Years",
-"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"condition:ependymoma",
-"mesh:Ependymoma"
 ],
 "age": "registry age group:CHILD"
 }

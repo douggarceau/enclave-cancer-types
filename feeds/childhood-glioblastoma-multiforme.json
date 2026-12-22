@@ -1,8 +1,43 @@
 {
 "name": "Childhood Glioblastoma Multiforme",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04732065",
+"kind": "trial",
+"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04732065",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Georgia",
+"United States|Michigan",
+"United States|Pennsylvania",
+"Netherlands|",
+"Switzerland|Canton of Zurich"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "21 Years",
+"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C5136",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioblastoma",
+"mesh:Glioblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT04094610",
 "kind": "trial",
@@ -343,75 +378,6 @@
 }
 },
 {
-"id": "nct:NCT03975829",
-"kind": "trial",
-"title": "Pediatric Long-Term Follow-up and Rollover Study",
-"url": "https://clinicaltrials.gov/study/NCT03975829",
-"date": "2026-11-20",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|New York",
-"United States|Ohio",
-"United States|Tennessee",
-"United States|Texas",
-"Argentina|Buenos Aires",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Belgium|",
-"Brazil|São Paulo",
-"Canada|British Columbia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Czechia|",
-"Denmark|",
-"Finland|Finland",
-"France|Brittany Region",
-"France|",
-"Germany|North Rhine-Westphalia",
-"Germany|",
-"Israel|",
-"Italy|FI",
-"Italy|GE",
-"Italy|MI",
-"Italy|RM",
-"Italy|TO",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Netherlands|Utrecht",
-"Russia|",
-"Spain|",
-"Sweden|",
-"United Kingdom|Surrey",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "99 Years",
-"meta": "NCT03975829 · Active, not recruiting · Age range: 1 Year to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C5136",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioblastoma",
-"mesh:Glioblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT03911388",
 "kind": "trial",
 "title": "HSV G207 in Children With Recurrent or Refractory Cerebellar Brain Tumors",
@@ -744,41 +710,6 @@
 "evidence": [
 "condition:glioblastoma",
 "condition:glioblastoma multiforme",
-"mesh:Glioblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT04732065",
-"kind": "trial",
-"title": "ONC206 for Treatment of Newly Diagnosed, Recurrent Diffuse Midline Gliomas, and Other Recurrent Malignant CNS Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04732065",
-"date": "2026-06-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Michigan",
-"United States|Pennsylvania",
-"Netherlands|",
-"Switzerland|Canton of Zurich"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "21 Years",
-"meta": "NCT04732065 · Study recruiting · Age range: 2 Years to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C5136",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioblastoma",
 "mesh:Glioblastoma"
 ],
 "age": "registry age group:CHILD"

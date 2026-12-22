@@ -1,6 +1,6 @@
 {
 "name": "Childhood Chronic Myeloid Leukemia (CML)",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -527,6 +527,88 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03817398",
+"kind": "trial",
+"title": "Stopping Tyrosine Kinase Inhibitors in Affecting Treatment-Free Remission in Patients With Chronic Phase Chronic Myeloid Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT03817398",
+"date": "2026-11-23",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Australia|New South Wales",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Canada|Alberta",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "25 Years",
+"meta": "NCT03817398 · Active, not recruiting · Age range: up to 25 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7320",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic myeloid leukemia",
+"condition:chronic myeloid leukemia"
 ],
 "age": "registry age group:CHILD"
 }

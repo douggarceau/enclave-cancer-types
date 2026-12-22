@@ -1,52 +1,38 @@
 {
 "name": "Childhood Hodgkin Lymphoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "pmid:43191360",
-"kind": "paper",
-"title": "Age-Specific Risk of Hodgkin Lymphoma Following Childhood Adenotonsillar Surgery: A Nationwide Cohort Study.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43191360/",
-"date": "2026-12-15",
-"pediatricQuery": true,
-"meta": "International journal of cancer · 2026 Dec 15",
-"c": {
-"au": [
-"Ha E",
-"Kim JH",
-"Shin J",
-"Lee NH",
-"Lee WS",
-"Rhie S"
+"id": "nct:NCT07572123",
+"kind": "trial",
+"title": "Evaluating the Addition of Maintenance Immunotherapy Compared to the Usual Treatment of Chemotherapy and Autologous Stem Cell Transplant Alone for High-risk Patients With Relapsed or Refractory Hodgkin Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07572123",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Pennsylvania"
 ],
-"more": true,
-"j": "Int J Cancer",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.1002/ijc.70862",
-"pmid": "43191360"
-},
-"x": {
-"pt": [],
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "5 Years",
+"maxAge": "75 Years",
+"meta": "NCT07572123 · Study recruiting · Age range: 5 Years to 75 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C7714",
 "rule": "specific-mention",
 "evidence": [
 "title:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
 "title:verified diagnosis pattern"
 ],
-"age": "title:childhood"
+"age": "registry age group:CHILD"
 }
 },
 {
@@ -54,7 +40,7 @@
 "kind": "trial",
 "title": "A Study to Compare Standard Therapy to Treat Hodgkin Lymphoma to the Use of Two Drugs, Brentuximab Vedotin and Nivolumab",
 "url": "https://clinicaltrials.gov/study/NCT05675410",
-"date": "2026-12-15",
+"date": "2026-12-21",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -134,6 +120,52 @@
 "title:verified diagnosis pattern"
 ],
 "age": "registry age group:CHILD"
+}
+},
+{
+"id": "pmid:43191360",
+"kind": "paper",
+"title": "Age-Specific Risk of Hodgkin Lymphoma Following Childhood Adenotonsillar Surgery: A Nationwide Cohort Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43191360/",
+"date": "2026-12-15",
+"pediatricQuery": true,
+"meta": "International journal of cancer · 2026 Dec 15",
+"c": {
+"au": [
+"Ha E",
+"Kim JH",
+"Shin J",
+"Lee NH",
+"Lee WS",
+"Rhie S"
+],
+"more": true,
+"j": "Int J Cancer",
+"y": "2026 Dec 15",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/ijc.70862",
+"pmid": "43191360"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "title:childhood"
 }
 },
 {
@@ -775,36 +807,6 @@
 }
 },
 {
-"id": "nct:NCT07572123",
-"kind": "trial",
-"title": "Evaluating the Addition of Maintenance Immunotherapy Compared to the Usual Treatment of Chemotherapy and Autologous Stem Cell Transplant Alone for High-risk Patients With Relapsed or Refractory Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT07572123",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "5 Years",
-"maxAge": "75 Years",
-"meta": "NCT07572123 · Not yet recruiting · Age range: 5 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7714",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"title:verified diagnosis pattern"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT01896999",
 "kind": "trial",
 "title": "Brentuximab Vedotin and Nivolumab With or Without Ipilimumab in Treating Patients With Relapsed or Refractory Hodgkin Lymphoma",
@@ -1130,9 +1132,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -1143,9 +1145,10 @@
 "evidence": [
 "title:hodgkin lymphoma",
 "keyword:hodgkin lymphoma",
+"mesh:Hodgkin Disease",
 "title:verified diagnosis pattern"
 ],
-"age": "title:pediatric"
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1810,38 +1813,6 @@
 "title:pediatric hodgkin lymphoma",
 "condition:pediatric hodgkin disease",
 "title:verified diagnosis pattern"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05595447",
-"kind": "trial",
-"title": "Treatment Strategy for Relapsed/Refractory Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT05595447",
-"date": "2025-03-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Mexico|Guanajuato"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "90 Years",
-"meta": "NCT05595447 · Study recruiting · Age range: 15 Years to 90 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7714",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin disease"
 ],
 "age": "registry age group:CHILD"
 }

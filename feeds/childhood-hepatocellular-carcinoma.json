@@ -1,8 +1,37 @@
 {
 "name": "Childhood Hepatocellular Carcinoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05781568",
+"kind": "trial",
+"title": "Use of Blood Biomarkers for the Early Diagnosis of Hepatocellular Carcinoma (HCC)",
+"url": "https://clinicaltrials.gov/study/NCT05781568",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Italy|Bari"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT05781568 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43217457",
 "kind": "paper",
@@ -38,53 +67,6 @@
 "g": "Narrative review",
 "l": [
 "Summarizes other work; not a systematic search."
-]
-}
-},
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"keyword:hepatocellular carcinoma"
-],
-"age": "abstract:child"
-}
-},
-{
-"id": "pmid:43213831",
-"kind": "paper",
-"title": "Hepatitis B virus reactivation and hepatic toxicity following intensity-modulated radiotherapy combined with immune checkpoint inhibitor-based systemic therapy in patients with hepatitis B virus-related hepatocellular carcinoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43213831/",
-"date": "2026-12-19",
-"pediatricQuery": true,
-"meta": "Frontiers in cellular and infection microbiology · 2026",
-"c": {
-"au": [
-"Chen L",
-"Zhu M",
-"Chen S",
-"Wu Q",
-"Li L",
-"Wei C"
-],
-"more": true,
-"j": "Front Cell Infect Microbiol",
-"y": "2026",
-"v": "16",
-"i": "",
-"p": "1960456",
-"doi": "10.3389/fcimb.2026.1960456",
-"pmid": "43213831"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13881596",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
 ]
 }
 },
@@ -872,75 +854,6 @@
 }
 },
 {
-"id": "nct:NCT02867592",
-"kind": "trial",
-"title": "Cabozantinib-S-Malate in Treating Younger Patients With Recurrent, Refractory, or Newly Diagnosed Sarcomas, Wilms Tumor, or Other Rare Tumors",
-"url": "https://clinicaltrials.gov/study/NCT02867592",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "30 Years",
-"meta": "NCT02867592 · Active, not recruiting · Age range: 2 Years to 30 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
-"condition:hepatocellular carcinoma",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT07197554",
 "kind": "trial",
 "title": "A Phase 1/1B Study of ST-01156, a Small Molecule RBM39 Degrader, in Patients With Advanced Solid Malignancies",
@@ -1366,35 +1279,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05468359",
-"kind": "trial",
-"title": "Safety and Efficacy of Cyclophosphamide, Sorafenib, Bevacizumab, and Atezolizumab in Pediatric Solid Tumor Patients",
-"url": "https://clinicaltrials.gov/study/NCT05468359",
-"date": "2026-05-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT05468359 · Study recruiting · Age range: up to 30 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
 "condition:hepatocellular carcinoma",
 "mesh:Carcinoma, Hepatocellular"
 ],

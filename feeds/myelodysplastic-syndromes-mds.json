@@ -1,14 +1,14 @@
 {
 "name": "Myelodysplastic Syndromes (MDS)",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT08003463",
+"id": "nct:NCT08006128",
 "kind": "trial",
-"title": "A Prospective, Open-label, Randomized Controlled Clinical Study Comparing Decitabine Maintenance Therapy Versus Best Supportive Care Following Allogeneic Hematopoietic Stem Cell Transplantation for MDS",
-"url": "https://clinicaltrials.gov/study/NCT08003463",
-"date": "2026-12-18",
+"title": "A Dose Finding Study of FVY281 in Adults With Relapsed/Refractory Acute Myeloid Leukemia or Measurable Residual Disease Positive Acute Myeloid Leukemia, or Higher-risk Myelodysplatic Syndromes",
+"url": "https://clinicaltrials.gov/study/NCT08006128",
+"date": "2026-12-21",
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [],
@@ -17,8 +17,190 @@
 "OLDER_ADULT"
 ],
 "minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT08003463 · Not yet recruiting · Age range: 18 Years to 70 Years",
+"maxAge": "",
+"meta": "NCT08006128 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplastic syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05564390",
+"kind": "trial",
+"title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT05564390",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplasia",
+"condition:myelodysplastic syndrome",
+"mesh:Myelodysplastic Syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05554406",
+"kind": "trial",
+"title": "Testing New Therapies for Patients With Acute Myeloid Leukemia Who Are Newly Diagnosed and Have Not Yet Started Treatment (A MyeloMATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT05554406",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "59 Years",
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"condition:myelodysplasia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05184842",
+"kind": "trial",
+"title": "Metabolically Optimized, Non-cytotoxic Low Dose Weekly Decitabine/Venetoclax in MDS and AML",
+"url": "https://clinicaltrials.gov/study/NCT05184842",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05184842 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3247",
@@ -27,6 +209,40 @@
 "title:MDS",
 "condition:myelodysplastic syndromes",
 "mesh:Myelodysplastic Syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04628026",
+"kind": "trial",
+"title": "Phase III Study of Induction and Consolidation Chemotherapy With Venetoclax in Patients With Newly Diagnosed AML or MDS-EB-2",
+"url": "https://clinicaltrials.gov/study/NCT04628026",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Austria|",
+"Belgium|",
+"Estonia|",
+"Finland|",
+"Germany|",
+"Netherlands|",
+"Norway|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT04628026 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:MDS"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -193,218 +409,6 @@
 "evidence": [
 "condition:myelodysplastic syndromes",
 "mesh:Myelodysplastic Syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06492707",
-"kind": "trial",
-"title": "DR-18 to Prevent or Treat Acute Myeloid Leukemia or Myelodysplastic Syndrome Relapse After Hematopoietic Cell Transplantation, the DR. DREAM Trial",
-"url": "https://clinicaltrials.gov/study/NCT06492707",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06492707 · Suspended · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"title:myelodysplastic syndrome",
-"condition:myelodysplastic syndrome",
-"condition:myelodysplastic syndrome",
-"mesh:Myelodysplastic Syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05656248",
-"kind": "trial",
-"title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT05656248",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "21 Years",
-"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Myelodysplastic Syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05564390",
-"kind": "trial",
-"title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
-"url": "https://clinicaltrials.gov/study/NCT05564390",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"condition:myelodysplasia",
-"condition:myelodysplastic syndrome",
-"mesh:Myelodysplastic Syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05554406",
-"kind": "trial",
-"title": "Testing New Therapies for Patients With Acute Myeloid Leukemia Who Are Newly Diagnosed and Have Not Yet Started Treatment (A MyeloMATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT05554406",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "59 Years",
-"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"condition:myelodysplasia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -832,36 +836,6 @@
 }
 },
 {
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"condition:myelodysplasia",
-"mesh:Myelodysplastic Syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT01174108",
 "kind": "trial",
 "title": "Allogeneic Hematopoietic Stem Cell Transplantation for Severe Aplastic Anemia and Other Bone Marrow Failure Syndromes Using G-CSF Mobilized CD34+ Selected Hematopoietic Precursor Cells Co-Infused With a Reduced Dose of Non-Mobilized Donor T-cells",
@@ -1142,13 +1116,13 @@
 "pt": [
 "Review"
 ],
+"pmc": "PMC13892918",
 "ev": {
 "g": "Narrative review",
 "l": [
 "Summarizes other work; not a systematic search."
 ]
-},
-"oa": "https://doi.org/10.3892/ijmm.2026.6080"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -1156,65 +1130,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:myelodysplastic syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04239157",
-"kind": "trial",
-"title": "A Phase II, Open-Label, Study of Subcutaneous Canakinumab, an Anti-IL-1β Human Monoclonal Antibody, for Patients With Low or Int-1 Risk IPSS/IPSS-R Myelodysplastic Syndromes and Chronic Myelomonocytic Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT04239157",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04239157 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"title:myelodysplastic syndromes",
-"condition:myelodysplastic syndrome",
-"condition:myelodysplastic syndrome",
-"condition:myelodysplastic syndrome"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04115241",
-"kind": "trial",
-"title": "Activity Levels in Bone Marrow Transplant Patients",
-"url": "https://clinicaltrials.gov/study/NCT04115241",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Iowa"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT04115241 · Study recruiting · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3247",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Myelodysplastic Syndromes"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

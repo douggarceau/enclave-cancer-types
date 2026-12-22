@@ -1,8 +1,68 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07957820",
+"kind": "trial",
+"title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07957820",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Michigan",
+"United States|New York",
+"United States|Tennessee"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07957820 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04616248",
+"kind": "trial",
+"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04616248",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43211806",
 "kind": "paper",
@@ -864,37 +924,6 @@
 }
 },
 {
-"id": "nct:NCT07472322",
-"kind": "trial",
-"title": "ASTX727 & Retifanlimab-dlwr for Advanced Merkel Cell After Progression on Anti-PD-(L)1",
-"url": "https://clinicaltrials.gov/study/NCT07472322",
-"date": "2026-11-30",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07472322 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"title:merkel cell",
-"condition:merkel cell carcinoma",
-"condition:merkel cell carcinoma",
-"condition:merkel cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06223659",
 "kind": "trial",
 "title": "EMLA Topical Cream for Treatment of Pain in Patients Receiving Intra-Dermal Technetium 99 Injections for Lymphoscintigraphy for Skin Cancers",
@@ -1088,35 +1117,6 @@
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07957820",
-"kind": "trial",
-"title": "A Study of ZW209 in Participants With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07957820",
-"date": "2026-11-24",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United States|Michigan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07957820 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

@@ -1,8 +1,198 @@
 {
 "name": "Childhood Medulloblastoma",
-"updated": "2026-12-21T11:13Z",
+"updated": "2026-12-22T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43223704",
+"kind": "paper",
+"title": "Reassessing Molecular Group Dissemination Patterns and Survival in Pediatric Medulloblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43223704/",
+"date": "2026-12-21",
+"pediatricQuery": true,
+"meta": "AJNR. American journal of neuroradiology · 2026 Dec 21",
+"c": {
+"au": [
+"Serpa AS",
+"Albisinni F",
+"Rodríguez AF",
+"Sidpra J",
+"Ganguly U",
+"Maiza JP"
+],
+"more": true,
+"j": "AJNR Am J Neuroradiol",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.3174/ajnr.A9761",
+"pmid": "43223704"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric medulloblastoma"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "pmid:43222921",
+"kind": "paper",
+"title": "Investigating circRNAs in medulloblastoma and its subtypes using a systems biology approach.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43222921/",
+"date": "2026-12-21",
+"pediatricQuery": true,
+"meta": "Computational biology and chemistry · 2026 Dec 15",
+"c": {
+"au": [
+"Rafiee J",
+"Bazyari MJ",
+"Ahmadi SM",
+"Saadat Z",
+"Aghaee-Bakhtiari SH"
+],
+"more": false,
+"j": "Comput Biol Chem",
+"y": "2026 Dec 15",
+"v": "127",
+"i": "",
+"p": "109653",
+"doi": "10.1016/j.compbiolchem.2026.109653",
+"pmid": "43222921"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"keyword:medulloblastoma"
+],
+"age": "abstract:pediatric"
+}
+},
+{
+"id": "nct:NCT05382338",
+"kind": "trial",
+"title": "A Study of Treatment for Medulloblastoma Using Sodium Thiosulfate to Reduce Hearing Loss",
+"url": "https://clinicaltrials.gov/study/NCT05382338",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Quebec"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "21 Years",
+"meta": "NCT05382338 · Active, not recruiting · Age range: 4 Years to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"condition:childhood medulloblastoma",
+"mesh:Medulloblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01445288",
+"kind": "trial",
+"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
+"url": "https://clinicaltrials.gov/study/NCT01445288",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "21 Years",
+"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43217070",
 "kind": "paper",
@@ -330,78 +520,6 @@
 }
 },
 {
-"id": "nct:NCT05382338",
-"kind": "trial",
-"title": "A Study of Treatment for Medulloblastoma Using Sodium Thiosulfate to Reduce Hearing Loss",
-"url": "https://clinicaltrials.gov/study/NCT05382338",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Quebec",
-"Canada|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "21 Years",
-"meta": "NCT05382338 · Suspended · Age range: 4 Years to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"title:medulloblastoma",
-"condition:childhood medulloblastoma",
-"mesh:Medulloblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "pmid:43181568",
 "kind": "paper",
 "title": "Longitudinal lymphocyte kinetics and exploratory prognostic value of pre-boost lymphopenia in patients with medulloblastoma treated with helical tomotherapy-based craniospinal irradiation.",
@@ -665,35 +783,6 @@
 "keyword:medulloblastoma"
 ],
 "age": "title:teenage"
-}
-},
-{
-"id": "nct:NCT01445288",
-"kind": "trial",
-"title": "Exploratory Study of Effects of Radiation Therapy in Pediatric Patients With Central Nervous System Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01445288",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Month",
-"maxAge": "21 Years",
-"meta": "NCT01445288 · Completed · Age range: 1 Month to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"condition:medulloblastoma",
-"mesh:Medulloblastoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
