@@ -1,8 +1,306 @@
 {
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
 "items": [
+{
+"dx": "pancreatic-cancer",
+"id": "pmid:43228522",
+"title": "Diagnosis of pancreatic tuberculosis: A case series of seven patients from a high-burden setting with high diagnostic yield and avoidance of unnecessary surgery.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:pancreatic cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "kidney-cancer",
+"id": "pmid:43228323",
+"title": "Nucleolar Organizing Region Dosage Contributes to Nucleolar Enlargement in Aneuploid Cells and Human Cancer.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:renal cell carcinoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "multiple-myeloma",
+"id": "pmid:43227949",
+"title": "Whole-body MRI for cancer screening in asymptomatic adults.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:multiple myeloma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "mouth-oral-cavity-cancer",
+"id": "pmid:43227719",
+"title": "From finite element analysis to surrogate-based plate stress prediction in patient-specific mandibular reconstruction.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:oral cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "melanoma",
+"id": "pmid:43226918",
+"title": "A Method to Analyze Immune Cell Infiltration in the Tumor Microenvironment after Treatment with an Armed Oncolytic Virus.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:melanoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-acute-lymphoblastic-leukemia-all",
+"id": "pmid:43226489",
+"title": "Impact of Treatment Toxicity on Quality of Life: Perspectives of Pediatric and Adolescent Leukemia Patients.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:acute lymphoblastic leukemia (all)"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "skin-cancer",
+"id": "pmid:43226450",
+"title": "Breast Cancer in Users of GLP-1 Agonists: A Nationwide Emulated Trial.",
+"rule": "context",
+"why": "mentioned only in a negated or excluded context",
+"evidence": [
+"abstract:skin cancer (negated or excluded)"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "colon-cancer",
+"id": "pmid:43226183",
+"title": "Tumor response and predictors of favorable outcomes in gastrointestinal cancer patients receiving standard chemotherapy: A prospective real-world study.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:colon cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "colon-cancer",
+"id": "pmid:43226017",
+"title": "Photodynamic therapy induces metabolic senescence and sensitizes colorectal peritoneal metastases to FOLFOX chemotherapeutics.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:colon cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "soft-tissue-sarcoma",
+"id": "pmid:43225681",
+"title": "Dermatofibrosarcoma Protuberans of the Breast: A Rare Case Report and Literature Review.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:soft tissue sarcoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "brain-tumors",
+"id": "pmid:43225569",
+"title": "Residual tumor volume and extent of resection in multifocal glioblastoma: a single-center analysis.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:brain tumor"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "skin-cancer",
+"id": "pmid:43225473",
+"title": "Integrating Artificial Intelligence With Noninvasive Imaging for Melanoma Diagnosis: Current Evidence, Clinical Challenges, and Future Directions.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:skin cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "adrenocortical-carcinoma",
+"id": "pmid:43225416",
+"title": "Mechanisms and implications of glyceraldehyde-3-phosphate dehydrogenase upregulation in cancer: Minireview.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:adrenocortical carcinoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "skin-cancer",
+"id": "pmid:43225321",
+"title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:skin cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "non-small-cell-lung-cancer",
+"id": "pmid:43225278",
+"title": "Identification of TXNDC16 Expression Pattern in Small Cell Lung Cancer.",
+"rule": "subtype-conflict",
+"why": "title names small-cell-lung-cancer; this diagnosis appears only elsewhere",
+"evidence": [
+"abstract:non-small cell lung cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-acute-lymphoblastic-leukemia-all",
+"id": "pmid:43225264",
+"title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:acute lymphoblastic leukemia"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-germ-cell-tumors",
+"id": "pmid:43225264",
+"title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:germ cell tumors"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-medulloblastoma",
+"id": "pmid:43225264",
+"title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:medulloblastoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-neuroblastoma",
+"id": "pmid:43225264",
+"title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:neuroblastoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "childhood-rhabdomyosarcoma",
+"id": "pmid:43225264",
+"title": "MicroRNAs in Pediatric and Adolescent/Young Adult Oncology: Biological Roles and Diagnostic, Prognostic, and Therapeutic Potential.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:rhabdomyosarcoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "kaposi-sarcoma",
+"id": "pmid:43225256",
+"title": "Recurrent Pneumocystis jirovecii Pneumonia With Distinct Radiological Phenotypes in the Same Patient With HIV Infection.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:kaposi sarcoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "biliary-cancer",
+"id": "pmid:43225109",
+"title": "Risk factors and health economics assessment of surgical site infections following abdominal oncologic surgery.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:cholangiocarcinoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "melanoma",
+"id": "pmid:43225091",
+"title": "Machine learning and single-cell approaches identify an NAD metabolism-related signature for predicting immunotherapy outcomes.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:melanoma"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "hemolytic-disease-of-the-newborn",
+"id": "pmid:43224885",
+"title": "A rare case of anti-Er5 alloimmunization across multiple gestations.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:hdfn",
+"abstract:hdfn"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "pancreatic-cancer",
+"id": "pmid:43224647",
+"title": "Exocrine pancreatic insufficiency: A fresh look at an old disease.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:pancreatic cancer"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "gestational-trophoblastic-disease-gtd",
+"id": "nct:NCT07989618",
+"title": "Actinomycin D and Etoposide Combined With Sintilimab for High-Risk Gestational Trophoblastic Neoplasia",
+"rule": "registry-unresolved",
+"why": "the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+],
+"date": "2026-12-22"
+},
+{
+"dx": "t-cell-lymphoma",
+"id": "pmid:43224574",
+"title": "Epstein-Barr virus driven hematologic malignancies: from molecular pathogenesis to precision therapeutics.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:t-cell lymphoma"
+],
+"date": "2026-12-21"
+},
 {
 "dx": "anal-cancer",
 "id": "pmid:43223821",
@@ -12,29 +310,6 @@
 "evidence": [
 "abstract:anal cancer",
 "abstract:anal cancers"
-],
-"date": "2026-12-21"
-},
-{
-"dx": "ovarian-cancer",
-"id": "pmid:43223482",
-"title": "Targeting folate receptor 1 by drug-Fc conjugates to improve penetration and regress ovarian tumors.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:ovarian cancer",
-"abstract:ovarian cancer"
-],
-"date": "2026-12-21"
-},
-{
-"dx": "multiple-myeloma",
-"id": "pmid:43223101",
-"title": "Protective effects of naringin against bortezomib-induced peripheral neuropathy in rats: Associations with oxidative stress, inflammation, apoptosis, and endoplasmic reticulum stress.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:multiple myeloma"
 ],
 "date": "2026-12-21"
 },
@@ -203,17 +478,6 @@
 "date": "2026-12-21"
 },
 {
-"dx": "non-small-cell-lung-cancer",
-"id": "nct:NCT04988295",
-"title": "A Study of Amivantamab and Lazertinib in Combination With Platinum-Based Chemotherapy Compared With Platinum-Based Chemotherapy in Patients With Epidermal Growth Factor Receptor (EGFR)-Mutated Locally",
-"rule": "subtype-conflict",
-"why": "title names small-cell-lung-cancer; this diagnosis appears only elsewhere",
-"evidence": [
-"mesh:Carcinoma, Non-Small-Cell Lung"
-],
-"date": "2026-12-21"
-},
-{
 "dx": "bone-cancer-osteosarcoma",
 "id": "pmid:43217703",
 "title": "Beyond a Simple Antioxidant: The Multifaceted Role of Astaxanthin in the Protection and Regeneration of the Musculoskeletal System.",
@@ -232,17 +496,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:intrahepatic cholangiocarcinoma"
-],
-"date": "2026-12-20"
-},
-{
-"dx": "non-small-cell-lung-cancer",
-"id": "pmid:43217406",
-"title": "Feasibility and early outcomes of re-irradiation with hypofractionated stereotactic magnetic resonance guided online adaptive radiotherapy (SMART).",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:non-small cell lung cancer"
 ],
 "date": "2026-12-20"
 },
@@ -402,19 +655,6 @@
 "date": "2026-12-19"
 },
 {
-"dx": "skin-cancer",
-"id": "pmid:43213306",
-"title": "Patient-Reported Outcome Measures and Patient-Reported Experience Measures in keratinocyte cancers: A scoping review.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:skin cancer",
-"abstract:skin cancer",
-"abstract:skin cancer"
-],
-"date": "2026-12-19"
-},
-{
 "dx": "systemic-mastocytosis",
 "id": "pmid:43212712",
 "title": "Avapritinib in Core-Binding Factor Acute Myeloid Leukemia (CBF-AML) With KIT Mutations: A Phase 2 Trial.",
@@ -461,17 +701,6 @@
 "date": "2026-12-18"
 },
 {
-"dx": "bone-cancer-osteosarcoma",
-"id": "pmid:43211390",
-"title": "Gynecologic angiosarcoma involving the uterus and ovaries in a woman with a germline RB1 pathogenic variant and multiple primary sarcomas.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:osteosarcoma"
-],
-"date": "2026-12-18"
-},
-{
 "dx": "soft-tissue-sarcoma",
 "id": "pmid:43211113",
 "title": "At the forefront of innovation: therapeutic advances in Synovial sarcoma.",
@@ -490,17 +719,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:soft tissue sarcoma"
-],
-"date": "2026-12-18"
-},
-{
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43210368",
-"title": "A thirty-year bibliometric analysis of nanomaterials in radiotherapy exploring thematic shifts and emerging frontiers.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer"
 ],
 "date": "2026-12-18"
 },
@@ -583,28 +801,6 @@
 "date": "2026-12-18"
 },
 {
-"dx": "endometrial-cancer",
-"id": "pmid:43206305",
-"title": "Bariatric Surgery and Cancer Risk: An Umbrella Review With a Living Evidence Platform.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:endometrial cancer"
-],
-"date": "2026-12-17"
-},
-{
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43206266",
-"title": "Exploring the concept of superficial oral tongue carcinoma: local recurrence risk and implications for surgical management.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer"
-],
-"date": "2026-12-17"
-},
-{
 "dx": "sickle-cell-disease",
 "id": "pmid:43205899",
 "title": "Complement Imbalance Related to Hemolysis Is Associated With Sickle Cell Nephropathy.",
@@ -668,17 +864,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:colon cancer"
-],
-"date": "2026-12-17"
-},
-{
-"dx": "thyroid-cancer",
-"id": "pmid:43203500",
-"title": "Validation of Instrument for Assessing Observation or Surgery for Patients With Thyroid Lesions.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:thyroid cancer"
 ],
 "date": "2026-12-17"
 },
@@ -781,17 +966,6 @@
 "evidence": [
 "abstract:chronic myeloid leukemia",
 "abstract:CML"
-],
-"date": "2026-12-16"
-},
-{
-"dx": "thyroid-cancer",
-"id": "pmid:43199448",
-"title": "Unlocking retinal degeneration protein 3 prognostic significance and translational impact across solid malignancies.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:thyroid cancer"
 ],
 "date": "2026-12-16"
 },
@@ -1061,17 +1235,6 @@
 "date": "2026-12-15"
 },
 {
-"dx": "sickle-cell-disease",
-"id": "pmid:43192069",
-"title": "Ristoglogene autogetemcel treatment improves red blood cell health and function in patients with SCD.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:sickle cell disease"
-],
-"date": "2026-12-15"
-},
-{
 "dx": "childhood-germ-cell-tumors",
 "id": "pmid:43191479",
 "title": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1.",
@@ -1172,6 +1335,17 @@
 "date": "2026-12-15"
 },
 {
+"dx": "childhood-immune-thrombocytopenia-itp",
+"id": "pmid:43188087",
+"title": "Clinical and genetic characteristics of pediatric hereditary thrombotic thrombocytopenic purpura: a case series of two novel ADAMTS13 variants and one previously reported variant.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:immune thrombocytopenia"
+],
+"date": "2026-12-14"
+},
+{
 "dx": "childhood-chondrosarcoma",
 "id": "pmid:43188055",
 "title": "Neuroradiological spectrum of sarcoma intracranial metastases: a single center study.",
@@ -1191,17 +1365,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:leiomyosarcoma"
-],
-"date": "2026-12-14"
-},
-{
-"dx": "childhood-acute-lymphoblastic-leukemia-all",
-"id": "pmid:43188000",
-"title": "The circulating blood proteome of childhood acute leukemia.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:acute lymphoblastic leukemia"
 ],
 "date": "2026-12-14"
 },
@@ -1434,17 +1597,6 @@
 "date": "2026-12-13"
 },
 {
-"dx": "melanoma",
-"id": "pmid:43180638",
-"title": "Integrated evaluation of the CCCTC-binding factor across digestive system cancers reveals diagnostic, prognostic, and immune associations.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma"
-],
-"date": "2026-12-13"
-},
-{
 "dx": "ewing-sarcoma",
 "id": "pmid:43180030",
 "title": "CHK1-targeted therapies in bone and soft tissue sarcomas: Preclinical rationale and emerging therapeutic potential.",
@@ -1579,17 +1731,6 @@
 "date": "2026-12-11"
 },
 {
-"dx": "thalassemia",
-"id": "pmid:43171222",
-"title": "Laboratory testing in methemoglobinemia.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:thalassemia"
-],
-"date": "2026-12-11"
-},
-{
 "dx": "childhood-white-blood-cell-disorders",
 "id": "pmid:43171200",
 "title": "Treatment of neutropenia: cytokines and beyond.",
@@ -1627,28 +1768,6 @@
 "dx": "childhood-melanoma",
 "id": "pmid:43171093",
 "title": "Live Birth Rates After Oncologic Immunotherapy in Girls and Women Aged 15 to 49 Years.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma"
-],
-"date": "2026-12-11"
-},
-{
-"dx": "melanoma",
-"id": "pmid:43170878",
-"title": "Carbon Dots in Oncology: Synthetic Approaches and Therapeutic Applications.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma"
-],
-"date": "2026-12-11"
-},
-{
-"dx": "melanoma",
-"id": "pmid:43170872",
-"title": "Mesoporous Silica Nanoparticles (SBA-15): Synthesis, Derivatization with Crotamine, Characterization, and Antitumoral Applications.",
 "rule": "abstract-only",
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
@@ -1704,14 +1823,6 @@
 "evidence": [
 "abstract:osteosarcoma"
 ],
-"date": "2026-12-11"
-},
-{
-"dx": "breast-cancer",
-"id": "pmid:43170166",
-"title": "[Retracted] Angiotensin II receptor type 1 blockers suppress the cell proliferation effects of angiotensin II in breast cancer cells by inhibiting AT1R signaling.",
-"rule": "retracted-article",
-"why": "retracted or withdrawn; withheld from the research feeds",
 "date": "2026-12-11"
 },
 {
@@ -1871,17 +1982,6 @@
 "date": "2026-12-11"
 },
 {
-"dx": "gestational-trophoblastic-disease-gtd",
-"id": "nct:NCT07989618",
-"title": "Actinomycin D and Etoposide Combined With Sintilimab for High-Risk Gestational Trophoblastic Neoplasia",
-"rule": "registry-unresolved",
-"why": "the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
-"evidence": [
-"mesh:Gestational Trophoblastic Disease"
-],
-"date": "2026-12-11"
-},
-{
 "dx": "childhood-ewing-sarcoma",
 "id": "pmid:43167232",
 "title": "Growth Differentiation Factor 15 (GDF15) Tumor Expression as a Potential Prognostic Biomarker in Pediatric Brain and Solid Tumors.",
@@ -1948,28 +2048,6 @@
 "evidence": [
 "abstract:chronic myeloid leukemia",
 "abstract:CML"
-],
-"date": "2026-12-10"
-},
-{
-"dx": "anal-cancer",
-"id": "pmid:43164993",
-"title": "The role of serological (rapid) tests for the early detection of HPV-related cancers.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:anal cancer"
-],
-"date": "2026-12-10"
-},
-{
-"dx": "soft-tissue-sarcoma",
-"id": "pmid:43164149",
-"title": "Sarcoma-Specific ADC Shrinks Tumors in Early Trial.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:soft tissue sarcoma"
 ],
 "date": "2026-12-10"
 },
@@ -2351,17 +2429,6 @@
 "date": "2026-12-06"
 },
 {
-"dx": "mesothelioma",
-"id": "pmid:43144571",
-"title": "Production, characterization and in vitro electrically triggered drug release of electroactive hydrogel.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:pleural mesothelioma"
-],
-"date": "2026-12-06"
-},
-{
 "dx": "waldenstrom-s-macroglobulinemia",
 "id": "pmid:43144382",
 "title": "Mu-Heavy Chain Disease Harboring a CXCR4 Mutation: Expanding Genetic and Therapeutic Horizons.",
@@ -2491,17 +2558,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:soft-tissue sarcoma"
-],
-"date": "2026-12-04"
-},
-{
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43135196",
-"title": "Impact of sex differences on metronomic chemotherapy efficacy in oral squamous cell carcinoma patients.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer"
 ],
 "date": "2026-12-04"
 },
@@ -2914,17 +2970,6 @@
 "date": "2026-12-01"
 },
 {
-"dx": "mantle-cell-lymphoma",
-"id": "pmid:43113785",
-"title": "The pathophysiological role of CD5 in B-cell malignancies.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:mantle cell lymphoma"
-],
-"date": "2026-11-30"
-},
-{
 "dx": "chronic-myelogenous-leukemia-cml",
 "id": "pmid:43113592",
 "title": "SREBP2 Activation Contributes to the Vascular Toxicity of BCR-ABL Tyrosine Kinase Inhibitors During Atherosclerosis.",
@@ -3027,17 +3072,6 @@
 "evidence": [
 "abstract:acute myeloid leukemia (aml)",
 "abstract:AML"
-],
-"date": "2026-11-30"
-},
-{
-"dx": "acute-myeloid-leukemia-aml",
-"id": "pmid:43109945",
-"title": "Therapeutic strategies targeting m(6)A modifiers: mechanisms, progress, and clinical prospects.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:acute myeloid leukemia"
 ],
 "date": "2026-11-30"
 },
@@ -3662,107 +3696,6 @@
 "abstract:hemolytic disease of the fetus and newborn"
 ],
 "date": "2026-11-23"
-},
-{
-"dx": "pancreatic-cancer",
-"id": "pmid:43068731",
-"title": "β-hydroxybutyrate and cancer: an update on conflicting roles and therapeutic targeting.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:pancreatic cancer"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "colon-cancer",
-"id": "pmid:43068536",
-"title": "Exosomal proteomic profiling from specimen-derived blood reveals enriched prognostic biomarkers in colorectal cancer.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:colon cancer",
-"abstract:colon cancer"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "skin-cancer",
-"id": "pmid:43068535",
-"title": "Matrine regulates mitophagy to promote cutaneous melanoma cell apoptosis via the AKT1-SQSTM1 axis.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:skin cancer"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "childhood-low-grade-gliomas",
-"id": "pmid:43068321",
-"title": "Advances in Diagnostic Strategies and Surgical Management of Pediatric Brain and Spinal Tumors: A Systematic Literature Review.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:pediatric low-grade glioma"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "esophageal-cancer",
-"id": "pmid:43068140",
-"title": "Synergistic Effects of Radiotherapy and Immunotherapy in Gastrointestinal Malignancies: Biological Rationale, Clinical Evidence, and Future Directions.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:esophageal cancer"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "rectal-cancer",
-"id": "pmid:43068140",
-"title": "Synergistic Effects of Radiotherapy and Immunotherapy in Gastrointestinal Malignancies: Biological Rationale, Clinical Evidence, and Future Directions.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:rectal cancer",
-"abstract:rectal cancer"
-],
-"date": "2026-11-22"
-},
-{
-"dx": "stomach-gastric-cancer",
-"id": "pmid:43067230",
-"title": "Validity assessment of RIDAQUICK helicobacter kits for diagnosis of helicobacter pylori infection.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:gastric cancer"
-],
-"date": "2026-11-21"
-},
-{
-"dx": "bladder-cancer",
-"id": "pmid:43066994",
-"title": "Au-decorated Ag(3)PO(4) heterostructures as ROS-generating platforms for antitumor and antifungal applications.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:bladder cancer"
-],
-"date": "2026-11-21"
-},
-{
-"dx": "skin-cancer",
-"id": "pmid:43066565",
-"title": "An occupational medicine perspective; lessons from an Arctic research settlement.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:skin cancer"
-],
-"date": "2026-11-21"
 },
 {
 "dx": "childhood-white-blood-cell-disorders",

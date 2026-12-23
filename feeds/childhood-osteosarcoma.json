@@ -1,8 +1,85 @@
 {
 "name": "Childhood Osteosarcoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43228195",
+"kind": "paper",
+"title": "Outcomes Following Proton Therapy for Unresectable Osteosarcoma in Children and Young Adults.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228195/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Practical radiation oncology · 2026 Dec 22",
+"c": {
+"au": [
+"Indelicato DJ",
+"Bradley JA",
+"Spiguel AR",
+"Iii ABC",
+"Morris CG",
+"Vega RBM"
+],
+"more": false,
+"j": "Pract Radiat Oncol",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.prro.2026.12.006",
+"pmid": "43228195"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+],
+"age": "title:children"
+}
+},
+{
+"id": "nct:NCT08008559",
+"kind": "trial",
+"title": "Microtransplantation Combined With Allogeneic Natural Killer Cells for Unresectable Recurrent or Metastatic High-Grade Osteosarcoma",
+"url": "https://clinicaltrials.gov/study/NCT08008559",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Guangxi"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "10 Years",
+"maxAge": "65 Years",
+"meta": "NCT08008559 · Not yet recruiting · Age range: 10 Years to 65 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43214540",
 "kind": "paper",
@@ -363,77 +440,48 @@
 }
 },
 {
-"id": "nct:NCT04851119",
+"id": "nct:NCT06541262",
 "kind": "trial",
-"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04851119",
+"title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06541262",
 "date": "2026-12-14",
 "label": "Trial update",
-"st": "SUSPENDED",
+"st": "ACTIVE_NOT_RECRUITING",
 "loc": [
 "United States|Alabama",
+"United States|Arizona",
 "United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Massachusetts",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Hawaii",
+"United States|Kentucky",
 "United States|Michigan",
-"United States|Minnesota",
 "United States|Missouri",
-"United States|New York",
-"United States|Ohio",
+"United States|New Jersey",
 "United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Washington"
+"United States|Utah",
+"United States|Virginia",
+"United States|Wisconsin",
+"Canada|Quebec"
 ],
 "ageGroups": [
 "CHILD",
 "ADULT"
 ],
-"minAge": "12 Months",
+"minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C6585",
 "rule": "specific-mention",
 "evidence": [
+"condition:osteosarcoma",
 "mesh:Osteosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT02243605",
-"kind": "trial",
-"title": "Cabozantinib S-malate in Treating Patients With Relapsed Osteosarcoma or Ewing Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT02243605",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C6585",
-"rule": "specific-mention",
-"evidence": [
-"title:osteosarcoma",
-"condition:osteosarcoma",
-"condition:osteosarcoma",
-"condition:osteosarcoma"
 ],
 "age": "registry age group:CHILD"
 }

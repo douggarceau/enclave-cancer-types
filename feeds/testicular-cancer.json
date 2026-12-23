@@ -1,8 +1,48 @@
 {
 "name": "Testicular Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06515613",
+"kind": "trial",
+"title": "A Phase 1 Study of CTIM-76 in Patients With Recurring Ovarian Cancer and Other Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06515613",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arkansas",
+"United States|Colorado",
+"United States|Massachusetts",
+"United States|Nebraska",
+"United States|New York",
+"United States|North Carolina",
+"United States|Oregon",
+"United States|Rhode Island",
+"United States|Tennessee",
+"United States|Texas",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06515613 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7251",
+"rule": "specific-mention",
+"evidence": [
+"condition:testicular cancer",
+"mesh:Testicular Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43214638",
 "kind": "paper",
@@ -894,45 +934,6 @@
 "minAge": "18 Years",
 "maxAge": "40 Years",
 "meta": "NCT06193369 · Study recruiting · Age range: 18 Years to 40 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7251",
-"rule": "specific-mention",
-"evidence": [
-"condition:testicular cancer",
-"mesh:Testicular Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06515613",
-"kind": "trial",
-"title": "A Phase 1 Study of CTIM-76 in Patients With Recurring Ovarian Cancer and Other Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06515613",
-"date": "2026-11-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|Colorado",
-"United States|Massachusetts",
-"United States|Nebraska",
-"United States|New York",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06515613 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C7251",

@@ -1,8 +1,83 @@
 {
 "name": "Childhood Ewing Sarcoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225266",
+"kind": "paper",
+"title": "Immunotherapeutic Advances and Challenges in Ewing Sarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225266/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Patel H",
+"Mathew S"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "15",
+"doi": "10.32604/or.2026.092007",
+"pmid": "43225266"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13890110",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"title:ewing sarcoma",
+"keyword:ewing sarcoma",
+"mesh:Sarcoma, Ewing"
+],
+"age": "abstract:children"
+}
+},
+{
+"id": "nct:NCT04890093",
+"kind": "trial",
+"title": "Vincristine and Temozolomide in Combination With PEN-866 for Adolescents and Young Adults With Relapsed or Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04890093",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04890093 · Suspended · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma, Ewing"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT03715933",
 "kind": "trial",
@@ -581,44 +656,6 @@
 "keyword:ewing sarcoma"
 ],
 "age": "abstract:children"
-}
-},
-{
-"id": "nct:NCT02945800",
-"kind": "trial",
-"title": "Nab-Paclitaxel and Gemcitabine for Recurrent/Refractory Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT02945800",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "30 Years",
-"meta": "NCT02945800 · Completed · Age range: 3 Years to 30 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C189002",
-"rule": "specific-mention",
-"evidence": [
-"condition:ewing sarcoma",
-"mesh:Sarcoma, Ewing"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

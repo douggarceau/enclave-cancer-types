@@ -1,8 +1,60 @@
 {
 "name": "Lynch Syndrome",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07811193",
+"kind": "trial",
+"title": "A Study to Evaluate the Efficacy of VVD-133214 in Combination With Pembrolizumab Compared With Pembrolizumab Alone in Participants With Advanced Cancer of the Colon or Rectum",
+"url": "https://clinicaltrials.gov/study/NCT07811193",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Argentina|Buenos Aires",
+"Argentina|Córdoba Province",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Guangdong",
+"China|Sichuan",
+"China|Zhejiang",
+"Hong Kong|Hong Kong SAR",
+"Hong Kong|Kowloon",
+"Hong Kong|New Territories",
+"Italy|Lombardy",
+"Italy|Milan",
+"Malaysia|Kuala Lumpur",
+"Malaysia|Sabah",
+"Malaysia|Sarawak",
+"Malaysia|Selangor",
+"Poland|",
+"Singapore|Singapore",
+"South Korea|Gyeonggi-do",
+"South Korea|Seoul",
+"Taiwan|Keelung",
+"Taiwan|Taichung",
+"Taiwan|Tainan",
+"Taiwan|Taipei",
+"United Kingdom|Greater London"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07811193 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT08002527",
 "kind": "trial",
@@ -875,49 +927,6 @@
 "condition:lynch syndrome",
 "condition:lynch syndrome",
 "condition:lynch syndrome"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07811193",
-"kind": "trial",
-"title": "A Study to Evaluate the Efficacy of VVD-133214 in Combination With Pembrolizumab Compared With Pembrolizumab Alone in Participants With Advanced Cancer of the Colon or Rectum",
-"url": "https://clinicaltrials.gov/study/NCT07811193",
-"date": "2026-11-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Argentina|Buenos Aires",
-"China|Beijing Municipality",
-"China|Guangdong",
-"China|Zhejiang",
-"Hong Kong|Hong Kong SAR",
-"Hong Kong|Kowloon",
-"Malaysia|Kuala Lumpur",
-"Malaysia|Sabah",
-"Malaysia|Sarawak",
-"Malaysia|Selangor",
-"Singapore|Singapore",
-"South Korea|Gyeonggi-do",
-"South Korea|Seoul",
-"Taiwan|Tainan",
-"Taiwan|Taipei",
-"United Kingdom|Greater London"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07811193 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8494",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

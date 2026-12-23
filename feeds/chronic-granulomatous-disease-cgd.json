@@ -1,8 +1,40 @@
 {
 "name": "Chronic Granulomatous Disease (CGD)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05463133",
+"kind": "trial",
+"title": "Allogeneic Hematopoietic Stem Cell Transplantation for Chronic Granulomatous Disease (CGD) With an Alemtuzumab, Busulfan and TBI-based Conditioning Regimen Combined With Cytokine (IL-6, +/- IFN-gamma) Antagonists",
+"url": "https://clinicaltrials.gov/study/NCT05463133",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT05463133 · Study recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT01962415",
 "kind": "trial",
@@ -463,67 +495,6 @@
 "ncit": "C26788",
 "rule": "specific-mention",
 "evidence": [
-"title:CGD",
-"condition:chronic granulomatous disease",
-"mesh:Granulomatous Disease, Chronic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT01821781",
-"kind": "trial",
-"title": "Immune Disorder HSCT Protocol",
-"url": "https://clinicaltrials.gov/study/NCT01821781",
-"date": "2026-10-27",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Missouri"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "21 Years",
-"meta": "NCT01821781 · Completed · Age range: up to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"condition:chronic granulomatous disease",
-"mesh:Granulomatous Disease, Chronic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05463133",
-"kind": "trial",
-"title": "Allogeneic Hematopoietic Stem Cell Transplantation for Chronic Granulomatous Disease (CGD) With an Alemtuzumab, Busulfan and TBI-based Conditioning Regimen Combined With Cytokine (IL-6, +/- IFN-gamma) Antagonists",
-"url": "https://clinicaltrials.gov/study/NCT05463133",
-"date": "2026-10-13",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "65 Years",
-"meta": "NCT05463133 · Study recruiting · Age range: 4 Years to 65 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic granulomatous disease",
 "title:CGD",
 "condition:chronic granulomatous disease",
 "mesh:Granulomatous Disease, Chronic"

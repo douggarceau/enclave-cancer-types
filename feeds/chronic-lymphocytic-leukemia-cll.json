@@ -1,64 +1,20 @@
 {
 "name": "Chronic Lymphocytic Leukemia (CLL)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "pmid:43219453",
-"kind": "paper",
-"title": "The impact of genetic marker testing on treatment selection and clinical outcomes among patients with chronic lymphocytic leukemia.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43219453/",
-"date": "2026-12-21",
-"pediatricQuery": false,
-"meta": "Blood neoplasia · 2027 Jan",
-"c": {
-"au": [
-"Koffman B",
-"Wang X",
-"Fu Q",
-"Yuan D",
-"van Beuge D",
-"Klein Brand K"
-],
-"more": true,
-"j": "Blood Neoplasia",
-"y": "2027 Jan",
-"v": "4",
-"i": "1",
-"p": "100331",
-"doi": "10.1016/j.bneo.2026.100331",
-"pmid": "43219453"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13888869",
-"ev": {
-"g": "Research article",
-"l": [
-"Study type not yet indexed by PubMed."
-]
-}
-},
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic lymphocytic leukemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07989202",
+"id": "nct:NCT07648264",
 "kind": "trial",
-"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07989202",
-"date": "2026-12-21",
+"title": "Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies",
+"url": "https://clinicaltrials.gov/study/NCT07648264",
+"date": "2026-12-22",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"Israel|"
+"United States|Florida",
+"United States|Maryland",
+"France|Loire Atlantique"
 ],
 "ageGroups": [
 "ADULT",
@@ -66,60 +22,36 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT07648264 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3163",
 "rule": "specific-mention",
 "evidence": [
-"condition:chronic lymphocytic leukemia",
-"condition:CLL"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07812246",
-"kind": "trial",
-"title": "Zanubrutinib and Sonrotoclax for the Treatment of Relapsed Chronic Lymphocytic Leukemia /Small Lymphocytic Leukemia, ZeuS-2 Trial",
-"url": "https://clinicaltrials.gov/study/NCT07812246",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Georgia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07812246 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic lymphocytic leukemia",
-"condition:chronic lymphocytic leukemia",
-"condition:small lymphocytic lymphoma",
 "mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
 },
 {
-"id": "nct:NCT07166419",
+"id": "nct:NCT07342478",
 "kind": "trial",
-"title": "Anti-CD19/20/22 Chimeric Antigen Receptor T Cells (TriCAR19.20.22 T Cells) for the Treatment of Relapsed or Refractory Non-Hodgkin Lymphoma, Acute Lymphoblastic Leukemia, and Chronic Lymphocytic Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT07166419",
-"date": "2026-12-21",
+"title": "ROCKET-CLL Global Phase 3 Study: Rocbrutinib vs Pirtobrutinib in cBTKi-Pretreated R/R CLL/SLL",
+"url": "https://clinicaltrials.gov/study/NCT07342478",
+"date": "2026-12-22",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "RECRUITING",
 "loc": [
-"United States|Ohio"
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Nevada",
+"United States|North Carolina",
+"United States|Pennsylvania",
+"United States|Washington",
+"France|",
+"Germany|",
+"Spain|"
 ],
 "ageGroups": [
 "ADULT",
@@ -127,16 +59,253 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07166419 · Active, not recruiting · Age range: 18 Years or older",
+"meta": "NCT07342478 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:CLL",
+"condition:chronic lymphocytic leukemia",
+"condition:CLL",
+"condition:CLL"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06846671",
+"kind": "trial",
+"title": "A Study of Tacabrutideg (BGB-16673) Compared to Investigator's Choice in Participants With Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma Previously Exposed to Both Bruton Tyrosine Kinase (BTK) and B-cell Leukemia/Lymphoma 2 Protein (BCL2) Inhibitors",
+"url": "https://clinicaltrials.gov/study/NCT06846671",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Texas",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Brazil|",
+"Canada|Ontario",
+"Canada|Quebec",
+"Czechia|",
+"Germany|",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Chiba",
+"Japan|Ehime",
+"Japan|Hiroshima",
+"Japan|Hokkaido",
+"Japan|Hyōgo",
+"Japan|Kagoshima-ken",
+"Japan|Kumamoto",
+"Japan|Kyoto",
+"Japan|Miyagi",
+"Japan|Niigata",
+"Japan|Okayama-ken",
+"Japan|Osaka",
+"Japan|Saitama",
+"Japan|Tokyo",
+"Netherlands|",
+"Poland|",
+"South Korea|Busan Gwang'Yeogsi",
+"South Korea|Daegu Gwang'Yeogsi",
+"South Korea|Gyeonggi-do",
+"South Korea|Jeonnam-Gwangju S.M. City",
+"South Korea|Seoul Teugbyeolsi",
+"Turkey (Türkiye)|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06846671 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3163",
 "rule": "specific-mention",
 "evidence": [
 "title:chronic lymphocytic leukemia",
+"title:small lymphocytic lymphoma",
 "condition:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06697184",
+"kind": "trial",
+"title": "A Study to Investigate the Safety of Novel Dose Ramp-up Schedule(s) When Initiating Sonrotoclax in Participants Treated for Blood Cancers.",
+"url": "https://clinicaltrials.gov/study/NCT06697184",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Brazil|",
+"China|Beijing Municipality",
+"China|Guangdong",
+"China|Henan",
+"China|Jiangsu",
+"China|Jiangxi",
+"France|",
+"Italy|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06697184 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
 "condition:chronic lymphocytic leukemia",
-"condition:chronic lymphocytic leukemia"
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05458297",
+"kind": "trial",
+"title": "A Study of Zilovertamab Vedotin (MK-2140) as Monotherapy and in Combination in Participants With Aggressive and Indolent B-cell Malignancies (MK-2140-006)",
+"url": "https://clinicaltrials.gov/study/NCT05458297",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Colorado",
+"United States|Illinois",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|New York",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|South Dakota",
+"United States|Washington",
+"United States|Wisconsin",
+"Brazil|Rio Grande do Norte",
+"Brazil|",
+"Canada|British Columbia",
+"Canada|New Brunswick",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|Saskatchewan",
+"Chile|Coquimbo Region",
+"Chile|Region M. de Santiago",
+"China|Beijing Municipality",
+"China|Guangdong",
+"China|Henan",
+"China|Hubei",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Shanghai Municipality",
+"China|Sichuan",
+"China|Zhejiang",
+"Czechia|Brno-mesto",
+"Czechia|Moravian-Silesian Region",
+"Czechia|",
+"Estonia|Harju",
+"Germany|Baden-Wurttemberg",
+"Germany|North Rhine-Westphalia",
+"Ireland|",
+"Israel|",
+"Italy|Emilia-Romagna",
+"Italy|Milano",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Hokkaido",
+"Japan|Kanagawa",
+"Japan|Miyagi",
+"Japan|Osaka",
+"Japan|Tokyo",
+"Japan|",
+"Peru|Ariqipa",
+"Peru|",
+"Poland|Lesser Poland Voivodeship",
+"Poland|Lublin Voivodeship",
+"Poland|Masovian Voivodeship",
+"Poland|Warmian-Masurian Voivodeship",
+"Poland|Łódź Voivodeship",
+"Poland|Świętokrzyskie Voivodeship",
+"Portugal|Lisbon District",
+"Portugal|",
+"Singapore|Central Singapore",
+"South Korea|",
+"Spain|Catalonia",
+"Spain|Madrid, Comunidad de",
+"Spain|Navarre",
+"Spain|",
+"Sweden|Skåne County",
+"Sweden|Uppsala County",
+"Sweden|Västra Götaland County",
+"Turkey (Türkiye)|İzmir",
+"Turkey (Türkiye)|",
+"United Kingdom|Cornwall",
+"United Kingdom|London, City of",
+"United Kingdom|Oxfordshire",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05458297 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic lymphocytic leukemia",
+"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -146,7 +315,7 @@
 "kind": "trial",
 "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
 "url": "https://clinicaltrials.gov/study/NCT04728893",
-"date": "2026-12-21",
+"date": "2026-12-22",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
 "loc": [
@@ -258,7 +427,7 @@
 "kind": "trial",
 "title": "Testing Early Treatment for Patients With High-Risk Chronic Lymphocytic Leukemia (CLL) or Small Lymphocytic Leukemia (SLL), EVOLVE CLL/SLL Study",
 "url": "https://clinicaltrials.gov/study/NCT04269902",
-"date": "2026-12-21",
+"date": "2026-12-22",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -324,32 +493,16 @@
 }
 },
 {
-"id": "nct:NCT03462719",
+"id": "nct:NCT02160015",
 "kind": "trial",
-"title": "A Study of the Combination of Ibrutinib Plus Venetoclax Versus Chlorambucil Plus Obinutuzumab for the First-line Treatment of Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)",
-"url": "https://clinicaltrials.gov/study/NCT03462719",
-"date": "2026-12-21",
+"title": "Lenalidomide, Ibrutinib, and Rituximab in Treating Patients With Relapsed or Refractory Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma That Is Metastatic or Cannot Be Removed by Surgery",
+"url": "https://clinicaltrials.gov/study/NCT02160015",
+"date": "2026-12-22",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "TERMINATED",
 "loc": [
-"United States|Kentucky",
-"United States|New Jersey",
-"United States|North Carolina",
-"Belgium|",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Czechia|",
-"Denmark|",
-"France|",
-"Israel|",
-"Netherlands|",
-"Poland|",
-"Russia|",
-"Spain|",
-"Sweden|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
+"United States|District of Columbia",
+"United States|New Jersey"
 ],
 "ageGroups": [
 "ADULT",
@@ -357,39 +510,76 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03462719 · Active, not recruiting · Age range: 18 Years or older",
+"meta": "NCT02160015 · Terminated · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3163",
 "rule": "specific-mention",
 "evidence": [
-"title:chronic lymphocytic leukemia (cll)",
+"title:chronic lymphocytic leukemia",
 "title:small lymphocytic lymphoma",
-"title:CLL",
-"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+"condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
 },
 {
-"id": "nct:NCT03162536",
+"id": "pmid:43219453",
+"kind": "paper",
+"title": "The impact of genetic marker testing on treatment selection and clinical outcomes among patients with chronic lymphocytic leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43219453/",
+"date": "2026-12-21",
+"pediatricQuery": false,
+"meta": "Blood neoplasia · 2027 Jan",
+"c": {
+"au": [
+"Koffman B",
+"Wang X",
+"Fu Q",
+"Yuan D",
+"van Beuge D",
+"Klein Brand K"
+],
+"more": true,
+"j": "Blood Neoplasia",
+"y": "2027 Jan",
+"v": "4",
+"i": "1",
+"p": "100331",
+"doi": "10.1016/j.bneo.2026.100331",
+"pmid": "43219453"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13888869",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3163",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic lymphocytic leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07989202",
 "kind": "trial",
-"title": "A Study of Nemtabrutinib (MK-1026) in Participants With Relapsed or Refractory Hematologic Malignancies (ARQ 531-101/MK-1026-001)",
-"url": "https://clinicaltrials.gov/study/NCT03162536",
+"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT07989202",
 "date": "2026-12-21",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "RECRUITING",
 "loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah"
+"Israel|"
 ],
 "ageGroups": [
 "ADULT",
@@ -397,44 +587,45 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03162536 · Active, not recruiting · Age range: 18 Years or older",
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3163",
 "rule": "specific-mention",
 "evidence": [
-"condition:small lymphocytic lymphoma",
 "condition:chronic lymphocytic leukemia",
-"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
+"condition:CLL"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
 },
 {
-"id": "nct:NCT00039676",
+"id": "nct:NCT07812246",
 "kind": "trial",
-"title": "Clinical, Laboratory and Epidemiologic Characterization of Individuals and Families at High Risk of Hematologic Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00039676",
+"title": "Zanubrutinib and Sonrotoclax for the Treatment of Relapsed Chronic Lymphocytic Leukemia /Small Lymphocytic Leukemia, ZeuS-2 Trial",
+"url": "https://clinicaltrials.gov/study/NCT07812246",
 "date": "2026-12-21",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "RECRUITING",
 "loc": [
-"United States|Maryland"
+"United States|California",
+"United States|Georgia"
 ],
 "ageGroups": [
-"CHILD",
 "ADULT",
 "OLDER_ADULT"
 ],
-"minAge": "11 Months",
+"minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00039676 · Active, not recruiting · Age range: 11 Months or older",
+"meta": "NCT07812246 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3163",
 "rule": "specific-mention",
 "evidence": [
+"title:chronic lymphocytic leukemia",
 "condition:chronic lymphocytic leukemia",
+"condition:small lymphocytic lymphoma",
 "mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -544,46 +735,6 @@
 "evidence": [
 "title:chronic lymphocytic leukemia",
 "mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07342478",
-"kind": "trial",
-"title": "ROCKET-CLL Global Phase 3 Study: Rocbrutinib vs Pirtobrutinib in cBTKi-Pretreated R/R CLL/SLL",
-"url": "https://clinicaltrials.gov/study/NCT07342478",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Nevada",
-"United States|North Carolina",
-"United States|Pennsylvania",
-"United States|Washington",
-"France|",
-"Germany|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07342478 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:CLL",
-"condition:chronic lymphocytic leukemia",
-"condition:CLL",
-"condition:CLL"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1045,68 +1196,6 @@
 }
 },
 {
-"id": "nct:NCT06792994",
-"kind": "trial",
-"title": "A Prospective Observational Trial to Assess Treatment Sequences and Factors That Impact Overall Sur-vival in Patients With Chronic Lymphocytic Leukaemia (CLL) Treated Within First-line Studies of the GCLLSG",
-"url": "https://clinicaltrials.gov/study/NCT06792994",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Germany|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT06792994 · Study recruiting · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic lymphocytic leukemia (cll)",
-"title:CLL",
-"condition:chronic lymphocytic leukemia",
-"mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06757647",
-"kind": "trial",
-"title": "Acalabrutinib for the Treatment of Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06757647",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06757647 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic lymphocytic leukemia",
-"title:small lymphocytic lymphoma",
-"condition:chronic lymphocytic leukemia",
-"condition:small lymphocytic lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05417165",
 "kind": "trial",
 "title": "Anti-pneumococcal Vaccine Strategy in Patients With Chronic Lymphocytic Leukemia",
@@ -1383,37 +1472,6 @@
 "evidence": [
 "title:chronic lymphocytic leukemia",
 "mesh:Leukemia, Lymphocytic, Chronic, B-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07428707",
-"kind": "trial",
-"title": "Immune Profiling of CLL/SLL Treated With First-Line Pirtobrutinib",
-"url": "https://clinicaltrials.gov/study/NCT07428707",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT07428707 · Study recruiting · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3163",
-"rule": "specific-mention",
-"evidence": [
-"title:CLL",
-"condition:chronic lymphocytic leukemia (cll)",
-"condition:CLL",
-"condition:small lymphocytic lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

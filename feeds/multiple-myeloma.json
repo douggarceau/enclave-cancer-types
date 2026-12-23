@@ -1,18 +1,167 @@
 {
 "name": "Multiple Myeloma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT08004464",
+"id": "pmid:43226981",
+"kind": "paper",
+"title": "Editorial for \"Combined Liver-Spleen STIR Signal With Machine Learning Identifies High Tumor Burden in Newly Diagnosed Multiple Myeloma\".",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226981/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Journal of magnetic resonance imaging : JMRI · 2026 Dec 22",
+"c": {
+"au": [
+"Neelsen CJO"
+],
+"more": false,
+"j": "J Magn Reson Imaging",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/jmri.70663",
+"pmid": "43226981"
+},
+"x": {
+"pt": [
+"Editorial"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43226222",
+"kind": "paper",
+"title": "Evaluating the clinical benefit of anti-CD38 therapy in multiple myeloma using ESMO-MCBS:H and ASCO-VF.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226222/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners · 2026 Dec 22",
+"c": {
+"au": [
+"Mohamed A",
+"Salman B",
+"Al-Abri M",
+"Al-Khabori M"
+],
+"more": false,
+"j": "J Oncol Pharm Pract",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "10781552261517224",
+"doi": "10.1177/10781552261517224",
+"pmid": "43226222"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma",
+"keyword:multiple myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08006804",
 "kind": "trial",
-"title": "TRIuMMpH Trial: Immunotherapy After Autologous Transplant in High-Risk Newly Diagnosed Multiple Myeloma (BMT CTN 2304)",
-"url": "https://clinicaltrials.gov/study/NCT08004464",
-"date": "2026-12-21",
+"title": "Isatuximab and Linvoseltamab in Transplant-ineligible or Transplant-deferred Participants With NDMM",
+"url": "https://clinicaltrials.gov/study/NCT08006804",
+"date": "2026-12-22",
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT08006804 · Not yet recruiting · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"condition:plasma cell myeloma",
+"mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07648264",
+"kind": "trial",
+"title": "Single-arm Study of IgPro20 in Adults With Secondary Immune Deficiencies Due to Hematologic Malignancies Treated With B-cell Targeting Chimeric Antigen Receptor T-cell and T-cell Redirecting Therapies",
+"url": "https://clinicaltrials.gov/study/NCT07648264",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
 "loc": [
-"United States|New York",
+"United States|Florida",
+"United States|Maryland",
+"France|Loire Atlantique"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07648264 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06948084",
+"kind": "trial",
+"title": "Testing the Investigational Medication Combination of Daratumumab and Teclistamab Compared to the Usual Treatment (Daratumumab, Pomalidomide, Dexamethasone or Daratumumab, Carfilzomib, Dexamethasone) for Patients With High-risk Multiple Myeloma Refractory or in First Relapse",
+"url": "https://clinicaltrials.gov/study/NCT06948084",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Montana",
+"United States|Tennessee",
 "United States|Wisconsin"
 ],
 "ageGroups": [
@@ -21,7 +170,72 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT08004464 · Not yet recruiting · Age range: 18 Years or older",
+"meta": "NCT06948084 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma",
+"condition:multiple myeloma",
+"condition:multiple myeloma",
+"mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06910124",
+"kind": "trial",
+"title": "Linvoseltamab in Addition to Lenalidomide (L2) During Maintenance Therapy of NDMM to Deepen Responses or Redrive MRD Negativity After Relapse",
+"url": "https://clinicaltrials.gov/study/NCT06910124",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06910124 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"condition:multiple myeloma",
+"mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06151717",
+"kind": "trial",
+"title": "A Comparative Clinical Study to Determine the Optimal Initial Therapy for Multiple Myeloma",
+"url": "https://clinicaltrials.gov/study/NCT06151717",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|Arizona",
+"United States|Florida",
+"United States|Minnesota",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06151717 · Terminated · Age range: check registry",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3242",
@@ -30,6 +244,101 @@
 "title:multiple myeloma",
 "condition:multiple myeloma",
 "mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05083169",
+"kind": "trial",
+"title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
+"url": "https://clinicaltrials.gov/study/NCT05083169",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Connecticut",
+"United States|Georgia",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Washington",
+"United States|Wisconsin",
+"Argentina|",
+"Belgium|",
+"Brazil|",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"China|",
+"Denmark|",
+"France|",
+"Germany|",
+"Greece|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"Russia|",
+"South Korea|",
+"Spain|",
+"Sweden|",
+"Taiwan|",
+"Turkey (Türkiye)|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05083169 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma",
+"condition:multiple myeloma",
+"mesh:Multiple Myeloma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04925193",
+"kind": "trial",
+"title": "Personalized Selinexor-based Therapy for Relapsed/Refractory Multiple Myeloma",
+"url": "https://clinicaltrials.gov/study/NCT04925193",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Colorado"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04925193 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3242",
+"rule": "specific-mention",
+"evidence": [
+"title:multiple myeloma",
+"condition:multiple myeloma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -52,36 +361,6 @@
 "minAge": "18 Years",
 "maxAge": "99 Years",
 "meta": "NCT07989215 · Study recruiting · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3242",
-"rule": "specific-mention",
-"evidence": [
-"title:multiple myeloma",
-"condition:multiple myeloma",
-"mesh:Multiple Myeloma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07957313",
-"kind": "trial",
-"title": "Baricitinib Prophylaxis for IEC-Associated Toxicities in Patients With Multiple Myeloma Receiving Commercial Cilta-Cel",
-"url": "https://clinicaltrials.gov/study/NCT07957313",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|North Carolina"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07957313 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3242",
@@ -300,36 +579,6 @@
 }
 },
 {
-"id": "nct:NCT06235229",
-"kind": "trial",
-"title": "A Study of GC012F in Patients With Relapsed/Refractory Multiple Myeloma",
-"url": "https://clinicaltrials.gov/study/NCT06235229",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT06235229 · Active, not recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3242",
-"rule": "specific-mention",
-"evidence": [
-"title:multiple myeloma",
-"condition:multiple myeloma",
-"mesh:Multiple Myeloma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05669989",
 "kind": "trial",
 "title": "International Treatment-extension Study in Adult Participants With Multiple Myeloma and Who Have Derived Clinical Benefit From Isatuximab",
@@ -385,45 +634,57 @@
 }
 },
 {
-"id": "nct:NCT04181827",
+"id": "nct:NCT04246047",
 "kind": "trial",
-"title": "A Study Comparing JNJ-68284528, a CAR-T Therapy Directed Against B-cell Maturation Antigen (BCMA), Versus Pomalidomide, Bortezomib and Dexamethasone (PVd) or Daratumumab, Pomalidomide and Dexamethasone (DPd) in Participants With Relapsed and Lenalidomide-Refractory Multiple Myeloma",
-"url": "https://clinicaltrials.gov/study/NCT04181827",
+"title": "Evaluation of Efficacy and Safety of Belantamab Mafodotin, Bortezomib and Dexamethasone Versus Daratumumab, Bortezomib and Dexamethasone in Participants With Relapsed/Refractory Multiple Myeloma",
+"url": "https://clinicaltrials.gov/study/NCT04246047",
 "date": "2026-12-21",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
 "loc": [
-"United States|Alabama",
 "United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Iowa",
 "United States|Kansas",
-"United States|Maryland",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
 "United States|North Carolina",
 "United States|Ohio",
-"United States|Utah",
-"United States|Wisconsin",
-"Australia|",
+"United States|Texas",
+"United States|Virginia",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Belgium|Brussels Capital",
+"Belgium|Oost-Vlaanderen",
 "Belgium|",
-"Denmark|",
+"Brazil|Rio Grande do Sul",
+"Brazil|Santa Catarina",
+"Brazil|",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|Beijing Municipality",
+"China|Jilin",
+"China|",
+"Czechia|",
 "France|",
+"Germany|Baden-Wurttemberg",
+"Germany|Bavaria",
+"Germany|North Rhine-Westphalia",
+"Germany|Thuringia",
 "Germany|",
+"Greece|East Macedonia and Thrace",
 "Greece|",
 "Israel|",
 "Italy|",
 "Japan|",
+"Netherlands|South Holland",
 "Netherlands|",
+"New Zealand|",
 "Poland|",
+"Russia|",
 "South Korea|",
+"Spain|Madrid",
 "Spain|",
-"Sweden|",
 "United Kingdom|"
 ],
 "ageGroups": [
@@ -432,7 +693,7 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT04181827 · Active, not recruiting · Age range: 18 Years or older",
+"meta": "NCT04246047 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3242",
@@ -782,67 +1043,6 @@
 }
 },
 {
-"id": "nct:NCT08003567",
-"kind": "trial",
-"title": "Physical Function and Quality of Life in Multiple Myeloma",
-"url": "https://clinicaltrials.gov/study/NCT08003567",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"Turkey (Türkiye)|Cigli"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "65 Years",
-"meta": "NCT08003567 · Enrolling by invitation · Age range: 18 Years to 65 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3242",
-"rule": "specific-mention",
-"evidence": [
-"title:multiple myeloma",
-"condition:multiple myeloma",
-"mesh:Multiple Myeloma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07903272",
-"kind": "trial",
-"title": "A Trial Comparing Ramantamig and Daratumumab (Ramantamig-D) Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible",
-"url": "https://clinicaltrials.gov/study/NCT07903272",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Israel|",
-"Japan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07903272 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3242",
-"rule": "specific-mention",
-"evidence": [
-"title:multiple myeloma",
-"condition:multiple myeloma",
-"mesh:Multiple Myeloma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07665450",
 "kind": "trial",
 "title": "A Study of Ramantamig Plus Daratumumab Versus Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone (DVRd) or Daratumumab, Lenalidomide, and Dexamethasone (DRd) in Participants With NDMM For Whom Stem Cell Transplant is Not Planned",
@@ -1016,52 +1216,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06604715 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3242",
-"rule": "specific-mention",
-"evidence": [
-"title:multiple myeloma",
-"condition:multiple myeloma",
-"mesh:Multiple Myeloma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06106945",
-"kind": "trial",
-"title": "AZD0305 as Monotherapy or in Combination With Anticancer Agents in Participants With Multiple Myeloma",
-"url": "https://clinicaltrials.gov/study/NCT06106945",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Georgia",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Virginia",
-"Australia|",
-"Brazil|",
-"Canada|Ontario",
-"Canada|Quebec",
-"China|",
-"France|",
-"Germany|",
-"Japan|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06106945 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3242",

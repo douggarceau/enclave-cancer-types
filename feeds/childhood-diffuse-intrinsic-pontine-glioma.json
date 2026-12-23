@@ -1,8 +1,48 @@
 {
 "name": "Childhood Diffuse Intrinsic Pontine Glioma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06838676",
+"kind": "trial",
+"title": "ACT001 for the Treatment of Diffuse Intrinsic Pontine Gliomas and H3K27-altered High Grade Gliomas",
+"url": "https://clinicaltrials.gov/study/NCT06838676",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Michigan",
+"United States|Missouri",
+"United States|Ohio",
+"United States|Texas",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Western Australia",
+"Canada|Ontario"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "39 Years",
+"meta": "NCT06838676 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C94764",
+"rule": "specific-mention",
+"evidence": [
+"title:diffuse intrinsic pontine gliomas",
+"condition:diffuse intrinsic pontine gliomas",
+"condition:dipg",
+"condition:DIPG"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT07680439",
 "kind": "trial",
@@ -519,45 +559,6 @@
 "title:DIPG",
 "condition:diffuse intrinsic pontine glioma",
 "mesh:Diffuse Intrinsic Pontine Glioma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06838676",
-"kind": "trial",
-"title": "ACT001 for the Treatment of Diffuse Intrinsic Pontine Gliomas and H3K27-altered High Grade Gliomas",
-"url": "https://clinicaltrials.gov/study/NCT06838676",
-"date": "2026-11-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Ohio",
-"United States|Texas",
-"United States|Washington",
-"Australia|New South Wales",
-"Canada|Ontario"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "39 Years",
-"meta": "NCT06838676 · Study recruiting · Age range: 12 Months to 39 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C94764",
-"rule": "specific-mention",
-"evidence": [
-"title:diffuse intrinsic pontine gliomas",
-"condition:diffuse intrinsic pontine gliomas",
-"condition:dipg",
-"condition:DIPG"
 ],
 "age": "registry age group:CHILD"
 }

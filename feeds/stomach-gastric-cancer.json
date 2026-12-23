@@ -1,31 +1,280 @@
 {
 "name": "Stomach (Gastric) Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT07994779",
-"kind": "trial",
-"title": "Retlirafusp Alfa Plus PT-S-1 With or Without Intraperitoneal Infusion of Retlirafusp Alfa for Gastric Cancer With Peritoneal Metastasis: A Phase II Randomized Controlled Trial",
-"url": "https://clinicaltrials.gov/study/NCT07994779",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
+"id": "pmid:43225363",
+"kind": "paper",
+"title": "Retraction: PRKAA1 Promotes Proliferation and Inhibits Apoptosis of Gastric Cancer Cells through Activating JNK1 and Akt Pathways.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225363/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "44",
+"doi": "10.32604/or.2026.098456",
+"pmid": "43225363"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13890164",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "retraction-notice",
+"about": "31558185"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer"
 ],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07994779 · Not yet recruiting · Age range: 18 Years to 75 Years",
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43225285",
+"kind": "paper",
+"title": "Cancer-Associated Fibroblasts in Gastric Cancer Peritoneal Metastasis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225285/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Kinoshita J",
+"Fushida S",
+"Inaki N"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "10",
+"doi": "10.32604/or.2026.088024",
+"pmid": "43225285"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13890107",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C4911",
 "rule": "specific-mention",
 "evidence": [
 "title:gastric cancer",
+"keyword:gastric cancer",
 "mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07552402",
+"kind": "trial",
+"title": "Oral Paclitaxel Plus Fruquintinib Verus Investigator's Choice in Second-Line Advanced Gastric Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07552402",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Fujian",
+"China|Gansu",
+"China|Guangxi",
+"China|Hebei",
+"China|Heilongjiang",
+"China|Hubei",
+"China|Inner Mongolia",
+"China|Liaoning",
+"China|Shanghai Municipality",
+"China|Sichuan",
+"China|Zhejiang",
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07552402 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07001748",
+"kind": "trial",
+"title": "Testing the Addition of Paclitaxel Administered Into the Abdominal Cavity Combined With Chemotherapy for Patients With Gastric Cancer Spread to the Abdominal Cavity, STOPGAP II Trial",
+"url": "https://clinicaltrials.gov/study/NCT07001748",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07001748 · Suspended · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric adenocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06419244",
+"kind": "trial",
+"title": "Myosteatosis in Oeso-gastric Cancer: Clinical Impacts",
+"url": "https://clinicaltrials.gov/study/NCT06419244",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Belgium|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06419244 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05057013",
+"kind": "trial",
+"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
+"url": "https://clinicaltrials.gov/study/NCT05057013",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04491942",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04491942",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Maryland",
+"United States|New York",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Wisconsin",
+"Canada|Ontario"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric carcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -228,176 +477,6 @@
 }
 },
 {
-"id": "nct:NCT05111626",
-"kind": "trial",
-"title": "Bemarituzumab Plus Chemotherapy and Nivolumab Versus Chemotherapy and Nivolumab for FGFR2b Overexpressed Untreated Advanced Gastric and Gastroesophageal Junction Cancer.",
-"url": "https://clinicaltrials.gov/study/NCT05111626",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Argentina|Buenos Aires",
-"Argentina|Distrito Federal",
-"Argentina|Jujuy Province",
-"Argentina|Río Negro Province",
-"Argentina|Santa Fe Province",
-"Argentina|Tucumán Province",
-"Argentina|",
-"Australia|New South Wales",
-"Australia|South Australia",
-"Australia|Victoria",
-"Austria|",
-"Belgium|",
-"Brazil|Ceará",
-"Brazil|Espírito Santo",
-"Brazil|Federal District",
-"Brazil|Minas Gerais",
-"Brazil|Rio Grande do Norte",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo",
-"Brazil|",
-"Bulgaria|",
-"Canada|Ontario",
-"Canada|Quebec",
-"Chile|Santiago Metropolitan",
-"Chile|Valparaiso",
-"Chile|",
-"China|Anhui",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Gansu",
-"China|Guangdong",
-"China|Guangxi",
-"China|Hainan",
-"China|Hebei",
-"China|Heilongjiang",
-"China|Henan",
-"China|Hubei",
-"China|Hunan",
-"China|Inner Mongolia",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
-"China|Liaoning",
-"China|Ningxia",
-"China|Shaanxi",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Shanxi",
-"China|Sichuan",
-"China|Tianjin Municipality",
-"China|Yunnan",
-"China|Zhejiang",
-"Colombia|Antioquia",
-"Colombia|Cesar Department",
-"Colombia|Santander Department",
-"Czechia|",
-"France|",
-"Germany|",
-"Hong Kong|",
-"Hungary|",
-"Israel|",
-"Italy|",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Ehime",
-"Japan|Fukuoka",
-"Japan|Gifu",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Kanagawa",
-"Japan|Niigata",
-"Japan|Osaka",
-"Japan|Saitama",
-"Japan|Shizuoka",
-"Japan|Tokyo",
-"Poland|",
-"Portugal|",
-"Romania|",
-"Singapore|",
-"South Korea|",
-"Spain|Andalusia",
-"Spain|Asturias",
-"Spain|Cantabria",
-"Spain|Catalonia",
-"Spain|Galicia",
-"Spain|Navarre",
-"Spain|Valencia",
-"Spain|",
-"Switzerland|",
-"Taiwan|",
-"Thailand|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT05111626 · Terminated · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00342654",
-"kind": "trial",
-"title": "Nutrition Intervention Trials in Linxian Follow-up Study",
-"url": "https://clinicaltrials.gov/study/NCT00342654",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT00342654 · Completed · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43209136",
 "kind": "paper",
 "title": "[Corrigendum] MicroRNA‑4284 promotes gastric cancer tumorigenicity by targeting ten‑eleven translocation 1.",
@@ -427,6 +506,7 @@
 "pt": [
 "Published Erratum"
 ],
+"pmc": "PMC13894318",
 "ev": {
 "g": "Research article",
 "l": [
@@ -434,8 +514,7 @@
 ]
 },
 "nk": "correction-notice",
-"about": "29512746",
-"oa": "https://doi.org/10.3892/mmr.2026.14102"
+"about": "29512746"
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -628,34 +707,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06885697",
-"kind": "trial",
-"title": "Anti-Mesothelin TNaive/SCM hYP218 (TNhYP218) CAR T Cells in Participants With Mesothelin-Expressing Solid Tumors Including Mesothelioma",
-"url": "https://clinicaltrials.gov/study/NCT06885697",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06885697 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Stomach Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1119,35 +1170,6 @@
 "evidence": [
 "title:gastric cancer",
 "condition:gastric cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07814872",
-"kind": "trial",
-"title": "Artificial Intelligence System for Prioritizing Molecular Testing to Support Clinical Trial Enrollment (FATHOM)",
-"url": "https://clinicaltrials.gov/study/NCT07814872",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07814872 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Stomach Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

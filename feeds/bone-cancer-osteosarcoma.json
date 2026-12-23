@@ -1,8 +1,175 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43228195",
+"kind": "paper",
+"title": "Outcomes Following Proton Therapy for Unresectable Osteosarcoma in Children and Young Adults.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228195/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Practical radiation oncology · 2026 Dec 22",
+"c": {
+"au": [
+"Indelicato DJ",
+"Bradley JA",
+"Spiguel AR",
+"Iii ABC",
+"Morris CG",
+"Vega RBM"
+],
+"more": false,
+"j": "Pract Radiat Oncol",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.prro.2026.12.006",
+"pmid": "43228195"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43227289",
+"kind": "paper",
+"title": "A modified lncRNA connects RNA acetylation to sodium channel regulation in pain associated with bone metastases.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43227289/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Science signaling · 2026 Dec 22",
+"c": {
+"au": [
+"Rodríguez-Palma EJ",
+"Khanna R"
+],
+"more": false,
+"j": "Sci Signal",
+"y": "2026 Dec 22",
+"v": "19",
+"i": "969",
+"p": "eaen2361",
+"doi": "10.1126/scisignal.aen2361",
+"pmid": "43227289"
+},
+"x": {
+"pt": [
+"Comment",
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Bone Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43227288",
+"kind": "paper",
+"title": "NAT10-dependent acetylation of lncRNA01103 promotes bone metastasis-induced pain by enhancing FGF13- and Na(v)1.7-mediated nociception.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43227288/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Science signaling · 2026 Dec 22",
+"c": {
+"au": [
+"Chen L",
+"Ni C",
+"Yang L",
+"Zhang S",
+"Lu D",
+"Yue J"
+],
+"more": true,
+"j": "Sci Signal",
+"y": "2026 Dec 22",
+"v": "19",
+"i": "969",
+"p": "eaeb3675",
+"doi": "10.1126/scisignal.aeb3675",
+"pmid": "43227288"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
+"oa": "https://doi.org/10.21203/rs.3.rs-4766414/v1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Bone Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08008559",
+"kind": "trial",
+"title": "Microtransplantation Combined With Allogeneic Natural Killer Cells for Unresectable Recurrent or Metastatic High-Grade Osteosarcoma",
+"url": "https://clinicaltrials.gov/study/NCT08008559",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Guangxi"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "10 Years",
+"maxAge": "65 Years",
+"meta": "NCT08008559 · Not yet recruiting · Age range: 10 Years to 65 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219684",
 "kind": "paper",
@@ -681,35 +848,6 @@
 }
 },
 {
-"id": "nct:NCT00180947",
-"kind": "trial",
-"title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
-"url": "https://clinicaltrials.gov/study/NCT00180947",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9145",
-"rule": "specific-mention",
-"evidence": [
-"condition:osteosarcomas",
-"mesh:Osteosarcoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07801222",
 "kind": "trial",
 "title": "A Study to Assess Safety and Efficacy of SOT106 in Patients With LRRC15-positive Advanced Unresectable or Metastatic Osteosarcoma or Soft Tissue Sarcoma",
@@ -1092,6 +1230,51 @@
 }
 },
 {
+"id": "pmid:43113324",
+"kind": "paper",
+"title": "STING signaling in the DRG and spinal cord contributes to bone cancer-induced mirror-image pain.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43113324/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Regional anesthesia and pain medicine · 2026 Dec 22",
+"c": {
+"au": [
+"Gu X",
+"Wang M",
+"Su W",
+"Cao Z",
+"Guo Y",
+"Li W"
+],
+"more": true,
+"j": "Reg Anesth Pain Med",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1136/rapm-2026-108232",
+"pmid": "43113324"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:bone cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43109538",
 "kind": "paper",
 "title": "Radiographic Characteristics of Neoplastic Bone Lesions: Correlation With Diagnostic Yield of Ultrasound-Guided Fine Needle Aspirates-A Retrospective Study.",
@@ -1270,48 +1453,29 @@
 }
 },
 {
-"id": "nct:NCT04616560",
+"id": "nct:NCT06165419",
 "kind": "trial",
-"title": "Trastuzumab Deruxtecan (DS-8201a) for the Treatment of Recurrent or Refractory Osteosarcoma, Wilms Tumor, and Desmoplastic Small Round Cell Tumor",
-"url": "https://clinicaltrials.gov/study/NCT04616560",
+"title": "Definitive Radiation for High-Risk Spine Metastases",
+"url": "https://clinicaltrials.gov/study/NCT06165419",
 "date": "2026-11-18",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington"
+"United States|New York"
 ],
 "ageGroups": [
-"CHILD",
-"ADULT"
+"ADULT",
+"OLDER_ADULT"
 ],
-"minAge": "12 Years",
-"maxAge": "39 Years",
-"meta": "NCT04616560 · Study recruiting · Age range: 12 Years to 39 Years",
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06165419 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C9145",
 "rule": "specific-mention",
 "evidence": [
-"title:osteosarcoma",
-"condition:osteosarcoma",
-"condition:osteosarcoma",
-"mesh:Osteosarcoma"
+"mesh:Bone Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

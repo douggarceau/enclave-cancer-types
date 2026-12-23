@@ -1,81 +1,52 @@
 {
 "name": "Waldenström's Macroglobulinemia",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT07989202",
-"kind": "trial",
-"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07989202",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Israel|"
+"id": "pmid:43226837",
+"kind": "paper",
+"title": "Relapsed/refractory WAldenström macroglobulinemia patients treated by VEnetoclax with or without anti-CD20 antibody: WAVE a retrospective study of the French CLL/WM group (FILO).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226837/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Annals of hematology · 2026 Oct 2",
+"c": {
+"au": [
+"Vonfeld M",
+"Systchenko T",
+"Debureaux PE",
+"Dupuis J",
+"Roos-Weil D",
+"Ysebaert L"
 ],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C80307",
-"rule": "specific-mention",
-"evidence": [
-"condition:waldenstrom macroglobulinemia",
-"mesh:Waldenstrom Macroglobulinemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
+"more": true,
+"j": "Ann Hematol",
+"y": "2026 Oct 2",
+"v": "106",
+"i": "1",
+"p": "",
+"doi": "10.1007/s00277-026-07293-6",
+"pmid": "43226837"
 },
-{
-"id": "nct:NCT04840602",
-"kind": "trial",
-"title": "Testing the Combination of Venetoclax and Rituximab, in Comparison to the Usual Treatment (Ibrutinib Plus Rituximab or Zanubrutinib Alone) for Waldenstrom's Macroglobulinemia/Lymphoplasmacytic Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT04840602",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04840602 · Study recruiting · Age range: 18 Years or older",
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1007/s00277-026-07293-6"
+},
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C80307",
 "rule": "specific-mention",
 "evidence": [
 "title:waldenstrom macroglobulinemia",
-"title:lymphoplasmacytic lymphoma",
-"condition:lymphoplasmacytic lymphoma",
-"condition:waldenstrom macroglobulinemia"
+"keyword:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -85,7 +56,7 @@
 "kind": "trial",
 "title": "Efficacy and Safety of Nemtabrutinib (MK-1026) in Participants With Hematologic Malignancies (MK-1026-003)",
 "url": "https://clinicaltrials.gov/study/NCT04728893",
-"date": "2026-12-21",
+"date": "2026-12-22",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
 "loc": [
@@ -188,6 +159,83 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Waldenstrom Macroglobulinemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07989202",
+"kind": "trial",
+"title": "A Study of Chimeric Antigen Receptor T-Cell (CAR-T) Therapy Directed Against CD19 in Patients With Relapsed or Refractory CD19-Positive Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT07989202",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Israel|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04840602",
+"kind": "trial",
+"title": "Testing the Combination of Venetoclax and Rituximab, in Comparison to the Usual Treatment (Ibrutinib Plus Rituximab or Zanubrutinib Alone) for Waldenstrom's Macroglobulinemia/Lymphoplasmacytic Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT04840602",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Oregon",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04840602 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"title:waldenstrom macroglobulinemia",
+"title:lymphoplasmacytic lymphoma",
+"condition:lymphoplasmacytic lymphoma",
+"condition:waldenstrom macroglobulinemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -495,6 +543,35 @@
 "evidence": [
 "title:waldenstrom macroglobulinemia",
 "keyword:waldenstrom macroglobulinemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07882173",
+"kind": "trial",
+"title": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
+"url": "https://clinicaltrials.gov/study/NCT07882173",
+"date": "2026-12-15",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07882173 · Not yet recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C80307",
+"rule": "specific-mention",
+"evidence": [
+"condition:waldenstrom macroglobulinemia",
+"mesh:Waldenstrom Macroglobulinemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

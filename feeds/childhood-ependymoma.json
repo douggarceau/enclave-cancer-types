@@ -1,8 +1,45 @@
 {
 "name": "Childhood Ependymoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07226453",
+"kind": "trial",
+"title": "Target Validation and Efficacy of Metformin in Patients With Posterior Fossa Group A (PFA) Ependymoma",
+"url": "https://clinicaltrials.gov/study/NCT07226453",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|District of Columbia",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|North Carolina",
+"United States|Utah",
+"United States|Washington"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "39 Years",
+"meta": "NCT07226453 · Study recruiting · Age range: 1 Year to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"title:ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT04732065",
 "kind": "trial",
@@ -297,42 +334,6 @@
 "condition:ependymoma",
 "condition:childhood ependymoma",
 "condition:ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07226453",
-"kind": "trial",
-"title": "Target Validation and Efficacy of Metformin in Patients With Posterior Fossa Group A (PFA) Ependymoma",
-"url": "https://clinicaltrials.gov/study/NCT07226453",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|District of Columbia",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Missouri",
-"United States|North Carolina",
-"United States|Utah",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "39 Years",
-"meta": "NCT07226453 · Study recruiting · Age range: 1 Year to 39 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"title:ependymoma"
 ],
 "age": "registry age group:CHILD"
 }

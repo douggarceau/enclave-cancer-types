@@ -1,8 +1,136 @@
 {
 "name": "Thalassemia",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225882",
+"kind": "paper",
+"title": "Understanding status of beta thalassemia in India: a scoping review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225882/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Blood science (Baltimore, Md.) · 2026 Dec",
+"c": {
+"au": [
+"Ramgir-Naidu S",
+"Noronha T"
+],
+"more": false,
+"j": "Blood Sci",
+"y": "2026 Dec",
+"v": "8",
+"i": "4",
+"p": "e00311",
+"doi": "10.1097/BS9.0000000000000311",
+"pmid": "43225882"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13893418",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"keyword:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06647979",
+"kind": "trial",
+"title": "Hematopoietic Stem Cell BCL11A Enhancer Gene Editing for Severe β-Hemoglobinopathies",
+"url": "https://clinicaltrials.gov/study/NCT06647979",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "13 Years",
+"maxAge": "35 Years",
+"meta": "NCT06647979 · Study recruiting · Age range: 13 Years to 35 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02692872",
+"kind": "trial",
+"title": "Screening for Alpha Thalassemia in Healthy Volunteers",
+"url": "https://clinicaltrials.gov/study/NCT02692872",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "39 Years",
+"meta": "NCT02692872 · Active, not recruiting · Age range: 18 Years to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02380079",
+"kind": "trial",
+"title": "Dose-Escalation Study of SCD-101 in Sickle Cell Disease",
+"url": "https://clinicaltrials.gov/study/NCT02380079",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|New York"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "55 Years",
+"meta": "NCT02380079 · Not yet recruiting · Age range: 18 Years to 55 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43223830",
 "kind": "paper",
@@ -777,35 +905,6 @@
 }
 },
 {
-"id": "nct:NCT05693909",
-"kind": "trial",
-"title": "A Trial Testing SP-420 in Subjects With Transfusion-dependent β-thalassemia or Low-risk Myelodysplastic Syndromes",
-"url": "https://clinicaltrials.gov/study/NCT05693909",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Denmark|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05693909 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"title:thalassemia",
-"condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04143724",
 "kind": "trial",
 "title": "Study of Safety & PK of Luspatercept (ACE-536) in Pediatric Participants With Beta (β)-Thalassemia",
@@ -1206,36 +1305,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07884773",
-"kind": "trial",
-"title": "Combination Therapy With Danazol, Prednisolone, and Thalidomide for Thalidomide-Refractory Transfusion-Dependent β-Thalassemia",
-"url": "https://clinicaltrials.gov/study/NCT07884773",
-"date": "2026-10-21",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Pakistan|Khyber Pakhtunkhwa"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "5 Years",
-"maxAge": "15 Years",
-"meta": "NCT07884773 · Study recruiting · Age range: 5 Years to 15 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"title:thalassemia",
-"condition:thalassemia",
-"condition:thalassemia",
-"mesh:Thalassemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

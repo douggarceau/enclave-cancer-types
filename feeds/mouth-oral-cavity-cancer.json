@@ -1,8 +1,149 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225341",
+"kind": "paper",
+"title": "Porphyromonas gingivalis as a Chronic Modulator of Oncogenic Processes in Oral Cancer: A Systematic Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225341/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Messina BM",
+"Polizzi A",
+"Jovanova E",
+"Angjelova A",
+"Leonforte F",
+"Isola G"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "5",
+"doi": "10.32604/or.2026.083280",
+"pmid": "43225341"
+},
+"x": {
+"pt": [
+"Systematic Review",
+"Review"
+],
+"pmc": "PMC13890208",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07990983",
+"kind": "trial",
+"title": "Safety and Effectiveness of Combined Local and Systemic Immunotherapy Before Surgery in Patients With Locally Advanced Oral Cancer.",
+"url": "https://clinicaltrials.gov/study/NCT07990983",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Netherlands|North Holland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07990983 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"condition:oral cancer",
+"condition:oral cavity cancer",
+"condition:oral cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05793151",
+"kind": "trial",
+"title": "Multi-Site Trial of Navigation vs Treatment as Usual to Improve Initiation of Timely Adjuvant Therapy",
+"url": "https://clinicaltrials.gov/study/NCT05793151",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Missouri",
+"United States|North Carolina",
+"United States|South Carolina",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05793151 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"condition:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02919683",
+"kind": "trial",
+"title": "Window Study of Nivolumab With or Without Ipilimumab in Squamous Cell Carcinoma of the Oral Cavity",
+"url": "https://clinicaltrials.gov/study/NCT02919683",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02919683 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the oral cavity"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43223259",
 "kind": "paper",
@@ -706,34 +847,6 @@
 }
 },
 {
-"id": "nct:NCT05970471",
-"kind": "trial",
-"title": "Preferences of Patients Treated With Oral Cancer Drugs and Informal Caregivers for Pharmaceutical Consultation in Hospital",
-"url": "https://clinicaltrials.gov/study/NCT05970471",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05970471 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"title:oral cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43187955",
 "kind": "paper",
 "title": "AI and the Metaverse as Potential Infrastructure for Global Health Workforce Training: an Oral Cancer Perspective.",
@@ -826,37 +939,6 @@
 }
 },
 {
-"id": "nct:NCT07990983",
-"kind": "trial",
-"title": "Safety and Effectiveness of Combined Local and Systemic Immunotherapy Before Surgery in Patients With Locally Advanced Oral Cancer.",
-"url": "https://clinicaltrials.gov/study/NCT07990983",
-"date": "2026-12-14",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Netherlands|North Holland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07990983 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"title:oral cancer",
-"condition:oral cancer",
-"condition:oral cavity cancer",
-"condition:oral cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07195734",
 "kind": "trial",
 "title": "Testing the Addition of Chemotherapy or Chemo-Immunotherapy to the Usual Surgery for Advanced Head and Neck Cancer, NEOPOLIS Trial",
@@ -912,6 +994,49 @@
 }
 },
 {
+"id": "pmid:43172121",
+"kind": "paper",
+"title": "The oral cancer survivorship deficit in older Indians: Frailty and polypharmacy as unmeasured filters on the curative pathway.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172121/",
+"date": "2026-12-11",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Das R",
+"Misra SR"
+],
+"more": false,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108271",
+"doi": "10.1016/j.oraloncology.2026.108271",
+"pmid": "43172121"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43169890",
 "kind": "paper",
 "title": "Phytochemical-based approaches in oral cancer: Active ingredients, trends and challenges (Review).",
@@ -954,6 +1079,49 @@
 "evidence": [
 "title:oral cancer",
 "keyword:oral cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43166262",
+"kind": "paper",
+"title": "From score-practice discordance to strategy-specific airway prediction in oral cancer surgery.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43166262/",
+"date": "2026-12-10",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Zhong A",
+"Li M"
+],
+"more": false,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108270",
+"doi": "10.1016/j.oraloncology.2026.108270",
+"pmid": "43166262"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1253,6 +1421,189 @@
 }
 },
 {
+"id": "pmid:43112639",
+"kind": "paper",
+"title": "Letters to the Editor: Clarifying the intended prediction time and clinical utility of a machine-learning model for textbook outcome after oral cancer surgery.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43112639/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Wang W",
+"Chen H",
+"Zhang T",
+"Shen Z",
+"Zuo J"
+],
+"more": false,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108261",
+"doi": "10.1016/j.oraloncology.2026.108261",
+"pmid": "43112639"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43111123",
+"kind": "paper",
+"title": "Risk-dependent impact of delayed postoperative radiotherapy in oral cavity squamous cell carcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111123/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Rühle A",
+"Lofranco LB",
+"Su J",
+"Hosni A",
+"McPartlin A",
+"Hope A"
+],
+"more": true,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108255",
+"doi": "10.1016/j.oraloncology.2026.108255",
+"pmid": "43111123"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"keyword:oral cavity cancer",
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43111122",
+"kind": "paper",
+"title": "Response-adapted surgery after neoadjuvant TPC for oral cavity cancer: Four questions for surgical practice.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111122/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Sun L",
+"Xu Y",
+"Tang Y"
+],
+"more": false,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108248",
+"doi": "10.1016/j.oraloncology.2026.108248",
+"pmid": "43111122"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cavity cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43111121",
+"kind": "paper",
+"title": "Alignment of CASST, Cameron, and TRACHY scores with institutional tracheostomy practice in oral cancer surgery: a retrospective cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43111121/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Oral oncology · 2027 Jan",
+"c": {
+"au": [
+"Pawar P",
+"Vaishampayan S",
+"Bagchi P",
+"Bhati M",
+"Saliya A",
+"Baviskar P"
+],
+"more": true,
+"j": "Oral Oncol",
+"y": "2027 Jan",
+"v": "184",
+"i": "",
+"p": "108246",
+"doi": "10.1016/j.oraloncology.2026.108246",
+"pmid": "43111121"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer",
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT07827872",
 "kind": "trial",
 "title": "Neoadjuvant Sintilimab Plus Chemotherapy for cT2N0M0 Oral Squamous Cell Carcinoma",
@@ -1347,34 +1698,6 @@
 "evidence": [
 "condition:mouth cancer",
 "mesh:Mouth Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07783581",
-"kind": "trial",
-"title": "Proton Spatially Fractionated Radiotherapy or Photon Stereotactic Body Radiotherapy in Combination With Pembrolizumab Before Surgery for the Treatment of Locally Advanced and Radiation-Naive Locoregionally Recurrent Oral Cavity Cancer, OSPRI Trial",
-"url": "https://clinicaltrials.gov/study/NCT07783581",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07783581 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"title:oral cavity cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

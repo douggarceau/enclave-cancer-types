@@ -1,33 +1,323 @@
 {
 "name": "Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT08006128",
-"kind": "trial",
-"title": "A Dose Finding Study of FVY281 in Adults With Relapsed/Refractory Acute Myeloid Leukemia or Measurable Residual Disease Positive Acute Myeloid Leukemia, or Higher-risk Myelodysplatic Syndromes",
-"url": "https://clinicaltrials.gov/study/NCT08006128",
-"date": "2026-12-21",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
+"id": "pmid:43225311",
+"kind": "paper",
+"title": "Diphenidol-Induced Temporary Remission of Acute Myeloid Leukemia: A Case Report and Exploration of the Possible Mechanism.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225311/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Chang YW",
+"Chao WR",
+"Fan FS"
 ],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08006128 · Not yet recruiting · Age range: 18 Years or older",
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "42",
+"doi": "10.32604/or.2026.089531",
+"pmid": "43225311"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13890084",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C9154",
 "rule": "specific-mention",
 "evidence": [
 "title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43225282",
+"kind": "paper",
+"title": "Transcriptional Control as a Therapeutic Strategy in Acute Myeloid Leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225282/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Ilmi AN",
+"Nugroho RA",
+"Junedi S",
+"Goto H"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "3",
+"doi": "10.32604/or.2026.083351",
+"pmid": "43225282"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13890108",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
 "title:acute myeloid leukemia",
-"condition:acute myeloid leukemia (aml)",
-"condition:AML"
+"keyword:acute myeloid leukemia (aml)",
+"keyword:AML",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06969430",
+"kind": "trial",
+"title": "A Study to Assess the Safety, Tolerability, and Antileukemic Activity of Debio 1562M in Participants With Acute Myeloid Leukemia (AML)",
+"url": "https://clinicaltrials.gov/study/NCT06969430",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Illinois",
+"United States|Michigan",
+"United States|New York",
+"United States|Ohio",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06969430 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia (aml)",
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06484062",
+"kind": "trial",
+"title": "Testing the Anti-cancer Drug, Cirtuvivint, and Its Combination With ASTX727 and Venetoclax to Improve Outcomes in Patients With Acute Myeloid Leukemia and Myelodysplastic Syndromes",
+"url": "https://clinicaltrials.gov/study/NCT06484062",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06484062 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05587049",
+"kind": "trial",
+"title": "A Study to Assess Change in Disease State in Adult Participants With Acute Myeloid Leukemia (AML) Receiving Oral Venetoclax Tablets in Combination With Subcutaneously (SC) or Intravenously (IV) Injected Azacitidine in Colombia",
+"url": "https://clinicaltrials.gov/study/NCT05587049",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Colombia|Antioquia",
+"Colombia|Bogota D.C.",
+"Colombia|Cesar Department",
+"Colombia|Cundinamarca",
+"Colombia|Santander Department",
+"Colombia|Valle del Cauca Department"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05587049 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia (aml)",
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05564390",
+"kind": "trial",
+"title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT05564390",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05436418",
+"kind": "trial",
+"title": "The Lowest Effective Dose of Post-Transplantation Cyclophosphamide in Combination With Sirolimus and Mycophenolate Mofetil as Graft-Versus-Host Disease Prophylaxis After Reduced Intensity Conditioning and Peripheral Blood Stem Cell Transplantation",
+"url": "https://clinicaltrials.gov/study/NCT05436418",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT05436418 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -130,6 +420,34 @@
 }
 },
 {
+"id": "nct:NCT07722312",
+"kind": "trial",
+"title": "S243249 Monotherapy in Patients With Relapsed or Refractory Acute Leukemia With a KMT2A or NUP98 Translocation or Relapsed or Refractory AML With NPM1c Mutation",
+"url": "https://clinicaltrials.gov/study/NCT07722312",
+"date": "2026-12-21",
+"label": "Trial update",
+"st": "WITHDRAWN",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07722312 · Withdrawn · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT06672146",
 "kind": "trial",
 "title": "Comparing New Treatments for People With Newly Diagnosed Acute Myeloid Leukemia That Has an IDH2 Gene Change (A MyeloMATCH Treatment Trial)",
@@ -177,36 +495,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06672146 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9154",
-"rule": "specific-mention",
-"evidence": [
-"title:acute myeloid leukemia",
-"condition:acute myeloid leukemia",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06387420",
-"kind": "trial",
-"title": "A Study of AK117 in Combination With Azactidine Plus Venetoclax in Patients With Acute Myeloid Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT06387420",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06387420 · Completed · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C9154",
@@ -327,88 +615,6 @@
 "condition:acute myeloid leukemia (aml)",
 "condition:AML",
 "mesh:Leukemia, Myeloid, Acute"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05564390",
-"kind": "trial",
-"title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
-"url": "https://clinicaltrials.gov/study/NCT05564390",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05564390 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9154",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute myeloid leukemia",
-"condition:acute myeloid leukemia",
-"condition:acute myeloid leukemia",
-"condition:acute myeloid leukemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -690,35 +896,6 @@
 }
 },
 {
-"id": "nct:NCT07873827",
-"kind": "trial",
-"title": "KATALYST-HEME-01: Study of the KAT6 Inhibitor MEN2312 in Heme Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT07873827",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia",
-"United States|Michigan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07873827 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9154",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07723703",
 "kind": "trial",
 "title": "Phase 1 Open-label Study of AMX-883 Alone in Participants With AML and High-risk MDS and in Combination in Participants With AML",
@@ -849,65 +1026,6 @@
 }
 },
 {
-"id": "nct:NCT06917911",
-"kind": "trial",
-"title": "Testing the Addition of Venetoclax or Gemtuzumab Ozogamicin (GO) to Usual Treatment Regimen (Cytarabine and Daunorubicin, \"7+3\") for Core Binding Factor Acute Myeloid Leukemia (CBF-AML) to Improve Response (A MYELOMATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT06917911",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|California",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "59 Years",
-"meta": "NCT06917911 · Study recruiting · Age range: 18 Years to 59 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9154",
-"rule": "specific-mention",
-"evidence": [
-"title:acute myeloid leukemia",
-"condition:acute myeloid leukemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06551584",
 "kind": "trial",
 "title": "Trial for Patients w/ Advanced Hematologic Malignancies Undergoing Allogeneic HCT",
@@ -979,40 +1097,6 @@
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07507760",
-"kind": "trial",
-"title": "Oral Decitabine Plus Ivosidenib as First Line for Older/Unfit Adult AML Patients",
-"url": "https://clinicaltrials.gov/study/NCT07507760",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Spain|Albacete",
-"Spain|Burgos",
-"Spain|Córdoba",
-"Spain|Madrid",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07507760 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9154",
-"rule": "specific-mention",
-"evidence": [
-"title:adult aml",
-"title:AML",
-"condition:acute myeloid leukemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

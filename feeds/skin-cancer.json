@@ -1,8 +1,64 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07376512",
+"kind": "trial",
+"title": "Predicting Response to Anti-PD-1/PD-L1 Immunotherapy by Plasma Extracellular Vesicle Analysis",
+"url": "https://clinicaltrials.gov/study/NCT07376512",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07376512 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"condition:skin cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04996823",
+"kind": "trial",
+"title": "Axitinib + Ipilimumab in Advanced Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT04996823",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04996823 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Skin Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43223732",
 "kind": "paper",
@@ -68,36 +124,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:skin cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04616248",
-"kind": "trial",
-"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04616248",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"condition:cutaneous squamous cell carcinoma",
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -620,46 +646,6 @@
 }
 },
 {
-"id": "nct:NCT05896839",
-"kind": "trial",
-"title": "Immunotherapy in Combination With Prednisone and Sirolimus for Kidney Transplant Recipients With Unresectable or Metastatic Skin Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05896839",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Utah",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:skin cancer",
-"condition:merkel cell carcinoma",
-"condition:merkel cell carcinoma",
-"condition:basal cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05446155",
 "kind": "trial",
 "title": "BioMEL- Diagnostic and Prognostic Factors in Melanoma.",
@@ -959,6 +945,51 @@
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancers"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43085183",
+"kind": "paper",
+"title": "Cortical burring in cutaneous squamous cell carcinoma of the head and neck with narrow or involved deep margins: A series of 200 patients.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43085183/",
+"date": "2026-11-25",
+"pediatricQuery": false,
+"meta": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS · 2027 Jan",
+"c": {
+"au": [
+"Conway L",
+"Hamed M",
+"Hill A",
+"Harper-Machin A"
+],
+"more": false,
+"j": "J Plast Reconstr Aesthet Surg",
+"y": "2027 Jan",
+"v": "124",
+"i": "",
+"p": "309-311",
+"doi": "10.1016/j.bjps.2026.10.042",
+"pmid": "43085183"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:cutaneous squamous cell carcinoma",
+"keyword:skin cancer",
+"mesh:Skin Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

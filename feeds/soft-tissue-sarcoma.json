@@ -1,8 +1,181 @@
 {
 "name": "Soft Tissue Sarcoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225277",
+"kind": "paper",
+"title": "Immune Checkpoint Blockade in Soft Tissue Sarcoma: Treatment Efficacy and Biomarker Exploration.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225277/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Kokkali S",
+"Sarantis P",
+"Tsakirakis N",
+"Anastasiou IA",
+"Keratsa P",
+"Arnogiannaki N"
+],
+"more": true,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "24",
+"doi": "10.32604/or.2026.082480",
+"pmid": "43225277"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13890141",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"title:soft tissue sarcoma",
+"keyword:soft tissue sarcoma",
+"mesh:Sarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07602777",
+"kind": "trial",
+"title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
+"url": "https://clinicaltrials.gov/study/NCT07602777",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Utah",
+"United States|Washington",
+"Canada|Ontario",
+"Canada|Quebec",
+"France|",
+"Israel|",
+"Japan|",
+"United Kingdom|Greater London",
+"United Kingdom|Greater Manchester",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07602777 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06789666",
+"kind": "trial",
+"title": "Digital Art Therapy for Young Cancer Survivors",
+"url": "https://clinicaltrials.gov/study/NCT06789666",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|North Carolina"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "25 Years",
+"meta": "NCT06789666 · Terminated · Age range: 18 Years to 25 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"condition:sarcoma of soft tissue"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04890093",
+"kind": "trial",
+"title": "Vincristine and Temozolomide in Combination With PEN-866 for Adolescents and Young Adults With Relapsed or Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04890093",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04890093 · Suspended · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03548428",
+"kind": "trial",
+"title": "Stereotaxic Body Irradiation of Oligometastase in Sarcoma (Stereosarc)",
+"url": "https://clinicaltrials.gov/study/NCT03548428",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03548428 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9306",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43222964",
 "kind": "paper",
@@ -46,35 +219,6 @@
 "evidence": [
 "title:soft-tissue sarcoma",
 "keyword:soft-tissue sarcoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04616248",
-"kind": "trial",
-"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04616248",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9306",
-"rule": "specific-mention",
-"evidence": [
-"condition:soft tissue sarcoma",
-"mesh:Sarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

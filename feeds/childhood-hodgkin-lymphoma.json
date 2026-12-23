@@ -1,8 +1,95 @@
 {
 "name": "Childhood Hodgkin Lymphoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT02166463",
+"kind": "trial",
+"title": "Brentuximab Vedotin and Combination Chemotherapy in Treating Children and Young Adults With Stage IIB, Stage IIIB, IVA, or IVB Hodgkin Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT02166463",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Canada|Saskatchewan",
+"Canada|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "22 Years",
+"meta": "NCT02166463 · Active, not recruiting · Age range: 2 Years to 22 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"condition:hodgkin lymphoma",
+"condition:hodgkin lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT07572123",
 "kind": "trial",
@@ -720,93 +807,6 @@
 }
 },
 {
-"id": "nct:NCT02166463",
-"kind": "trial",
-"title": "Brentuximab Vedotin and Combination Chemotherapy in Treating Children and Young Adults With Stage IIB, Stage IIIB, IVA, or IVB Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT02166463",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|Saskatchewan",
-"Canada|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "22 Years",
-"meta": "NCT02166463 · Active, not recruiting · Age range: 2 Years to 22 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7714",
-"rule": "specific-mention",
-"evidence": [
-"title:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma",
-"condition:hodgkin lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT01896999",
 "kind": "trial",
 "title": "Brentuximab Vedotin and Nivolumab With or Without Ipilimumab in Treating Patients With Relapsed or Refractory Hodgkin Lymphoma",
@@ -1089,6 +1089,56 @@
 ]
 },
 "oa": "https://doi.org/10.21203/rs.3.rs-7981034/v1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"mesh:Hodgkin Disease",
+"title:verified diagnosis pattern"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "pmid:42841864",
+"kind": "paper",
+"title": "A Case of Anterior Mediastinal Hodgkin Lymphoma Exhibiting Abundant Intratumoral Vascular Structures on Computed Tomography.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42841864/",
+"date": "2026-10-07",
+"pediatricQuery": true,
+"meta": "Journal of thoracic imaging · 2027 Jan 1",
+"c": {
+"au": [
+"Namihira I",
+"Yamazaki M",
+"Goto Y",
+"Fuzawa Y",
+"Tominaga M",
+"Yagi T"
+],
+"more": true,
+"j": "J Thorac Imaging",
+"y": "2027 Jan 1",
+"v": "42",
+"i": "1",
+"p": "",
+"doi": "10.1097/RTI.0000000000000906",
+"pmid": "42841864"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

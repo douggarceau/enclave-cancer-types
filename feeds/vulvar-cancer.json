@@ -1,8 +1,140 @@
 {
 "name": "Vulvar Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43227715",
+"kind": "paper",
+"title": "Internal pudendal artery perforator flap reconstruction after vulvar cancer resection: A retrospective study of 41 patients.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43227715/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS · 2026 Dec 9",
+"c": {
+"au": [
+"Zhao J",
+"Zhang P",
+"He R",
+"Qi X",
+"Wen B",
+"Xie K"
+],
+"more": false,
+"j": "J Plast Reconstr Aesthet Surg",
+"y": "2026 Dec 9",
+"v": "125",
+"i": "",
+"p": "387-394",
+"doi": "10.1016/j.bjps.2026.12.010",
+"pmid": "43227715"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"title:vulvar cancer",
+"keyword:vulvar cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04895020",
+"kind": "trial",
+"title": "Immunobridging Study of 9-valent Human Papillomavirus Recombinant Vaccine in Chinese Females Aged 9 to 19 Years",
+"url": "https://clinicaltrials.gov/study/NCT04895020",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "9 Years",
+"maxAge": "45 Years",
+"meta": "NCT04895020 · Completed · Age range: 9 Years to 45 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04422366",
+"kind": "trial",
+"title": "Evaluate the Efficacy, Immunogenicity and Safety of 9-valent HPV Recombinant Vaccine in Chinese Healthy Females",
+"url": "https://clinicaltrials.gov/study/NCT04422366",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Guangxi"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "20 Years",
+"maxAge": "45 Years",
+"meta": "NCT04422366 · Active, not recruiting · Age range: 20 Years to 45 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03676101",
+"kind": "trial",
+"title": "Evaluate the Safety and Primary Immunogenicity of 9-valent HPV Recombinant Vaccine in Chinese Healthy Females",
+"url": "https://clinicaltrials.gov/study/NCT03676101",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "9 Years",
+"maxAge": "45 Years",
+"meta": "NCT03676101 · Completed · Age range: 9 Years to 45 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4866",
+"rule": "specific-mention",
+"evidence": [
+"condition:vulvar cancer",
+"mesh:Vulvar Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT06715592",
 "kind": "trial",
@@ -502,35 +634,6 @@
 }
 },
 {
-"id": "nct:NCT06677190",
-"kind": "trial",
-"title": "Belzutifan in Recurrent Clear Cell Carcinoma of Gynecologic Origin",
-"url": "https://clinicaltrials.gov/study/NCT06677190",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06677190 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4866",
-"rule": "specific-mention",
-"evidence": [
-"condition:vulvar cancer",
-"mesh:Vulvar Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43051103",
 "kind": "paper",
 "title": "Defining the tumor immune micro-environment in vulvar squamous cell carcinoma to guide treatment personalization.",
@@ -580,35 +683,6 @@
 }
 },
 {
-"id": "nct:NCT06871787",
-"kind": "trial",
-"title": "Near-Infrared Fluorescence Imaging With Indocyanine Green to Evaluate Bowel Anastomoses in Gynecologic Oncology Surgery",
-"url": "https://clinicaltrials.gov/study/NCT06871787",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Turkey (Türkiye)|Istanbul"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06871787 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4866",
-"rule": "specific-mention",
-"evidence": [
-"condition:vulvar cancer",
-"mesh:Vulvar Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06694116",
 "kind": "trial",
 "title": "Charcoal Carbon Black Dye Use in Sentinel Lymph Node Mapping in Early Stage Vulvar Cancer",
@@ -632,55 +706,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:vulvar cancer",
-"mesh:Vulvar Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06023862",
-"kind": "trial",
-"title": "A Three-arm Randomized Phase II Study of Dostarlimab Alone or With Bevacizumab Versus Nonplatinum Chemotherapy in Recurrent Gynecological Clear Cell Carcinoma: DOVE (APGOT-OV7/ ENGOT-ov80 Study)",
-"url": "https://clinicaltrials.gov/study/NCT06023862",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Australia|Clayton Rd.",
-"Australia|Edith Saint",
-"Australia|Grattan Saint",
-"Hong Kong|Pok Fu Ram",
-"Japan|Fukuoka",
-"Japan|Fukushima",
-"Japan|Mie-ken",
-"Japan|Miyagi",
-"Japan|Niigata",
-"Japan|Saitama",
-"Japan|Tokushima",
-"Japan|Tokyo",
-"Japan|ㅊ Ibaraki",
-"Singapore|Kent Ridge Rd",
-"Singapore|",
-"South Korea|Seoul",
-"South Korea|",
-"Taiwan|Beitou District",
-"Taiwan|Songshan District",
-"Taiwan|Zhongzheng",
-"United Kingdom|Monkton"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06023862 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4866",
-"rule": "specific-mention",
-"evidence": [
-"condition:vulvar cancer",
 "mesh:Vulvar Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

@@ -1,8 +1,106 @@
 {
 "name": "Childhood Wilms Tumor",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43226649",
+"kind": "paper",
+"title": "Primary Central Nervous System Nephroblastoma in a Pediatric Patient: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226649/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Pediatric blood & cancer · 2026 Dec 22",
+"c": {
+"au": [
+"Mikkelsen MK",
+"Zapotochna K",
+"Kizyma R",
+"Krasin M",
+"Bertrand KC",
+"Pinto S"
+],
+"more": true,
+"j": "Pediatr Blood Cancer",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/1545-5017.70935",
+"pmid": "43226649"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:nephroblastoma",
+"keyword:wilms tumor",
+"keyword:nephroblastoma"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "pmid:43225583",
+"kind": "paper",
+"title": "Cryopreserved arterial allograft reconstruction after iatrogenic infrarenal aortic transection during Wilms tumor resection in a 2-year-old child.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225583/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Journal of vascular surgery cases and innovative techniques · 2027 Feb",
+"c": {
+"au": [
+"Mirshahi HS",
+"Brubaker KL",
+"Patel N",
+"Neidrick TJ",
+"Salzler GG",
+"Ryer EJ"
+],
+"more": true,
+"j": "J Vasc Surg Cases Innov Tech",
+"y": "2027 Feb",
+"v": "13",
+"i": "1",
+"p": "102620",
+"doi": "10.1016/j.jvscit.2026.102620",
+"pmid": "43225583"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13890660",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"title:wilms tumor",
+"keyword:wilms tumor"
+],
+"age": "title:2-year-old"
+}
+},
 {
 "id": "pmid:43217363",
 "kind": "paper",
@@ -794,6 +892,82 @@
 }
 },
 {
+"id": "nct:NCT04284774",
+"kind": "trial",
+"title": "Tipifarnib for the Treatment of Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With HRAS Gene Alterations, a Pediatric MATCH Treatment Trial",
+"url": "https://clinicaltrials.gov/study/NCT04284774",
+"date": "2026-11-24",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT04284774 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C27730",
+"rule": "specific-mention",
+"evidence": [
+"condition:wilms tumor",
+"mesh:Wilms Tumor"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
 "id": "nct:NCT04195555",
 "kind": "trial",
 "title": "Ivosidenib in Treating Patients With Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With IDH1 Mutations (A Pediatric MATCH Treatment Trial)",
@@ -859,80 +1033,6 @@
 "minAge": "12 Months",
 "maxAge": "21 Years",
 "meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C27730",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Wilms Tumor"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03213652",
-"kind": "trial",
-"title": "Ensartinib in Treating Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With ALK or ROS1 Genomic Alterations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03213652",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Australia|Western Australia",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C27730",

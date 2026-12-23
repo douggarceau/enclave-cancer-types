@@ -1,8 +1,55 @@
 {
 "name": "Childhood Medulloblastoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04696029",
+"kind": "trial",
+"title": "DFMO as Maintenance Therapy for Molecular High/Very High Risk and Relapsed Medulloblastoma",
+"url": "https://clinicaltrials.gov/study/NCT04696029",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Hawaii",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|North Carolina",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|Texas",
+"Canada|Quebec"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "21 Years",
+"meta": "NCT04696029 · Study recruiting · Age range: up to 21 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43223704",
 "kind": "paper",
@@ -1701,38 +1748,6 @@
 "evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07346157",
-"kind": "trial",
-"title": "Liothyronine in Combination With BIT Regimen for Medulloblastoma With or Without Minimal Residual Disease",
-"url": "https://clinicaltrials.gov/study/NCT07346157",
-"date": "2026-09-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Washington"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "25 Years",
-"meta": "NCT07346157 · Study recruiting · Age range: 1 Year to 25 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"title:medulloblastoma",
-"condition:medulloblastoma",
-"condition:medulloblastoma",
-"condition:medulloblastoma"
 ],
 "age": "registry age group:CHILD"
 }

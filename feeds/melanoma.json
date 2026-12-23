@@ -1,8 +1,369 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43226919",
+"kind": "paper",
+"title": "Methodology for Assessing Oncolytic Myxoma Virus Efficacy in a Syngeneic Murine Model of Metastatic Melanoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226919/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Methods in molecular biology (Clifton, N.J.) · 2027",
+"c": {
+"au": [
+"Nguyen D",
+"Marquez MC",
+"Rahman MM"
+],
+"more": false,
+"j": "Methods Mol Biol",
+"y": "2027",
+"v": "3114",
+"i": "",
+"p": "153-164",
+"doi": "10.1007/978-1-0716-5751-5_12",
+"pmid": "43226919"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43225321",
+"kind": "paper",
+"title": "Modeling the Melanoma Tumor Microenvironment: From 3D Cultures to Predictive 4D In Vitro Platforms.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225321/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Belviso I",
+"Mazzeo F",
+"Motti ML"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "8",
+"doi": "10.32604/or.2026.086172",
+"pmid": "43225321"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13890087",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43225301",
+"kind": "paper",
+"title": "Metabolic Plasticity and Therapeutic Vulnerabilities in Uveal Melanoma: A Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225301/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Qin Y",
+"Jin Y",
+"Zhang X",
+"Zhou B",
+"Gu R",
+"Lu N"
+],
+"more": true,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "21",
+"doi": "10.32604/or.2026.088779",
+"pmid": "43225301"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13890099",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07376512",
+"kind": "trial",
+"title": "Predicting Response to Anti-PD-1/PD-L1 Immunotherapy by Plasma Extracellular Vesicle Analysis",
+"url": "https://clinicaltrials.gov/study/NCT07376512",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07376512 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07068074",
+"kind": "trial",
+"title": "Comparing the Effectiveness of Less Invasive Procedures With the Current Standard of Care for the Treatment of Older Adults With Early-Stage Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT07068074",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming"
+],
+"ageGroups": [
+"OLDER_ADULT"
+],
+"minAge": "75 Years",
+"maxAge": "",
+"meta": "NCT07068074 · Study recruiting · Age range: 75 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07040280",
+"kind": "trial",
+"title": "Sulforaphane for the Prevention of Melanoma in Patients With Multiple Atypical Nevi and a Prior History of Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT07040280",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|West Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07040280 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05057013",
+"kind": "trial",
+"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
+"url": "https://clinicaltrials.gov/study/NCT05057013",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04996823",
+"kind": "trial",
+"title": "Axitinib + Ipilimumab in Advanced Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT04996823",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04996823 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04119024",
+"kind": "trial",
+"title": "Gene Modified Immune Cells After Conditioning Regimen for the Treatment of Stage IIIC or IV Melanoma or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04119024",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT04119024 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43223525",
 "kind": "paper",
@@ -97,35 +458,6 @@
 }
 },
 {
-"id": "nct:NCT08004776",
-"kind": "trial",
-"title": "Evaluating the Use of Ipilimumab and Nivolumab Versus Nivolumab and BMS-986016 (Relatlimab) for Patients With Advanced Melanoma Followed by Surgery",
-"url": "https://clinicaltrials.gov/study/NCT08004776",
-"date": "2026-12-21",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08004776 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT08004295",
 "kind": "trial",
 "title": "Study of Pidnarulex (CX-5461) Plus Tislelizumab in Advanced or Metastatic Solid Tumors",
@@ -141,45 +473,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT08004295 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06587451",
-"kind": "trial",
-"title": "Integrated Pharmacokinetics (PK)/Efficacy, Safety, and Immunogenicity Study to Demonstrate Similarity of JPB898, a Proposed Biosimilar to Nivolumab, to Opdivo® in Combination With Yervoy®",
-"url": "https://clinicaltrials.gov/study/NCT06587451",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"Chile|",
-"Georgia|",
-"Greece|",
-"Italy|",
-"Lithuania|",
-"Malaysia|",
-"Philippines|",
-"Poland|",
-"Portugal|",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06587451 · Terminated · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
@@ -384,36 +677,6 @@
 "condition:melanoma",
 "condition:melanoma",
 "condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04616248",
-"kind": "trial",
-"title": "In Situ Immunomodulation With CDX-301, Radiation Therapy, CDX-1140 and Poly-ICLC in Patients w/ Unresectable and Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04616248",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04616248 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -858,90 +1121,6 @@
 }
 },
 {
-"id": "nct:NCT07492680",
-"kind": "trial",
-"title": "A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors With Homozygous MTAP Deletion (MountainTAP-5)",
-"url": "https://clinicaltrials.gov/study/NCT07492680",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Georgia",
-"United States|Maryland",
-"United States|New York",
-"United States|North Carolina",
-"United States|Texas",
-"United States|Washington",
-"Belgium|Bruxelles-Capitale, Région de",
-"Belgium|Oost-Vlaanderen",
-"China|Chongqing Municipality",
-"China|Guangdong",
-"China|Henan",
-"China|Shanghai Municipality",
-"France|Côte-d'Or",
-"France|Nord",
-"France|Val-de-Marne",
-"France|",
-"Germany|",
-"Hong Kong|",
-"Ireland|",
-"Italy|Tuscany",
-"Italy|",
-"Japan|Tokyo",
-"Norway|Hordaland",
-"Norway|",
-"South Korea|Seoul-teukbyeolsi [Seoul]",
-"Spain|Barcelona [Barcelona]",
-"Spain|Madrid, Comunidad de",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07328516",
-"kind": "trial",
-"title": "Natural History Study of Early Life Exposures in Agriculture (ELEA)",
-"url": "https://clinicaltrials.gov/study/NCT07328516",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06999980",
 "kind": "trial",
 "title": "Neo IRENIE (NEOadjuvant Ipilimumab, RElatlimab, NIvolumab Evaluation)",
@@ -1002,35 +1181,6 @@
 }
 },
 {
-"id": "nct:NCT00001823",
-"kind": "trial",
-"title": "Evaluation for NCI Surgery Branch Clinical Research Protocols",
-"url": "https://clinicaltrials.gov/study/NCT00001823",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43184963",
 "kind": "paper",
 "title": "Real Time Imaging of T Cells in Cutaneous Melanomas.",
@@ -1076,37 +1226,49 @@
 }
 },
 {
-"id": "nct:NCT06150664",
-"kind": "trial",
-"title": "A Phase 1 of CTX-8371 in Patients With Advanced Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT06150664",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Indiana",
-"United States|Massachusetts",
-"United States|New York",
-"United States|Tennessee",
-"United States|Washington"
+"id": "pmid:43180048",
+"kind": "paper",
+"title": "Metabolism-oriented compound screen in physiological culture conditions guides the development of a matrix-embedded 3D multi-cell-type assay and identifies FK866 as efficiently targeting melanoma under these conditions.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43180048/",
+"date": "2026-12-12",
+"pediatricQuery": false,
+"meta": "European journal of pharmacology · 2027 Jan 20",
+"c": {
+"au": [
+"Preis JR",
+"Rolvering C",
+"Faria J",
+"Kirchmeyer M",
+"Kreis S",
+"Behrmann I"
 ],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06150664 · Study recruiting · Age range: 18 Years or older",
+"more": true,
+"j": "Eur J Pharmacol",
+"y": "2027 Jan 20",
+"v": "1042",
+"i": "",
+"p": "179672",
+"doi": "10.1016/j.ejphar.2026.179672",
+"pmid": "43180048"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.ejphar.2026.179672"
+},
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C3224",
 "rule": "specific-mention",
 "evidence": [
-"condition:malignant melanoma",
+"title:melanoma",
+"keyword:melanoma",
+"keyword:melanoma",
 "mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"

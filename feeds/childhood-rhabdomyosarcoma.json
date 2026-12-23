@@ -1,8 +1,83 @@
 {
 "name": "Childhood Rhabdomyosarcoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43228333",
+"kind": "paper",
+"title": "Detection of the HER2 protein in rhabdomyosarcoma using fluorescent nanoparticles.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43228333/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Molecular and cellular probes · 2026 Dec 22",
+"c": {
+"au": [
+"Hayashi H",
+"Makimoto A",
+"Matsuoka K",
+"Yuza Y"
+],
+"more": false,
+"j": "Mol Cell Probes",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "102097",
+"doi": "10.1016/j.mcp.2026.102097",
+"pmid": "43228333"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.mcp.2026.102097"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+],
+"age": "abstract:pediatric"
+}
+},
+{
+"id": "nct:NCT04890093",
+"kind": "trial",
+"title": "Vincristine and Temozolomide in Combination With PEN-866 for Adolescents and Young Adults With Relapsed or Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04890093",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04890093 · Suspended · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7705",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Rhabdomyosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43197004",
 "kind": "paper",
@@ -1003,54 +1078,6 @@
 "evidence": [
 "condition:rhabdomyosarcoma",
 "mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05071209",
-"kind": "trial",
-"title": "Elimusertib for the Treatment of Relapsed or Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05071209",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Canada|Quebec"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "30 Years",
-"meta": "NCT05071209 · Active, not recruiting · Age range: 12 Months to 30 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7705",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"condition:rhabdomyosarcoma"
 ],
 "age": "registry age group:CHILD"
 }

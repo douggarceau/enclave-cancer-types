@@ -1,8 +1,115 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225438",
+"kind": "paper",
+"title": "Somatic Variants Identified in a T-Cell Acute Lymphoblastic Leukemia Patient With Familial Platelet Disorder With Associated Myeloid Malignancy: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225438/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Case reports in hematology · 2026",
+"c": {
+"au": [
+"Miyazato M",
+"Mikami M",
+"Tanaka K",
+"Nonohara Y",
+"Nakanishi T",
+"Kubota H"
+],
+"more": true,
+"j": "Case Rep Hematol",
+"y": "2026",
+"v": "2026",
+"i": "",
+"p": "3446601",
+"doi": "10.1155/crh/3446601",
+"pmid": "43225438"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13890454",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07269587",
+"kind": "trial",
+"title": "A Real-world Study on the Treatment of Adult B-cell Acute Lymphoblastic Leukemia With CNCT-19",
+"url": "https://clinicaltrials.gov/study/NCT07269587",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Shanghai Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "14 Years",
+"maxAge": "",
+"meta": "NCT07269587 · Active, not recruiting · Age range: 14 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05289687",
+"kind": "trial",
+"title": "Daratumumab for Chemotherapy-Refractory Minimal Residual Disease in T Cell ALL",
+"url": "https://clinicaltrials.gov/study/NCT05289687",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Illinois"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05289687 · Study recruiting · Age range: 18 Years or older · Registered condition: T-cell Acute Lymphoblastic Leukemia",
+"matchedCondition": "T-cell Acute Lymphoblastic Leukemia",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07989202",
 "kind": "trial",
@@ -1048,39 +1155,6 @@
 }
 },
 {
-"id": "nct:NCT02727803",
-"kind": "trial",
-"title": "Personalized NK Cell Therapy in CBT",
-"url": "https://clinicaltrials.gov/study/NCT02727803",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "80 Years",
-"meta": "NCT02727803 · Study recruiting · Age range: 15 Years to 80 Years · Registered condition: Acute Lymphoblastic Leukemia",
-"matchedCondition": "Acute Lymphoblastic Leukemia",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43179986",
 "kind": "paper",
 "title": "Measurable Residual Disease Trajectories and Posttransplant Outcomes in Adolescents and Adults with Acute Lymphoblastic Leukemia.",
@@ -1355,37 +1429,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:acute lymphoblastic leukemia",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07856758",
-"kind": "trial",
-"title": "2 Gy Total Body Irradiation As Part Of Conditioning Treatment For Patients With Acute Lymphoblastic Leukemia Undergoing CAR T Cell Therapy",
-"url": "https://clinicaltrials.gov/study/NCT07856758",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07856758 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"

@@ -1,8 +1,43 @@
 {
 "name": "Rectal Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05674422",
+"kind": "trial",
+"title": "GEMCAD-REVEAL STUDY - Circulating Tumor DNA as a Predictor of Relapse in Patients With Locally Advanced Rectal Cancer.",
+"url": "https://clinicaltrials.gov/study/NCT05674422",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Spain|Barcelona",
+"Spain|Girona",
+"Spain|Madrid",
+"Spain|Valencia",
+"Spain|Zaragoza",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05674422 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer",
+"condition:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219994",
 "kind": "paper",
@@ -830,6 +865,34 @@
 }
 },
 {
+"id": "nct:NCT07997145",
+"kind": "trial",
+"title": "A Trial of Patient Initiated Access to Faecal Immunochemical Test (FIT) Testing for People With Low-risk Bowel Cancer Symptoms in an Irish General Practice (GP) Setting",
+"url": "https://clinicaltrials.gov/study/NCT07997145",
+"date": "2026-12-16",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"Ireland|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "40 Years",
+"maxAge": "",
+"meta": "NCT07997145 · Not yet recruiting · Age range: 40 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"condition:rectal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT07175636",
 "kind": "trial",
 "title": "QL1706 With Short-Course Radiotherapy and Chemotherapy for MSS Rectal Cancer",
@@ -855,76 +918,6 @@
 "title:rectal cancer",
 "condition:rectal cancer",
 "condition:rectal cancer",
-"condition:rectal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05228431",
-"kind": "trial",
-"title": "Modified Sandwich Therapeutic Regimen for Locally Advanced Rectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05228431",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT05228431 · Active, not recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"title:rectal cancer",
-"condition:rectal cancer",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04291105",
-"kind": "trial",
-"title": "Phase 2 Trial of Voyager V1 in Combination With Cemiplimab in Cancer Patients",
-"url": "https://clinicaltrials.gov/study/NCT04291105",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Louisiana",
-"United States|Minnesota",
-"United States|Montana",
-"United States|New York",
-"United States|Ohio",
-"United States|South Dakota",
-"Brazil|BR",
-"Brazil|Rio de Janeiro",
-"Brazil|Rio Grande do Sul",
-"Brazil|São Paulo"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04291105 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
 "condition:rectal cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"

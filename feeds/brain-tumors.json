@@ -1,19 +1,157 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT07958717",
+"id": "pmid:43226951",
+"kind": "paper",
+"title": "5-ALA and Oxygenation-Based Intraoperative Imaging of Glioma: Interest for Deciphering Tumor Heterogeneity and Guiding Patient Care-A Review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226951/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Advances in experimental medicine and biology · 2027",
+"c": {
+"au": [
+"Picart T",
+"Caredda C",
+"Gautheron A",
+"Kawinkij A",
+"Quardon H",
+"Le Van T"
+],
+"more": true,
+"j": "Adv Exp Med Biol",
+"y": "2027",
+"v": "1528",
+"i": "",
+"p": "179-185",
+"doi": "10.1007/978-3-032-42648-2_25",
+"pmid": "43226951"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43226950",
+"kind": "paper",
+"title": "A Multi-modal Phantom for Validating Hyperspectral and Fluorescence Imaging Systems in Brain Tumour Resection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226950/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Advances in experimental medicine and biology · 2027",
+"c": {
+"au": [
+"Thayaparan A",
+"Lange F",
+"Gautheron A",
+"Montcel B",
+"Tachtsidis I"
+],
+"more": false,
+"j": "Adv Exp Med Biol",
+"y": "2027",
+"v": "1528",
+"i": "",
+"p": "171-177",
+"doi": "10.1007/978-3-032-42648-2_24",
+"pmid": "43226950"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43226933",
+"kind": "paper",
+"title": "An Improved Liquid Phantom for Validating Hyperspectral Imaging in Brain Tumour Resection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226933/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Advances in experimental medicine and biology · 2027",
+"c": {
+"au": [
+"Artemiou A",
+"Lange F",
+"Giannoni L",
+"Tachtsidis I"
+],
+"more": false,
+"j": "Adv Exp Med Biol",
+"y": "2027",
+"v": "1528",
+"i": "",
+"p": "45-51",
+"doi": "10.1007/978-3-032-42648-2_7",
+"pmid": "43226933"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08008988",
 "kind": "trial",
-"title": "A Phase 1-2 Study of Intra-arterial [177Lu]Lu-PSMA-I&T for Progressive High-grade Glioma",
-"url": "https://clinicaltrials.gov/study/NCT07958717",
-"date": "2026-12-21",
-"label": "Trial update",
+"title": "Troriluzole in Combination With Radiation Therapy in Patients With Well-circumscribed Brain Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08008988",
+"date": "2026-12-22",
+"label": "New trial",
 "st": "NOT_YET_RECRUITING",
 "loc": [
-"Netherlands|South Holland",
-"Norway|"
+"United States|Missouri"
 ],
 "ageGroups": [
 "ADULT",
@@ -21,13 +159,296 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07958717 · Not yet recruiting · Age range: 18 Years or older",
+"meta": "NCT08008988 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors",
+"condition:brain tumor",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08008442",
+"kind": "trial",
+"title": "Topography and Patterned Stimulation for Brain Disorders Using Novel Flexible Electrodes",
+"url": "https://clinicaltrials.gov/study/NCT08008442",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "64 Years",
+"meta": "NCT08008442 · Study recruiting · Age range: 18 Years to 64 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:brain tumor",
+"condition:brain neoplasm",
+"condition:gliomas",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08008195",
+"kind": "trial",
+"title": "Sequential Fractionated Stereotactic Radiotherapy ≤10 Brain Metastases in Patients With Small Cell Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08008195",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Hunan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08008195 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08006661",
+"kind": "trial",
+"title": "Efficacy and Safety of Trastuzumab Rezetecan for HER2-Expressing (IHC ≥1+) Cerebral High-Grade Glioma After Failure of Standard Therapy: A Single-Arm Phase II Study",
+"url": "https://clinicaltrials.gov/study/NCT08006661",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT08006661 · Not yet recruiting · Age range: 18 Years to 70 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C2907",
 "rule": "specific-mention",
 "evidence": [
 "title:glioma",
+"condition:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07703436",
+"kind": "trial",
+"title": "Safety and Efficacy Study of Safusidenib in Participants With IDH1-Mutant Glioma Who Discontinued Vorasidenib Treatment Due to Progressive Disease",
+"url": "https://clinicaltrials.gov/study/NCT07703436",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Illinois",
+"United States|Indiana",
+"United States|New Jersey",
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07703436 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"condition:glioma",
+"condition:glioma",
+"condition:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06838676",
+"kind": "trial",
+"title": "ACT001 for the Treatment of Diffuse Intrinsic Pontine Gliomas and H3K27-altered High Grade Gliomas",
+"url": "https://clinicaltrials.gov/study/NCT06838676",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Michigan",
+"United States|Missouri",
+"United States|Ohio",
+"United States|Texas",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Western Australia",
+"Canada|Ontario"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "39 Years",
+"meta": "NCT06838676 · Study recruiting · Age range: 12 Months to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas",
+"title:gliomas",
+"condition:gliomas",
+"condition:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05432804",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-cancer Drug, Selinexor, to the Usual Chemotherapy Treatment (Temozolomide) for Brain Tumors That Have Returned After Previous Treatment",
+"url": "https://clinicaltrials.gov/study/NCT05432804",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Minnesota",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05432804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04365374",
+"kind": "trial",
+"title": "Post-Surgical Stereotactic Radiotherapy (SRT) Versus GammaTile-ROADS (Radiation One and Done Study)",
+"url": "https://clinicaltrials.gov/study/NCT04365374",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Arkansas",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04365374 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03718767",
+"kind": "trial",
+"title": "Nivolumab in Patients With IDH-Mutant Gliomas With and Without Hypermutator Phenotype",
+"url": "https://clinicaltrials.gov/study/NCT03718767",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03718767 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas",
+"condition:glioma",
+"condition:glioma",
 "condition:glioma"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -86,63 +507,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT07089758 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06989086",
-"kind": "trial",
-"title": "FearLess in NeuroOncology",
-"url": "https://clinicaltrials.gov/study/NCT06989086",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06989086 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:brain tumor",
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05607407",
-"kind": "trial",
-"title": "Methimazole in Patients With Progressive Glioblastoma",
-"url": "https://clinicaltrials.gov/study/NCT05607407",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05607407 · Suspended · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C2907",
@@ -218,36 +582,6 @@
 "ncit": "C2907",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02272452",
-"kind": "trial",
-"title": "Assistance in Neurosurgery (ExtempoRMN)",
-"url": "https://clinicaltrials.gov/study/NCT02272452",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02272452 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:brain tumor",
-"condition:glioma",
 "mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -467,68 +801,6 @@
 }
 },
 {
-"id": "nct:NCT07703436",
-"kind": "trial",
-"title": "Safety and Efficacy Study of Safusidenib in Participants With IDH1-Mutant Glioma Who Discontinued Vorasidenib Treatment Due to Progressive Disease",
-"url": "https://clinicaltrials.gov/study/NCT07703436",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Indiana",
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07703436 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:glioma",
-"condition:glioma",
-"condition:glioma",
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07077616",
-"kind": "trial",
-"title": "Clinical Study for the Safety and Therapeutic Efficacy of the AI-QMMM Designed TamavaqTM Personalised Vaccine in Patients With Newly Diagnosed Glioma.",
-"url": "https://clinicaltrials.gov/study/NCT07077616",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Greece|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07077616 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:glioma",
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06964737",
 "kind": "trial",
 "title": "Anti-GARP Chimeric Antigen Receptor T Cell Therapy for the Treatment of Recurrent Grade III or IV Gliomas",
@@ -588,37 +860,6 @@
 }
 },
 {
-"id": "nct:NCT05588141",
-"kind": "trial",
-"title": "000860: A Phase I/II Study of Zotiraciclib for Recurrent Malignant Gliomas With Isocitrate Dehydrogenase 1 or 2 (IDH1 or IDH2) Mutations",
-"url": "https://clinicaltrials.gov/study/NCT05588141",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "120 Years",
-"meta": "NCT05588141 · Study recruiting · Age range: 15 Years to 120 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:gliomas",
-"condition:brain tumor",
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43199118",
 "kind": "paper",
 "title": "[Evaluation of the Spatial Stability of Measurements in Motion Corrected Chemical Exchange Saturation Transfer Magnetic Resonance Imaging of Brain Tumors].",
@@ -660,153 +901,6 @@
 "evidence": [
 "title:brain tumors",
 "keyword:brain tumor",
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07455045",
-"kind": "trial",
-"title": "A Study of FZ-AD005 in Patients With High-Grade Glioma (HGG)",
-"url": "https://clinicaltrials.gov/study/NCT07455045",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT07455045 · Study recruiting · Age range: 18 Years to 70 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"title:glioma",
-"condition:glioma",
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07286903",
-"kind": "trial",
-"title": "Fluorescence Enhanced Stereotactic Surgery (FESS)",
-"url": "https://clinicaltrials.gov/study/NCT07286903",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07286903 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioma",
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07243470",
-"kind": "trial",
-"title": "Combination of Tarlatamab and Temozolomide in Patients With Central Nervous System Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07243470",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT07243470 · Study recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04047264",
-"kind": "trial",
-"title": "Feasibility of Intra- and Post-operative Microdialysis During Neurosurgery for Central Nervous System Lesions",
-"url": "https://clinicaltrials.gov/study/NCT04047264",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04047264 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:glioma",
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02639325",
-"kind": "trial",
-"title": "Tumor Related Epilepsy",
-"url": "https://clinicaltrials.gov/study/NCT02639325",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "99 Years",
-"meta": "NCT02639325 · Study recruiting · Age range: 8 Years to 99 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:brain neoplasm",
 "mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

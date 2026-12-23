@@ -1,8 +1,103 @@
 {
 "name": "Childhood Neuroblastoma",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225382",
+"kind": "paper",
+"title": "Diagnosis and Risk Assessment in Neuroblastoma: Current Evidence and a Pilot Retrospective Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225382/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Mitura-Lesiuk M",
+"Górecki K",
+"Witczak K",
+"Greluk A",
+"Zarychta J",
+"Dubaj M"
+],
+"more": false,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "29",
+"doi": "10.32604/or.2026.081326",
+"pmid": "43225382"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13890204",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+],
+"age": "mesh:Child"
+}
+},
+{
+"id": "pmid:43225094",
+"kind": "paper",
+"title": "MYCN silencing in neuroblastoma is mediated by microRNA-192 targeting CTCF.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225094/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "Molecular therapy. Nucleic acids · 2027 Mar 9",
+"c": {
+"au": [
+"Murtadha M",
+"Toldo N",
+"Wise P",
+"Neviani P",
+"Kennedy R",
+"Delaney M"
+],
+"more": true,
+"j": "Mol Ther Nucleic Acids",
+"y": "2027 Mar 9",
+"v": "38",
+"i": "1",
+"p": "103197",
+"doi": "10.1016/j.omtn.2026.103197",
+"pmid": "43225094"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13889588",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "abstract:pediatric"
+}
+},
 {
 "id": "pmid:43222163",
 "kind": "paper",
@@ -31,13 +126,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13893907",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1007/s44313-026-00193-8"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -680,39 +775,41 @@
 }
 },
 {
-"id": "nct:NCT04851119",
+"id": "nct:NCT06541262",
 "kind": "trial",
-"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04851119",
+"title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06541262",
 "date": "2026-12-14",
 "label": "Trial update",
-"st": "SUSPENDED",
+"st": "ACTIVE_NOT_RECRUITING",
 "loc": [
 "United States|Alabama",
+"United States|Arizona",
 "United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Massachusetts",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Hawaii",
+"United States|Kentucky",
 "United States|Michigan",
-"United States|Minnesota",
 "United States|Missouri",
-"United States|New York",
-"United States|Ohio",
+"United States|New Jersey",
 "United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
 "United States|Tennessee",
 "United States|Texas",
-"United States|Washington"
+"United States|Utah",
+"United States|Virginia",
+"United States|Wisconsin",
+"Canada|Quebec"
 ],
 "ageGroups": [
 "CHILD",
 "ADULT"
 ],
-"minAge": "12 Months",
+"minAge": "",
 "maxAge": "30 Years",
-"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
+"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C124270",

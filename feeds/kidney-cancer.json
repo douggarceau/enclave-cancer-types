@@ -1,8 +1,147 @@
 {
 "name": "Kidney Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43225493",
+"kind": "paper",
+"title": "FLCN-associated renal cell carcinoma with spontaneous rupture due to internal hemorrhage and multiple pulmonary cysts. A case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225493/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Urology case reports · 2027 Jan",
+"c": {
+"au": [
+"Yoshida M",
+"Nukui A",
+"Abe M",
+"Ishida K",
+"Soga S",
+"Kamai T"
+],
+"more": false,
+"j": "Urol Case Rep",
+"y": "2027 Jan",
+"v": "70",
+"i": "",
+"p": "103688",
+"doi": "10.1016/j.eucr.2026.103688",
+"pmid": "43225493"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13890517",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma",
+"keyword:RCC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07980609",
+"kind": "trial",
+"title": "An Investigational Scan (89Zr-DFO-girentuximab PET/CT) for Diagnosing Kidney Cancer in Patients With Suspicious Tumors, CAPTIVATE Trial",
+"url": "https://clinicaltrials.gov/study/NCT07980609",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07980609 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:kidney cancer",
+"condition:renal cell cancer",
+"condition:renal cell cancer",
+"condition:renal cell cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07716917",
+"kind": "trial",
+"title": "Genitourinary Tumors With Sacituzumab Tirumotecan",
+"url": "https://clinicaltrials.gov/study/NCT07716917",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Spain|Madrid"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07716917 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03849820",
+"kind": "trial",
+"title": "Open vs Robotic Assisted Partial Nephrectomy",
+"url": "https://clinicaltrials.gov/study/NCT03849820",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"Germany|Germany",
+"Germany|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03849820 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"condition:renal cancer",
+"mesh:Kidney Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07594106",
 "kind": "trial",
@@ -1231,35 +1370,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:renal cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07814872",
-"kind": "trial",
-"title": "Artificial Intelligence System for Prioritizing Molecular Testing to Support Clinical Trial Enrollment (FATHOM)",
-"url": "https://clinicaltrials.gov/study/NCT07814872",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07814872 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9385",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Kidney Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

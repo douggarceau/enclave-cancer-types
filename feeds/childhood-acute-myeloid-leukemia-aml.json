@@ -1,8 +1,37 @@
 {
 "name": "Childhood Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05436418",
+"kind": "trial",
+"title": "The Lowest Effective Dose of Post-Transplantation Cyclophosphamide in Combination With Sirolimus and Mycophenolate Mofetil as Graft-Versus-Host Disease Prophylaxis After Reduced Intensity Conditioning and Peripheral Blood Stem Cell Transplantation",
+"url": "https://clinicaltrials.gov/study/NCT05436418",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT05436418 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT03854318",
 "kind": "trial",
@@ -1184,35 +1213,6 @@
 "mesh:Leukemia, Myeloid, Acute"
 ],
 "age": "mesh:Infant"
-}
-},
-{
-"id": "nct:NCT05436418",
-"kind": "trial",
-"title": "The Lowest Effective Dose of Post-Transplantation Cyclophosphamide in Combination With Sirolimus and Mycophenolate Mofetil as Graft-Versus-Host Disease Prophylaxis After Reduced Intensity Conditioning and Peripheral Blood Stem Cell Transplantation",
-"url": "https://clinicaltrials.gov/study/NCT05436418",
-"date": "2026-12-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "120 Years",
-"meta": "NCT05436418 · Study recruiting · Age range: 12 Years to 120 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

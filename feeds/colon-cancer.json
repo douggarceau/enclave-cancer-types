@@ -1,8 +1,149 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43227863",
+"kind": "paper",
+"title": "ColEx: A local depot system for targeting drug delivery to colon cancer cells.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43227863/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Biomaterials · 2026 Dec 21",
+"c": {
+"au": [
+"Han AZ",
+"Schmitzer E",
+"Shah P",
+"Steinway SN",
+"Chen SS",
+"Zheng HQ"
+],
+"more": true,
+"j": "Biomaterials",
+"y": "2026 Dec 21",
+"v": "340",
+"i": "",
+"p": "124866",
+"doi": "10.1016/j.biomaterials.2026.124866",
+"pmid": "43227863"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.2139/ssrn.6234058"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43226731",
+"kind": "paper",
+"title": "Microbial induction of MHC-II in colon cancer cells overcomes immunotherapy resistance and limits metastasis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43226731/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "The Journal of experimental medicine · 2027 Jan 4",
+"c": {
+"au": [
+"Chung C",
+"Bhyravbhatla N",
+"S S Kumar LB",
+"Ozcelik E",
+"Zhang J",
+"Shen Z"
+],
+"more": true,
+"j": "J Exp Med",
+"y": "2027 Jan 4",
+"v": "224",
+"i": "1",
+"p": "",
+"doi": "10.1084/jem.20260722",
+"pmid": "43226731"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13895433",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43225306",
+"kind": "paper",
+"title": "Antagonist of A(2A)AR Blocks the Proliferation of Colon Cancer through Apoptosis According to 3D In Vitro Models.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43225306/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "Oncology research · 2027",
+"c": {
+"au": [
+"Smirnov A",
+"Francucci B",
+"Dal Ben D",
+"Gagliardi E",
+"Lambertucci C",
+"Spinaci A"
+],
+"more": true,
+"j": "Oncol Res",
+"y": "2027",
+"v": "35",
+"i": "1",
+"p": "38",
+"doi": "10.32604/or.2026.088901",
+"pmid": "43225306"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13890142",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43219359",
 "kind": "paper",
@@ -252,34 +393,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08003710",
-"kind": "trial",
-"title": "Colorectal Neoplasia Risk in Inflammatory Bowel Disease According to Primary Sclerosing Cholangitis Phenotype :",
-"url": "https://clinicaltrials.gov/study/NCT08003710",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"France|Meurthe et Moselle"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08003710 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1024,35 +1137,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
-"condition:colon cancer",
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07981298",
-"kind": "trial",
-"title": "A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07981298",
-"date": "2026-12-08",
-"label": "New trial",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07981298 · Enrolling by invitation · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
 ],

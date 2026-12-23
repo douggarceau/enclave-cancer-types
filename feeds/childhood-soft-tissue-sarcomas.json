@@ -1,8 +1,80 @@
 {
 "name": "Childhood Soft Tissue Sarcomas",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07602777",
+"kind": "trial",
+"title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
+"url": "https://clinicaltrials.gov/study/NCT07602777",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Utah",
+"United States|Washington",
+"Canada|Ontario",
+"Canada|Quebec",
+"France|",
+"Israel|",
+"Japan|",
+"United Kingdom|Greater London",
+"United Kingdom|Greater Manchester",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT07602777 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT04890093",
+"kind": "trial",
+"title": "Vincristine and Temozolomide in Combination With PEN-866 for Adolescents and Young Adults With Relapsed or Refractory Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04890093",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|District of Columbia",
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "39 Years",
+"meta": "NCT04890093 · Suspended · Age range: 12 Years to 39 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"condition:rhabdomyosarcoma",
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT03715933",
 "kind": "trial",
@@ -280,65 +352,6 @@
 "evidence": [
 "mesh:Sarcoma",
 "mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00180947",
-"kind": "trial",
-"title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
-"url": "https://clinicaltrials.gov/study/NCT00180947",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcomas",
-"mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00924196",
-"kind": "trial",
-"title": "Natural History Study of Patients With Neurofibromatosis Type I",
-"url": "https://clinicaltrials.gov/study/NCT00924196",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Weeks",
-"maxAge": "",
-"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:malignant peripheral nerve sheath tumor",
-"mesh:Neurofibrosarcoma"
 ],
 "age": "registry age group:CHILD"
 }
@@ -842,72 +855,30 @@
 }
 },
 {
-"id": "nct:NCT07602777",
+"id": "nct:NCT07129317",
 "kind": "trial",
-"title": "A Study Evaluating the Efficacy and Safety of Risvutatug Rezetecan in Participants With Advanced Sarcomas (EMBOLD Sarcoma-202)",
-"url": "https://clinicaltrials.gov/study/NCT07602777",
+"title": "Pediatric Radiation Therapy Registry",
+"url": "https://clinicaltrials.gov/study/NCT07129317",
 "date": "2026-12-02",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|North Carolina",
-"United States|Texas",
-"United States|Utah",
-"United States|Washington",
-"Canada|Ontario",
-"Canada|Quebec",
-"France|",
-"Israel|",
-"Japan|",
-"United Kingdom|Greater Manchester",
-"United Kingdom|"
+"United States|District of Columbia",
+"United States|Maryland"
 ],
 "ageGroups": [
 "CHILD",
-"ADULT",
-"OLDER_ADULT"
+"ADULT"
 ],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07602777 · Study recruiting · Age range: check registry",
+"minAge": "0 Years",
+"maxAge": "26 Years",
+"meta": "NCT07129317 · Study recruiting · Age range: 0 Years to 26 Years",
 "cls": {
 "v": "0.11.1+names-1.2.0",
 "ncit": "C7715",
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06796543",
-"kind": "trial",
-"title": "Targeted Oligometastatic Radiation in Pediatric and Young Adult Patients With Soft Tissue and Bone Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT06796543",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Maryland",
-"United States|Minnesota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "39 Years",
-"meta": "NCT06796543 · Study recruiting · Age range: up to 39 Years",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"mesh:Sarcoma",
-"mesh:Rhabdomyosarcoma"
 ],
 "age": "registry age group:CHILD"
 }

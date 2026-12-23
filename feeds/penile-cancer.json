@@ -1,8 +1,106 @@
 {
 "name": "Penile Cancer",
-"updated": "2026-12-22T10:23Z",
+"updated": "2026-12-23T10:24Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06465914",
+"kind": "trial",
+"title": "A Phase III Study to Evaluate the Efficacy, Immunogenicity and Safety of the 9-valent HPV Vaccine in Chinese Males",
+"url": "https://clinicaltrials.gov/study/NCT06465914",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Guangxi",
+"China|Hunan",
+"China|Shanxi",
+"China|Sichuan",
+"China|Yunnan"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "45 Years",
+"meta": "NCT06465914 · Active, not recruiting · Age range: 18 Years to 45 Years",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05526989",
+"kind": "trial",
+"title": "Study of the Combination Dostarlimab With Niraparib In Patients With Penile Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT05526989",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05526989 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:penile carcinoma",
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04491942",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04491942",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Maryland",
+"United States|New York",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Wisconsin",
+"Canada|Ontario"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"condition:penile carcinoma",
+"mesh:Penile Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43222477",
 "kind": "paper",
@@ -192,41 +290,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:penile cancer",
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04491942",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04491942",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Wisconsin",
-"Canada|Ontario"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
-"condition:penile carcinoma",
 "mesh:Penile Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -808,38 +871,6 @@
 }
 },
 {
-"id": "nct:NCT02496208",
-"kind": "trial",
-"title": "Cabozantinib S-malate and Nivolumab With or Without Ipilimumab in Treating Patients With Metastatic Genitourinary Tumors",
-"url": "https://clinicaltrials.gov/study/NCT02496208",
-"date": "2026-11-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|New Jersey",
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02496208 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
-"condition:penile carcinoma",
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05639972",
 "kind": "trial",
 "title": "E7 T-cell Receptor (TCR) -T Cell Induction Therapy for Locoregionally Advanced HPV-associated Cancers",
@@ -1149,37 +1180,6 @@
 "evidence": [
 "title:penile cancer",
 "condition:penile cancer",
-"condition:penile carcinoma",
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05526989",
-"kind": "trial",
-"title": "Study of the Combination Dostarlimab With Niraparib In Patients With Penile Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT05526989",
-"date": "2025-12-04",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05526989 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.1+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
-"title:penile carcinoma",
 "condition:penile carcinoma",
 "mesh:Penile Neoplasms"
 ],
