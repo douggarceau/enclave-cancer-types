@@ -1,8 +1,105 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43233888",
+"kind": "paper",
+"title": "A language model-enhanced multimodal framework for identifying quiescent thyroid cancer to support low-intervention management.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233888/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "European journal of cancer (Oxford, England : 1990) · 2026 Dec 20",
+"c": {
+"au": [
+"Chen C",
+"Wang Z",
+"Su S",
+"Zhang Y",
+"Wang VY",
+"Yao J"
+],
+"more": true,
+"j": "Eur J Cancer",
+"y": "2026 Dec 20",
+"v": "252",
+"i": "",
+"p": "118243",
+"doi": "10.1016/j.ejca.2026.118243",
+"pmid": "43233888"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43231430",
+"kind": "paper",
+"title": "Surgical treatment for papillary thyroid cancer: hemithyroidectomy or total thyroidectomy? Results of an updated systematic review and meta-analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43231430/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Endocrine · 2026 Dec 23",
+"c": {
+"au": [
+"Busonero G",
+"Teliti M",
+"Petrone L",
+"Sparano C",
+"Gagliardi L",
+"Bettini D"
+],
+"more": true,
+"j": "Endocrine",
+"y": "2026 Dec 23",
+"v": "92",
+"i": "1",
+"p": "",
+"doi": "10.1007/s12020-026-04796-0",
+"pmid": "43231430"
+},
+"x": {
+"pt": [
+"Systematic Review",
+"Meta-Analysis"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer",
+"keyword:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43225304",
 "kind": "paper",

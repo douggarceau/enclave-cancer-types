@@ -1,8 +1,55 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43229377",
+"kind": "paper",
+"title": "Specific Surgical Procedures Rather Than Surgical Complexity Predict Delayed Chemotherapy in Advanced Ovarian Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229377/",
+"date": "2026-12-22",
+"pediatricQuery": false,
+"meta": "The journal of obstetrics and gynaecology research · 2027 Jan",
+"c": {
+"au": [
+"Ronsini C",
+"Sciarra FA",
+"Donna MCD",
+"Romeo P",
+"Restaino S",
+"Cianci S"
+],
+"more": true,
+"j": "J Obstet Gynaecol Res",
+"y": "2027 Jan",
+"v": "53",
+"i": "1",
+"p": "",
+"doi": "10.1111/jog.70640",
+"pmid": "43229377"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43225531",
 "kind": "paper",
@@ -1614,6 +1661,51 @@
 "evidence": [
 "title:epithelial ovarian cancer",
 "condition:epithelial ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43190507",
+"kind": "paper",
+"title": "Adoptive cell therapy in gynecologic malignancies.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43190507/",
+"date": "2026-12-15",
+"pediatricQuery": false,
+"meta": "Current opinion in obstetrics & gynecology · 2027 Feb 1",
+"c": {
+"au": [
+"AlAshqar A",
+"Dorigo O"
+],
+"more": false,
+"j": "Curr Opin Obstet Gynecol",
+"y": "2027 Feb 1",
+"v": "39",
+"i": "1",
+"p": "23-29",
+"doi": "10.1097/GCO.0000000000001163",
+"pmid": "43190507"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13898894",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"keyword:ovarian cancer",
+"mesh:Ovarian Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

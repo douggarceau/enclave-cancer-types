@@ -1,8 +1,55 @@
 {
 "name": "Childhood Hepatoblastoma",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43233174",
+"kind": "paper",
+"title": "Birth characteristics, maternal factors and the risk of hepatoblastoma among young children in the California Linkage Study of Early-onset Cancers.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233174/",
+"date": "2026-12-23",
+"pediatricQuery": true,
+"meta": "PloS one · 2026",
+"c": {
+"au": [
+"Wang P",
+"Huang W",
+"Zhang X",
+"Metayer C",
+"Wiemels JL",
+"Ma X"
+],
+"more": true,
+"j": "PLoS One",
+"y": "2026",
+"v": "21",
+"i": "12",
+"p": "e0363743",
+"doi": "10.1371/journal.pone.0363743",
+"pmid": "43233174"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13899081",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"mesh:Hepatoblastoma"
+],
+"age": "mesh:Child"
+}
+},
 {
 "id": "pmid:43216330",
 "kind": "paper",

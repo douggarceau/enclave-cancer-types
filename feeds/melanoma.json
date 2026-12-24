@@ -1,8 +1,89 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43233260",
+"kind": "paper",
+"title": "Melanoma diagnosis by artificial intelligence in general practice: from artifacts in imaging to equitable implementation and clinical generalizability: Erratum.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233260/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Melanoma research · 2027 Feb 1",
+"c": {
+"au": [
+"Kanagaraj Mutthu-Pandian C"
+],
+"more": false,
+"j": "Melanoma Res",
+"y": "2027 Feb 1",
+"v": "37",
+"i": "1",
+"p": "116",
+"doi": "10.1097/CMR.0000000000001162",
+"pmid": "43233260"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43233259",
+"kind": "paper",
+"title": "Do we need to go wide? Addressing the dogma of the two-stage approach to melanoma that includes wide local excision with clinical safety margins.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233259/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Melanoma research · 2027 Feb 1",
+"c": {
+"au": [
+"van Akkooi ACJ"
+],
+"more": false,
+"j": "Melanoma Res",
+"y": "2027 Feb 1",
+"v": "37",
+"i": "1",
+"p": "5-7",
+"doi": "10.1097/CMR.0000000000001160",
+"pmid": "43233259"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43226919",
 "kind": "paper",
@@ -1539,6 +1620,54 @@
 "rule": "specific-mention",
 "evidence": [
 "title:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43112056",
+"kind": "paper",
+"title": "Immune signature of malignant melanoma during pregnancy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43112056/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Melanoma research · 2027 Feb 1",
+"c": {
+"au": [
+"Kelderman S",
+"Velázquez C",
+"Dimitriadis P",
+"de Haan J",
+"Cornelissen S",
+"Broeks A"
+],
+"more": true,
+"j": "Melanoma Res",
+"y": "2027 Feb 1",
+"v": "37",
+"i": "1",
+"p": "38-47",
+"doi": "10.1097/CMR.0000000000001158",
+"pmid": "43112056"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant melanoma",
+"keyword:malignant melanoma",
+"keyword:melanoma",
+"mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

@@ -1,8 +1,56 @@
 {
 "name": "Childhood Langerhans Cell Histiocytosis (LCH)",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43229049",
+"kind": "paper",
+"title": "Longitudinal analysis of BRAFV600E in plasma and blood cells for disease monitoring in pediatric Langerhans cell histiocytosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229049/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "BMC cancer · 2026 Dec 22",
+"c": {
+"au": [
+"Mellström E",
+"Ibrahim RR",
+"Khashan R",
+"Dahlstrand Rudin A",
+"Rostamzadeh N",
+"Frostdahl H"
+],
+"more": true,
+"j": "BMC Cancer",
+"y": "2026 Dec 22",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12885-026-17466-1",
+"pmid": "43229049"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13894619",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"title:langerhans cell histiocytosis",
+"keyword:langerhans cell histiocytosis",
+"mesh:Histiocytosis, Langerhans-Cell"
+],
+"age": "mesh:Adolescent"
+}
+},
 {
 "id": "nct:NCT05828069",
 "kind": "trial",

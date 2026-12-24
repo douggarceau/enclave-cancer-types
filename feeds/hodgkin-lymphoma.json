@@ -1,8 +1,101 @@
 {
 "name": "Hodgkin Lymphoma",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43234675",
+"kind": "paper",
+"title": "[Nivolumab-AVD - First line treatment for advanced-stage Hodgkin lymphoma].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234675/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Bulletin du cancer · 2026 Dec 23",
+"c": {
+"au": [
+"Robert-Van Houtteghem T",
+"Antherieu G"
+],
+"more": false,
+"j": "Bull Cancer",
+"y": "2026 Dec 23",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.bulcan.2026.11.008",
+"pmid": "43234675"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43231150",
+"kind": "paper",
+"title": "TARC & MDC levels correlate with the depletion of activated T cells and T regulatory cells in classic Hodgkin lymphoma; a GHSG NIVAHL trial analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43231150/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Oncoimmunology · 2026 Dec 31",
+"c": {
+"au": [
+"Kolenová T",
+"Bröckelmann PJ",
+"Plattel W",
+"Garcia-Marquez MA",
+"Thelen M",
+"von Tresckow B"
+],
+"more": true,
+"j": "Oncoimmunology",
+"y": "2026 Dec 31",
+"v": "15",
+"i": "1",
+"p": "2780508",
+"doi": "10.1080/2162402X.2026.2780508",
+"pmid": "43231150"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1080/2162402x.2026.2780508"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"mesh:Hodgkin Disease"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT02166463",
 "kind": "trial",
@@ -397,13 +490,13 @@
 "pt": [
 "Case Reports"
 ],
+"pmc": "PMC13897603",
 "ev": {
 "g": "Case report",
 "l": [
 "Describes one or a few patients."
 ]
-},
-"oa": "https://doi.org/10.1016/j.jaccas.2026.111397"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

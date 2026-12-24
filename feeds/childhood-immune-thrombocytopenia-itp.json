@@ -1,8 +1,54 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43229337",
+"kind": "paper",
+"title": "A multidimensional assessment of immune thrombocytopenia reports involving PD-1/PD-L1 inhibitors: a real-world pharmacovigilance study using AEMS and JADER databases.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229337/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "BMC pharmacology & toxicology · 2026 Oct 1",
+"c": {
+"au": [
+"Li Y",
+"Yang Q",
+"Pan Y",
+"Mai H"
+],
+"more": false,
+"j": "BMC Pharmacol Toxicol",
+"y": "2026 Oct 1",
+"v": "27",
+"i": "1",
+"p": "",
+"doi": "10.1186/s40360-026-01246-5",
+"pmid": "43229337"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13898178",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+],
+"age": "mesh:Adolescent"
+}
+},
 {
 "id": "pmid:43210983",
 "kind": "paper",

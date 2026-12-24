@@ -1,6 +1,6 @@
 {
 "name": "Non-Small Cell Lung Cancer",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1938,6 +1938,56 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43132655",
+"kind": "paper",
+"title": "Corrigendum to \"Exploring the mechanism of feiyanning formula and its extract apigenin against EGFR-TKIs resistance in non-small cell lung cancer based on UPLC-HRMS and experimental validation\" [J. Ethnopharmacol. 351, (2025), 120120].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43132655/",
+"date": "2026-12-03",
+"pediatricQuery": false,
+"meta": "Journal of ethnopharmacology · 2027 Mar 2",
+"c": {
+"au": [
+"Han Y",
+"Jiao L",
+"Zhou H",
+"Sang S",
+"Geer A",
+"Liu R"
+],
+"more": true,
+"j": "J Ethnopharmacol",
+"y": "2027 Mar 2",
+"v": "376",
+"i": "",
+"p": "122714",
+"doi": "10.1016/j.jep.2026.122714",
+"pmid": "43132655"
+},
+"x": {
+"pt": [
+"Published Erratum"
+],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "correction-notice",
+"about": "40499802",
+"oa": "https://doi.org/10.1016/j.jep.2026.122714"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2926",
+"rule": "specific-mention",
+"evidence": [
+"title:non-small cell lung cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

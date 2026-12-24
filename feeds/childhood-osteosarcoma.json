@@ -1,8 +1,55 @@
 {
 "name": "Childhood Osteosarcoma",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43233391",
+"kind": "paper",
+"title": "Exploring In-Hospital Exercise During Anthracycline Treatment: A Case Report of Pediatric Osteosarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233391/",
+"date": "2026-12-23",
+"pediatricQuery": true,
+"meta": "Pediatric physical therapy : the official publication of the Section on Pediatrics of the American Physical Therapy Association · 2027 Jan 1",
+"c": {
+"au": [
+"Catizone V",
+"Clifton A",
+"Garcia R",
+"Moore JG"
+],
+"more": false,
+"j": "Pediatr Phys Ther",
+"y": "2027 Jan 1",
+"v": "39",
+"i": "1",
+"p": "10-15",
+"doi": "10.1097/PEP.0000000000001320",
+"pmid": "43233391"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "mesh:Child"
+}
+},
 {
 "id": "pmid:43228195",
 "kind": "paper",

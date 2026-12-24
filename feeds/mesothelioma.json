@@ -1,8 +1,97 @@
 {
 "name": "Mesothelioma",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43234258",
+"kind": "paper",
+"title": "A Four-Tier Spatial Immune Classification Integrating Tertiary Lymphoid Structures Reveals Prognostic Heterogeneity in Mesothelioma: A 22-Year Retrospective Analysis from the National Cancer Center, China.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234258/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Cancer letters · 2026 Dec 23",
+"c": {
+"au": [
+"Tang X",
+"Liu C",
+"Yin E",
+"Zheng S",
+"Luo Y",
+"Yang Y"
+],
+"more": true,
+"j": "Cancer Lett",
+"y": "2026 Dec 23",
+"v": "",
+"i": "",
+"p": "219058",
+"doi": "10.1016/j.canlet.2026.219058",
+"pmid": "43234258"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma",
+"keyword:malignant mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43230424",
+"kind": "paper",
+"title": "Expression of Concern: Comparison of various methodological approaches to model asbestos thresholds for mesothelioma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230424/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Frontiers in public health · 2026",
+"c": {
+"au": [],
+"more": false,
+"j": "Front Public Health",
+"y": "2026",
+"v": "14",
+"i": "",
+"p": "2077372",
+"doi": "10.3389/fpubh.2026.2077372",
+"pmid": "43230424"
+},
+"x": {
+"pt": [
+"Expression of Concern"
+],
+"pmc": "PMC13895028",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "concern-notice",
+"about": "40433487"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43227607",
 "kind": "paper",
@@ -1557,13 +1646,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13897340",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1136/jcp-2026-210930"
+}
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

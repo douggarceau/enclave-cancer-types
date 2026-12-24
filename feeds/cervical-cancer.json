@@ -1,8 +1,101 @@
 {
 "name": "Cervical Cancer",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43230006",
+"kind": "paper",
+"title": "Post-concurrent chemoradiotherapy management of locally advanced cervical cancer: Observations, consolidation chemotherapy, and maintenance therapy (Review).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43230006/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Oncology letters · 2027 Feb",
+"c": {
+"au": [
+"Chen Y",
+"He J"
+],
+"more": false,
+"j": "Oncol Lett",
+"y": "2027 Feb",
+"v": "33",
+"i": "2",
+"p": "54",
+"doi": "10.3892/ol.2026.15989",
+"pmid": "43230006"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13894185",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9039",
+"rule": "specific-mention",
+"evidence": [
+"title:cervical cancer",
+"keyword:cervical cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43229905",
+"kind": "paper",
+"title": "A rare case of panhypopituitarism secondary to suprasellar metastases of cervical adenocarcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229905/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "JCEM case reports · 2027 Feb",
+"c": {
+"au": [
+"Jalal E",
+"Agarwal A",
+"Umphlett M",
+"Bederson J",
+"Schlachter L",
+"Levine AC"
+],
+"more": false,
+"j": "JCEM Case Rep",
+"y": "2027 Feb",
+"v": "5",
+"i": "2",
+"p": "luag365",
+"doi": "10.1210/jcemcr/luag365",
+"pmid": "43229905"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13894102",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9039",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cervical cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07216703",
 "kind": "trial",
@@ -925,6 +1018,51 @@
 "evidence": [
 "condition:cervical cancer",
 "condition:cervical carcinoma",
+"mesh:Uterine Cervical Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43190507",
+"kind": "paper",
+"title": "Adoptive cell therapy in gynecologic malignancies.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43190507/",
+"date": "2026-12-15",
+"pediatricQuery": false,
+"meta": "Current opinion in obstetrics & gynecology · 2027 Feb 1",
+"c": {
+"au": [
+"AlAshqar A",
+"Dorigo O"
+],
+"more": false,
+"j": "Curr Opin Obstet Gynecol",
+"y": "2027 Feb 1",
+"v": "39",
+"i": "1",
+"p": "23-29",
+"doi": "10.1097/GCO.0000000000001163",
+"pmid": "43190507"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13898894",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9039",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cervical cancer",
 "mesh:Uterine Cervical Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

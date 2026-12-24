@@ -1,8 +1,56 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43233337",
+"kind": "paper",
+"title": "Last-Resort Limb Salvage with Patient-Specific 3D-Printed Truss-Design Proximal Tibia Megaprostheses After Multiple Failed Reconstructions: A Report of 2 Cases.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233337/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "JBJS case connector · 2026 Oct 1",
+"c": {
+"au": [
+"Bedi ADS",
+"Werenski JO",
+"Posada-Alvarez C",
+"Jutte PC",
+"Safarzadeh O",
+"Kiapour A"
+],
+"more": true,
+"j": "JBJS Case Connect",
+"y": "2026 Oct 1",
+"v": "16",
+"i": "4",
+"p": "",
+"doi": "10.2106/JBJS.CC.26.00479",
+"pmid": "43233337"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43228195",
 "kind": "paper",

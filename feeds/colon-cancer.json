@@ -1,8 +1,148 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43234354",
+"kind": "paper",
+"title": "Impact of Organized Colorectal Cancer Screening on Cancer Incidence and Mortality Disparities by Sex and Race/Ethnicity.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234354/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Gastroenterology · 2026 Dec 23",
+"c": {
+"au": [
+"Corley DA",
+"Chao CR",
+"Jensen CD",
+"Levin TR",
+"Lee JK",
+"Zhao WK"
+],
+"more": true,
+"j": "Gastroenterology",
+"y": "2026 Dec 23",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1053/j.gastro.2026.11.029",
+"pmid": "43234354"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"keyword:colon cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43234180",
+"kind": "paper",
+"title": "Context-Dependent Roles of CDK7 in Colon and Prostate Cancers: From Proliferation and Transcriptional Control to Tumor Progression and Therapeutic Challenges.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43234180/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "The international journal of biochemistry & cell biology · 2026 Dec 23",
+"c": {
+"au": [
+"AlRamadneh TN",
+"Khdir MM",
+"PadmaPriya G",
+"Senapati JN",
+"Mittal S",
+"Kapoor D"
+],
+"more": true,
+"j": "Int J Biochem Cell Biol",
+"y": "2026 Dec 23",
+"v": "",
+"i": "",
+"p": "107098",
+"doi": "10.1016/j.biocel.2026.107098",
+"pmid": "43234180"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"keyword:colon cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43231385",
+"kind": "paper",
+"title": "Can we trust routine data? Validation of administrative claims for postoperative complications after colon cancer surgery.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43231385/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Langenbeck's archives of surgery · 2026 Dec 22",
+"c": {
+"au": [
+"Krollmann N",
+"Stirn V",
+"Paasch C",
+"Hunger R",
+"König V",
+"Mantke R"
+],
+"more": false,
+"j": "Langenbecks Arch Surg",
+"y": "2026 Dec 22",
+"v": "412",
+"i": "1",
+"p": "",
+"doi": "10.1007/s00423-026-04407-6",
+"pmid": "43231385"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1007/s00423-026-04407-6"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"keyword:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43227863",
 "kind": "paper",
@@ -83,7 +223,13 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
+},
+"cn": [
+{
+"t": "Published comment",
+"pmid": ""
 }
+]
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",
@@ -1338,6 +1484,56 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43143466",
+"kind": "paper",
+"title": "Corrigendum to \"Sishen Wan suppresses colon cancer through dual inhibition of PI3K/AKT/mTOR and STAT3-mitophagy pathways: Network pharmacology and experimental validation\" [J. Ethnopharmacol. (2026), 360, 121039].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143466/",
+"date": "2026-12-05",
+"pediatricQuery": false,
+"meta": "Journal of ethnopharmacology · 2027 Mar 2",
+"c": {
+"au": [
+"Wang C",
+"Wang R",
+"Xu Q",
+"Jian Q",
+"Li R",
+"Lin J"
+],
+"more": true,
+"j": "J Ethnopharmacol",
+"y": "2027 Mar 2",
+"v": "376",
+"i": "",
+"p": "122699",
+"doi": "10.1016/j.jep.2026.122699",
+"pmid": "43143466"
+},
+"x": {
+"pt": [
+"Published Erratum"
+],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "correction-notice",
+"about": "41490553",
+"oa": "https://doi.org/10.1016/j.jep.2026.122699"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

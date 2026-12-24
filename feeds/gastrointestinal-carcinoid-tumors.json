@@ -1,6 +1,6 @@
 {
 "name": "Gastrointestinal Carcinoid Tumors",
-"updated": "2026-12-23T10:24Z",
+"updated": "2026-12-24T10:23Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -761,6 +761,57 @@
 "evidence": [
 "title:rectal neuroendocrine tumors",
 "condition:rectal neuroendocrine tumor",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:42547360",
+"kind": "paper",
+"title": "Modified endoscopic mucosal resection versus endoscopic submucosal dissection for rectal neuroendocrine tumors ≤10 mm: a systematic review and meta-analysis of randomized controlled trials.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42547360/",
+"date": "2026-08-03",
+"pediatricQuery": false,
+"meta": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver · 2026 Oct",
+"c": {
+"au": [
+"Pang K",
+"Ying L",
+"Xu H",
+"Wang Y",
+"Chen W",
+"Yang D"
+],
+"more": true,
+"j": "Dig Liver Dis",
+"y": "2026 Oct",
+"v": "58",
+"i": "10",
+"p": "1243-1251",
+"doi": "10.1016/j.dld.2026.07.012",
+"pmid": "42547360"
+},
+"x": {
+"pt": [
+"Meta-Analysis",
+"Systematic Review"
+],
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+},
+"oa": "https://doi.org/10.1016/j.dld.2026.07.012"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal neuroendocrine tumors",
+"keyword:rectal neuroendocrine tumor",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
