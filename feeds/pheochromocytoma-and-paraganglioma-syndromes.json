@@ -1,8 +1,145 @@
 {
 "name": "Pheochromocytoma and Paraganglioma Syndromes",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43239385",
+"kind": "paper",
+"title": "Pheochromocytoma Mimicking STEMI and Pheochromocytoma Crisis After Low-Dose Dexamethasone Administration: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43239385/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Reports (MDPI) · 2026 Dec 19",
+"c": {
+"au": [
+"Dokupilová A",
+"Benko J",
+"Snopek P",
+"Ságová I",
+"Péč MJ"
+],
+"more": false,
+"j": "Reports (MDPI)",
+"y": "2026 Dec 19",
+"v": "9",
+"i": "4",
+"p": "",
+"doi": "10.3390/reports9040441",
+"pmid": "43239385"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.3390/reports9040441"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43236868",
+"kind": "paper",
+"title": "Beyond the Usual Sites: Bilateral Carotid Artery Involvement in Immunoglobulin G4-Related Disease.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236868/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Journal of medical cases · 2027",
+"c": {
+"au": [
+"Hasan MA"
+],
+"more": false,
+"j": "J Med Cases",
+"y": "2027",
+"v": "18",
+"i": "",
+"p": "e5431",
+"doi": "10.14740/jmc5431",
+"pmid": "43236868"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13898761",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"keyword:paraganglioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43236867",
+"kind": "paper",
+"title": "Reversible Cardiomyopathy and Electrocardiographic Changes in Pheochromocytoma and Paraganglioma Syndromes.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236867/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Cardiology research · 2027",
+"c": {
+"au": [
+"Serpe G",
+"Lechan R",
+"Erenler F"
+],
+"more": false,
+"j": "Cardiol Res",
+"y": "2027",
+"v": "18",
+"i": "",
+"p": "e2303",
+"doi": "10.14740/cr2303",
+"pmid": "43236867"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13898751",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma and paraganglioma syndromes",
+"keyword:pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43229890",
 "kind": "paper",
@@ -931,9 +1068,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -943,7 +1080,8 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:paraganglioma",
-"keyword:pheochromocytoma"
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -975,11 +1113,13 @@
 "pmid": "43159280"
 },
 "x": {
-"pt": [],
+"pt": [
+"Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Narrative review",
 "l": [
-"Study type not yet indexed by PubMed."
+"Summarizes other work; not a systematic search."
 ]
 }
 },
@@ -989,7 +1129,8 @@
 "rule": "specific-mention",
 "evidence": [
 "title:paragangliomas",
-"keyword:paraganglioma"
+"keyword:paraganglioma",
+"mesh:Paraganglioma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

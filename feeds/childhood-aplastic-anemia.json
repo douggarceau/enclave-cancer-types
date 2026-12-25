@@ -1,8 +1,52 @@
 {
 "name": "Childhood Aplastic Anemia",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43235793",
+"kind": "paper",
+"title": "[How I treat pancytopenia in children].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43235793/",
+"date": "2026-12-24",
+"pediatricQuery": true,
+"meta": "Zhongguo dang dai er ke za zhi = Chinese journal of contemporary pediatrics · 2026 Dec 15",
+"c": {
+"au": [
+"Chang LX",
+"Zhu XF"
+],
+"more": false,
+"j": "Zhongguo Dang Dai Er Ke Za Zhi",
+"y": "2026 Dec 15",
+"v": "28",
+"i": "12",
+"p": "1459-1468",
+"doi": "10.7499/j.issn.1008-8830.2608133",
+"pmid": "43235793"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"keyword:aplastic anemia",
+"mesh:Anemia, Aplastic"
+],
+"age": "mesh:Child"
+}
+},
 {
 "id": "pmid:43222056",
 "kind": "paper",

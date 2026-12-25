@@ -1,6 +1,6 @@
 {
 "name": "Childhood Ewing Sarcoma",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -991,6 +991,53 @@
 "mesh:Sarcoma, Ewing"
 ],
 "age": "mesh:Adolescent"
+}
+},
+{
+"id": "pmid:43088832",
+"kind": "paper",
+"title": "Genetic Polymorphisms in Apoptosis-Related Genes XAF1 and XIAP Are Associated with Clinical Outcomes in Pediatric Ewing Sarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43088832/",
+"date": "2026-11-26",
+"pediatricQuery": true,
+"meta": "Diagnostics (Basel, Switzerland) · 2026 Nov 12",
+"c": {
+"au": [
+"Barbosa LV",
+"Almeida AC",
+"Tu C",
+"Roesler R",
+"de Farias CB",
+"Rosati R"
+],
+"more": true,
+"j": "Diagnostics (Basel)",
+"y": "2026 Nov 12",
+"v": "16",
+"i": "22",
+"p": "",
+"doi": "10.3390/diagnostics16223751",
+"pmid": "43088832"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13802918",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C189002",
+"rule": "specific-mention",
+"evidence": [
+"title:pediatric ewing sarcoma",
+"keyword:ewing sarcoma"
+],
+"age": "title:pediatric"
 }
 },
 {

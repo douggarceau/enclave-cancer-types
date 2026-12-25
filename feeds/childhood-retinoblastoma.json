@@ -1,6 +1,6 @@
 {
 "name": "Childhood Retinoblastoma",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -311,13 +311,58 @@
 }
 },
 {
+"id": "pmid:43148668",
+"kind": "paper",
+"title": "Influence of social determinants of health on visual outcomes in retinoblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148668/",
+"date": "2026-12-07",
+"pediatricQuery": true,
+"meta": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus · 2026 Dec",
+"c": {
+"au": [
+"Jamal O",
+"Mallipatna AC",
+"Hwang SW",
+"Dimaras H"
+],
+"more": false,
+"j": "J AAPOS",
+"y": "2026 Dec",
+"v": "30",
+"i": "6",
+"p": "105376",
+"doi": "10.1016/j.jaapos.2026.105376",
+"pmid": "43148668"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1016/j.jaapos.2026.105376"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"mesh:Retinoblastoma"
+],
+"age": "mesh:Child"
+}
+},
+{
 "id": "pmid:43148666",
 "kind": "paper",
 "title": "Association of neighborhood opportunity with enucleation in children with retinoblastoma.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43148666/",
 "date": "2026-12-07",
 "pediatricQuery": true,
-"meta": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus · 2026 Dec 7",
+"meta": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus · 2026 Dec",
 "c": {
 "au": [
 "Lim CD",
@@ -329,9 +374,9 @@
 ],
 "more": true,
 "j": "J AAPOS",
-"y": "2026 Dec 7",
-"v": "",
-"i": "",
+"y": "2026 Dec",
+"v": "30",
+"i": "6",
 "p": "105379",
 "doi": "10.1016/j.jaapos.2026.105379",
 "pmid": "43148666"
@@ -339,9 +384,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 }
 },
@@ -350,9 +395,10 @@
 "ncit": "C7541",
 "rule": "specific-mention",
 "evidence": [
-"title:retinoblastoma"
+"title:retinoblastoma",
+"mesh:Retinoblastoma"
 ],
-"age": "title:children"
+"age": "mesh:Child"
 }
 },
 {

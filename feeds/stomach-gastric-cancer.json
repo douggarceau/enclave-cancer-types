@@ -1,8 +1,57 @@
 {
 "name": "Stomach (Gastric) Cancer",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43236710",
+"kind": "paper",
+"title": "Oral and gastric microbial features for the diagnosis of gastric cancer and precancerous lesions: a systematic review and diagnostic test accuracy meta-analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236710/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Journal of oral microbiology · 2027",
+"c": {
+"au": [
+"Jiang N",
+"Xu R",
+"Chu X",
+"Liu J",
+"Kang Y",
+"Hao Y"
+],
+"more": true,
+"j": "J Oral Microbiol",
+"y": "2027",
+"v": "19",
+"i": "1",
+"p": "2779521",
+"doi": "10.1080/20002297.2026.2779521",
+"pmid": "43236710"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13898538",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"keyword:gastric cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43230040",
 "kind": "paper",

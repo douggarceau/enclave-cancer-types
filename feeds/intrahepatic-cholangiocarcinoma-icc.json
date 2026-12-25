@@ -1,8 +1,104 @@
 {
 "name": "Intrahepatic Cholangiocarcinoma (ICC)",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43237984",
+"kind": "paper",
+"title": "Overcoming Resistance to FGFR2 Inhibitors in Intrahepatic Cholangiocarcinoma: Mechanisms, Clinical Implications, and Emerging Strategies.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43237984/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Diseases (Basel, Switzerland) · 2026 Dec 14",
+"c": {
+"au": [
+"Sawaira F",
+"Khan ZA",
+"Mughees M",
+"Arsalan M",
+"Adnan E",
+"Jairamani S"
+],
+"more": true,
+"j": "Diseases",
+"y": "2026 Dec 14",
+"v": "14",
+"i": "12",
+"p": "",
+"doi": "10.3390/diseases14120493",
+"pmid": "43237984"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.3390/diseases14120493"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43236237",
+"kind": "paper",
+"title": "Rechallenge of serplulimab-induced distal renal tubular acidosis presenting as severe hypokalaemia in intrahepatic cholangiocarcinoma: a case report and literature review.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43236237/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Frontiers in pharmacology · 2026",
+"c": {
+"au": [
+"Hu G",
+"Zhang G",
+"Yang J",
+"Wan F",
+"Lu Y"
+],
+"more": false,
+"j": "Front Pharmacol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "1884119",
+"doi": "10.3389/fphar.2026.1884119",
+"pmid": "43236237"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13896498",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT08008143",
 "kind": "trial",
@@ -115,7 +211,7 @@
 "more": true,
 "j": "Cancer Lett",
 "y": "2026 Dec 20",
-"v": "",
+"v": "668",
 "i": "",
 "p": "219041",
 "doi": "10.1016/j.canlet.2026.219041",

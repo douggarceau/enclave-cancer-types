@@ -1,8 +1,53 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
+{
+"id": "pmid:43235041",
+"kind": "paper",
+"title": "Sex Differences in Survival of Merkel Cell Carcinoma in the Immunotherapy Era: A Retrospective SEER-Based Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43235041/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Cancer medicine · 2026 Dec",
+"c": {
+"au": [
+"Kirmani N",
+"Abdusamad R",
+"Balakrishnan A",
+"Reddy SA"
+],
+"more": false,
+"j": "Cancer Med",
+"y": "2026 Dec",
+"v": "15",
+"i": "12",
+"p": "",
+"doi": "10.1002/cam4.72490",
+"pmid": "43235041"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1002/cam4.72490"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07957820",
 "kind": "trial",

@@ -1,6 +1,6 @@
 {
 "name": "Childhood Hodgkin Lymphoma",
-"updated": "2026-12-24T10:23Z",
+"updated": "2026-12-25T10:22Z",
 "registry": "0.11.1+names-1.2.0",
 "items": [
 {
@@ -1089,6 +1089,55 @@
 ]
 },
 "oa": "https://doi.org/10.21203/rs.3.rs-7981034/v1"
+},
+"cls": {
+"v": "0.11.1+names-1.2.0",
+"ncit": "C7714",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"keyword:hodgkin lymphoma",
+"mesh:Hodgkin Disease",
+"title:verified diagnosis pattern"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "pmid:42888915",
+"kind": "paper",
+"title": "Epstein-Barr Virus Association and Prognosis in Taiwanese Hodgkin Lymphoma: A Nationwide Multicenter Study With Comparison to United States Whites.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/42888915/",
+"date": "2026-10-17",
+"pediatricQuery": true,
+"meta": "International journal of cancer · 2027 Feb 15",
+"c": {
+"au": [
+"Wang SH",
+"Yuan CT",
+"Chiang CJ",
+"Wang RC",
+"Lee WC",
+"Li HN"
+],
+"more": true,
+"j": "Int J Cancer",
+"y": "2027 Feb 15",
+"v": "160",
+"i": "4",
+"p": "835-845",
+"doi": "10.1002/ijc.70780",
+"pmid": "42888915"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1002/ijc.70780"
 },
 "cls": {
 "v": "0.11.1+names-1.2.0",

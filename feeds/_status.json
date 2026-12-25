@@ -1,28 +1,28 @@
 {
-"updated": "2026-12-24T10:26Z",
+"updated": "2026-12-25T10:28Z",
 "types": 151,
 "failed": 0,
 "retained": [],
-"raw": 5786,
+"raw": 5801,
 "sources": {
 "PubMed": {
-"lastSuccess": "2026-12-24T10:23Z",
+"lastSuccess": "2026-12-25T10:22Z",
 "refreshed": 151,
 "of": 151,
 "failed": [],
 "partial": false
 },
 "ClinicalTrials.gov": {
-"lastSuccess": "2026-12-24T10:23Z",
+"lastSuccess": "2026-12-25T10:22Z",
 "refreshed": 151,
 "of": 151,
 "failed": [],
 "partial": false
 },
 "PubMed indexing": {
-"lastSuccess": "2026-12-24T10:23Z",
-"returned": 1791,
-"requested": 1792,
+"lastSuccess": "2026-12-25T10:22Z",
+"returned": 1879,
+"requested": 1880,
 "missing": [
 "43180425"
 ],
@@ -30,61 +30,61 @@
 }
 },
 "classification": {
-"accept": 4219,
-"reject": 446,
-"quarantine": 356,
+"accept": 4309,
+"reject": 445,
+"quarantine": 367,
 "invalid": 0
 },
 "stages": {
 "build_paperinfo": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": [
-1531,
-58,
+1610,
+65,
 0
 ]
 },
 "build_pediatric": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 400
 },
 "build_grants": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": [
 100,
 0
 ]
 },
 "build_pdq": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 117
 },
 "build_patient": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 0
 },
 "build_clinicians": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 0
 },
 "build_fda": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 214
 },
 "build_questions": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:22Z",
 "result": 42
 },
 "build_funded": {
-"completed": "2026-12-24T10:23Z",
-"result": 0
+"completed": "2026-12-25T10:25Z",
+"result": 151
 },
 "build_seer": {
-"completed": "2026-12-24T10:23Z",
+"completed": "2026-12-25T10:25Z",
 "result": 55
 },
 "build_experts": {
-"completed": "2026-12-24T10:25Z",
+"completed": "2026-12-25T10:27Z",
 "result": 0,
 "pending": [
 "childhood-adrenal-tumors",
@@ -124,63 +124,63 @@
 ]
 },
 "build_top5": {
-"completed": "2026-12-24T10:25Z",
+"completed": "2026-12-25T10:27Z",
 "result": 5
 },
 "build_glossary": {
-"completed": "2026-12-24T10:26Z",
+"completed": "2026-12-25T10:28Z",
 "result": [
-1101,
-74
+1106,
+58
 ]
 },
 "build_patient_index": {
-"completed": "2026-12-24T10:26Z",
+"completed": "2026-12-25T10:28Z",
 "result": 151
 },
 "build_resources": {
-"completed": "2026-12-24T10:26Z",
+"completed": "2026-12-25T10:28Z",
 "result": [
 295,
-290
+289
 ]
 },
 "build_rss": {
-"completed": "2026-12-24T10:26Z",
+"completed": "2026-12-25T10:28Z",
 "result": 151
 },
 "registry": {
-"completed": "2026-12-24T10:26Z",
+"completed": "2026-12-25T10:28Z",
 "result": {
 "rebuilt": false,
 "version": "0.11.1"
 }
 },
 "original": {
-"result": 3255,
-"completed": "2026-12-24T10:26Z"
+"result": 3334,
+"completed": "2026-12-25T10:28Z"
 },
 "sitemap": {
 "result": 3,
-"completed": "2026-12-24T10:26Z"
+"completed": "2026-12-25T10:28Z"
 }
 },
 "validation": {
-"checked": "2026-12-24T10:26:29+00:00",
+"checked": "2026-12-25T10:28:36+00:00",
 "checks": "passed",
 "counts": {
 "diagnoses": 151,
 "nciTopics": 117,
 "seerCohorts": 55,
-"paper": 1651,
+"paper": 1741,
 "trial": 2568,
 "rss": 154,
 "fdaNotices": 214,
 "registryVerified": 148,
 "registryQuarantined": 3,
 "notices": 28,
-"classified": 4219,
-"quarantined": 356,
+"classified": 4309,
+"quarantined": 367,
 "pagesChecked": 3,
 "resourceLinks": 509,
 "facilityLinks": 89
