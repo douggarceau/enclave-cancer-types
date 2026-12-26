@@ -1,8 +1,100 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-25T10:22Z",
-"registry": "0.11.1+names-1.2.0",
+"updated": "2026-12-26T10:32Z",
+"registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43241337",
+"kind": "paper",
+"title": "From fusion to signature: machine learning in the molecular diagnosis of B-cell precursor acute lymphoblastic leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43241337/",
+"date": "2026-12-25",
+"pediatricQuery": false,
+"meta": "Expert review of molecular diagnostics · 2026 Dec 25",
+"c": {
+"au": [
+"Abdelhaleem M"
+],
+"more": false,
+"j": "Expert Rev Mol Diagn",
+"y": "2026 Dec 25",
+"v": "",
+"i": "",
+"p": "1-17",
+"doi": "10.1080/14737159.2026.2785571",
+"pmid": "43241337"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43241330",
+"kind": "paper",
+"title": "Treating a Young Adult Jehovah's Witness With Early T-Cell Precursor Acute Lymphoblastic Leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43241330/",
+"date": "2026-12-25",
+"pediatricQuery": false,
+"meta": "Journal of pediatric hematology/oncology · 2026 Dec 25",
+"c": {
+"au": [
+"Ho CY",
+"Hou MH",
+"Yu TY",
+"Lee CY",
+"Hsieh MY",
+"Hung GY"
+],
+"more": true,
+"j": "J Pediatr Hematol Oncol",
+"y": "2026 Dec 25",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/MPH.0000000000003341",
+"pmid": "43241330"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1097/mph.0000000000003341"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43236338",
 "kind": "paper",
@@ -38,7 +130,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -84,7 +176,7 @@
 "oa": "https://doi.org/10.1016/j.ctarc.2026.101597"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -131,7 +223,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -180,7 +272,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -210,7 +302,7 @@
 "maxAge": "",
 "meta": "NCT07269587 · Active, not recruiting · Age range: 14 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -240,7 +332,7 @@
 "meta": "NCT05289687 · Study recruiting · Age range: 18 Years or older · Registered condition: T-cell Acute Lymphoblastic Leukemia",
 "matchedCondition": "T-cell Acute Lymphoblastic Leukemia",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -270,7 +362,7 @@
 "meta": "NCT07989202 · Study recruiting · Age range: 18 Years or older · Registered condition: CD19-positive ALL",
 "matchedCondition": "CD19-positive ALL",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -299,7 +391,7 @@
 "meta": "NCT07790913 · Study recruiting · Age range: 12 Years to 24 Years · Registered condition: Acute Lymphoblastic Leukemia in Remission",
 "matchedCondition": "Acute Lymphoblastic Leukemia in Remission",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -328,7 +420,7 @@
 "maxAge": "",
 "meta": "NCT07166419 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -414,7 +506,7 @@
 "maxAge": "46 Years",
 "meta": "NCT06124157 · Study recruiting · Age range: 366 Days to 46 Years",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -444,7 +536,7 @@
 "maxAge": "",
 "meta": "NCT05535855 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -475,7 +567,7 @@
 "meta": "NCT03114865 · Active, not recruiting · Age range: 18 Years or older · Registered condition: Acute Lymphoblastic Leukemia",
 "matchedCondition": "Acute Lymphoblastic Leukemia",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -525,7 +617,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -573,7 +665,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -602,7 +694,7 @@
 "maxAge": "",
 "meta": "NCT08003385 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -633,7 +725,7 @@
 "meta": "NCT06551584 · Study recruiting · Age range: 18 Years to 70 Years · Registered condition: Acute Lymphoid Leukemia",
 "matchedCondition": "Acute Lymphoid Leukemia",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -726,7 +818,7 @@
 "meta": "NCT06395103 · Study recruiting · Age range: 6 Months to 25 Years · Registered condition: B-cell Acute Lymphoblastic Leukemia",
 "matchedCondition": "B-cell Acute Lymphoblastic Leukemia",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -775,7 +867,7 @@
 "oa": "https://doi.org/10.1038/s41375-026-03198-5"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -821,7 +913,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -868,7 +960,7 @@
 "oa": "https://doi.org/10.1002/1545-5017.70930"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -898,7 +990,7 @@
 "maxAge": "65 Years",
 "meta": "NCT07328503 · Study recruiting · Age range: 3 Years to 65 Years",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -949,7 +1041,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -996,7 +1088,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1046,7 +1138,7 @@
 "oa": "https://doi.org/10.1080/16078454.2026.2776947"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1094,7 +1186,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1123,7 +1215,7 @@
 "maxAge": "120 Years",
 "meta": "NCT07572136 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1167,7 +1259,7 @@
 "maxAge": "",
 "meta": "NCT07109219 · Study recruiting · Age range: 12 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1205,7 +1297,7 @@
 "meta": "NCT05621291 · Study recruiting · Age range: 1 Year to 25 Years · Registered condition: B-All",
 "matchedCondition": "B-All",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1237,7 +1329,7 @@
 "meta": "NCT00923442 · Enrolling by invitation · Age range: 1 Year to 120 Years · Registered condition: Acute Lymphoblastic Leukemia",
 "matchedCondition": "Acute Lymphoblastic Leukemia",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1285,7 +1377,7 @@
 "oa": "https://doi.org/10.1182/blood.2025032346"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1332,7 +1424,7 @@
 "oa": "https://doi.org/10.1016/j.jtct.2026.12.009"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1380,7 +1472,7 @@
 "oa": "https://doi.org/10.1182/bloodadvances.2026022075"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1426,7 +1518,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1471,7 +1563,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1518,7 +1610,7 @@
 "oa": "https://doi.org/10.1080/03007995.2026.2774527"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1565,7 +1657,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1613,7 +1705,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
@@ -1661,7 +1753,7 @@
 "oa": "https://doi.org/10.1080/16078454.2026.2762620"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [

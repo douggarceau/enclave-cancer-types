@@ -1,7 +1,7 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-25T10:22Z",
-"registry": "0.11.1+names-1.2.0",
+"updated": "2026-12-26T10:32Z",
+"registry": "0.11.2+names-1.2.0",
 "items": [
 {
 "id": "pmid:43240642",
@@ -39,7 +39,7 @@
 "oa": "https://doi.org/10.1016/j.diabres.2026.113752"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -82,12 +82,58 @@
 "oa": "https://doi.org/10.1080/14739879.2026.2772998"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
 "title:skin cancer",
 "keyword:skin cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43237003",
+"kind": "paper",
+"title": "Can Large Language Models Diagnose and Manage Skin Cancer? Benchmarking Artificial Intelligence Against Plastic Surgeons.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43237003/",
+"date": "2026-12-24",
+"pediatricQuery": false,
+"meta": "Plastic and reconstructive surgery. Global open · 2026 Dec",
+"c": {
+"au": [
+"Astolfi M",
+"D'Amico GA",
+"Vittori E",
+"Pintaudi M",
+"Cutuli S",
+"Balduzzi V"
+],
+"more": true,
+"j": "Plast Reconstr Surg Glob Open",
+"y": "2026 Dec",
+"v": "14",
+"i": "12",
+"p": "e8348",
+"doi": "10.1097/GOX.0000000000008348",
+"pmid": "43237003"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13899030",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -127,7 +173,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -173,7 +219,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -201,7 +247,7 @@
 "maxAge": "",
 "meta": "NCT07376512 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -229,7 +275,7 @@
 "maxAge": "",
 "meta": "NCT04996823 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -271,7 +317,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -298,7 +344,7 @@
 "maxAge": "",
 "meta": "NCT08004295 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -327,7 +373,7 @@
 "maxAge": "99 Years",
 "meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -373,7 +419,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -404,7 +450,7 @@
 "maxAge": "",
 "meta": "NCT07156227 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -454,7 +500,7 @@
 "maxAge": "",
 "meta": "NCT07042295 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -482,7 +528,7 @@
 "maxAge": "",
 "meta": "NCT06384924 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -521,7 +567,7 @@
 "maxAge": "",
 "meta": "NCT06060613 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -567,7 +613,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -612,7 +658,7 @@
 "oa": "https://doi.org/10.1002/lary.71113"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -657,7 +703,7 @@
 "oa": "https://doi.org/10.1016/j.clinme.2026.100691"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -706,7 +752,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -754,7 +800,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -784,7 +830,7 @@
 "maxAge": "",
 "meta": "NCT07987213 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -815,7 +861,7 @@
 "maxAge": "",
 "meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -843,7 +889,7 @@
 "maxAge": "",
 "meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older",
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -885,7 +931,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -933,7 +979,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -981,7 +1027,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1025,7 +1071,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1071,7 +1117,7 @@
 "oa": "https://doi.org/10.2139/ssrn.7428804"
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1119,7 +1165,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1162,7 +1208,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1207,7 +1253,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
@@ -1252,7 +1298,7 @@
 }
 },
 "cls": {
-"v": "0.11.1+names-1.2.0",
+"v": "0.11.2+names-1.2.0",
 "ncit": "C2920",
 "rule": "specific-mention",
 "evidence": [
