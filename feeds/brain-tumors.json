@@ -1,8 +1,56 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43242215",
+"kind": "paper",
+"title": "Blood-Brain to Blood-Tumor Barrier Remodeling in Glioblastoma: Mechanisms and Therapeutic Implications.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242215/",
+"date": "2026-12-26",
+"pediatricQuery": false,
+"meta": "Cancer medicine · 2027 Jan",
+"c": {
+"au": [
+"Caruso G",
+"Moreira CGG",
+"Tralongo P",
+"Ricciardi G",
+"Pintabona A",
+"Kumar R"
+],
+"more": true,
+"j": "Cancer Med",
+"y": "2027 Jan",
+"v": "16",
+"i": "1",
+"p": "",
+"doi": "10.1002/cam4.72553",
+"pmid": "43242215"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1002/cam4.72553"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43241489",
 "kind": "paper",
@@ -1228,6 +1276,51 @@
 "rule": "specific-mention",
 "evidence": [
 "title:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43126262",
+"kind": "paper",
+"title": "Development of imiquimod loaded dissolving microneedle patches for localised drug delivery to ex vivo pig brain tissue: a proof-of-concept study for glioblastoma resection site therapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43126262/",
+"date": "2026-12-02",
+"pediatricQuery": false,
+"meta": "International journal of pharmaceutics · 2027 Jan 20",
+"c": {
+"au": [
+"Sya'ban Mahfud MA",
+"Hamed Y",
+"Nawshirawan S",
+"Gershkovich P",
+"Marlow M"
+],
+"more": false,
+"j": "Int J Pharm",
+"y": "2027 Jan 20",
+"v": "708",
+"i": "",
+"p": "127724",
+"doi": "10.1016/j.ijpharm.2026.127724",
+"pmid": "43126262"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+},
+"oa": "https://doi.org/10.1016/j.ijpharm.2026.127724"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

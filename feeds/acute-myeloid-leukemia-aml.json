@@ -1,6 +1,6 @@
 {
 "name": "Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -1102,6 +1102,52 @@
 }
 },
 {
+"id": "pmid:43192486",
+"kind": "paper",
+"title": "Discovery of 7-azaindole-based MNK1/2 inhibitors with potent activity against FLT3-ITD acute myeloid leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43192486/",
+"date": "2026-12-15",
+"pediatricQuery": false,
+"meta": "European journal of medicinal chemistry · 2027 Feb 5",
+"c": {
+"au": [
+"Liu J",
+"Huang J",
+"Pan S",
+"Yu L",
+"Zhang Z",
+"Yu R"
+],
+"more": true,
+"j": "Eur J Med Chem",
+"y": "2027 Feb 5",
+"v": "323",
+"i": "",
+"p": "119619",
+"doi": "10.1016/j.ejmech.2026.119619",
+"pmid": "43192486"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43184965",
 "kind": "paper",
 "title": "Intravital Microscopy of Healthy and Malignant Hematopoiesis Competition: AML Cell Migration and Healthy Cell Cluster Circulation.",
@@ -1187,6 +1233,54 @@
 "rule": "specific-mention",
 "evidence": [
 "title:AML"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43171956",
+"kind": "paper",
+"title": "Conditioning intensity and outcomes in MRD-negative AML and ALL undergoing hematopoietic stem cell transplantation with post-transplant cyclophosphamide.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171956/",
+"date": "2026-12-11",
+"pediatricQuery": false,
+"meta": "Leukemia research · 2027 Jan",
+"c": {
+"au": [
+"Sulkowski S",
+"Zekavat L",
+"Eutsey J",
+"Van Galen J",
+"Filicko-O Hara J",
+"O'Hara W"
+],
+"more": true,
+"j": "Leuk Res",
+"y": "2027 Jan",
+"v": "172",
+"i": "",
+"p": "108387",
+"doi": "10.1016/j.leukres.2026.108387",
+"pmid": "43171956"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1016/j.leukres.2026.108387"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

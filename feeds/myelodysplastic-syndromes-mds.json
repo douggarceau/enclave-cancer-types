@@ -1,6 +1,6 @@
 {
 "name": "Myelodysplastic Syndromes (MDS)",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -1349,6 +1349,53 @@
 "rule": "specific-mention",
 "evidence": [
 "title:myelodysplastic syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43159842",
+"kind": "paper",
+"title": "Failed frontline trials in higher-risk myelodysplastic syndromes were not explained by stronger-than-expected control-arm survival: A registry-linked analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43159842/",
+"date": "2026-12-09",
+"pediatricQuery": false,
+"meta": "Leukemia research · 2027 Jan",
+"c": {
+"au": [
+"Williamson J",
+"Bewersdorf JP",
+"Stahl M",
+"Bono P",
+"Zeidan AM"
+],
+"more": false,
+"j": "Leuk Res",
+"y": "2027 Jan",
+"v": "172",
+"i": "",
+"p": "108385",
+"doi": "10.1016/j.leukres.2026.108385",
+"pmid": "43159842"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1016/j.leukres.2026.108385"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"keyword:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

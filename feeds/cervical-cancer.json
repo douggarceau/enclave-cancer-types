@@ -1,6 +1,6 @@
 {
 "name": "Cervical Cancer",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -1729,6 +1729,53 @@
 "rule": "specific-mention",
 "evidence": [
 "title:cervical cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43139290",
+"kind": "paper",
+"title": "Multimodal adjuvant and hybrid nanocarrier systems for next-generation HPV vaccines targeting HPV-associated cancers.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43139290/",
+"date": "2026-12-04",
+"pediatricQuery": false,
+"meta": "International journal of pharmaceutics · 2027 Jan 20",
+"c": {
+"au": [
+"Datta A",
+"Kumari L",
+"Ehsan I",
+"Maitra S",
+"Mondal A",
+"Kundu D"
+],
+"more": false,
+"j": "Int J Pharm",
+"y": "2027 Jan 20",
+"v": "708",
+"i": "",
+"p": "127745",
+"doi": "10.1016/j.ijpharm.2026.127745",
+"pmid": "43139290"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9039",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cervical cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

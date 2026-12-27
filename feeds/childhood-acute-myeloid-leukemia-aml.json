@@ -1,6 +1,6 @@
 {
 "name": "Childhood Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -706,6 +706,54 @@
 }
 },
 {
+"id": "pmid:43171956",
+"kind": "paper",
+"title": "Conditioning intensity and outcomes in MRD-negative AML and ALL undergoing hematopoietic stem cell transplantation with post-transplant cyclophosphamide.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171956/",
+"date": "2026-12-11",
+"pediatricQuery": true,
+"meta": "Leukemia research · 2027 Jan",
+"c": {
+"au": [
+"Sulkowski S",
+"Zekavat L",
+"Eutsey J",
+"Van Galen J",
+"Filicko-O Hara J",
+"O'Hara W"
+],
+"more": true,
+"j": "Leuk Res",
+"y": "2027 Jan",
+"v": "172",
+"i": "",
+"p": "108387",
+"doi": "10.1016/j.leukres.2026.108387",
+"pmid": "43171956"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1016/j.leukres.2026.108387"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
 "id": "pmid:43171239",
 "kind": "paper",
 "title": "Targeted therapies: from genomic insights to therapeutic strategies.",
@@ -1117,6 +1165,53 @@
 "keyword:acute myeloid leukemia"
 ],
 "age": "title:pediatric"
+}
+},
+{
+"id": "pmid:43142910",
+"kind": "paper",
+"title": "Salvage allogeneic stem cell transplantation for relapsed/refractory AML not in remission: Cladribine-based intensive conditioning versus conventional myeloablative conditioning regimens.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43142910/",
+"date": "2026-12-05",
+"pediatricQuery": true,
+"meta": "Leukemia research · 2027 Jan",
+"c": {
+"au": [
+"Lai X",
+"Wang W",
+"Song X",
+"Yang L",
+"Wang X",
+"Shi J"
+],
+"more": true,
+"j": "Leuk Res",
+"y": "2027 Jan",
+"v": "172",
+"i": "",
+"p": "108383",
+"doi": "10.1016/j.leukres.2026.108383",
+"pmid": "43142910"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "mesh:Adolescent"
 }
 },
 {
@@ -1620,6 +1715,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13914240",
 "ev": {
 "g": "Research article",
 "l": [

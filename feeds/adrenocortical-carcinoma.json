@@ -1,6 +1,6 @@
 {
 "name": "Adrenocortical Carcinoma",
-"updated": "2026-12-26T10:32Z",
+"updated": "2026-12-27T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -216,6 +216,54 @@
 "ncit": "C9325",
 "rule": "specific-mention",
 "evidence": [
+"keyword:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43207425",
+"kind": "paper",
+"title": "Impact of Hormone Secretion on Metastasis Patterns and Survival in Adrenocortical Carcinoma: A Retrospective Cohort Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43207425/",
+"date": "2026-12-18",
+"pediatricQuery": false,
+"meta": "Archivos espanoles de urologia · 2026 Nov",
+"c": {
+"au": [
+"Han S",
+"Liu J",
+"Liu Y",
+"Zhao Y",
+"Chen J",
+"Dilixiati D"
+],
+"more": true,
+"j": "Arch Esp Urol",
+"y": "2026 Nov",
+"v": "79",
+"i": "9",
+"p": "1591-1599",
+"doi": "10.56434/j.arch.esp.urol.aeu062",
+"pmid": "43207425"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.56434/j.arch.esp.urol.aeu062"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9325",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical carcinoma",
 "keyword:adrenocortical carcinoma",
 "mesh:Adrenocortical Carcinoma"
 ],
