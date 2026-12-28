@@ -1,8 +1,51 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-27T10:22Z",
+"updated": "2026-12-28T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43243493",
+"kind": "paper",
+"title": "ACOG Endorses Removal of Fallopian Tubes to Prevent Ovarian Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43243493/",
+"date": "2026-12-27",
+"pediatricQuery": false,
+"meta": "The American journal of nursing · 2027 Jan 1",
+"c": {
+"au": [
+"Roush K"
+],
+"more": false,
+"j": "Am J Nurs",
+"y": "2027 Jan 1",
+"v": "127",
+"i": "1",
+"p": "12-13",
+"doi": "10.1097/AJN.0000000000000441",
+"pmid": "43243493"
+},
+"x": {
+"pt": [
+"News"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43243356",
 "kind": "paper",
@@ -2075,6 +2118,54 @@
 "ncit": "C4908",
 "rule": "specific-mention",
 "evidence": [
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43103891",
+"kind": "paper",
+"title": "[iSCREEN: Evaluation of a digital screening questionnaire for familial breast and ovarian cancer burden].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43103891/",
+"date": "2026-11-27",
+"pediatricQuery": false,
+"meta": "Zeitschrift fur Evidenz, Fortbildung und Qualitat im Gesundheitswesen · 2027 Feb",
+"c": {
+"au": [
+"Mehrhof NA",
+"Klein K",
+"Mangum S",
+"Schüürhuis S",
+"Dierking J",
+"Sander A"
+],
+"more": true,
+"j": "Z Evid Fortbild Qual Gesundhwes",
+"y": "2027 Feb",
+"v": "208",
+"i": "",
+"p": "100-108",
+"doi": "10.1016/j.zefq.2026.10.008",
+"pmid": "43103891"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1016/j.zefq.2026.10.008"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer",
 "mesh:Ovarian Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
