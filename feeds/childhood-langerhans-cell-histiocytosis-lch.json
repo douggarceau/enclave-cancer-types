@@ -1,158 +1,14 @@
 {
 "name": "Childhood Langerhans Cell Histiocytosis (LCH)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
-{
-"id": "pmid:43238042",
-"kind": "paper",
-"title": "The Role of (18)F-FDG PET/CT in Pediatric Oncology Beyond Lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43238042/",
-"date": "2026-12-24",
-"pediatricQuery": true,
-"meta": "Current oncology (Toronto, Ont.) · 2026 Dec 8",
-"c": {
-"au": [
-"Jenabihaghparast E",
-"Vali R",
-"Abla O",
-"Denburg A",
-"Khateri M",
-"Rutten C"
-],
-"more": true,
-"j": "Curr Oncol",
-"y": "2026 Dec 8",
-"v": "33",
-"i": "12",
-"p": "",
-"doi": "10.3390/curroncol33120770",
-"pmid": "43238042"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.3390/curroncol33120770"
-},
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C114483",
-"rule": "specific-mention",
-"evidence": [
-"keyword:langerhans cell histiocytosis"
-],
-"age": "mesh:Child"
-}
-},
-{
-"id": "pmid:43238032",
-"kind": "paper",
-"title": "The Role of 18FDG-PET/CT in Pediatric Lymphoma.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43238032/",
-"date": "2026-12-24",
-"pediatricQuery": true,
-"meta": "Current oncology (Toronto, Ont.) · 2026 Dec 4",
-"c": {
-"au": [
-"Jenabihaghparast E",
-"Shammas A",
-"Punnett A",
-"Hitzler J",
-"Khateri M",
-"Martinez-Rios C"
-],
-"more": true,
-"j": "Curr Oncol",
-"y": "2026 Dec 4",
-"v": "33",
-"i": "12",
-"p": "",
-"doi": "10.3390/curroncol33120760",
-"pmid": "43238032"
-},
-"x": {
-"pt": [
-"Review"
-],
-"ev": {
-"g": "Narrative review",
-"l": [
-"Summarizes other work; not a systematic search."
-]
-},
-"oa": "https://doi.org/10.3390/curroncol33120760"
-},
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C114483",
-"rule": "specific-mention",
-"evidence": [
-"keyword:langerhans cell histiocytosis"
-],
-"age": "mesh:Child"
-}
-},
-{
-"id": "pmid:43229049",
-"kind": "paper",
-"title": "Longitudinal analysis of BRAFV600E in plasma and blood cells for disease monitoring in pediatric Langerhans cell histiocytosis.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43229049/",
-"date": "2026-12-22",
-"pediatricQuery": true,
-"meta": "BMC cancer · 2026 Dec 22",
-"c": {
-"au": [
-"Mellström E",
-"Ibrahim RR",
-"Khashan R",
-"Dahlstrand Rudin A",
-"Rostamzadeh N",
-"Frostdahl H"
-],
-"more": true,
-"j": "BMC Cancer",
-"y": "2026 Dec 22",
-"v": "26",
-"i": "1",
-"p": "",
-"doi": "10.1186/s12885-026-17466-1",
-"pmid": "43229049"
-},
-"x": {
-"pt": [],
-"pmc": "PMC13894619",
-"ev": {
-"g": "Observational study",
-"l": [
-"Shows associations, not cause and effect."
-]
-}
-},
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C114483",
-"rule": "specific-mention",
-"evidence": [
-"title:langerhans cell histiocytosis",
-"keyword:langerhans cell histiocytosis",
-"mesh:Histiocytosis, Langerhans-Cell"
-],
-"age": "mesh:Adolescent"
-}
-},
 {
 "id": "nct:NCT05828069",
 "kind": "trial",
 "title": "A Study With Tovorafenib (DAY101) as a Treatment Option for Progressive, Relapsed, or Refractory Langerhans Cell Histiocytosis",
 "url": "https://clinicaltrials.gov/study/NCT05828069",
-"date": "2026-12-22",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -230,7 +86,7 @@
 "kind": "trial",
 "title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
 "url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
 "loc": [
@@ -291,6 +147,150 @@
 "mesh:Histiocytosis, Langerhans-Cell"
 ],
 "age": "registry age group:CHILD"
+}
+},
+{
+"id": "pmid:43238042",
+"kind": "paper",
+"title": "The Role of (18)F-FDG PET/CT in Pediatric Oncology Beyond Lymphoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43238042/",
+"date": "2026-12-24",
+"pediatricQuery": true,
+"meta": "Current oncology (Toronto, Ont.) · 2026 Dec 8",
+"c": {
+"au": [
+"Jenabihaghparast E",
+"Vali R",
+"Abla O",
+"Denburg A",
+"Khateri M",
+"Rutten C"
+],
+"more": true,
+"j": "Curr Oncol",
+"y": "2026 Dec 8",
+"v": "33",
+"i": "12",
+"p": "",
+"doi": "10.3390/curroncol33120770",
+"pmid": "43238042"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13904084",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"keyword:langerhans cell histiocytosis"
+],
+"age": "mesh:Child"
+}
+},
+{
+"id": "pmid:43238032",
+"kind": "paper",
+"title": "The Role of 18FDG-PET/CT in Pediatric Lymphoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43238032/",
+"date": "2026-12-24",
+"pediatricQuery": true,
+"meta": "Current oncology (Toronto, Ont.) · 2026 Dec 4",
+"c": {
+"au": [
+"Jenabihaghparast E",
+"Shammas A",
+"Punnett A",
+"Hitzler J",
+"Khateri M",
+"Martinez-Rios C"
+],
+"more": true,
+"j": "Curr Oncol",
+"y": "2026 Dec 4",
+"v": "33",
+"i": "12",
+"p": "",
+"doi": "10.3390/curroncol33120760",
+"pmid": "43238032"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13903062",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"keyword:langerhans cell histiocytosis"
+],
+"age": "mesh:Child"
+}
+},
+{
+"id": "pmid:43229049",
+"kind": "paper",
+"title": "Longitudinal analysis of BRAFV600E in plasma and blood cells for disease monitoring in pediatric Langerhans cell histiocytosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43229049/",
+"date": "2026-12-22",
+"pediatricQuery": true,
+"meta": "BMC cancer · 2026 Dec 22",
+"c": {
+"au": [
+"Mellström E",
+"Ibrahim RR",
+"Khashan R",
+"Dahlstrand Rudin A",
+"Rostamzadeh N",
+"Frostdahl H"
+],
+"more": true,
+"j": "BMC Cancer",
+"y": "2026 Dec 22",
+"v": "26",
+"i": "1",
+"p": "",
+"doi": "10.1186/s12885-026-17466-1",
+"pmid": "43229049"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13894619",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"title:langerhans cell histiocytosis",
+"keyword:langerhans cell histiocytosis",
+"mesh:Histiocytosis, Langerhans-Cell"
+],
+"age": "mesh:Adolescent"
 }
 },
 {

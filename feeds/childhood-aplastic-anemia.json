@@ -1,8 +1,127 @@
 {
 "name": "Childhood Aplastic Anemia",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06303193",
+"kind": "trial",
+"title": "Pacritinib, a Kinase Inhibitor of CSF1R, IRAK1, JAK2, and FLT3, in Adults and Pediatric Participants 12 Years of Age or Older With Myelodysplastic Syndromes or Myelodysplastic/Myeloproliferative Neoplasms",
+"url": "https://clinicaltrials.gov/study/NCT06303193",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Anemia, Aplastic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05510505",
+"kind": "trial",
+"title": "GVHD Prophylaxis by Addition of CD20 Monoclonal Antibody to the Conditioning Regimen in SAA With Treatment of Allo-HSCT",
+"url": "https://clinicaltrials.gov/study/NCT05510505",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|Jiangsu"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "50 Years",
+"meta": "NCT05510505 · Completed · Age range: up to 50 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"condition:aplastic anemia",
+"mesh:Anemia, Aplastic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03520647",
+"kind": "trial",
+"title": "Haplo-identical Transplantation for Severe Aplastic Anemia, Hypo-plastic MDS and PNH Using Peripheral Blood Stem Cells and Post-transplant Cyclophosphamide for GVHD Prophylaxis",
+"url": "https://clinicaltrials.gov/study/NCT03520647",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"title:aplastic anemia",
+"condition:aplastic anemia",
+"mesh:Anemia, Aplastic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00027274",
+"kind": "trial",
+"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
+"url": "https://clinicaltrials.gov/study/NCT00027274",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "100 Years",
+"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2870",
+"rule": "specific-mention",
+"evidence": [
+"condition:aplastic anemia",
+"mesh:Anemia, Aplastic"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43244017",
 "kind": "paper",
@@ -31,6 +150,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13834541",
 "ev": {
 "g": "Observational study",
 "l": [
@@ -118,6 +238,7 @@
 "pt": [
 "Review"
 ],
+"pmc": "PMC13899887",
 "ev": {
 "g": "Narrative review",
 "l": [
@@ -234,96 +355,6 @@
 "minAge": "0 Years",
 "maxAge": "25 Years",
 "meta": "NCT06430788 · Study recruiting · Age range: 0 Years to 25 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2870",
-"rule": "specific-mention",
-"evidence": [
-"title:aplastic anemia",
-"condition:aplastic anemia",
-"mesh:Anemia, Aplastic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06303193",
-"kind": "trial",
-"title": "Pacritinib, a Kinase Inhibitor of CSF1R, IRAK1, JAK2, and FLT3, in Adults and Pediatric Participants 12 Years of Age or Older With Myelodysplastic Syndromes or Myelodysplastic/Myeloproliferative Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT06303193",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "120 Years",
-"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2870",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Anemia, Aplastic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00027274",
-"kind": "trial",
-"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
-"url": "https://clinicaltrials.gov/study/NCT00027274",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "100 Years",
-"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2870",
-"rule": "specific-mention",
-"evidence": [
-"condition:aplastic anemia",
-"mesh:Anemia, Aplastic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03520647",
-"kind": "trial",
-"title": "Haplo-identical Transplantation for Severe Aplastic Anemia, Hypo-plastic MDS and PNH Using Peripheral Blood Stem Cells and Post-transplant Cyclophosphamide for GVHD Prophylaxis",
-"url": "https://clinicaltrials.gov/study/NCT03520647",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "75 Years",
-"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C2870",

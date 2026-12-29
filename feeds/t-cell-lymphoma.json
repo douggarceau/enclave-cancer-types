@@ -1,8 +1,76 @@
 {
 "name": "T-Cell Lymphoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07691450",
+"kind": "trial",
+"title": "Belinostat in Combination With Azacitidine or Pralatrexate for the Treatment of Relapse or Refractory T-cell Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07691450",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Georgia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07691450 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3466",
+"rule": "specific-mention",
+"evidence": [
+"title:t-cell lymphoma",
+"condition:t-cell lymphoma",
+"condition:t-cell lymphoma",
+"condition:t-cell lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04068597",
+"kind": "trial",
+"title": "Study to Evaluate CCS1477 (Inobrodib) in Haematological Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT04068597",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Georgia",
+"United States|Indiana",
+"United States|Maryland",
+"United States|Nebraska",
+"United States|Pennsylvania",
+"Spain|",
+"United Kingdom|Surrey",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04068597 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3466",
+"rule": "specific-mention",
+"evidence": [
+"condition:t cell lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43235866",
 "kind": "paper",
@@ -840,35 +908,6 @@
 }
 },
 {
-"id": "nct:NCT05728879",
-"kind": "trial",
-"title": "Characterization of the Microbiome in Cutaneous T Cell Lymphoma Skin Lesions Before and After Use of APR-TD011® (RLF-TD011®) Spray Solution",
-"url": "https://clinicaltrials.gov/study/NCT05728879",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Illinois"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05728879 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3466",
-"rule": "specific-mention",
-"evidence": [
-"title:t cell lymphoma",
-"condition:t cell lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05313243",
 "kind": "trial",
 "title": "Pembrolizumab and Brentuximab Vedotin in Subjects With Relapsed/Refractory T-cell Lymphoma",
@@ -1452,13 +1491,11 @@
 "pmid": "43103926"
 },
 "x": {
-"pt": [
-"Review"
-],
+"pt": [],
 "ev": {
-"g": "Narrative review",
+"g": "Research article",
 "l": [
-"Summarizes other work; not a systematic search."
+"Study type not yet indexed by PubMed."
 ]
 }
 },
@@ -1646,67 +1683,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:t cell lymphoma",
-"condition:t-cell lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07018752",
-"kind": "trial",
-"title": "A Platform Trial Evaluating New Drugs or Combination in R/R Peripheral T-cell Lymphomas",
-"url": "https://clinicaltrials.gov/study/NCT07018752",
-"date": "2026-11-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07018752 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3466",
-"rule": "specific-mention",
-"evidence": [
-"title:t-cell lymphomas",
-"condition:PTCL",
-"condition:t-cell lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07278856",
-"kind": "trial",
-"title": "Ruxolitinib in Combination With CHOP Chemotherapy for the Treatment of Untreated Nodal T-Follicular Helper Cell Lymphomas",
-"url": "https://clinicaltrials.gov/study/NCT07278856",
-"date": "2026-11-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07278856 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3466",
-"rule": "specific-mention",
-"evidence": [
-"condition:t-cell lymphoma",
-"condition:t-cell lymphoma",
-"condition:t-cell lymphoma",
 "condition:t-cell lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"

@@ -1,8 +1,89 @@
 {
 "name": "Anal Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249235",
+"kind": "paper",
+"title": "The management of anal squamous cell carcinoma in frail and co-morbid patients - Is 30Gy enough?",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249235/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Technical innovations & patient support in radiation oncology · 2027 Mar",
+"c": {
+"au": [
+"Agathokleous C",
+"Gilbert A",
+"Jacobs C",
+"Sinclair H",
+"Muirhead R"
+],
+"more": false,
+"j": "Tech Innov Patient Support Radiat Oncol",
+"y": "2027 Mar",
+"v": "41",
+"i": "",
+"p": "100465",
+"doi": "10.1016/j.tipsro.2026.100465",
+"pmid": "43249235"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915092",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9291",
+"rule": "specific-mention",
+"evidence": [
+"keyword:anal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06526819",
+"kind": "trial",
+"title": "SMP-3124LP in Adults With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06526819",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Illinois",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"Japan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06526819 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9291",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Anus Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43233859",
 "kind": "paper",
@@ -806,48 +887,19 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13900373",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1093/jncics/pkag137"
-},
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9291",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Anus Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
 }
 },
-{
-"id": "nct:NCT07668284",
-"kind": "trial",
-"title": "COQ10 and Vitamin E for Off-Target Radiation Toxicity",
-"url": "https://clinicaltrials.gov/study/NCT07668284",
-"date": "2026-12-08",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Nebraska"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "19 Years",
-"maxAge": "",
-"meta": "NCT07668284 · Not yet recruiting · Age range: 19 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
-"condition:anal cancer",
 "mesh:Anus Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1640,38 +1692,6 @@
 "ncit": "C9291",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Anus Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07927998",
-"kind": "trial",
-"title": "A Study of Retifanlimab After Chemoradiation in People With Anal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07927998",
-"date": "2026-11-10",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07927998 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9291",
-"rule": "specific-mention",
-"evidence": [
-"title:anal cancer",
-"condition:anal cancer",
-"condition:anal carcinoma",
 "mesh:Anus Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

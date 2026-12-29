@@ -1,8 +1,166 @@
 {
 "name": "Thymoma/Thymic Malignancies",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249017",
+"kind": "paper",
+"title": "Thymic Carcinoma With Treatment-Related Leukemia Having Complete Response to Bcl-2 Inhibitors and 5-Azacytidine: Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249017/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "JTO clinical and research reports · 2027 Jan",
+"c": {
+"au": [
+"Nitanai K",
+"Saito T",
+"Yagita A",
+"Yanada H",
+"Shigaki R",
+"Kida R"
+],
+"more": true,
+"j": "JTO Clin Res Rep",
+"y": "2027 Jan",
+"v": "8",
+"i": "1",
+"p": "101101",
+"doi": "10.1016/j.jtocrr.2026.101101",
+"pmid": "43249017"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13914825",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"title:thymic carcinoma",
+"keyword:thymic carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43247833",
+"kind": "paper",
+"title": "Perspective on resectability assessment of non-metastatic thymic epithelial tumors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247833/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in surgery · 2026",
+"c": {
+"au": [
+"Menager JB",
+"Mercier O",
+"Remon J",
+"Caramella C",
+"Issard J",
+"Botticella A"
+],
+"more": true,
+"j": "Front Surg",
+"y": "2026",
+"v": "13",
+"i": "",
+"p": "2047529",
+"doi": "10.3389/fsurg.2026.2047529",
+"pmid": "43247833"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13912873",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"title:thymic epithelial tumors",
+"keyword:thymic epithelial tumors",
+"keyword:thymoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07902921",
+"kind": "trial",
+"title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07902921",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"title:thymic carcinoma",
+"condition:thymic epithelial tumors",
+"condition:thymic carcinomas",
+"condition:thymomas"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"condition:thymic epithelial tumors",
+"condition:thymic carcinomas",
+"mesh:Thymoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43230170",
 "kind": "paper",
@@ -259,36 +417,6 @@
 }
 },
 {
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3411",
-"rule": "specific-mention",
-"evidence": [
-"condition:thymic epithelial tumors",
-"condition:thymic carcinomas",
-"mesh:Thymoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43192858",
 "kind": "paper",
 "title": "Fatal spontaneous triple M syndrome associated with thymoma: A case report and literature review.",
@@ -329,37 +457,6 @@
 "evidence": [
 "title:thymoma",
 "keyword:thymoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07902921",
-"kind": "trial",
-"title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07902921",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3411",
-"rule": "specific-mention",
-"evidence": [
-"title:thymic carcinoma",
-"condition:thymic epithelial tumors",
-"condition:thymic carcinomas",
-"condition:thymomas"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

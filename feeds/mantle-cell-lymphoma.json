@@ -1,8 +1,135 @@
 {
 "name": "Mantle Cell Lymphoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07206264",
+"kind": "trial",
+"title": "Chemotherapy Combined With Targeted Therapy as First-line Treatment for Mantle Cell Lymphoma Based on MRD and PET-CT Assessment",
+"url": "https://clinicaltrials.gov/study/NCT07206264",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Shanxi",
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "60 Years",
+"maxAge": "",
+"meta": "NCT07206264 · Study recruiting · Age range: 60 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06357676",
+"kind": "trial",
+"title": "Glofitamab Plus Ibrutinib With Obinutuzumab for the Treatment of Patients With Mantle Cell Lymphoma, IGNITE MCL Trial",
+"url": "https://clinicaltrials.gov/study/NCT06357676",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Oregon"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06357676 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"mesh:Lymphoma, Mantle-Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05471843",
+"kind": "trial",
+"title": "Study of Sonrotoclax (BGB-11417) Monotherapy in Participants With Relapsed or Refractory Mantle Cell Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT05471843",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Indiana",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|New Jersey",
+"United States|Texas",
+"Argentina|",
+"Belgium|",
+"Brazil|",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Guangxi",
+"China|Hainan",
+"China|Henan",
+"China|Hubei",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Liaoning",
+"China|Ningxia",
+"China|Shandong",
+"China|Shanxi",
+"China|Sichuan",
+"China|Tianjin Municipality",
+"China|Xinjiang",
+"China|Zhejiang",
+"France|",
+"Germany|",
+"Israel|",
+"Italy|",
+"Poland|",
+"Puerto Rico|",
+"Spain|",
+"Turkey (Türkiye)|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05471843 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4337",
+"rule": "specific-mention",
+"evidence": [
+"title:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"condition:mantle cell lymphoma",
+"condition:mantle cell lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43243775",
 "kind": "paper",
@@ -123,13 +250,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13906574",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1002/cam4.72613"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -817,71 +944,6 @@
 "ncit": "C4337",
 "rule": "specific-mention",
 "evidence": [
-"condition:mantle cell lymphoma",
-"mesh:Lymphoma, Mantle-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04659044",
-"kind": "trial",
-"title": "Polatuzumab Vedotin, Venetoclax, and Rituximab and Hyaluronidase Human for the Treatment of Relapsed or Refractory Mantle Cell Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT04659044",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Iowa",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New York",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04659044 · Terminated · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4337",
-"rule": "specific-mention",
-"evidence": [
-"title:mantle cell lymphoma",
-"condition:mantle cell lymphoma",
-"condition:mantle cell lymphoma",
-"mesh:Lymphoma, Mantle-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03932331",
-"kind": "trial",
-"title": "Study of Acalabrutinib in Chinese Adult Subjects With Relapsed or Refractory Mantle Cell Lymphoma, Chronic Lymphocytic Leukemia or Other B-cell Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT03932331",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "130 Years",
-"meta": "NCT03932331 · Active, not recruiting · Age range: 18 Years to 130 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4337",
-"rule": "specific-mention",
-"evidence": [
-"title:mantle cell lymphoma",
 "condition:mantle cell lymphoma",
 "mesh:Lymphoma, Mantle-Cell"
 ],
@@ -1803,54 +1865,6 @@
 }
 },
 {
-"id": "nct:NCT05294731",
-"kind": "trial",
-"title": "Treatment of Chinese Participants With B-Cell Malignancies With BGB-16673, a Bruton Tyrosine Kinase-Targeted Protein-Degrader",
-"url": "https://clinicaltrials.gov/study/NCT05294731",
-"date": "2026-11-27",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Anhui",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Guangxi",
-"China|Henan",
-"China|Hubei",
-"China|Hunan",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
-"China|Liaoning",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Shanxi",
-"China|Sichuan",
-"China|Tianjin Municipality",
-"China|Yunnan",
-"China|Zhejiang"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05294731 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4337",
-"rule": "specific-mention",
-"evidence": [
-"condition:mantle cell lymphoma",
-"mesh:Lymphoma, Mantle-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43098832",
 "kind": "paper",
 "title": "Biological Signature to Predict Early Relapse in Mantle Cell Lymphoma Patients. Results From the MANTLE-FIRST BIO Study on Behalf of Fondazione Italiana Linfomi (FIL).",
@@ -1892,35 +1906,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:mantle cell lymphoma",
-"mesh:Lymphoma, Mantle-Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04545762",
-"kind": "trial",
-"title": "Anti-CD19 Chimeric Antigen Receptor T Cells for Treatment of Relapsed or Refractory Non-Hodgkin Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT04545762",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04545762 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4337",
-"rule": "specific-mention",
-"evidence": [
-"condition:mantle cell lymphoma",
 "mesh:Lymphoma, Mantle-Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"

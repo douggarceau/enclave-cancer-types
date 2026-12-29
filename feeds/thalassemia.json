@@ -1,8 +1,184 @@
 {
 "name": "Thalassemia",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43248757",
+"kind": "paper",
+"title": "Urinary Kidney Injury Molecule-1 Levels Differ Across β Globin Genotype Groups in β-Thalassemia Major: A Cross-Sectional Study in a Multiethnic Indonesian Cohort.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248757/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Journal of blood medicine · 2026",
+"c": {
+"au": [
+"Romadhon PZ",
+"Putri AE",
+"Suryantoro SD",
+"Mahdi BA",
+"Prahasanti K",
+"Dzakiyah AZ"
+],
+"more": true,
+"j": "J Blood Med",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "661157",
+"doi": "10.2147/JBM.S661157",
+"pmid": "43248757"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13914270",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"keyword:thalassemia",
+"keyword:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08014565",
+"kind": "trial",
+"title": "Long-term Follow-up of Subjects With Transfusion-Dependent β-Thalassemia (TDT) Treated With KL003 Cell Injection.",
+"url": "https://clinicaltrials.gov/study/NCT08014565",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"China|Tianjin Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT08014565 · Enrolling by invitation · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07884773",
+"kind": "trial",
+"title": "Combination Therapy With Danazol, Prednisolone, and Thalidomide for Thalidomide-Refractory Transfusion-Dependent β-Thalassemia",
+"url": "https://clinicaltrials.gov/study/NCT07884773",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Pakistan|Khyber Pakhtunkhwa"
+],
+"ageGroups": [
+"CHILD"
+],
+"minAge": "5 Years",
+"maxAge": "15 Years",
+"meta": "NCT07884773 · Study recruiting · Age range: 5 Years to 15 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"condition:thalassemia",
+"condition:thalassemia",
+"mesh:Thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03937817",
+"kind": "trial",
+"title": "Collection of Human Biospecimens for Basic and Clinical Research Into Globin Variants",
+"url": "https://clinicaltrials.gov/study/NCT03937817",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT03937817 · Study recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02633943",
+"kind": "trial",
+"title": "Long-term Follow-up of Subjects With Transfusion-Dependent β-Thalassemia (TDT) Treated With Ex Vivo Gene Therapy",
+"url": "https://clinicaltrials.gov/study/NCT02633943",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"Australia|",
+"France|",
+"Germany|",
+"Greece|",
+"Italy|",
+"Thailand|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "0 Years",
+"maxAge": "50 Years",
+"meta": "NCT02633943 · Active, not recruiting · Age range: 0 Years to 50 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35069",
+"rule": "specific-mention",
+"evidence": [
+"title:thalassemia",
+"condition:thalassemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43235831",
 "kind": "paper",
@@ -438,52 +614,6 @@
 }
 },
 {
-"id": "nct:NCT06421636",
-"kind": "trial",
-"title": "A Study to Test the Safety, Tolerability, and Efficacy of an Antibody, REGN7999, Injected Under the Skin for the Treatment of Iron Overload in Adult Participants With Non-Transfusion Dependent β-thalassemia, Using MRI Scans to Measure Iron Levels in the Body",
-"url": "https://clinicaltrials.gov/study/NCT06421636",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|New York",
-"Georgia|",
-"Greece|Attica",
-"Greece|",
-"India|Gujarat",
-"India|Kerala",
-"India|Maharashtra",
-"India|National Capital Territory of Delhi",
-"India|Rajasthan",
-"Italy|",
-"Malaysia|Sabah",
-"Malaysia|Sarawak",
-"Malaysia|Selangor",
-"Malaysia|",
-"Thailand|Changwat Songkhla",
-"Thailand|",
-"Turkey (Türkiye)|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "65 Years",
-"meta": "NCT06421636 · Terminated · Age range: 18 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"title:thalassemia",
-"condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06280378",
 "kind": "trial",
 "title": "β-Thalassemia Treatment With KL003 Cell Injection",
@@ -554,50 +684,6 @@
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04987489",
-"kind": "trial",
-"title": "A Study of Etavopivat in Patients With Thalassemia or Sickle Cell Disease",
-"url": "https://clinicaltrials.gov/study/NCT04987489",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Georgia",
-"United States|Michigan",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"Canada|Ontario",
-"Canada|Quebec",
-"Egypt|",
-"Italy|",
-"Lebanon|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "65 Years",
-"meta": "NCT04987489 · Completed · Age range: 12 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"title:thalassemia",
-"condition:thalassemia",
-"mesh:Thalassemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -778,33 +864,6 @@
 "evidence": [
 "title:thalassemia",
 "keyword:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07995260",
-"kind": "trial",
-"title": "Effectiveness of M-app (Mobile Application) Family Empowerment Program and Its Impact on Adherence to Chelation Therapy, Growth Velocity and Quality of Life Children With β-Thalassemia",
-"url": "https://clinicaltrials.gov/study/NCT07995260",
-"date": "2026-12-15",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "0 Years",
-"maxAge": "17 Years",
-"meta": "NCT07995260 · Not yet recruiting · Age range: 0 Years to 17 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"title:thalassemia",
-"condition:thalassemia",
-"condition:thalassemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1175,34 +1234,6 @@
 }
 },
 {
-"id": "nct:NCT03937817",
-"kind": "trial",
-"title": "Collection of Human Biospecimens for Basic and Clinical Research Into Globin Variants",
-"url": "https://clinicaltrials.gov/study/NCT03937817",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT03937817 · Study recruiting · Age range: 18 Years to 70 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07974902",
 "kind": "trial",
 "title": "Atrial Fibrillation in Transfusion Dependent Thalassaemias",
@@ -1478,61 +1509,6 @@
 "evidence": [
 "title:thalassemia",
 "condition:thalassemia",
-"condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06479616",
-"kind": "trial",
-"title": "A Long-term Follow-up Study in Participants Who Received CS-101",
-"url": "https://clinicaltrials.gov/study/NCT06479616",
-"date": "2026-10-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "3 Years",
-"maxAge": "17 Years",
-"meta": "NCT06479616 · Study recruiting · Age range: 3 Years to 17 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
-"condition:thalassemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04099966",
-"kind": "trial",
-"title": "AlloSCT for Malignant and Non-malignant Hematologic Diseases Utilizing Alpha/Beta T Cell and CD19+ B Cell Depletion",
-"url": "https://clinicaltrials.gov/study/NCT04099966",
-"date": "2026-10-23",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New York"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "30 Years",
-"meta": "NCT04099966 · Study recruiting · Age range: 1 Day to 30 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35069",
-"rule": "specific-mention",
-"evidence": [
 "condition:thalassemia"
 ],
 "age": "not required (adult or all-age diagnosis)"

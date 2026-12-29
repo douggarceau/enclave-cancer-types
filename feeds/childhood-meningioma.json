@@ -1,8 +1,37 @@
 {
 "name": "Childhood Meningioma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT00598351",
+"kind": "trial",
+"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
+"url": "https://clinicaltrials.gov/study/NCT00598351",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "75 Years",
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8264",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Meningioma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT05130866",
 "kind": "trial",
@@ -88,35 +117,6 @@
 "keyword:meningioma"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT00598351",
-"kind": "trial",
-"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
-"url": "https://clinicaltrials.gov/study/NCT00598351",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8264",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Meningioma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

@@ -1,8 +1,1327 @@
 {
 "name": "Ovarian Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249130",
+"kind": "paper",
+"title": "Treatment of small cell neuroendocrine carcinoma of the ovary, pulmonary type with immunotherapy - A case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249130/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Gynecologic oncology reports · 2027 Feb",
+"c": {
+"au": [
+"Kaminsky A",
+"Finkel A",
+"Lindenberg N",
+"Bilbao M"
+],
+"more": false,
+"j": "Gynecol Oncol Rep",
+"y": "2027 Feb",
+"v": "69",
+"i": "",
+"p": "102273",
+"doi": "10.1016/j.gore.2026.102273",
+"pmid": "43249130"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13914955",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the ovary",
+"keyword:ovarian cancer",
+"keyword:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43245603",
+"kind": "paper",
+"title": "Development and internal validation of an explainable light gradient boosting machine classifier using routine blood tests to distinguish ovarian cancer cases from healthy controls.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245603/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Oncology letters · 2027 Feb",
+"c": {
+"au": [
+"Jiang S",
+"Hou J",
+"Wang J",
+"Fang Y",
+"Teng C"
+],
+"more": false,
+"j": "Oncol Lett",
+"y": "2027 Feb",
+"v": "33",
+"i": "2",
+"p": "59",
+"doi": "10.3892/ol.2026.15994",
+"pmid": "43245603"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13899913",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"keyword:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43244289",
+"kind": "paper",
+"title": "Letter to \"Laparoscopic Versus Laparotomy for Cytoreductive Surgery in Advanced Ovarian Cancer: A Prospective Cohort Study Comparing Surgical Outcomes, Postoperative Complications, Quality of Life, and Survival\".",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43244289/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "The journal of obstetrics and gynaecology research · 2027 Jan",
+"c": {
+"au": [
+"Ferrero S",
+"Barra F"
+],
+"more": false,
+"j": "J Obstet Gynaecol Res",
+"y": "2027 Jan",
+"v": "53",
+"i": "1",
+"p": "",
+"doi": "10.1111/jog.70648",
+"pmid": "43244289"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08016216",
+"kind": "trial",
+"title": "A Trial of Trastuzumab Rezetecan Plus Bevacizumab Versus Platinum-Based Chemotherapy Plus Bevacizumab in Platinum-Sensitive Recurrent Epithelial Ovarian Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08016216",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Hubei"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08016216 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:epithelial ovarian cancer",
+"condition:epithelial ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07976943",
+"kind": "trial",
+"title": "A Study to Evaluate the Safety, Tolerability, and Drug Levels of BMS-986547 Alone and as Combination Therapy in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07976943",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Missouri",
+"United States|New York",
+"United States|South Dakota",
+"Japan|Osaka",
+"Japan|Tokyo"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07976943 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07960745",
+"kind": "trial",
+"title": "Autologous T Cells Genetically Engineered to Express Drug-Regulatable, Inducible, and Membrane-Bound Interleukin 12 (DRIM-IL-12) and T-Cell Receptors Against Neoantigens (e.g., KRAS, p53) in Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07960745",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT07960745 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07808320",
+"kind": "trial",
+"title": "HERCULES: Ultrasound-Based Liver Involvement Classification in Ovarian Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07808320",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Italy|Roma"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07808320 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07776691",
+"kind": "trial",
+"title": "A Study of Raludotatug Deruxtecan With or Without Bevacizumab as First-Line Maintenance Treatment in Non-HRD-Positive Advanced Ovarian Cancer (MK-5909-006, (ENGOT-ov102/GOG-3141/ REJOICE-Ovarian 04)",
+"url": "https://clinicaltrials.gov/study/NCT07776691",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Minnesota",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"Argentina|Buenos Aires",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Canada|British Columbia",
+"Guatemala|",
+"Israel|",
+"Japan|Hyōgo",
+"Japan|Tokyo",
+"Japan|",
+"Mexico|Mexico City",
+"Mexico|Nuevo León",
+"South Korea|",
+"Taiwan|",
+"United Kingdom|Lancashire"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07776691 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07749586",
+"kind": "trial",
+"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07749586",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07743164",
+"kind": "trial",
+"title": "A Clinical Trial of Raludotatug Deruxtecan (R-DXd) With or Without Bevacizumab in Participants With Ovarian Cancer Who Have Progressed During Treatment With PARP-inhibitors Treatment on First Line Maintenance (MK-5909-008/ENGOT-ov107/GOG-3142 / REJOICE-Ovarian05)",
+"url": "https://clinicaltrials.gov/study/NCT07743164",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Minnesota",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"China|Chongqing Municipality",
+"China|Guangdong",
+"China|Henan",
+"China|Hubei",
+"China|Jiangxi",
+"China|Shandong",
+"China|Sichuan",
+"Czechia|Praha 2",
+"Czechia|",
+"Finland|Northern Savonia",
+"Finland|Pirkanmaa",
+"France|Auvergne-Rhône-Alpes",
+"Hungary|Somogy County",
+"Hungary|",
+"Israel|",
+"Japan|Osaka",
+"Japan|Tokyo",
+"Japan|",
+"Peru|",
+"Poland|Masovian Voivodeship",
+"Poland|Łódź Voivodeship",
+"Portugal|Lisbon District",
+"South Korea|",
+"Spain|Alicante",
+"Spain|Madrid, Comunidad de",
+"Sweden|Skåne County",
+"Sweden|Västra Götaland County",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07743164 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07694427",
+"kind": "trial",
+"title": "Mo-Rez in First- Line (1L) Maintenance Treatment of Non-Homologous Recombination Deficient Ovarian Cancer (Non-HRd OC) [BEHOLD-Ovarian03]",
+"url": "https://clinicaltrials.gov/study/NCT07694427",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Argentina|MD",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Victoria",
+"Canada|Ontario",
+"Canada|Quebec",
+"Japan|",
+"Panama|",
+"South Korea|Seoul Teugbyeolsi",
+"South Korea|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07694427 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07684612",
+"kind": "trial",
+"title": "A Study to Investigate Mocertatug Rezetecan With Bevacizumab Compared With Platinum Doublet With Bevacizumab in Participants With Platinum-sensitive Ovarian Cancer (BEHOLD-Ovarian02)",
+"url": "https://clinicaltrials.gov/study/NCT07684612",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Australia|New South Wales",
+"Australia|Victoria",
+"Canada|Ontario",
+"Canada|Quebec",
+"Finland|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"South Korea|Seoul Teugbyeolsi",
+"South Korea|",
+"Spain|Girona",
+"Spain|",
+"Sweden|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07684612 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07356453",
+"kind": "trial",
+"title": "A Study of PARG Inhibitor FORX-428 in Patients With Advanced Solid Tumors, Including Breast and Ovarian Cancer.",
+"url": "https://clinicaltrials.gov/study/NCT07356453",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|Oregon",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07356453 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07318558",
+"kind": "trial",
+"title": "A Clinical Trial of Sac-TMT in People With Non-HRD Positive Advanced Ovarian Cancer (MK-2870-021)",
+"url": "https://clinicaltrials.gov/study/NCT07318558",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Wisconsin",
+"Argentina|Buenos Aires",
+"Argentina|Buenos Aires F.D.",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Austria|State of Vienna",
+"Austria|Tyrol",
+"Austria|Upper Austria",
+"Belgium|Hainaut",
+"Belgium|Oost-Vlaanderen",
+"Belgium|Vlaams-Brabant",
+"Belgium|",
+"Brazil|Estado de Bahia",
+"Brazil|Rio Grande do Norte",
+"Brazil|Rio Grande do Sul",
+"Brazil|Santa Catarina",
+"Brazil|São Paulo",
+"Brazil|",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Los Lagos Region",
+"Chile|Region M. de Santiago",
+"Chile|Valparaiso",
+"Colombia|Antioquia",
+"Colombia|Bogota D.C.",
+"Colombia|Cesar Department",
+"Colombia|Cundinamarca",
+"Colombia|Risaralda Department",
+"Czechia|Brno-mesto",
+"Czechia|Ostrava Mesto",
+"Czechia|",
+"Denmark|Capital Region",
+"Denmark|North Denmark",
+"Denmark|Region Syddanmark",
+"Finland|North Ostrobothnia",
+"Finland|Northern Savonia",
+"Finland|Pirkanmaa",
+"Finland|Southwest Finland",
+"France|Auvergne-Rhône-Alpes",
+"France|Bas-Rhin",
+"France|Bouches-du-Rhone",
+"France|Cotes-d Armor",
+"France|Finistere",
+"France|Haute-Garonne",
+"France|Haute-Vienne",
+"France|Indre-et-Loire",
+"France|Nord",
+"France|Puy-de-Dome",
+"Germany|Hesse",
+"Germany|Thuringia",
+"Greece|Attica",
+"Greece|",
+"Hungary|Bács-Kiskun county",
+"Hungary|Győr-Moson-Sopron",
+"Hungary|",
+"Ireland|Dublin",
+"Ireland|",
+"Israel|",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Ehime",
+"Japan|Fukuoka",
+"Japan|Gunma",
+"Japan|Hokkaido",
+"Japan|Hyōgo",
+"Japan|Iwate",
+"Japan|Saitama",
+"Japan|Shizuoka",
+"Japan|Tokyo",
+"Japan|",
+"Norway|Rogaland",
+"Norway|Vest-Agder",
+"Norway|",
+"Peru|Piura",
+"Peru|",
+"Poland|Greater Poland Voivodeship",
+"Poland|Masovian Voivodeship",
+"Poland|Podlaskie Voivodeship",
+"Poland|West Pomeranian Voivodeship",
+"South Korea|Seoul",
+"South Korea|Taegu-Kwangyokshi",
+"South Korea|",
+"Spain|Gerona",
+"Spain|La Coruna",
+"Spain|Madrid, Comunidad de",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Sweden|Stockholm County",
+"Switzerland|Canton of Bern",
+"Switzerland|Canton Ticino",
+"Switzerland|Kanton Graubünden",
+"Switzerland|",
+"Taiwan|",
+"Thailand|Bangkok",
+"Thailand|Changwat Khon Kaen",
+"United Kingdom|Bath And North East Somerset",
+"United Kingdom|Cambridgeshire",
+"United Kingdom|Leicestershire",
+"United Kingdom|London, City of",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07318558 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06867562",
+"kind": "trial",
+"title": "Paclitaxel Lipid Suspension for Patients With Platinum-Resistant /Refractory Ovarian Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06867562",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06867562 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:epithelial ovarian cancer",
+"condition:ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06824467",
+"kind": "trial",
+"title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
+"url": "https://clinicaltrials.gov/study/NCT06824467",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Indiana",
+"United States|Kansas",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Wisconsin",
+"Argentina|Buenos Aires",
+"Argentina|Buenos Aires F.D.",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Austria|State of Vienna",
+"Austria|Styria",
+"Austria|Tyrol",
+"Austria|Upper Austria",
+"Belgium|Antwerpen",
+"Belgium|Liege",
+"Belgium|Oost-Vlaanderen",
+"Belgium|Vlaams-Brabant",
+"Belgium|",
+"Brazil|Rio Grande do Norte",
+"Brazil|Rio Grande do Sul",
+"Brazil|Santa Catarina",
+"Brazil|São Paulo",
+"Brazil|",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Los Lagos Region",
+"Chile|Region M. de Santiago",
+"Chile|Valparaiso",
+"Colombia|Bogota D.C.",
+"Colombia|Risaralda Department",
+"Czechia|Brno-mesto",
+"Czechia|Ostrava Mesto",
+"Czechia|",
+"Denmark|Capital Region",
+"Denmark|North Denmark",
+"Denmark|Region Syddanmark",
+"Finland|North Ostrobothnia",
+"Finland|Northern Savonia",
+"Finland|Pirkanmaa",
+"France|Ain",
+"France|Aquitaine",
+"France|Auvergne-Rhône-Alpes",
+"France|Calvados",
+"France|Cotes-d Armor",
+"France|Haute-Garonne",
+"France|Indre-et-Loire",
+"France|Paris",
+"France|Pays de la Loire Region",
+"France|Vaucluse",
+"France|",
+"France|Île-de-France Region",
+"Greece|Attica",
+"Hungary|Bács-Kiskun county",
+"Hungary|Csongrád megye",
+"Hungary|Hajdú-Bihar",
+"Hungary|Pest County",
+"Ireland|",
+"Israel|",
+"Italy|Friuli Venezia Giulia",
+"Italy|Milano",
+"Italy|Tuscany",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Chiba",
+"Japan|Ehime",
+"Japan|Fukuoka",
+"Japan|Gunma",
+"Japan|Hokkaido",
+"Japan|Iwate",
+"Japan|Saitama",
+"Japan|Shizuoka",
+"Japan|Tokyo",
+"Japan|",
+"Mexico|Jalisco",
+"Mexico|Mexico City",
+"Mexico|Nuevo León",
+"Mexico|",
+"Peru|Piura",
+"Peru|",
+"Poland|Greater Poland Voivodeship",
+"Poland|Masovian Voivodeship",
+"Poland|Podlaskie Voivodeship",
+"Poland|West Pomeranian Voivodeship",
+"Poland|Świętokrzyskie Voivodeship",
+"Portugal|",
+"Romania|Cluj",
+"Romania|Dolj",
+"Romania|Timiș County",
+"Romania|",
+"South Korea|Kyonggi-do",
+"South Korea|Seoul",
+"South Korea|",
+"Spain|Gerona",
+"Spain|Madrid, Comunidad de",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Taiwan|",
+"Thailand|Bangkok",
+"United Kingdom|Cambridgeshire",
+"United Kingdom|Edinburgh, City of",
+"United Kingdom|Lancashire",
+"United Kingdom|London, City of",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06824467 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06560112",
+"kind": "trial",
+"title": "An Exploratory, Multi-cohort Phase II Study of Combination Therapy With AK104 and AK112 for Recurrent Ovarian Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06560112",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|China"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06560112 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06465069",
+"kind": "trial",
+"title": "A Study of LY4052031 in Participants With Advanced or Metastatic Urothelial Cancer or Other Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06465069",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Australia|",
+"China|",
+"France|",
+"Japan|",
+"South Korea|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06465069 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06377267",
+"kind": "trial",
+"title": "Status of HRD That Lead to a Benefit From Olaparib in Combination With Bevacizumab (STROBE Trial)",
+"url": "https://clinicaltrials.gov/study/NCT06377267",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06377267 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05768139",
+"kind": "trial",
+"title": "First-in-Human Study of Tersolisib (STX-478) as Monotherapy and in Combination With Other Antineoplastic Agents in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05768139",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Virginia",
+"Belgium|",
+"France|",
+"Germany|",
+"Ireland|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05768139 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05564377",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
+"url": "https://clinicaltrials.gov/study/NCT05564377",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|Florida",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT05564377 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian carcinoma",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04516447",
+"kind": "trial",
+"title": "A Study of Azenosertib (ZN-c3) in Patients With Ovarian Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04516447",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|North Carolina",
+"United States|Rhode Island",
+"United States|Texas",
+"Australia|Queensland",
+"Australia|Victoria",
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04516447 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"title:ovarian cancer",
+"condition:epithelial ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03762733",
+"kind": "trial",
+"title": "Tissue Acquisition and Genomics Analysis of Breast Cancer and Other Gynecologic Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT03762733",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03412877",
+"kind": "trial",
+"title": "Administration of Autologous T-Cells Genetically Engineered to Express T-Cell Receptors Reactive Against Neoantigens in People With Metastatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03412877",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT03412877 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01441089",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer, Other Tumors, or Tumor Predisposition Syndromes for Genetic Analysis",
+"url": "https://clinicaltrials.gov/study/NCT01441089",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "",
+"meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01352962",
+"kind": "trial",
+"title": "Gemcitabine, Carboplatin, and Lenalidomide for Treatment of Advanced/Metastatic Urothelial Cancer and Other Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT01352962",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT01352962 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01174121",
+"kind": "trial",
+"title": "Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01174121",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer",
+"mesh:Ovarian Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00086567",
+"kind": "trial",
+"title": "Predictors of Relapse of Ovarian, Peritoneal, and Fallopian Tube Cancers",
+"url": "https://clinicaltrials.gov/study/NCT00086567",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Pennsylvania",
+"United States|Texas",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00086567 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4908",
+"rule": "specific-mention",
+"evidence": [
+"condition:epithelial ovarian cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43243493",
 "kind": "paper",
@@ -379,598 +1698,6 @@
 }
 },
 {
-"id": "nct:NCT07776691",
-"kind": "trial",
-"title": "A Study of Raludotatug Deruxtecan With or Without Bevacizumab as First-Line Maintenance Treatment in Non-HRD-Positive Advanced Ovarian Cancer (MK-5909-006, (ENGOT-ov102/GOG-3141/ REJOICE-Ovarian 04)",
-"url": "https://clinicaltrials.gov/study/NCT07776691",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Minnesota",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Washington",
-"Argentina|Buenos Aires",
-"Argentina|Santa Fe Province",
-"Argentina|",
-"Guatemala|",
-"Israel|",
-"Japan|Tokyo",
-"Japan|",
-"South Korea|",
-"Taiwan|",
-"United Kingdom|Lancashire"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07776691 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07743164",
-"kind": "trial",
-"title": "A Clinical Trial of Raludotatug Deruxtecan (R-DXd) With or Without Bevacizumab in Participants With Ovarian Cancer Who Have Progressed During Treatment With PARP-inhibitors Treatment on First Line Maintenance (MK-5909-008/ENGOT-ov107/GOG-3142 / REJOICE-Ovarian05)",
-"url": "https://clinicaltrials.gov/study/NCT07743164",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"China|Guangdong",
-"China|Henan",
-"China|Hubei",
-"China|Jiangxi",
-"China|Shandong",
-"Czechia|Praha 2",
-"Czechia|",
-"Finland|Northern Savonia",
-"Finland|Pirkanmaa",
-"Israel|",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Poland|Masovian Voivodeship",
-"Poland|Łódź Voivodeship",
-"South Korea|",
-"Sweden|Skåne County",
-"Sweden|Västra Götaland County",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07743164 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07504588",
-"kind": "trial",
-"title": "Sacituzumab Govitecan With Bevacizumab Compared to Usual Chemotherapy (Carboplatin, Pegylated Liposomal Doxorubicin and Bevacizumab) for Treating Recurrent Platinum-Sensitive Ovarian Cancer After PARP Inhibitor Maintenance Therapy",
-"url": "https://clinicaltrials.gov/study/NCT07504588",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Michigan",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07504588 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07318558",
-"kind": "trial",
-"title": "A Clinical Trial of Sac-TMT in People With Non-HRD Positive Advanced Ovarian Cancer (MK-2870-021)",
-"url": "https://clinicaltrials.gov/study/NCT07318558",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Kansas",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Wisconsin",
-"Argentina|Buenos Aires",
-"Argentina|Buenos Aires F.D.",
-"Argentina|Santa Fe Province",
-"Argentina|",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Austria|State of Vienna",
-"Austria|Tyrol",
-"Austria|Upper Austria",
-"Belgium|Hainaut",
-"Belgium|Oost-Vlaanderen",
-"Belgium|Vlaams-Brabant",
-"Belgium|",
-"Brazil|Estado de Bahia",
-"Brazil|Rio Grande do Norte",
-"Brazil|Rio Grande do Sul",
-"Brazil|Santa Catarina",
-"Brazil|São Paulo",
-"Brazil|",
-"Canada|Ontario",
-"Canada|Quebec",
-"Chile|Los Lagos Region",
-"Chile|Region M. de Santiago",
-"Chile|Valparaiso",
-"Colombia|Antioquia",
-"Colombia|Bogota D.C.",
-"Colombia|Cesar Department",
-"Colombia|Cundinamarca",
-"Colombia|Risaralda Department",
-"Czechia|Brno-mesto",
-"Czechia|Ostrava Mesto",
-"Czechia|",
-"Denmark|Capital Region",
-"Denmark|North Denmark",
-"Denmark|Region Syddanmark",
-"Finland|North Ostrobothnia",
-"Finland|Northern Savonia",
-"Finland|Pirkanmaa",
-"Finland|Southwest Finland",
-"France|Auvergne-Rhône-Alpes",
-"France|Bas-Rhin",
-"France|Bouches-du-Rhone",
-"France|Cotes-d Armor",
-"France|Finistere",
-"France|Haute-Garonne",
-"France|Haute-Vienne",
-"France|Indre-et-Loire",
-"France|Nord",
-"France|Puy-de-Dome",
-"Germany|Hesse",
-"Germany|Thuringia",
-"Greece|Attica",
-"Greece|",
-"Hungary|Bács-Kiskun county",
-"Hungary|Győr-Moson-Sopron",
-"Hungary|",
-"Ireland|Dublin",
-"Ireland|",
-"Israel|",
-"Italy|",
-"Japan|Aichi-ken",
-"Japan|Ehime",
-"Japan|Fukuoka",
-"Japan|Gunma",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Iwate",
-"Japan|Saitama",
-"Japan|Shizuoka",
-"Japan|Tokyo",
-"Japan|",
-"Norway|Rogaland",
-"Norway|Vest-Agder",
-"Norway|",
-"Peru|Piura",
-"Peru|",
-"Poland|Greater Poland Voivodeship",
-"Poland|Masovian Voivodeship",
-"Poland|Podlaskie Voivodeship",
-"Poland|West Pomeranian Voivodeship",
-"South Korea|Seoul",
-"South Korea|Taegu-Kwangyokshi",
-"South Korea|",
-"Spain|Gerona",
-"Spain|La Coruna",
-"Spain|Madrid, Comunidad de",
-"Spain|Valenciana, Comunitat",
-"Spain|",
-"Sweden|Stockholm County",
-"Switzerland|Canton of Bern",
-"Switzerland|Canton Ticino",
-"Switzerland|Kanton Graubünden",
-"Switzerland|",
-"Taiwan|",
-"Thailand|Bangkok",
-"Thailand|Changwat Khon Kaen",
-"United Kingdom|Bath And North East Somerset",
-"United Kingdom|Cambridgeshire",
-"United Kingdom|Leicestershire",
-"United Kingdom|London, City of",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07318558 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06515613",
-"kind": "trial",
-"title": "A Phase 1 Study of CTIM-76 in Patients With Recurring Ovarian Cancer and Other Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06515613",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|Colorado",
-"United States|Massachusetts",
-"United States|Nebraska",
-"United States|New York",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06515613 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06303505",
-"kind": "trial",
-"title": "FiH Study to Investigate Safety, PK and Efficacy of the NaPi2b ADC TUB-040 in Patients With PROC or r/r Adenocarcinoma NSCLC",
-"url": "https://clinicaltrials.gov/study/NCT06303505",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Georgia",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|New York",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"Belgium|",
-"Germany|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06303505 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06188520",
-"kind": "trial",
-"title": "A First-in-human Dose Escalation and Expansion Study to Evaluate the Safety, and Tolerability of AZD8421 Alone or in Combination in Participants With Selected Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06188520",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Missouri",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|",
-"South Korea|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06188520 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"condition:HGSOC"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05564377",
-"kind": "trial",
-"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Locally Advanced or Advanced Solid Tumors, The ComboMATCH Screening Trial",
-"url": "https://clinicaltrials.gov/study/NCT05564377",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05564377 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian carcinoma",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05057013",
-"kind": "trial",
-"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
-"url": "https://clinicaltrials.gov/study/NCT05057013",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04491942",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04491942",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Wisconsin",
-"Canada|Ontario"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian carcinoma",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02873962",
-"kind": "trial",
-"title": "A Phase II Study Of Nivolumab/ Bevacizumab/Rucaparib",
-"url": "https://clinicaltrials.gov/study/NCT02873962",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02873962 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43222904",
 "kind": "paper",
 "title": "Nanoparticle-mediated delivery of a PD-L1-binding small molecule enhances‎ γδ T cell immunotherapy against metastatic ovarian cancer cells.",
@@ -1104,205 +1831,6 @@
 "evidence": [
 "title:ovarian cancer",
 "keyword:ovarian cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07976345",
-"kind": "trial",
-"title": "A Study to Investigate Torvutatug Samrotecan Monotherapy in FRα High Platinum Resistant Ovarian Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07976345",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Russia|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07976345 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:epithelial ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07814248",
-"kind": "trial",
-"title": "A Phase 1, First-in-Human (FIH), Open-Label, Dose-Escalation and Dose Expansion Study of the Peptide Drug Conjugate (PDC), TS-104, as a Monotherapy in Subjects With Select Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07814248",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Missouri",
-"United States|Nevada",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07814248 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07811271",
-"kind": "trial",
-"title": "Efficacy and Safety of BG-C9074 With Bevacizumab Compared With Bevacizumab in Adults With Ovarian, Fallopian Tube, or Primary Peritoneal Cancers",
-"url": "https://clinicaltrials.gov/study/NCT07811271",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Japan|Tokyo",
-"Thailand|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07811271 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:epithelial ovarian cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04575935",
-"kind": "trial",
-"title": "Minimally Invasive Surgery After Neoadjuvant Chemotherapy for the Treatment of Stage IIIC-IV Ovarian, Primary Peritoneal, or Fallopian Tube Cancer, LANCE Trial",
-"url": "https://clinicaltrials.gov/study/NCT04575935",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"Argentina|",
-"Canada|",
-"France|",
-"Italy|",
-"Mexico|",
-"Netherlands|",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04575935 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian carcinoma",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03762733",
-"kind": "trial",
-"title": "Tissue Acquisition and Genomics Analysis of Breast Cancer and Other Gynecologic Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT03762733",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03762733 · Enrolling by invitation · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01174121",
-"kind": "trial",
-"title": "Immunotherapy Using Tumor Infiltrating Lymphocytes for Patients With Metastatic Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01174121",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "72 Years",
-"meta": "NCT01174121 · Study recruiting · Age range: 18 Years to 72 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1531,224 +2059,6 @@
 "evidence": [
 "title:ovarian cancer",
 "keyword:ovarian cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07872644",
-"kind": "trial",
-"title": "Safety in Ovarian Cancer for Average-Risk Women - Analysis",
-"url": "https://clinicaltrials.gov/study/NCT07872644",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "50 Years",
-"maxAge": "",
-"meta": "NCT07872644 · Study recruiting · Age range: 50 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07229313",
-"kind": "trial",
-"title": "A Study of KIVU-107 in Participants With Locally Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07229313",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Connecticut",
-"United States|Nebraska",
-"United States|New York",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07229313 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07226427",
-"kind": "trial",
-"title": "A First-in-Human Study of MEN2501 in Participants With Platinum-Resistant Ovarian Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07226427",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|Oregon",
-"United States|Virginia",
-"Australia|Queensland",
-"Australia|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07226427 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:ovarian cancer",
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06710756",
-"kind": "trial",
-"title": "Lead-212 PSV359 Therapy for Patients With Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06710756",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "90 Years",
-"meta": "NCT06710756 · Study recruiting · Age range: 18 Years to 90 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06293898",
-"kind": "trial",
-"title": "Open Label Study to Evaluate BL-M07D1 in HER2 Expressing Malignant Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06293898",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|New Jersey",
-"United States|New York",
-"United States|Oregon",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06293898 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"condition:ovarian cancer",
-"mesh:Ovarian Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05984875",
-"kind": "trial",
-"title": "The Immune Landscape of Epithelial Ovarian Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05984875",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Switzerland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05984875 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4908",
-"rule": "specific-mention",
-"evidence": [
-"title:epithelial ovarian cancer",
-"condition:epithelial ovarian cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

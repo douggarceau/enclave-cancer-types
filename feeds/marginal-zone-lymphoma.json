@@ -1,8 +1,160 @@
 {
 "name": "Marginal Zone Lymphoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43248342",
+"kind": "paper",
+"title": "Baseline and Longitudinal Triglyceride-Glucose Index Predict Outcomes and Improve Risk Stratification in Newly Diagnosed Marginal Zone Lymphoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248342/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Cancer management and research · 2026",
+"c": {
+"au": [
+"Yao W",
+"Hu X",
+"Zhang C",
+"Hong Q",
+"Han Y",
+"Zhu Y"
+],
+"more": true,
+"j": "Cancer Manag Res",
+"y": "2026",
+"v": "18",
+"i": "",
+"p": "655432",
+"doi": "10.2147/CMAR.S655432",
+"pmid": "43248342"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13913554",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43246326",
+"kind": "paper",
+"title": "Commentary: Case report: a 3-year follow-up on nodal marginal zone lymphoma coexisting with disseminated Talaromyces marneffei infection in a non-endemic area.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246326/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in oncology · 2026",
+"c": {
+"au": [
+"Sheng Y",
+"Huang DD"
+],
+"more": false,
+"j": "Front Oncol",
+"y": "2026",
+"v": "16",
+"i": "",
+"p": "1966272",
+"doi": "10.3389/fonc.2026.1966272",
+"pmid": "43246326"
+},
+"x": {
+"pt": [
+"Comment"
+],
+"pmc": "PMC13911234",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07896590",
+"kind": "trial",
+"title": "Orelabrutinib Plus ICP 248 vs Orelabrutinib for Relapsed/Refractory Marginal Zone Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07896590",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Sichuan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07896590 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphoma",
+"condition:MZL",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00923507",
+"kind": "trial",
+"title": "Natural History Study of Monoclonal B Cell Lymphocytosis (MBL), Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL), Lymphoplasmacytic Lymphoma (LPL)/Waldenstrom Macroglobulinemia (WM), and Splenic Marginal Zone Lymphoma (SMZL)",
+"url": "https://clinicaltrials.gov/study/NCT00923507",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "110 Years",
+"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"mesh:Lymphoma, B-Cell, Marginal Zone"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT03162536",
 "kind": "trial",
@@ -346,35 +498,6 @@
 }
 },
 {
-"id": "nct:NCT00923507",
-"kind": "trial",
-"title": "Natural History Study of Monoclonal B Cell Lymphocytosis (MBL), Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (CLL/SLL), Lymphoplasmacytic Lymphoma (LPL)/Waldenstrom Macroglobulinemia (WM), and Splenic Marginal Zone Lymphoma (SMZL)",
-"url": "https://clinicaltrials.gov/study/NCT00923507",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "110 Years",
-"meta": "NCT00923507 · Study recruiting · Age range: 18 Years to 110 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"title:marginal zone lymphoma",
-"mesh:Lymphoma, B-Cell, Marginal Zone"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43182135",
 "kind": "paper",
 "title": "Focal cutaneous Rosai-Dorfman disease coexisting with primary cutaneous marginal zone lymphoma showing sustained clinical regression following ultra-low dose radiotherapy.",
@@ -444,65 +567,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:marginal zone lymphoma",
-"mesh:Lymphoma, B-Cell, Marginal Zone"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03625037",
-"kind": "trial",
-"title": "First-in-Human (FIH) Trial in Patients With Relapsed, Progressive or Refractory B-Cell Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT03625037",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Michigan",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Texas",
-"Australia|",
-"Canada|",
-"Denmark|",
-"Finland|",
-"France|",
-"Germany|",
-"Italy|",
-"Netherlands|",
-"Poland|",
-"Singapore|",
-"South Korea|",
-"Spain|Navarre",
-"Spain|",
-"Sweden|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03625037 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"condition:marginal zone lymphoma",
-"condition:MZL",
 "mesh:Lymphoma, B-Cell, Marginal Zone"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1462,35 +1526,6 @@
 "evidence": [
 "condition:marginal zone lymphoma",
 "mesh:Lymphoma, B-Cell, Marginal Zone"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06569680",
-"kind": "trial",
-"title": "Mosunetuzumab in Patients With Newly Diagnosed Extranodal Marginal Zone Lymphoma",
-"url": "https://clinicaltrials.gov/study/NCT06569680",
-"date": "2026-10-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06569680 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"title:marginal zone lymphoma",
-"condition:marginal zone lymphoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

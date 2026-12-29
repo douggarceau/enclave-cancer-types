@@ -1,34 +1,63 @@
 {
 "name": "Myeloproliferative Neoplasms (MPNs)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT07904871",
+"id": "nct:NCT08011263",
 "kind": "trial",
-"title": "Peri-Transplant Gecacitinib in Patients With Myelofibrosis Undergoing Allogeneic Hematopoietic Stem Cell Transplantation",
-"url": "https://clinicaltrials.gov/study/NCT07904871",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
+"title": "Adding Selcodebart to Erythropoiesis Stimulating Agents for Improving Myelofibrosis-Related Anemia",
+"url": "https://clinicaltrials.gov/study/NCT08011263",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
 "loc": [
-"China|Zhejiang"
+"United States|Arizona",
+"United States|Florida",
+"United States|Minnesota"
 ],
 "ageGroups": [
 "ADULT",
 "OLDER_ADULT"
 ],
 "minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07904871 · Study recruiting · Age range: 18 Years to 75 Years",
+"maxAge": "",
+"meta": "NCT08011263 · Not yet recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4345",
 "rule": "specific-mention",
 "evidence": [
 "title:myelofibrosis",
+"condition:polycythemia vera",
 "condition:myelofibrosis",
-"condition:primary myelofibrosis",
+"condition:essential thrombocythemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07989449",
+"kind": "trial",
+"title": "A Study to Evaluate INCA033989 Versus Best Available Therapy in Participants With Myelofibrosis and a CALR Mutation Previously Treated With JAK Inhibitors",
+"url": "https://clinicaltrials.gov/study/NCT07989449",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07989449 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myelofibrosis",
 "condition:myelofibrosis"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -39,10 +68,11 @@
 "kind": "trial",
 "title": "A Clinical Trial of Bomedemstat in Participants With Polycythemia Vera (MK-3543-025).",
 "url": "https://clinicaltrials.gov/study/NCT07722611",
-"date": "2026-12-22",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
+"United States|Colorado",
 "United States|Delaware",
 "United States|Georgia",
 "United States|Maryland",
@@ -55,6 +85,7 @@
 "Netherlands|South Holland",
 "Netherlands|Utrecht",
 "Poland|Greater Poland Voivodeship",
+"Poland|Lower Silesian Voivodeship",
 "Poland|Silesian Voivodeship",
 "Spain|Barcelona",
 "Spain|"
@@ -78,11 +109,41 @@
 }
 },
 {
+"id": "nct:NCT06303193",
+"kind": "trial",
+"title": "Pacritinib, a Kinase Inhibitor of CSF1R, IRAK1, JAK2, and FLT3, in Adults and Pediatric Participants 12 Years of Age or Older With Myelodysplastic Syndromes or Myelodysplastic/Myeloproliferative Neoplasms",
+"url": "https://clinicaltrials.gov/study/NCT06303193",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "120 Years",
+"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myeloproliferative neoplasms",
+"mesh:Myeloproliferative Disorders"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT05564390",
 "kind": "trial",
 "title": "MYELOMATCH: A Screening Study to Assign People With Myeloid Cancer to a Treatment Study or Standard of Care Treatment Within myeloMATCH (MyeloMATCH Screening Trial)",
 "url": "https://clinicaltrials.gov/study/NCT05564390",
-"date": "2026-12-22",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -153,6 +214,141 @@
 "evidence": [
 "condition:myeloproliferative neoplasm",
 "mesh:Myeloproliferative Disorders"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05554406",
+"kind": "trial",
+"title": "Testing New Therapies for Patients With Acute Myeloid Leukemia Who Are Newly Diagnosed and Have Not Yet Started Treatment (A MyeloMATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT05554406",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Canada|Alberta",
+"Canada|Manitoba",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "59 Years",
+"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"condition:myeloproliferative neoplasm",
+"mesh:Myeloproliferative Disorders"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04644211",
+"kind": "trial",
+"title": "Ruxolitinib in Thrombocythemia and Polycythemia Vera",
+"url": "https://clinicaltrials.gov/study/NCT04644211",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04644211 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:polycythemia vera",
+"condition:essential thrombocythemia",
+"condition:polycythemia vera"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07904871",
+"kind": "trial",
+"title": "Peri-Transplant Gecacitinib in Patients With Myelofibrosis Undergoing Allogeneic Hematopoietic Stem Cell Transplantation",
+"url": "https://clinicaltrials.gov/study/NCT07904871",
+"date": "2026-12-22",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07904871 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4345",
+"rule": "specific-mention",
+"evidence": [
+"title:myelofibrosis",
+"condition:myelofibrosis",
+"condition:primary myelofibrosis",
+"condition:myelofibrosis"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -379,79 +575,6 @@
 "evidence": [
 "title:myeloproliferative neoplasms",
 "condition:myeloproliferative neoplasms",
-"mesh:Myeloproliferative Disorders"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05554406",
-"kind": "trial",
-"title": "Testing New Therapies for Patients With Acute Myeloid Leukemia Who Are Newly Diagnosed and Have Not Yet Started Treatment (A MyeloMATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT05554406",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Canada|Alberta",
-"Canada|Manitoba",
-"Canada|Nova Scotia",
-"Canada|Ontario",
-"Canada|Quebec",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "59 Years",
-"meta": "NCT05554406 · Study recruiting · Age range: 18 Years to 59 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4345",
-"rule": "specific-mention",
-"evidence": [
-"condition:myeloproliferative neoplasm",
 "mesh:Myeloproliferative Disorders"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -716,36 +839,6 @@
 "condition:myeloproliferative neoplasm",
 "condition:essential thrombocythemia",
 "condition:polycythemia vera"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06303193",
-"kind": "trial",
-"title": "Pacritinib, a Kinase Inhibitor of CSF1R, IRAK1, JAK2, and FLT3, in Adults and Pediatric Participants 12 Years of Age or Older With Myelodysplastic Syndromes or Myelodysplastic/Myeloproliferative Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT06303193",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "120 Years",
-"meta": "NCT06303193 · Study recruiting · Age range: 12 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4345",
-"rule": "specific-mention",
-"evidence": [
-"title:myeloproliferative neoplasms",
-"mesh:Myeloproliferative Disorders"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1250,15 +1343,15 @@
 }
 },
 {
-"id": "nct:NCT06541249",
+"id": "nct:NCT06743035",
 "kind": "trial",
-"title": "MethoTRExATE in MyelOpRolifErative Neoplasms (TREATMORE) Trial",
-"url": "https://clinicaltrials.gov/study/NCT06541249",
+"title": "Ropeginterferon Alfa-2b in Patients With Polycythemia Vera (PV) Without Symptomatic Splenomegaly",
+"url": "https://clinicaltrials.gov/study/NCT06743035",
 "date": "2026-12-10",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|New York"
+"Germany|Lower Saxony"
 ],
 "ageGroups": [
 "ADULT",
@@ -1266,16 +1359,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06541249 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06743035 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4345",
 "rule": "specific-mention",
 "evidence": [
-"title:myeloproliferative neoplasms",
+"title:polycythemia vera",
 "condition:polycythemia vera",
-"condition:essential thrombocythemia",
-"condition:myelofibrosis"
+"mesh:Myeloproliferative Disorders"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

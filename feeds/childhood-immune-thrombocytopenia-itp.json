@@ -1,8 +1,164 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249640",
+"kind": "paper",
+"title": "Efficacy and safety of huaiqihuang granule for primary immune thrombocytopenia in children: a systematic review and meta-analysis of randomized controlled trials.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249640/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in pharmacology · 2026",
+"c": {
+"au": [
+"Fu Y",
+"Peng Y",
+"Zhang Y",
+"Huo J",
+"Jiang X",
+"Zhou M"
+],
+"more": true,
+"j": "Front Pharmacol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2013325",
+"doi": "10.3389/fphar.2026.2013325",
+"pmid": "43249640"
+},
+"x": {
+"pt": [
+"Systematic Review"
+],
+"pmc": "PMC13915659",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:primary immune thrombocytopenia",
+"keyword:primary immune thrombocytopenia"
+],
+"age": "title:children"
+}
+},
+{
+"id": "pmid:43247113",
+"kind": "paper",
+"title": "VDR-NFYA-IFNGR1-STAT1-TGFBR2 axis drives senescence-associated phenotype in pediatric chronic immune thrombocytopenia: synergistic interventional mechanisms of vitamin D and intravenous immunoglobulin.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247113/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in pediatrics · 2026",
+"c": {
+"au": [
+"Shi S",
+"Chen H",
+"Huang Y",
+"Jiang X",
+"Hua P"
+],
+"more": false,
+"j": "Front Pediatr",
+"y": "2026",
+"v": "14",
+"i": "",
+"p": "2043596",
+"doi": "10.3389/fped.2026.2043596",
+"pmid": "43247113"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13912158",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"keyword:immune thrombocytopenia"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "nct:NCT08009612",
+"kind": "trial",
+"title": "Early Second-line Treatment and Clinical Outcomes in Patients With Primary Immune Thrombocytopenia",
+"url": "https://clinicaltrials.gov/study/NCT08009612",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "COMPLETED",
+"loc": [
+"United States|New Jersey"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT08009612 · Completed · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:primary immune thrombocytopenia",
+"condition:primary immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT07680010",
+"kind": "trial",
+"title": "Modeling the Early Stages of Autoimmunity Through the Study of Immunological Thrombocytopenic Purpura and Juvenile Lupus",
+"url": "https://clinicaltrials.gov/study/NCT07680010",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "18 Years",
+"meta": "NCT07680010 · Study recruiting · Age range: 1 Year to 18 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"condition:immune thrombocytopenic purpura",
+"condition:ITP",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43241955",
 "kind": "paper",
@@ -1047,36 +1203,6 @@
 }
 },
 {
-"id": "nct:NCT07680010",
-"kind": "trial",
-"title": "Modeling the Early Stages of Autoimmunity Through the Study of Immunological Thrombocytopenic Purpura and Juvenile Lupus",
-"url": "https://clinicaltrials.gov/study/NCT07680010",
-"date": "2026-07-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "18 Years",
-"meta": "NCT07680010 · Not yet recruiting · Age range: 1 Year to 18 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3446",
-"rule": "specific-mention",
-"evidence": [
-"condition:immune thrombocytopenic purpura",
-"condition:ITP",
-"mesh:Purpura, Thrombocytopenic, Idiopathic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT07476846",
 "kind": "trial",
 "title": "rhTPO Dose Escalation vs Eltrombopag Switch in ITP",
@@ -1129,32 +1255,6 @@
 "title:ITP",
 "condition:primary immune thrombocytopenia",
 "condition:ITP",
-"mesh:Purpura, Thrombocytopenic, Idiopathic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT04070612",
-"kind": "trial",
-"title": "National Prospective Cohort for Monitoring Children With Severe Autoimmune Cytopenia.",
-"url": "https://clinicaltrials.gov/study/NCT04070612",
-"date": "2026-06-18",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "18 Years",
-"meta": "NCT04070612 · Completed · Age range: up to 18 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3446",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Purpura, Thrombocytopenic, Idiopathic"
 ],
 "age": "registry age group:CHILD"
@@ -1719,38 +1819,6 @@
 "title:ITP",
 "condition:immune thrombocytopenia",
 "condition:ITP"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06479317",
-"kind": "trial",
-"title": "The Efficacy and Safety of HCQ Plus DEX in ANA Positive ITP",
-"url": "https://clinicaltrials.gov/study/NCT06479317",
-"date": "2024-06-28",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality",
-"Hong Kong|",
-"Macau|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "15 Years",
-"maxAge": "75 Years",
-"meta": "NCT06479317 · Study recruiting · Age range: 15 Years to 75 Years · Recruitment status not updated by the sponsor in over two years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3446",
-"rule": "specific-mention",
-"evidence": [
-"title:ITP",
-"condition:immune thrombocytopenia"
 ],
 "age": "registry age group:CHILD"
 }

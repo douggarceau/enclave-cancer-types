@@ -1,8 +1,36 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04780568",
+"kind": "trial",
+"title": "Osimertinib and Tegavivint as First-Line Therapy for the Treatment of Metastatic EGFR-Mutant Non-small Cell Lung Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04780568",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43242578",
 "kind": "paper",
@@ -1027,34 +1055,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant non-small cell lung cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04780568",
-"kind": "trial",
-"title": "Osimertinib and Tegavivint as First-Line Therapy for the Treatment of Metastatic EGFR-Mutant Non-small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04780568",
-"date": "2026-09-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04780568 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C227199",
-"rule": "specific-mention",
-"evidence": [
-"title:egfr-mutant non-small cell lung cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

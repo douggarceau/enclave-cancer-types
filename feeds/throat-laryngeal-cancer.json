@@ -1,8 +1,226 @@
 {
 "name": "Throat (Laryngeal) Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43247013",
+"kind": "paper",
+"title": "Induction-based larynx preservation in the immunotherapy era: a critical review of treatment selection, survival, function and immunochemotherapy evidence.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247013/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in pharmacology · 2026",
+"c": {
+"au": [
+"Tang J",
+"Jiang C",
+"Huang J",
+"Wen Y",
+"Lin X",
+"Chen G"
+],
+"more": true,
+"j": "Front Pharmacol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2052346",
+"doi": "10.3389/fphar.2026.2052346",
+"pmid": "43247013"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13911957",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"keyword:laryngeal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07667400",
+"kind": "trial",
+"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07667400",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"condition:carcinoma of larynx",
+"mesh:Laryngeal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07552558",
+"kind": "trial",
+"title": "Ficerafusp Alfa, Pembrolizumab, and Stereotactic Body Radiotherapy (SBRT) for Head and Neck Squamous Cell Carcinoma (HNSCC)",
+"url": "https://clinicaltrials.gov/study/NCT07552558",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Missouri"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07552558 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06532279",
+"kind": "trial",
+"title": "Testing the Addition of the Drug BMX-001, a Radioprotector, or a Placebo to the Usual Chemoradiation Therapy for Patients With Head and Neck Cancer",
+"url": "https://clinicaltrials.gov/study/NCT06532279",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06532279 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05136196",
+"kind": "trial",
+"title": "BiCaZO: A Study Combining Two Immunotherapies (Cabozantinib and Nivolumab) to Treat Patients With Advanced Melanoma or Squamous Cell Head and Neck Cancer, an immunoMATCH Pilot Study",
+"url": "https://clinicaltrials.gov/study/NCT05136196",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|South Dakota",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Laryngeal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43244090",
 "kind": "paper",
@@ -178,62 +396,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Laryngeal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05136196",
-"kind": "trial",
-"title": "BiCaZO: A Study Combining Two Immunotherapies (Cabozantinib and Nivolumab) to Treat Patients With Advanced Melanoma or Squamous Cell Head and Neck Cancer, an immunoMATCH Pilot Study",
-"url": "https://clinicaltrials.gov/study/NCT05136196",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|South Dakota",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4855",
@@ -527,35 +689,6 @@
 }
 },
 {
-"id": "nct:NCT07667400",
-"kind": "trial",
-"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07667400",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"condition:carcinoma of larynx",
-"mesh:Laryngeal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07195734",
 "kind": "trial",
 "title": "Testing the Addition of Chemotherapy or Chemo-Immunotherapy to the Usual Surgery for Advanced Head and Neck Cancer, NEOPOLIS Trial",
@@ -741,80 +874,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:laryngeal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03811015",
-"kind": "trial",
-"title": "Testing Immunotherapy Versus Observation in Patients With HPV Throat Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03811015",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03811015 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"title:throat cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1374,99 +1433,6 @@
 "evidence": [
 "condition:laryngeal carcinoma",
 "mesh:Laryngeal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT02734537",
-"kind": "trial",
-"title": "Radiation Therapy With or Without Cisplatin in Treating Patients With Stage III-IVA Squamous Cell Carcinoma of the Head and Neck Who Have Undergone Surgery",
-"url": "https://clinicaltrials.gov/study/NCT02734537",
-"date": "2026-11-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Dakota",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02734537 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"condition:laryngeal cancer",
-"mesh:Laryngeal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07784855",
-"kind": "trial",
-"title": "Scheduled IV Fluids in the Supportive Management of Patients Undergoing Chemo-radiotherapy for Head and Neck Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07784855",
-"date": "2026-11-13",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|West Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07784855 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4855",
-"rule": "specific-mention",
-"evidence": [
-"condition:carcinoma of larynx"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

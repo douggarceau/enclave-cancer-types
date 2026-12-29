@@ -1,8 +1,263 @@
 {
 "name": "Childhood Neuroblastoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43250199",
+"kind": "paper",
+"title": "Identification of a dual-modality modulator that inhibits WDR5 and degrades RBM39 tailored for MYCN-driven neuroblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250199/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Proceedings of the National Academy of Sciences of the United States of America · 2027 Jan 5",
+"c": {
+"au": [
+"Cao Y",
+"Han Q",
+"Zhang B",
+"Yang H",
+"Wang L",
+"Ren P"
+],
+"more": true,
+"j": "Proc Natl Acad Sci U S A",
+"y": "2027 Jan 5",
+"v": "124",
+"i": "1",
+"p": "e2619445124",
+"doi": "10.1073/pnas.2619445124",
+"pmid": "43250199"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1073/pnas.2619445124"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"mesh:Neuroblastoma"
+],
+"age": "abstract:pediatric"
+}
+},
+{
+"id": "pmid:43249063",
+"kind": "paper",
+"title": "Cytotoxic activity of a fenretinide ternary nanocomplex in neuroblastoma spheroids.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249063/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "International journal of pharmaceutics: X · 2027 Mar",
+"c": {
+"au": [
+"Anconelli L",
+"Rossi M",
+"Schiassi L",
+"Farioli F",
+"Rossi F",
+"Gorini F"
+],
+"more": true,
+"j": "Int J Pharm X",
+"y": "2027 Mar",
+"v": "13",
+"i": "",
+"p": "100729",
+"doi": "10.1016/j.ijpx.2026.100729",
+"pmid": "43249063"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13914913",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "abstract:pediatric"
+}
+},
+{
+"id": "nct:NCT07085338",
+"kind": "trial",
+"title": "A Phase II Study With a Safety Run-In of the Addition of N-803 to a Chemoimmunotherapy Backbone for the Treatment of Patients With Relapsed or Refractory Neuroblastoma",
+"url": "https://clinicaltrials.gov/study/NCT07085338",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "30 Years",
+"meta": "NCT07085338 · Study recruiting · Age range: up to 30 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05303727",
+"kind": "trial",
+"title": "Allogeneic Hematopoietic Stem Cell Transplantation for 4/M Neuroblastoma",
+"url": "https://clinicaltrials.gov/study/NCT05303727",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Guangdong"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "18 Years",
+"meta": "NCT05303727 · Active, not recruiting · Age range: up to 18 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03698994",
+"kind": "trial",
+"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03698994",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01109394",
+"kind": "trial",
+"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
+"url": "https://clinicaltrials.gov/study/NCT01109394",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Weeks",
+"maxAge": "",
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"condition:neuroblastoma",
+"mesh:Neuroblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43239854",
 "kind": "paper",
@@ -590,74 +845,6 @@
 }
 },
 {
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"condition:neuroblastoma",
-"mesh:Neuroblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT00180947",
 "kind": "trial",
 "title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
@@ -820,53 +1007,6 @@
 }
 },
 {
-"id": "nct:NCT06541262",
-"kind": "trial",
-"title": "Silmitasertib (CX-4945) in Combination With Chemotherapy for Relapsed Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06541262",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Hawaii",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Wisconsin",
-"Canada|Quebec"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT06541262 · Active, not recruiting · Age range: up to 30 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"condition:neuroblastoma",
-"mesh:Neuroblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "pmid:43179377",
 "kind": "paper",
 "title": "In Ovo Chicken Chorioallantoic Membrane Assays Using Neuroblastoma Cells.",
@@ -907,36 +1047,6 @@
 "mesh:Neuroblastoma"
 ],
 "age": "abstract:pediatric"
-}
-},
-{
-"id": "nct:NCT01109394",
-"kind": "trial",
-"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
-"url": "https://clinicaltrials.gov/study/NCT01109394",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Weeks",
-"maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"condition:neuroblastoma",
-"mesh:Neuroblastoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -1371,38 +1481,6 @@
 "keyword:neuroblastoma"
 ],
 "age": "abstract:childhood"
-}
-},
-{
-"id": "nct:NCT07085338",
-"kind": "trial",
-"title": "A Phase II Study With a Safety Run-In of the Addition of N-803 to a Chemoimmunotherapy Backbone for the Treatment of Patients With Relapsed or Refractory Neuroblastoma",
-"url": "https://clinicaltrials.gov/study/NCT07085338",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "30 Years",
-"meta": "NCT07085338 · Study recruiting · Age range: up to 30 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"title:neuroblastoma",
-"condition:neuroblastoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

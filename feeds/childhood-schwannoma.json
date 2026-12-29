@@ -1,8 +1,84 @@
 {
 "name": "Childhood Schwannoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249426",
+"kind": "paper",
+"title": "Pedunculated Schwannoma of the Posterior Oropharyngeal Wall in a 13-Year-Old Child: A Rare Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249426/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "International medical case reports journal · 2026",
+"c": {
+"au": [
+"Soleimani F",
+"Khadivi E",
+"Fayez SM"
+],
+"more": false,
+"j": "Int Med Case Rep J",
+"y": "2026",
+"v": "19",
+"i": "",
+"p": "660977",
+"doi": "10.2147/IMCRJ.S660977",
+"pmid": "43249426"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13915388",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"title:schwannoma",
+"keyword:schwannoma",
+"mesh:Neurilemmoma"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "nct:NCT00598351",
+"kind": "trial",
+"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
+"url": "https://clinicaltrials.gov/study/NCT00598351",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "75 Years",
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C188992",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Neurilemmoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43184798",
 "kind": "paper",
@@ -50,35 +126,6 @@
 "mesh:Neurilemmoma"
 ],
 "age": "mesh:Adolescent"
-}
-},
-{
-"id": "nct:NCT00598351",
-"kind": "trial",
-"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
-"url": "https://clinicaltrials.gov/study/NCT00598351",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C188992",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Neurilemmoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

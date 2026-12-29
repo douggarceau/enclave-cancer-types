@@ -1,8 +1,38 @@
 {
 "name": "Childhood Peripheral Nerve Sheath Tumor (Neurofibrosarcoma)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT00924196",
+"kind": "trial",
+"title": "Natural History Study of Patients With Neurofibromatosis Type I",
+"url": "https://clinicaltrials.gov/study/NCT00924196",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "",
+"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8094",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT02211768",
 "kind": "trial",
@@ -40,7 +70,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43190527/",
 "date": "2026-12-15",
 "pediatricQuery": true,
-"meta": "Current opinion in pediatrics · 2026 Dec 15",
+"meta": "Current opinion in pediatrics · 2027 Feb 1",
 "c": {
 "au": [
 "Widemann BC",
@@ -48,19 +78,21 @@
 ],
 "more": false,
 "j": "Curr Opin Pediatr",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
+"y": "2027 Feb 1",
+"v": "39",
+"i": "1",
+"p": "55-60",
 "doi": "10.1097/MOP.0000000000001642",
 "pmid": "43190527"
 },
 "x": {
-"pt": [],
+"pt": [
+"Review"
+],
 "ev": {
-"g": "Research article",
+"g": "Narrative review",
 "l": [
-"Study type not yet indexed by PubMed."
+"Summarizes other work; not a systematic search."
 ]
 }
 },
@@ -71,37 +103,7 @@
 "evidence": [
 "keyword:malignant peripheral nerve sheath tumor"
 ],
-"age": "abstract:children"
-}
-},
-{
-"id": "nct:NCT00924196",
-"kind": "trial",
-"title": "Natural History Study of Patients With Neurofibromatosis Type I",
-"url": "https://clinicaltrials.gov/study/NCT00924196",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Weeks",
-"maxAge": "",
-"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8094",
-"rule": "specific-mention",
-"evidence": [
-"condition:malignant peripheral nerve sheath tumor",
-"mesh:Neurofibrosarcoma"
-],
-"age": "registry age group:CHILD"
+"age": "mesh:Child"
 }
 },
 {

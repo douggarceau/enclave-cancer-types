@@ -1,8 +1,571 @@
 {
 "name": "Stomach (Gastric) Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43244788",
+"kind": "paper",
+"title": "Silydianin, Silychristin, and Silybin B Suppress Gastric Cancer Cell Proliferation and Downregulate Chromobox Proteins CBX5 and CBX8 Expression.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43244788/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Drug development research · 2027 Feb",
+"c": {
+"au": [
+"Samad A",
+"Dhandapani S",
+"Ahammad F",
+"Kim YJ"
+],
+"more": false,
+"j": "Drug Dev Res",
+"y": "2027 Feb",
+"v": "88",
+"i": "1",
+"p": "",
+"doi": "10.1002/ddr.70433",
+"pmid": "43244788"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"keyword:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08011341",
+"kind": "trial",
+"title": "Short-term Outcomes of Laparoscopic Surgery for Locally Advanced Stomach Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08011341",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Egypt|Gharbia Governorate"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08011341 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:stomach cancer",
+"condition:gastric adenocarcinoma",
+"condition:gastric adenocarcinoma",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08009469",
+"kind": "trial",
+"title": "Helicobacter Pylori and Outcomes After Neoadjuvant Therapy for Gastric Cancer",
+"url": "https://clinicaltrials.gov/study/NCT08009469",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "COMPLETED",
+"loc": [
+"China|Shandong"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT08009469 · Completed · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07903415",
+"kind": "trial",
+"title": "A Study to Learn About the Study Medicine Called PF-08098488 in People With Advanced Solid Tumors.",
+"url": "https://clinicaltrials.gov/study/NCT07903415",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Michigan",
+"United States|Tennessee",
+"United States|Texas",
+"Puerto Rico|Puerto RICO",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07903415 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric carcinoma",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07863024",
+"kind": "trial",
+"title": "Safety and Efficacy Study in Adults With Advanced Solid Tumors Receiving REGN13089-M404-M2980, an Antibody-drug Conjugate That Targets MET Protein on Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07863024",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Michigan",
+"United States|North Carolina"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07863024 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07812805",
+"kind": "trial",
+"title": "SKL35501 With SKL35502 Imaging in Adults With NTSR1 Positive Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07812805",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07812805 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07749586",
+"kind": "trial",
+"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07749586",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07101666",
+"kind": "trial",
+"title": "Total Neoadjuvant Therapy With Short Course Radiation Therapy in Gastric Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07101666",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Massachusetts",
+"United States|Missouri"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07101666 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06364410",
+"kind": "trial",
+"title": "Testing the Combination of the Anticancer Drugs Trastuzumab Deruxtecan (DS-8201a) and Azenosertib (ZN-c3) in Patients With Stomach or Other Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06364410",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06364410 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"condition:gastric cancer",
+"condition:gastric carcinoma",
+"condition:gastric carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06055439",
+"kind": "trial",
+"title": "A Phase 1/2 Study to Evaluate CHM-2101, an Autologous Cadherin 17 Chimeric Antigen Receptor (CAR) T Cell Therapy",
+"url": "https://clinicaltrials.gov/study/NCT06055439",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|Georgia",
+"United States|Illinois",
+"United States|Pennsylvania",
+"United States|Tennessee"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "85 Years",
+"meta": "NCT06055439 · Terminated · Age range: 18 Years to 85 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05269381",
+"kind": "trial",
+"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05269381",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"condition:gastric cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05150691",
+"kind": "trial",
+"title": "A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05150691",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Changchun",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Gansu",
+"China|Guangdong",
+"China|Guangxi",
+"China|Hebei",
+"China|Hehan",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Liaoning",
+"China|Shaanxi",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Tianjin Municipality",
+"China|Yunnan",
+"China|Zhejiang",
+"South Korea|Bundang-gu",
+"South Korea|Gangnam-gu",
+"South Korea|Ilsandong-gu",
+"South Korea|Seodaemun-gu",
+"South Korea|Songpa-gu",
+"Taiwan|Beitou District",
+"Taiwan|Changhua County",
+"Taiwan|Xinyi District",
+"Taiwan|Zhonghe District",
+"Taiwan|Zhongshan District",
+"Taiwan|Zhongzheng District",
+"Taiwan|Zuoying District"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05150691 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04198766",
+"kind": "trial",
+"title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist)",
+"url": "https://clinicaltrials.gov/study/NCT04198766",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Nebraska",
+"United States|Texas",
+"United States|Wisconsin",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04198766 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03979131",
+"kind": "trial",
+"title": "Phase II Study of Avelumab Plus Chemotherapy in the Peri-operative Treatment for Patients With Resectable Gastric Cancer (GC) or Gastroesophageal Junction Cancer (GEJC)",
+"url": "https://clinicaltrials.gov/study/NCT03979131",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03979131 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03190941",
+"kind": "trial",
+"title": "Administering Peripheral Blood Lymphocytes Transduced With a Murine T-Cell Receptor Recognizing the G12V Variant of Mutated RAS in HLA-A*11:01 Patients",
+"url": "https://clinicaltrials.gov/study/NCT03190941",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT03190941 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastric cancer",
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01915225",
+"kind": "trial",
+"title": "Obtaining Solid Tumor Tissue From People Having Biopsy or Surgery for Certain Types of Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01915225",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Years",
+"maxAge": "",
+"meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4911",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Stomach Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43236710",
 "kind": "paper",
@@ -226,153 +789,6 @@
 }
 },
 {
-"id": "nct:NCT07001748",
-"kind": "trial",
-"title": "Testing the Addition of Paclitaxel Administered Into the Abdominal Cavity Combined With Chemotherapy for Patients With Gastric Cancer Spread to the Abdominal Cavity, STOPGAP II Trial",
-"url": "https://clinicaltrials.gov/study/NCT07001748",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07001748 · Suspended · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric adenocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06419244",
-"kind": "trial",
-"title": "Myosteatosis in Oeso-gastric Cancer: Clinical Impacts",
-"url": "https://clinicaltrials.gov/study/NCT06419244",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"Belgium|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06419244 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05057013",
-"kind": "trial",
-"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
-"url": "https://clinicaltrials.gov/study/NCT05057013",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04491942",
-"kind": "trial",
-"title": "Testing the Addition of an Anti-cancer Drug, BAY 1895344, to the Usual Chemotherapy Treatment (Cisplatin, or Cisplatin and Gemcitabine) for Advanced Solid Tumors With Emphasis on Urothelial Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04491942",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Maryland",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Wisconsin",
-"Canada|Ontario"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04491942 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07814248",
 "kind": "trial",
 "title": "A Phase 1, First-in-Human (FIH), Open-Label, Dose-Escalation and Dose Expansion Study of the Peptide Drug Conjugate (PDC), TS-104, as a Monotherapy in Subjects With Select Advanced Solid Tumors",
@@ -395,35 +811,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT07814248 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07692204",
-"kind": "trial",
-"title": "A Dose Optimization/Expansion Study of SAR445877 in Adult Chinese Participants With Advanced Gastric or Gastroesophageal Junction Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07692204",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07692204 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4911",
@@ -459,77 +846,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:gastric cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06203600",
-"kind": "trial",
-"title": "Adding Nivolumab to Usual Treatment for People With Advanced Stomach or Esophageal Cancer, PARAMUNE Trial",
-"url": "https://clinicaltrials.gov/study/NCT06203600",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06203600 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric adenocarcinoma",
-"condition:gastric cancer",
-"condition:gastric cancer",
-"condition:gastric adenocarcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -970,275 +1286,6 @@
 }
 },
 {
-"id": "nct:NCT07467174",
-"kind": "trial",
-"title": "RCT Comparing Reduced-port Robotic and Conventional Laparoscopic Subtotal Gastrectomy",
-"url": "https://clinicaltrials.gov/study/NCT07467174",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "85 Years",
-"meta": "NCT07467174 · Study recruiting · Age range: 20 Years to 85 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07227168",
-"kind": "trial",
-"title": "A Study of STRO-004 in Adults With Refractory/Recurrent Metastatic Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07227168",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Massachusetts",
-"United States|New York",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07227168 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07673887",
-"kind": "trial",
-"title": "A Study of ASP2138 Together With Chemotherapy and Pembrolizumab in Adults With Gastric Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07673887",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Kansas",
-"United States|Minnesota",
-"United States|Tennessee",
-"United States|Texas",
-"China|Guangdong",
-"China|Guangzhou",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Ehime",
-"Japan|Hokkaido",
-"Japan|Hyōgo",
-"Japan|Shizuoka",
-"Japan|Tokyo",
-"Japan|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07673887 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric adenocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07069712",
-"kind": "trial",
-"title": "A Study of Novel Agents or Combinations as Perioperative Treatment in Participants With Locally Advanced Resectable Gastroesophageal Adenocarcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07069712",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Kansas",
-"United States|Michigan",
-"United States|Pennsylvania",
-"Canada|Quebec",
-"China|",
-"Georgia|",
-"Italy|",
-"Japan|",
-"Spain|",
-"Taiwan|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07069712 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06926374",
-"kind": "trial",
-"title": "Prospective Evaluation of Cornerstone Robotics Sentire Surgical System in Major Gastrointestinal and Urologic Surgery",
-"url": "https://clinicaltrials.gov/study/NCT06926374",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT06926374 · Study recruiting · Age range: 18 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06731478",
-"kind": "trial",
-"title": "Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06731478",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|New York",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Texas",
-"Argentina|",
-"Australia|",
-"Austria|",
-"Belgium|",
-"Brazil|",
-"Canada|",
-"Chile|",
-"China|",
-"Czechia|",
-"France|",
-"Germany|",
-"Italy|",
-"Japan|",
-"Netherlands|",
-"Norway|",
-"Poland|",
-"Portugal|",
-"Romania|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"United Kingdom|",
-"Vietnam|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06731478 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"condition:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01915225",
-"kind": "trial",
-"title": "Obtaining Solid Tumor Tissue From People Having Biopsy or Surgery for Certain Types of Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01915225",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "",
-"meta": "NCT01915225 · Study recruiting · Age range: 2 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43186481",
 "kind": "paper",
 "title": "Design, synthesis and biological evaluation of 1H-[1,2,3]triazolo[4,5-c]quinoline derivatives as potent PI3K/mTOR pathway inhibitors.",
@@ -1279,93 +1326,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:gastric cancer",
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07991542",
-"kind": "trial",
-"title": "A Prospective, Randomized Study of the Efficacy of FLOT Versus mFOLFOX6 Chemotherapy Regimens in Gastric Cancer With Minimal Peritoneal Involvement (Positive Peritoneal Cytology and/or Peritoneal Cancer Index PCI <7): A Single-Center Trial at the A.S. Loginov Moscow CSC (PELOGIN)",
-"url": "https://clinicaltrials.gov/study/NCT07991542",
-"date": "2026-12-14",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"Russia|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07991542 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07687394",
-"kind": "trial",
-"title": "A Phase IV Randomized Trial of Maxigesic® Versus Standard Analgesia After Radical Gastrectomy",
-"url": "https://clinicaltrials.gov/study/NCT07687394",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "80 Years",
-"meta": "NCT07687394 · Study recruiting · Age range: 20 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Stomach Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07509008",
-"kind": "trial",
-"title": "Phase 1/2 Window Of Opportunity Study Of TROP2 CAR/IL-15 TGFBR2 KO NK Cells Delivered Intraperitoneally For The Management Of Gastric Cancer Metastatic To The Peritoneum",
-"url": "https://clinicaltrials.gov/study/NCT07509008",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07509008 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4911",
-"rule": "specific-mention",
-"evidence": [
-"title:gastric cancer",
-"condition:gastric cancer",
 "mesh:Stomach Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1445,6 +1405,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13899909",
 "ev": {
 "g": "Research article",
 "l": [

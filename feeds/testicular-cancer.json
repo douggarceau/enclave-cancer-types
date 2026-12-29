@@ -1,8 +1,84 @@
 {
 "name": "Testicular Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249257",
+"kind": "paper",
+"title": "Goal-focused Emotion-regulation Therapy (GET) and methylation of the NR3C1 and SLC6A4 genes: A pilot study in Latino testicular cancer survivors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249257/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Brain, behavior, & immunity - health · 2027 Feb",
+"c": {
+"au": [
+"Hoyt MA",
+"Campos B",
+"Fortier MA",
+"Haydon MD",
+"Daneshvar MA",
+"Nelson CJ"
+],
+"more": true,
+"j": "Brain Behav Immun Health",
+"y": "2027 Feb",
+"v": "59",
+"i": "",
+"p": "101423",
+"doi": "10.1016/j.bbih.2026.101423",
+"pmid": "43249257"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915168",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7251",
+"rule": "specific-mention",
+"evidence": [
+"title:testicular cancer",
+"keyword:testicular cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04113122",
+"kind": "trial",
+"title": "Senescence and the Early Ageing Phenotype After Chemotherapy for Testicular Cancer: the SEA-CAT Study",
+"url": "https://clinicaltrials.gov/study/NCT04113122",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Netherlands|"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "50 Years",
+"meta": "NCT04113122 · Active, not recruiting · Age range: 18 Years to 50 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7251",
+"rule": "specific-mention",
+"evidence": [
+"title:testicular cancer",
+"condition:testicular cancer",
+"mesh:Testicular Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43237148",
 "kind": "paper",
@@ -901,33 +977,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:testicular cancer",
-"mesh:Testicular Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07958197",
-"kind": "trial",
-"title": "Peer-Supported Testicular Self-Examination Education for Young Men",
-"url": "https://clinicaltrials.gov/study/NCT07958197",
-"date": "2026-11-30",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07958197 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7251",
-"rule": "specific-mention",
-"evidence": [
-"condition:testicular cancer",
 "mesh:Testicular Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

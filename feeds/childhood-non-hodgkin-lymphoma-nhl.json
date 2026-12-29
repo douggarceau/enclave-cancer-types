@@ -1,8 +1,109 @@
 {
 "name": "Childhood Non-Hodgkin Lymphoma (NHL)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05442515",
+"kind": "trial",
+"title": "CD19/CD22 Bicistronic Chimeric Antigen Receptor (CAR) T Cells in Children and Young Adults With Recurrent or Refractory B Cell Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT05442515",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "39 Years",
+"meta": "NCT05442515 · Study recruiting · Age range: 3 Years to 39 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7706",
+"rule": "specific-mention",
+"evidence": [
+"condition:non hodgkin lymphoma",
+"condition:non hodgkin lymphoma",
+"mesh:Burkitt Lymphoma",
+"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03698994",
+"kind": "trial",
+"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03698994",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7706",
+"rule": "specific-mention",
+"evidence": [
+"title:non-hodgkin lymphoma",
+"title:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma",
+"condition:non-hodgkin lymphoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43242733",
 "kind": "paper",
@@ -213,76 +314,6 @@
 "keyword:NHL"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7706",
-"rule": "specific-mention",
-"evidence": [
-"title:non-hodgkin lymphoma",
-"title:non-hodgkin lymphoma",
-"condition:non-hodgkin lymphoma",
-"condition:non-hodgkin lymphoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -619,37 +650,6 @@
 "title:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma",
 "condition:non-hodgkin lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03622788",
-"kind": "trial",
-"title": "Cytokine-Treated Veto Cells in Treating Patients With Hematologic Malignancies Following Stem Cell Transplant",
-"url": "https://clinicaltrials.gov/study/NCT03622788",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "75 Years",
-"meta": "NCT03622788 · Active, not recruiting · Age range: 12 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7706",
-"rule": "specific-mention",
-"evidence": [
-"condition:non-hodgkin lymphoma",
-"condition:non-hodgkin lymphoma",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
 ],
 "age": "registry age group:CHILD"
 }
@@ -1160,41 +1160,10 @@
 }
 },
 {
-"id": "nct:NCT05442515",
+"id": "nct:NCT04099966",
 "kind": "trial",
-"title": "CD19/CD22 Bicistronic Chimeric Antigen Receptor (CAR) T Cells in Children and Young Adults With Recurrent or Refractory B Cell Malignancies",
-"url": "https://clinicaltrials.gov/study/NCT05442515",
-"date": "2026-10-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "39 Years",
-"meta": "NCT05442515 · Study recruiting · Age range: 3 Years to 39 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7706",
-"rule": "specific-mention",
-"evidence": [
-"condition:non hodgkin lymphoma",
-"condition:non hodgkin lymphoma",
-"mesh:Burkitt Lymphoma",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT02393157",
-"kind": "trial",
-"title": "Obinutuzumab and ICE Chemotherapy in Refractory/Recurrent CD20+ Mature NHL",
-"url": "https://clinicaltrials.gov/study/NCT02393157",
+"title": "AlloSCT for Malignant and Non-malignant Hematologic Diseases Utilizing Alpha/Beta T Cell and CD19+ B Cell Depletion",
+"url": "https://clinicaltrials.gov/study/NCT04099966",
 "date": "2026-10-23",
 "label": "Trial update",
 "st": "RECRUITING",
@@ -1205,18 +1174,16 @@
 "CHILD",
 "ADULT"
 ],
-"minAge": "3 Years",
-"maxAge": "31 Years",
-"meta": "NCT02393157 · Study recruiting · Age range: 3 Years to 31 Years",
+"minAge": "1 Day",
+"maxAge": "30 Years",
+"meta": "NCT04099966 · Study recruiting · Age range: 1 Day to 30 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C7706",
 "rule": "specific-mention",
 "evidence": [
-"title:NHL",
 "condition:non-hodgkin lymphoma",
-"condition:non-hodgkin lymphoma",
-"condition:burkitt lymphoma"
+"condition:non-hodgkin lymphoma"
 ],
 "age": "registry age group:CHILD"
 }

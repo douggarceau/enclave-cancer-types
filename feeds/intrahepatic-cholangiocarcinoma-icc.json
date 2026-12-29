@@ -1,8 +1,85 @@
 {
 "name": "Intrahepatic Cholangiocarcinoma (ICC)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43247498",
+"kind": "paper",
+"title": "Perioperative immunotherapy for intrahepatic cholangiocarcinoma: immune resistance, emerging biomarkers and surgical translation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247498/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in immunology · 2026",
+"c": {
+"au": [
+"Huo R",
+"Fan Y",
+"Ma Z",
+"Zhang F"
+],
+"more": false,
+"j": "Front Immunol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2054039",
+"doi": "10.3389/fimmu.2026.2054039",
+"pmid": "43247498"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13912551",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07715903",
+"kind": "trial",
+"title": "Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy",
+"url": "https://clinicaltrials.gov/study/NCT07715903",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43237984",
 "kind": "paper",
@@ -33,13 +110,13 @@
 "pt": [
 "Review"
 ],
+"pmc": "PMC13903230",
 "ev": {
 "g": "Narrative review",
 "l": [
 "Summarizes other work; not a systematic search."
 ]
-},
-"oa": "https://doi.org/10.3390/diseases14120493"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -540,35 +617,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT07962617 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35417",
-"rule": "specific-mention",
-"evidence": [
-"condition:intrahepatic cholangiocarcinoma",
-"mesh:Cholangiocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07715903",
-"kind": "trial",
-"title": "Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy",
-"url": "https://clinicaltrials.gov/study/NCT07715903",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C35417",

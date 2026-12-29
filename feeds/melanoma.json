@@ -1,8 +1,773 @@
 {
 "name": "Melanoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249354",
+"kind": "paper",
+"title": "Divergent melanoma trajectories in the Western Pacific: Declining mortality in Oceania and diagnostic challenges for non-UV subtypes in Asia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249354/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Cancer pathogenesis and therapy · 2027 Jan",
+"c": {
+"au": [
+"Ren Y",
+"Lv B",
+"Lan J",
+"Li M",
+"Lv Y",
+"Tian Y"
+],
+"more": true,
+"j": "Cancer Pathog Ther",
+"y": "2027 Jan",
+"v": "5",
+"i": "1",
+"p": "84-97",
+"doi": "10.1016/j.cpt.2026.09.003",
+"pmid": "43249354"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915296",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"keyword:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08013499",
+"kind": "trial",
+"title": "A Study of KT-300 in Adults With Advanced Solid Tumors That Have a RAS Mutation",
+"url": "https://clinicaltrials.gov/study/NCT08013499",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"United States|Texas",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08013499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07988799",
+"kind": "trial",
+"title": "CaTeVac in Patients With Skin Melanoma and Soft Tissue Sarcomas",
+"url": "https://clinicaltrials.gov/study/NCT07988799",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"Russia|Sankt-Peterburg"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07988799 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07749586",
+"kind": "trial",
+"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07749586",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07661966",
+"kind": "trial",
+"title": "Bright Light Therapy in Patients With Melanoma, Cutaneous Squamous Cell Carcinoma (cSCC) or Non-small Cell Lung Cancer (NSCLC) Who Are Receiving First-Line Immune Checkpoint Blockade",
+"url": "https://clinicaltrials.gov/study/NCT07661966",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07661966 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07492680",
+"kind": "trial",
+"title": "A Study of Navlimetostat (BMS-986504) Monotherapy and in Combination With Other Agents in Participants With Advanced and/or Metastatic Solid Tumors With Homozygous MTAP Deletion (MountainTAP-5)",
+"url": "https://clinicaltrials.gov/study/NCT07492680",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Georgia",
+"United States|Maryland",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Washington",
+"United States|Wisconsin",
+"Belgium|Bruxelles-Capitale, Région de",
+"Belgium|Oost-Vlaanderen",
+"Canada|British Columbia",
+"China|Chongqing Municipality",
+"China|Guangdong",
+"China|Henan",
+"China|Shanghai Municipality",
+"France|Côte-d'Or",
+"France|Nord",
+"France|Rhône",
+"France|Val-de-Marne",
+"France|",
+"Germany|",
+"Hong Kong|",
+"Ireland|",
+"Italy|Tuscany",
+"Italy|",
+"Japan|Tokyo",
+"Norway|Hordaland",
+"Norway|",
+"South Korea|Seoul-teukbyeolsi [Seoul]",
+"Spain|Barcelona [Barcelona]",
+"Spain|Madrid, Comunidad de",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07492680 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07328516",
+"kind": "trial",
+"title": "Natural History Study of Early Life Exposures in Agriculture (ELEA)",
+"url": "https://clinicaltrials.gov/study/NCT07328516",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07155317",
+"kind": "trial",
+"title": "Time-of-Day Specified Immunotherapy for Advanced Melanoma, The TIME Trial",
+"url": "https://clinicaltrials.gov/study/NCT07155317",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Georgia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07155317 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07005297",
+"kind": "trial",
+"title": "Clinical Genetics Branch Eligibility Screening Survey",
+"url": "https://clinicaltrials.gov/study/NCT07005297",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "99 Years",
+"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06961357",
+"kind": "trial",
+"title": "Clinical Trial of CD40L-augmented TIL for Patients With Advanced Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT06961357",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06961357 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06630611",
+"kind": "trial",
+"title": "Evaluation of a Pragmatic Approach to Adoptive Cell Therapy (ACT) Using an IL2 Analog (ANV419/ANV600) vs High Dose IL2 After Tumor Infiltrating Lymphocytes (TIL) Therapy in Patients With Melanoma, NSCLC and Cervical Cancer (PragmaTIL)",
+"url": "https://clinicaltrials.gov/study/NCT06630611",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Denmark|Capital Region of Denmark (Region Hovedstaden)",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06630611 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06066138",
+"kind": "trial",
+"title": "A Study of Therapeutic Drug Monitoring-Based Atezolizumab Dosing",
+"url": "https://clinicaltrials.gov/study/NCT06066138",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05968690",
+"kind": "trial",
+"title": "Naltrexone and Propranolol Combined With Immunotherapy",
+"url": "https://clinicaltrials.gov/study/NCT05968690",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New Jersey"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05968690 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05423262",
+"kind": "trial",
+"title": "A Study of TRK-950 in Patients With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05423262",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Japan|Aichi-ken",
+"Japan|Fukuoka",
+"Japan|Hokkaido",
+"Japan|Kumamoto",
+"Japan|Nagano",
+"Japan|Niigata",
+"Japan|Saitama",
+"Japan|Shizuoka",
+"Japan|Tokyo",
+"Japan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05423262 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05269381",
+"kind": "trial",
+"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05269381",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05136196",
+"kind": "trial",
+"title": "BiCaZO: A Study Combining Two Immunotherapies (Cabozantinib and Nivolumab) to Treat Patients With Advanced Melanoma or Squamous Cell Head and Neck Cancer, an immunoMATCH Pilot Study",
+"url": "https://clinicaltrials.gov/study/NCT05136196",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Hampshire",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|South Dakota",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04771520",
+"kind": "trial",
+"title": "Avapritinib for the Treatment of CKIT or PDGFRA Mutation-Positive Locally Advanced or Metastatic Malignant Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04771520",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04771520 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04639219",
+"kind": "trial",
+"title": "A Study of T-DXd for the Treatment of Solid Tumors Harboring HER2 Activating Mutations",
+"url": "https://clinicaltrials.gov/study/NCT04639219",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Indiana",
+"United States|Massachusetts",
+"United States|New Jersey",
+"United States|New York",
+"United States|Texas",
+"United States|Virginia",
+"Belgium|",
+"Canada|CA",
+"Denmark|",
+"France|",
+"Italy|",
+"Japan|",
+"South Korea|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT04639219 · Active, not recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04198766",
+"kind": "trial",
+"title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist)",
+"url": "https://clinicaltrials.gov/study/NCT04198766",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Florida",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Michigan",
+"United States|Nebraska",
+"United States|Texas",
+"United States|Wisconsin",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04198766 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00923026",
+"kind": "trial",
+"title": "Follow Up Protocol for Subjects Previously Enrolled on NCI Surgery Branch Studies",
+"url": "https://clinicaltrials.gov/study/NCT00923026",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00923026 · Enrolling by invitation · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00040352",
+"kind": "trial",
+"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
+"url": "https://clinicaltrials.gov/study/NCT00040352",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "99 Years",
+"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma",
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00001823",
+"kind": "trial",
+"title": "Evaluation for NCI Surgery Branch Clinical Research Protocols",
+"url": "https://clinicaltrials.gov/study/NCT00001823",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00001823 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3224",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43243502",
 "kind": "paper",
@@ -122,6 +887,7 @@
 "Randomized Controlled Trial",
 "Clinical Trial, Phase I"
 ],
+"pmc": "PMC13913828",
 "ev": {
 "g": "Randomized or phase 3 trial",
 "l": []
@@ -361,100 +1127,6 @@
 }
 },
 {
-"id": "nct:NCT07376512",
-"kind": "trial",
-"title": "Predicting Response to Anti-PD-1/PD-L1 Immunotherapy by Plasma Extracellular Vesicle Analysis",
-"url": "https://clinicaltrials.gov/study/NCT07376512",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07376512 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07068074",
-"kind": "trial",
-"title": "Comparing the Effectiveness of Less Invasive Procedures With the Current Standard of Care for the Treatment of Older Adults With Early-Stage Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT07068074",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming"
-],
-"ageGroups": [
-"OLDER_ADULT"
-],
-"minAge": "75 Years",
-"maxAge": "",
-"meta": "NCT07068074 · Study recruiting · Age range: 75 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07040280",
 "kind": "trial",
 "title": "Sulforaphane for the Prevention of Melanoma in Patients With Multiple Atypical Nevi and a Prior History of Melanoma",
@@ -482,97 +1154,6 @@
 "evidence": [
 "title:melanoma",
 "title:melanoma",
-"condition:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05057013",
-"kind": "trial",
-"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
-"url": "https://clinicaltrials.gov/study/NCT05057013",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04996823",
-"kind": "trial",
-"title": "Axitinib + Ipilimumab in Advanced Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT04996823",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04996823 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04119024",
-"kind": "trial",
-"title": "Gene Modified Immune Cells After Conditioning Regimen for the Treatment of Stage IIIC or IV Melanoma or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04119024",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT04119024 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
 "condition:melanoma",
 "condition:melanoma"
 ],
@@ -673,295 +1254,6 @@
 }
 },
 {
-"id": "nct:NCT08004295",
-"kind": "trial",
-"title": "Study of Pidnarulex (CX-5461) Plus Tislelizumab in Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT08004295",
-"date": "2026-12-21",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08004295 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05914116",
-"kind": "trial",
-"title": "A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05914116",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Nevada",
-"United States|New York",
-"United States|Ohio",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"China|Anhui",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Guangxi",
-"China|Hebei",
-"China|Heilongjiang",
-"China|Henan",
-"China|Hubei",
-"China|Hunan",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
-"China|Liaoning",
-"China|Nanjing",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Shanxi",
-"China|Sichuan",
-"China|Tianjin Municipality",
-"China|Zhejiang",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05914116 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05868707",
-"kind": "trial",
-"title": "OH2 Injection in Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT05868707",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality",
-"China|Fujian",
-"China|Henan",
-"China|Hunan",
-"China|Jiangsu",
-"China|Jilin",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Sichuan",
-"China|Zhejiang"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05868707 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05136196",
-"kind": "trial",
-"title": "BiCaZO: A Study Combining Two Immunotherapies (Cabozantinib and Nivolumab) to Treat Patients With Advanced Melanoma or Squamous Cell Head and Neck Cancer, an immunoMATCH Pilot Study",
-"url": "https://clinicaltrials.gov/study/NCT05136196",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Hampshire",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|South Dakota",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05136196 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04645680",
-"kind": "trial",
-"title": "Diet and Immune Effects Trial: DIET- A Randomized Double Blinded Dietary Intervention Study in Patients With Metastatic Melanoma Receiving Immunotherapy",
-"url": "https://clinicaltrials.gov/study/NCT04645680",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04645680 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03340129",
-"kind": "trial",
-"title": "Anti-PD 1 Brain Collaboration + Radiotherapy Extension (ABC-X Study)",
-"url": "https://clinicaltrials.gov/study/NCT03340129",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Italy|Napoli"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT03340129 · Study recruiting · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00040352",
-"kind": "trial",
-"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT00040352",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Weeks",
-"maxAge": "99 Years",
-"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43214400",
 "kind": "paper",
 "title": "CD109 downregulation in melanoma attenuates responses to immune checkpoint inhibitors by inducing resistance to tumor-infiltrating lymphocytes during the effector phase.",
@@ -1004,83 +1296,6 @@
 "evidence": [
 "title:melanoma",
 "keyword:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07476326",
-"kind": "trial",
-"title": "Pharmacokinetics, Safety, and Immunogenicity Comparison of Bmab1700 and Opdivo® as Adjuvant Monotherapy in Participants With Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT07476326",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Brazil|",
-"Chile|",
-"Georgia|",
-"Moldova|",
-"Romania|",
-"Serbia|",
-"South Africa|",
-"Spain|",
-"Turkey (Türkiye)|",
-"Ukraine|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07476326 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06060613",
-"kind": "trial",
-"title": "Safety and Efficacy of OBX-115 in Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06060613",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Kentucky",
-"United States|Missouri",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Texas",
-"Australia|New South Wales"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06060613 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1134,138 +1349,6 @@
 }
 },
 {
-"id": "nct:NCT07619898",
-"kind": "trial",
-"title": "PHOENIX-ECP- Extracorporeal Photopheresis for Immune-related Colitis and/or Hepatitis in Advanced Melanoma With Inadequate Response to Steroid Exposure",
-"url": "https://clinicaltrials.gov/study/NCT07619898",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania",
-"United States|Utah"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07619898 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05896839",
-"kind": "trial",
-"title": "Immunotherapy in Combination With Prednisone and Sirolimus for Kidney Transplant Recipients With Unresectable or Metastatic Skin Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05896839",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Illinois",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Utah",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05896839 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05669352",
-"kind": "trial",
-"title": "CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery to Improve Treatment of Melanoma Brain Metastases",
-"url": "https://clinicaltrials.gov/study/NCT05669352",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05446155",
-"kind": "trial",
-"title": "BioMEL- Diagnostic and Prognostic Factors in Melanoma.",
-"url": "https://clinicaltrials.gov/study/NCT05446155",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Sweden|Skåne County"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05446155 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43192794",
 "kind": "paper",
 "title": "The role of retinoic acid receptor and peroxisome proliferator-activated receptor-β/δ in modulating the effects of all-trans retinoic acid.",
@@ -1306,136 +1389,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07804186",
-"kind": "trial",
-"title": "Study of Adjuvant Darovasertib and Crizotinib in Participants With Primary Non-metastatic Uveal Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT07804186",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Wisconsin",
-"Australia|Queensland",
-"Canada|Ontario",
-"Switzerland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07804186 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07631325",
-"kind": "trial",
-"title": "Axelopran and Nivolumab in PD-1-Refractory Metastatic Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT07631325",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07631325 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"title:melanoma",
-"condition:melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06999980",
-"kind": "trial",
-"title": "Neo IRENIE (NEOadjuvant Ipilimumab, RElatlimab, NIvolumab Evaluation)",
-"url": "https://clinicaltrials.gov/study/NCT06999980",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Australia|New South Wales"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06999980 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06066138",
-"kind": "trial",
-"title": "A Study of Therapeutic Drug Monitoring-Based Atezolizumab Dosing",
-"url": "https://clinicaltrials.gov/study/NCT06066138",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3224",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"condition:melanoma",
-"mesh:Melanoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

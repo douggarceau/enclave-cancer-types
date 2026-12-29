@@ -1,8 +1,128 @@
 {
 "name": "Mesothelioma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06538376",
+"kind": "trial",
+"title": "Clinical Utility of Portable Dynamic Chest X Ray (DDR) in the ICU",
+"url": "https://clinicaltrials.gov/study/NCT06538376",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06538376 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06251310",
+"kind": "trial",
+"title": "SW-682 in Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06251310",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06251310 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:mesothelioma, malignant",
+"mesh:Mesothelioma, Malignant"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04431024",
+"kind": "trial",
+"title": "Prospective Evaluation of High Resolution Dual Energy Computed Tomographic Imaging, Noninvasive (Liquid) Biopsies, and Minimally Invasive Surgical Surveillance for Early Detection of Mesotheliomas in Patients With BAP1 Tumor Predisposition Syndrome",
+"url": "https://clinicaltrials.gov/study/NCT04431024",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "30 Years",
+"maxAge": "120 Years",
+"meta": "NCT04431024 · Study recruiting · Age range: 30 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:mesotheliomas",
+"condition:mesothelioma",
+"mesh:Mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43234258",
 "kind": "paper",
@@ -267,36 +387,6 @@
 }
 },
 {
-"id": "nct:NCT04431024",
-"kind": "trial",
-"title": "Prospective Evaluation of High Resolution Dual Energy Computed Tomographic Imaging, Noninvasive (Liquid) Biopsies, and Minimally Invasive Surgical Surveillance for Early Detection of Mesotheliomas in Patients With BAP1 Tumor Predisposition Syndrome",
-"url": "https://clinicaltrials.gov/study/NCT04431024",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "30 Years",
-"maxAge": "120 Years",
-"meta": "NCT04431024 · Study recruiting · Age range: 30 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"title:mesotheliomas",
-"condition:mesothelioma",
-"mesh:Mesothelioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43217354",
 "kind": "paper",
 "title": "Retroperitoneal Epithelioid Mesothelioma With Adenomatoid Features: A Case Report and Literature Review.",
@@ -504,35 +594,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:mesothelioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:pleural mesothelioma",
-"mesh:Mesothelioma, Malignant"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1309,39 +1370,6 @@
 }
 },
 {
-"id": "nct:NCT06251310",
-"kind": "trial",
-"title": "SW-682 in Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06251310",
-"date": "2026-12-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06251310 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:mesothelioma, malignant",
-"mesh:Mesothelioma, Malignant"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04515836",
 "kind": "trial",
 "title": "Olaparib in Patients With HRD Malignant Mesothelioma",
@@ -1578,35 +1606,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06996249 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:mesothelioma",
-"mesh:Mesothelioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06503146",
-"kind": "trial",
-"title": "18F-Fibroblast Activation Protein Inhibitor ([18F]FAPI-74) PET Imaging for Cancer Detection",
-"url": "https://clinicaltrials.gov/study/NCT06503146",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT06503146 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4456",

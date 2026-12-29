@@ -1,8 +1,178 @@
 {
 "name": "Pheochromocytoma and Paraganglioma Syndromes",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249845",
+"kind": "paper",
+"title": "Open Surgical Resection for Late Intravascular Recurrence of Pheochromocytoma in the Inferior Vena Cava: A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249845/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "IJU case reports · 2027 Jan",
+"c": {
+"au": [
+"Mine Y",
+"Takigawa W",
+"Mizui T",
+"Esaki M",
+"Saito-Koyama R",
+"Matsui Y"
+],
+"more": false,
+"j": "IJU Case Rep",
+"y": "2027 Jan",
+"v": "10",
+"i": "1",
+"p": "e70308",
+"doi": "10.1002/iju5.70308",
+"pmid": "43249845"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915901",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"keyword:pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43245491",
+"kind": "paper",
+"title": "Catecholaminergic crisis following a 1-mg dexamethasone suppression test: a rare presentation of pheochromocytoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245491/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "JCEM case reports · 2027 Feb",
+"c": {
+"au": [
+"Li Q",
+"Alsamarraie H",
+"Ajmal A"
+],
+"more": false,
+"j": "JCEM Case Rep",
+"y": "2027 Feb",
+"v": "5",
+"i": "2",
+"p": "luag382",
+"doi": "10.1210/jcemcr/luag382",
+"pmid": "43245491"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13899736",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"keyword:pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43244300",
+"kind": "paper",
+"title": "Severe Obstructive Sleep Apnea Mimicking Pheochromocytoma or Paraganglioma in a Young Patient With Class III Obesity, Hypertension, and Elevated Metanephrines.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43244300/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "The American journal of case reports · 2026 Dec 28",
+"c": {
+"au": [
+"Morrison L",
+"Patel N",
+"Moccia T"
+],
+"more": false,
+"j": "Am J Case Rep",
+"y": "2026 Dec 28",
+"v": "27",
+"i": "",
+"p": "e954394",
+"doi": "10.12659/AJCR.954394",
+"pmid": "43244300"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.12659/ajcr.954394"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"title:pheochromocytoma",
+"title:paraganglioma",
+"mesh:Paraganglioma",
+"mesh:Pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01660984",
+"kind": "trial",
+"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01660984",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Months",
+"maxAge": "",
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3326",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pheochromocytoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43239385",
 "kind": "paper",
@@ -32,13 +202,13 @@
 "pt": [
 "Case Reports"
 ],
+"pmc": "PMC13910137",
 "ev": {
 "g": "Case report",
 "l": [
 "Describes one or a few patients."
 ]
-},
-"oa": "https://doi.org/10.3390/reports9040441"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -349,35 +519,6 @@
 "evidence": [
 "title:paraganglioma",
 "keyword:paraganglioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01660984",
-"kind": "trial",
-"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01660984",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Months",
-"maxAge": "",
-"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3326",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Pheochromocytoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -926,7 +1067,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43168088/",
 "date": "2026-12-11",
 "pediatricQuery": false,
-"meta": "European journal of endocrinology · 2026 Dec 11",
+"meta": "European journal of endocrinology · 2026 Dec 24",
 "c": {
 "au": [
 "Bechmann N",
@@ -935,10 +1076,10 @@
 ],
 "more": false,
 "j": "Eur J Endocrinol",
-"y": "2026 Dec 11",
-"v": "",
-"i": "",
-"p": "",
+"y": "2026 Dec 24",
+"v": "196",
+"i": "1",
+"p": "R12-R27",
 "doi": "10.1093/ejendo/lvag238",
 "pmid": "43168088"
 },

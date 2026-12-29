@@ -1,8 +1,56 @@
 {
 "name": "Childhood Craniopharyngioma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43246233",
+"kind": "paper",
+"title": "Multimodal prediction of hyponatremia after craniopharyngioma surgery using MRI and clinical data.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246233/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in endocrinology · 2026",
+"c": {
+"au": [
+"Zhang S",
+"Chen Q",
+"Zheng Z",
+"Ye N",
+"Hu T",
+"Dai S"
+],
+"more": true,
+"j": "Front Endocrinol (Lausanne)",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "1975062",
+"doi": "10.3389/fendo.2026.1975062",
+"pmid": "43246233"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13911221",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7816",
+"rule": "specific-mention",
+"evidence": [
+"title:craniopharyngioma",
+"keyword:craniopharyngioma",
+"mesh:Craniopharyngioma"
+],
+"age": "mesh:Adolescent"
+}
+},
 {
 "id": "pmid:43201024",
 "kind": "paper",

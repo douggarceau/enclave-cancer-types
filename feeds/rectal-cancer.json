@@ -1,8 +1,198 @@
 {
 "name": "Rectal Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43244872",
+"kind": "paper",
+"title": "Reducing Staging Conflicts in Pelvic MRI Reports for Rectal Cancer Surveillance: A Computational-Based Quality Improvement Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43244872/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland · 2027 Jan",
+"c": {
+"au": [
+"Shearer J",
+"Selby H",
+"Hung K",
+"Kirilcuk NN",
+"Shelton AA",
+"Dawes AJ"
+],
+"more": true,
+"j": "Colorectal Dis",
+"y": "2027 Jan",
+"v": "29",
+"i": "1",
+"p": "",
+"doi": "10.1111/codi.70730",
+"pmid": "43244872"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer",
+"keyword:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08012381",
+"kind": "trial",
+"title": "Intraoperative Use of Multispectral Imaging and Laser Speckle in CRC",
+"url": "https://clinicaltrials.gov/study/NCT08012381",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08012381 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"condition:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07900620",
+"kind": "trial",
+"title": "T1 Colorectal Cancer After Local Excision: Decision Between Surgery and Active Surveillance",
+"url": "https://clinicaltrials.gov/study/NCT07900620",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Finland|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07900620 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06923150",
+"kind": "trial",
+"title": "Low Volume Transanal Irrigation by Qufora® IrriSedo MiniGo Versus Conservative Treatment for Low Anterior Resection Syndrome Patients",
+"url": "https://clinicaltrials.gov/study/NCT06923150",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"France|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06923150 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"condition:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04643366",
+"kind": "trial",
+"title": "Total Neoadjuvant Therapy With mFOLFOX and Short-course Radiation in Resectable Rectal Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04643366",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04643366 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"title:rectal cancer",
+"condition:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03190941",
+"kind": "trial",
+"title": "Administering Peripheral Blood Lymphocytes Transduced With a Murine T-Cell Receptor Recognizing the G12V Variant of Mutated RAS in HLA-A*11:01 Patients",
+"url": "https://clinicaltrials.gov/study/NCT03190941",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "72 Years",
+"meta": "NCT03190941 · Study recruiting · Age range: 18 Years to 72 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9382",
+"rule": "specific-mention",
+"evidence": [
+"condition:rectal cancer",
+"mesh:Rectal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43230412",
 "kind": "paper",
@@ -1063,34 +1253,6 @@
 }
 },
 {
-"id": "nct:NCT08000200",
-"kind": "trial",
-"title": "Longitudinal Profiles of Circulating EGFR-Family Ligands During Anti-EGFR Therapy in Colorectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT08000200",
-"date": "2026-12-17",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Croatia|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08000200 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"condition:rectal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07999511",
 "kind": "trial",
 "title": "Sintilimab Plus Ipilimumab N01 With Chemotherapy After Short-Course Radiotherapy for Microsatellite-Stable Locally Advanced Rectal Cancer",
@@ -1150,33 +1312,6 @@
 }
 },
 {
-"id": "nct:NCT07980999",
-"kind": "trial",
-"title": "Node-Sparing Modified Short-Course Radiotherapy Followed by Capecitabine and PD-1 Inhibitor in Elderly Patients With Locally Advanced Mid-to-Low pMMR/MSS Rectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07980999",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"OLDER_ADULT"
-],
-"minAge": "76 Years",
-"maxAge": "90 Years",
-"meta": "NCT07980999 · Not yet recruiting · Age range: 76 Years to 90 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"title:rectal cancer",
-"condition:rectal cancer",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07486180",
 "kind": "trial",
 "title": "The Application of a Novel Endoluminal Robotic System for Colorectal Endoscopic Submucosal Dissection",
@@ -1200,34 +1335,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07026422",
-"kind": "trial",
-"title": "Iparomlimab/Tuvonralimab Integrating With Total Neoadjuvant Therapy for pMMR/MSS Locally Advanced Rectal Cancer (IT-TNT)",
-"url": "https://clinicaltrials.gov/study/NCT07026422",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|Shandong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07026422 · Active, not recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"title:rectal cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1412,34 +1519,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:rectal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07997145",
-"kind": "trial",
-"title": "A Trial of Patient Initiated Access to Faecal Immunochemical Test (FIT) Testing for People With Low-risk Bowel Cancer Symptoms in an Irish General Practice (GP) Setting",
-"url": "https://clinicaltrials.gov/study/NCT07997145",
-"date": "2026-12-16",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Ireland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "40 Years",
-"maxAge": "",
-"meta": "NCT07997145 · Not yet recruiting · Age range: 40 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"condition:rectal cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -2047,169 +2126,6 @@
 "evidence": [
 "title:rectal cancer",
 "condition:rectal cancer",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07283939",
-"kind": "trial",
-"title": "Studying the PAGODA Algorithm for Chemotherapy Dose Changes to Prevent Unplanned Treatment Delays",
-"url": "https://clinicaltrials.gov/study/NCT07283939",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Guam|",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07283939 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"condition:rectal carcinoma",
-"mesh:Rectal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07143487",
-"kind": "trial",
-"title": "Family Communications After Genetic Testing",
-"url": "https://clinicaltrials.gov/study/NCT07143487",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Dakota",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07143487 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"condition:rectal adenocarcinoma",
-"condition:rectal cancer",
-"condition:rectal cancer",
-"condition:rectal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06530303",
-"kind": "trial",
-"title": "Biological Tumor Infiltrating Lymphocytes Therapy With Immunotherapy for Colon and Rectum Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06530303",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "90 Years",
-"meta": "NCT06530303 · Study recruiting · Age range: 16 Years to 90 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9382",
-"rule": "specific-mention",
-"evidence": [
-"title:rectum cancer",
-"condition:rectum cancer",
 "mesh:Rectal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

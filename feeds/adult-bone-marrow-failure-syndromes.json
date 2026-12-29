@@ -1,8 +1,154 @@
 {
 "name": "Adult Bone Marrow Failure Syndromes",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07005297",
+"kind": "trial",
+"title": "Clinical Genetics Branch Eligibility Screening Survey",
+"url": "https://clinicaltrials.gov/study/NCT07005297",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "99 Years",
+"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C165614",
+"rule": "specific-mention",
+"evidence": [
+"condition:bone marrow failure syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06090669",
+"kind": "trial",
+"title": "Imatinib to Increase RUNX1 Activity in Participants With Germline RUNX1 Deficiency",
+"url": "https://clinicaltrials.gov/study/NCT06090669",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06090669 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C165614",
+"rule": "specific-mention",
+"evidence": [
+"condition:bone marrow failure syndrome"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05510505",
+"kind": "trial",
+"title": "GVHD Prophylaxis by Addition of CD20 Monoclonal Antibody to the Conditioning Regimen in SAA With Treatment of Allo-HSCT",
+"url": "https://clinicaltrials.gov/study/NCT05510505",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"China|Jiangsu"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "50 Years",
+"meta": "NCT05510505 · Completed · Age range: up to 50 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C165614",
+"rule": "specific-mention",
+"evidence": [
+"condition:aplastic anemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03520647",
+"kind": "trial",
+"title": "Haplo-identical Transplantation for Severe Aplastic Anemia, Hypo-plastic MDS and PNH Using Peripheral Blood Stem Cells and Post-transplant Cyclophosphamide for GVHD Prophylaxis",
+"url": "https://clinicaltrials.gov/study/NCT03520647",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "75 Years",
+"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C165614",
+"rule": "specific-mention",
+"evidence": [
+"title:aplastic anemia",
+"condition:aplastic anemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00027274",
+"kind": "trial",
+"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
+"url": "https://clinicaltrials.gov/study/NCT00027274",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "100 Years",
+"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C165614",
+"rule": "specific-mention",
+"evidence": [
+"title:bone marrow failure syndromes",
+"condition:bone marrow failure syndrome",
+"condition:aplastic anemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43208588",
 "kind": "paper",
@@ -154,35 +300,6 @@
 }
 },
 {
-"id": "nct:NCT07005297",
-"kind": "trial",
-"title": "Clinical Genetics Branch Eligibility Screening Survey",
-"url": "https://clinicaltrials.gov/study/NCT07005297",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "99 Years",
-"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C165614",
-"rule": "specific-mention",
-"evidence": [
-"condition:bone marrow failure syndromes"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04232085",
 "kind": "trial",
 "title": "Regenerative Medicine to Restore Hematopoiesis and Immune Function in Immunodeficiencies and Inherited Bone Marrow Failures",
@@ -241,37 +358,6 @@
 }
 },
 {
-"id": "nct:NCT00027274",
-"kind": "trial",
-"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
-"url": "https://clinicaltrials.gov/study/NCT00027274",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "100 Years",
-"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C165614",
-"rule": "specific-mention",
-"evidence": [
-"title:bone marrow failure syndromes",
-"condition:bone marrow failure syndrome",
-"condition:aplastic anemia"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05687149",
 "kind": "trial",
 "title": "Defining the Natural History of Squamous Cell Carcinoma in Fanconi Anemia",
@@ -296,36 +382,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:bone marrow failure syndrome"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03520647",
-"kind": "trial",
-"title": "Haplo-identical Transplantation for Severe Aplastic Anemia, Hypo-plastic MDS and PNH Using Peripheral Blood Stem Cells and Post-transplant Cyclophosphamide for GVHD Prophylaxis",
-"url": "https://clinicaltrials.gov/study/NCT03520647",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "75 Years",
-"meta": "NCT03520647 · Study recruiting · Age range: 4 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C165614",
-"rule": "specific-mention",
-"evidence": [
-"title:aplastic anemia",
-"condition:aplastic anemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -676,37 +732,6 @@
 "condition:aplastic anemia",
 "condition:bone marrow failure",
 "mesh:Bone Marrow Failure Disorders"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05757310",
-"kind": "trial",
-"title": "A Reduced-Intensity Conditioning Regimen (Cyclophosphamide, Pentostatin, Anti-thymocyte Globulin) Followed by Haploidentical Hematopoietic Stem Cell Transplant for the Treatment of Patients With Refractory or Recurrent Severe Aplastic Anemia",
-"url": "https://clinicaltrials.gov/study/NCT05757310",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "75 Years",
-"meta": "NCT05757310 · Study recruiting · Age range: up to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C165614",
-"rule": "specific-mention",
-"evidence": [
-"title:aplastic anemia",
-"condition:aplastic anemia",
-"condition:aplastic anemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

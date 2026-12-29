@@ -1,14 +1,92 @@
 {
 "name": "Chronic Granulomatous Disease (CGD)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43248156",
+"kind": "paper",
+"title": "Reduced circulating transitional and memory-type B-cell fractions in children and young adults with chronic granulomatous disease, with and without colitis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248156/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in pediatrics · 2026",
+"c": {
+"au": [
+"Ben Sabbahia D",
+"Elamine A",
+"Errami A",
+"Ailal F",
+"Zahar H",
+"El Bakkouri J"
+],
+"more": true,
+"j": "Front Pediatr",
+"y": "2026",
+"v": "14",
+"i": "",
+"p": "2029273",
+"doi": "10.3389/fped.2026.2029273",
+"pmid": "43248156"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13913200",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"keyword:chronic granulomatous disease"
+],
+"age": "title:children"
+}
+},
+{
+"id": "nct:NCT07113743",
+"kind": "trial",
+"title": "Part B- G1X-CGD (Lentiviral Vector Transduced CD34+ Cells) in Patients With X-Linked Chronic Granulomatous Disease",
+"url": "https://clinicaltrials.gov/study/NCT07113743",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "60 Years",
+"meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease",
+"condition:CGD",
+"mesh:Granulomatous Disease, Chronic"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT05463133",
 "kind": "trial",
 "title": "Allogeneic Hematopoietic Stem Cell Transplantation for Chronic Granulomatous Disease (CGD) With an Alemtuzumab, Busulfan and TBI-based Conditioning Regimen Combined With Cytokine (IL-6, +/- IFN-gamma) Antagonists",
 "url": "https://clinicaltrials.gov/study/NCT05463133",
-"date": "2026-12-22",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -30,6 +108,99 @@
 "title:chronic granulomatous disease",
 "title:CGD",
 "condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03910452",
+"kind": "trial",
+"title": "Haploidentical Transplant for People With Chronic Granulomatous Disease (CGD) Using Alemtuzumab, Busulfan and TBI With Post-Transplant Cyclophosphamide",
+"url": "https://clinicaltrials.gov/study/NCT03910452",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"title:CGD",
+"condition:chronic granulomatous disease",
+"mesh:Granulomatous Disease, Chronic"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT02629120",
+"kind": "trial",
+"title": "High Dose Peripheral Blood Stem Cell Transplantation With Post Transplant Cyclophosphamide for Patients With Chronic Granulomatous Disease",
+"url": "https://clinicaltrials.gov/study/NCT02629120",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Years",
+"maxAge": "65 Years",
+"meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"title:chronic granulomatous disease",
+"condition:chronic granulomatous disease"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00128973",
+"kind": "trial",
+"title": "Evaluation of Patients With Immune Function Abnormalities",
+"url": "https://clinicaltrials.gov/study/NCT00128973",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT00128973 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C26788",
+"rule": "specific-mention",
+"evidence": [
+"condition:chronic granulomatous disease",
+"condition:CGD",
 "mesh:Granulomatous Disease, Chronic"
 ],
 "age": "registry age group:CHILD"
@@ -137,99 +308,6 @@
 "title:chronic granulomatous disease"
 ],
 "age": "title:child"
-}
-},
-{
-"id": "nct:NCT07113743",
-"kind": "trial",
-"title": "Part B- G1X-CGD (Lentiviral Vector Transduced CD34+ Cells) in Patients With X-Linked Chronic Granulomatous Disease",
-"url": "https://clinicaltrials.gov/study/NCT07113743",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "60 Years",
-"meta": "NCT07113743 · Enrolling by invitation · Age range: 3 Years to 60 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic granulomatous disease",
-"condition:chronic granulomatous disease",
-"condition:CGD",
-"mesh:Granulomatous Disease, Chronic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03910452",
-"kind": "trial",
-"title": "Haploidentical Transplant for People With Chronic Granulomatous Disease (CGD) Using Alemtuzumab, Busulfan and TBI With Post-Transplant Cyclophosphamide",
-"url": "https://clinicaltrials.gov/study/NCT03910452",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "65 Years",
-"meta": "NCT03910452 · Active, not recruiting · Age range: 4 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic granulomatous disease",
-"title:CGD",
-"condition:chronic granulomatous disease",
-"mesh:Granulomatous Disease, Chronic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT02629120",
-"kind": "trial",
-"title": "High Dose Peripheral Blood Stem Cell Transplantation With Post Transplant Cyclophosphamide for Patients With Chronic Granulomatous Disease",
-"url": "https://clinicaltrials.gov/study/NCT02629120",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "65 Years",
-"meta": "NCT02629120 · Active, not recruiting · Age range: 4 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"title:chronic granulomatous disease",
-"condition:chronic granulomatous disease"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -435,37 +513,6 @@
 "evidence": [
 "title:chronic granulomatous disease",
 "condition:chronic granulomatous disease",
-"mesh:Granulomatous Disease, Chronic"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00128973",
-"kind": "trial",
-"title": "Evaluation of Patients With Immune Function Abnormalities",
-"url": "https://clinicaltrials.gov/study/NCT00128973",
-"date": "2026-11-09",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT00128973 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C26788",
-"rule": "specific-mention",
-"evidence": [
-"condition:chronic granulomatous disease",
-"condition:CGD",
 "mesh:Granulomatous Disease, Chronic"
 ],
 "age": "registry age group:CHILD"

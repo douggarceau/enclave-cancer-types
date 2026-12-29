@@ -1,33 +1,37 @@
 {
 "name": "Histiocytosis",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
-"id": "pmid:43242073",
+"id": "pmid:43245403",
 "kind": "paper",
-"title": "Immunoglobulin G4-associated Rosai-Dorfman Disease with Intracranial Involvement.",
-"url": "https://pubmed.ncbi.nlm.nih.gov/43242073/",
-"date": "2026-12-25",
+"title": "H Syndrome: Diagnostic Challenges in a Rare Multisystem Disorder-A Case Report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245403/",
+"date": "2026-12-28",
 "pediatricQuery": false,
-"meta": "Annals of African medicine · 2026 Dec 23",
+"meta": "Clinical case reports · 2027 Jan",
 "c": {
 "au": [
-"Singh A",
-"Singh A",
-"Paridhi"
+"Ghabbash AA",
+"Nakrash BA",
+"Darwish HHA",
+"Alsoki SH",
+"Haidar KM",
+"Zneikha IJ"
 ],
-"more": false,
-"j": "Ann Afr Med",
-"y": "2026 Dec 23",
-"v": "",
-"i": "",
-"p": "",
-"doi": "10.4103/aam.aam_1414_26",
-"pmid": "43242073"
+"more": true,
+"j": "Clin Case Rep",
+"y": "2027 Jan",
+"v": "15",
+"i": "1",
+"p": "e74034",
+"doi": "10.1002/ccr3.74034",
+"pmid": "43245403"
 },
 "x": {
 "pt": [],
+"pmc": "PMC13899426",
 "ev": {
 "g": "Research article",
 "l": [
@@ -40,7 +44,6 @@
 "ncit": "C3106",
 "rule": "specific-mention",
 "evidence": [
-"title:rosai-dorfman disease",
 "keyword:histiocytosis"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -51,7 +54,7 @@
 "kind": "trial",
 "title": "A Study With Tovorafenib (DAY101) as a Treatment Option for Progressive, Relapsed, or Refractory Langerhans Cell Histiocytosis",
 "url": "https://clinicaltrials.gov/study/NCT05828069",
-"date": "2026-12-22",
+"date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -120,6 +123,49 @@
 "title:langerhans cell histiocytosis",
 "condition:histiocytosis",
 "condition:langerhans cell histiocytosis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43242073",
+"kind": "paper",
+"title": "Immunoglobulin G4-associated Rosai-Dorfman Disease with Intracranial Involvement.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43242073/",
+"date": "2026-12-25",
+"pediatricQuery": false,
+"meta": "Annals of African medicine · 2026 Dec 23",
+"c": {
+"au": [
+"Singh A",
+"Singh A",
+"Paridhi"
+],
+"more": false,
+"j": "Ann Afr Med",
+"y": "2026 Dec 23",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.4103/aam.aam_1414_26",
+"pmid": "43242073"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"title:rosai-dorfman disease",
+"keyword:histiocytosis"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1169,35 +1215,6 @@
 "title:hemophagocytic lymphohistiocytosis",
 "condition:hemophagocytic lymphohistiocytosis",
 "condition:HLH",
-"mesh:Lymphohistiocytosis, Hemophagocytic"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01793168",
-"kind": "trial",
-"title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
-"url": "https://clinicaltrials.gov/study/NCT01793168",
-"date": "2026-10-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|South Dakota"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT01793168 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3106",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Lymphohistiocytosis, Hemophagocytic"
 ],
 "age": "not required (adult or all-age diagnosis)"

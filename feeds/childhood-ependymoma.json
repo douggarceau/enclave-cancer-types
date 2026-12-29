@@ -1,8 +1,133 @@
 {
 "name": "Childhood Ependymoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07891286",
+"kind": "trial",
+"title": "Mirdametinib to Reduce the Size of Large/Giant Congenital Melanocytic Nevi in Children, Adolescents and Young Adults",
+"url": "https://clinicaltrials.gov/study/NCT07891286",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "40 Years",
+"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"condition:ependymoma",
+"mesh:Ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03698994",
+"kind": "trial",
+"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03698994",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00598351",
+"kind": "trial",
+"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
+"url": "https://clinicaltrials.gov/study/NCT00598351",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "8 Years",
+"maxAge": "75 Years",
+"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8578",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Ependymoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43234989",
 "kind": "paper",
@@ -76,6 +201,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13899454",
 "ev": {
 "g": "Observational study",
 "l": [
@@ -228,73 +354,6 @@
 }
 },
 {
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT05835687",
 "kind": "trial",
 "title": "Loc3CAR: Locoregional Delivery of B7-H3-CAR T Cells for Pediatric Patients With Primary CNS Tumors",
@@ -426,64 +485,6 @@
 "condition:ependymoma",
 "condition:childhood ependymoma",
 "condition:ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00598351",
-"kind": "trial",
-"title": "Natural History Study of Patients With Neurofibromatosis Type 2",
-"url": "https://clinicaltrials.gov/study/NCT00598351",
-"date": "2026-12-07",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "8 Years",
-"maxAge": "75 Years",
-"meta": "NCT00598351 · Study recruiting · Age range: 8 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Ependymoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03194906",
-"kind": "trial",
-"title": "Memantine for Prevention of Cognitive Late Effects in Pediatric Patients Receiving Cranial Radiation Therapy for Localized Brain Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03194906",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "6 Years",
-"maxAge": "21 Years",
-"meta": "NCT03194906 · Completed · Age range: 6 Years to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8578",
-"rule": "specific-mention",
-"evidence": [
-"condition:ependymoma",
-"mesh:Ependymoma"
 ],
 "age": "registry age group:CHILD"
 }

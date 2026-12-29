@@ -1,8 +1,231 @@
 {
 "name": "Gastrointestinal Stromal Tumor (GIST)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249733",
+"kind": "paper",
+"title": "B7-H4 represents a site-specific immunotherapy target in small bowel gastrointestinal stromal tumor.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249733/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in immunology · 2026",
+"c": {
+"au": [
+"Singer H",
+"Morris M",
+"Belli E",
+"Maestro R",
+"Dei Tos AP",
+"DeMatteo RP"
+],
+"more": true,
+"j": "Front Immunol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2047418",
+"doi": "10.3389/fimmu.2026.2047418",
+"pmid": "43249733"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915779",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor",
+"mesh:Gastrointestinal Stromal Tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43248571",
+"kind": "paper",
+"title": "Gastric Anisakiasis Mimicking a Gastrointestinal Stromal Tumor Treated by Underwater Endoscopic Submucosal Dissection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248571/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "ACG case reports journal · 2027 Jan",
+"c": {
+"au": [
+"Balsiger LM",
+"Allgaier HP",
+"Franke-Vögtlin M",
+"Hamelin B",
+"Hosch S",
+"Mertz KD"
+],
+"more": true,
+"j": "ACG Case Rep J",
+"y": "2027 Jan",
+"v": "14",
+"i": "1",
+"p": "e02443",
+"doi": "10.14309/crj.0000000000002443",
+"pmid": "43248571"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13913722",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumor",
+"keyword:gastrointestinal stromal tumor"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43247758",
+"kind": "paper",
+"title": "The HSP90 silencing-mediated increase in ACSL4 stability promotes lipid peroxidation and enhances imatinib chemosensitivity in GIST via the Nrf2/HO-1 pathway.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247758/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in pharmacology · 2026",
+"c": {
+"au": [
+"Li Y",
+"Yao J",
+"Fei Y"
+],
+"more": false,
+"j": "Front Pharmacol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2012309",
+"doi": "10.3389/fphar.2026.2012309",
+"pmid": "43247758"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13912775",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"keyword:gist"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07689201",
+"kind": "trial",
+"title": "A Study of Velzatinib in Participants With Metastatic and/or Unresectable GIST After Imatinib, Sunitinib, Regorafenib, and Pimitespib",
+"url": "https://clinicaltrials.gov/study/NCT07689201",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Japan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07689201 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"mesh:Gastrointestinal Stromal Tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05489237",
+"kind": "trial",
+"title": "First-in-human Study of IDRX-42 in Participants With Metastatic and/or Unresectable Gastrointestinal Stromal Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05489237",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Texas",
+"Belgium|",
+"China|",
+"France|",
+"Germany|North Rhine-Westphalia",
+"Germany|",
+"Italy|Lombardy",
+"Japan|",
+"Netherlands|North Holland",
+"Netherlands|South Holland",
+"South Korea|",
+"Spain|",
+"United Kingdom|Greater London",
+"United Kingdom|West Yorkshire"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05489237 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gastrointestinal stromal tumors",
+"condition:gastrointestinal stromal tumor (gist)",
+"condition:GIST",
+"mesh:Gastrointestinal Stromal Tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43239382",
 "kind": "paper",
@@ -33,13 +256,13 @@
 "pt": [
 "Case Reports"
 ],
+"pmc": "PMC13910345",
 "ev": {
 "g": "Case report",
 "l": [
 "Describes one or a few patients."
 ]
-},
-"oa": "https://doi.org/10.3390/reports9040438"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -1696,36 +1919,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:gastrointestinal stromal tumors",
-"mesh:Gastrointestinal Stromal Tumors"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07689201",
-"kind": "trial",
-"title": "A Study of Velzatinib in Participants With Metastatic and/or Unresectable GIST After Imatinib, Sunitinib, Regorafenib, and Pimitespib",
-"url": "https://clinicaltrials.gov/study/NCT07689201",
-"date": "2026-10-01",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Japan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07689201 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3868",
-"rule": "specific-mention",
-"evidence": [
-"title:gist",
-"title:GIST",
 "mesh:Gastrointestinal Stromal Tumors"
 ],
 "age": "not required (adult or all-age diagnosis)"

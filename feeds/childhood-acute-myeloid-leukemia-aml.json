@@ -1,8 +1,421 @@
 {
 "name": "Childhood Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249758",
+"kind": "paper",
+"title": "Downregulated expression of HLA-C and HLA-Bw4 in CD34(+)CD45(dim) cells from acute leukemia patients.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249758/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in immunology · 2026",
+"c": {
+"au": [
+"Deng Z",
+"Li Y",
+"Zhang M",
+"Zhen J",
+"Liu J"
+],
+"more": false,
+"j": "Front Immunol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "1997706",
+"doi": "10.3389/fimmu.2026.1997706",
+"pmid": "43249758"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915764",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "nct:NCT07211958",
+"kind": "trial",
+"title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
+"url": "https://clinicaltrials.gov/study/NCT07211958",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Indiana",
+"United States|Louisiana",
+"United States|Mississippi",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Oregon",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|Texas",
+"Argentina|Buenos Aires",
+"Argentina|Buenos Aires F.D.",
+"Argentina|Córdoba Province",
+"Argentina|Salta Province",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Australia|",
+"Austria|Kaerten",
+"Austria|Lower Austria",
+"Austria|State of Vienna",
+"Austria|Styria",
+"Austria|Tyrol",
+"Austria|",
+"Belgium|",
+"Brazil|Estado de Bahia",
+"Brazil|Paraná",
+"Brazil|São Paulo",
+"Brazil|",
+"Canada|Ontario",
+"Canada|",
+"Colombia|Antioquia",
+"Colombia|Santander Department",
+"France|Alpes-Maritimes",
+"France|Bas-Rhin",
+"France|Bouches-Du-Rhône",
+"France|Calvados",
+"France|Haute-Normandie",
+"France|Haute-Vienne",
+"France|Loire-Atlantique",
+"France|Nord",
+"France|Paris",
+"France|Pas-de-Calais",
+"France|Rhône",
+"France|Somme",
+"France|Yvelines",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Germany|Lower Saxony",
+"Germany|North Rhine-Westphalia",
+"Germany|Saxony",
+"Germany|Thuringia",
+"Germany|",
+"Greece|Attica",
+"Greece|North Aegean",
+"Hungary|Gyor-Moson-Sopron Varmegye",
+"Hungary|Hajdú-Bihar",
+"Hungary|Tolna County",
+"Hungary|",
+"Israel|Central District",
+"Israel|Jerusalem",
+"Israel|Tel Aviv",
+"Israel|",
+"Italy|Bari",
+"Italy|Genova",
+"Italy|Milano",
+"Italy|Modena",
+"Italy|Monza E Brianza",
+"Italy|Napoli",
+"Italy|Perugia",
+"Italy|Pesaro e Urbino",
+"Italy|Roma",
+"Italy|",
+"Japan|Fukui",
+"Japan|Gifu",
+"Lithuania|Kaunas County",
+"Lithuania|",
+"Malaysia|Johor",
+"Malaysia|Kuala Lumpur",
+"Malaysia|Sabah",
+"Malaysia|Selangor",
+"Malaysia|",
+"Poland|Kuyavian-Pomeranian Voivodeship",
+"Poland|Opole Voivodeship",
+"Poland|Warmian-Masurian Voivodeship",
+"Portugal|Lisbon District",
+"Portugal|Porto District",
+"Romania|Mureș County",
+"Romania|Timiș County",
+"Romania|",
+"Serbia|Belgrade",
+"Serbia|Vojvodina",
+"Singapore|Central Singapore",
+"Singapore|South West",
+"South Korea|Busan Gwang'Yeogsi [Pusan-Kwangyokshi]",
+"South Korea|Daegu Gwang'Yeogsi [Taegu-Kwangyokshi]",
+"South Korea|Seoul Teugbyeolsi [Seoul-T'Ukpyolshi]",
+"South Korea|Ulsan Gwang'Yeogsi [Ulsan-Kwangyokshi]",
+"South Korea|",
+"Spain|Asturias",
+"Spain|Barcelona",
+"Spain|Canary Islands",
+"Spain|Cantabria",
+"Spain|Madrid",
+"Spain|Tarragona",
+"Spain|",
+"Turkey (Türkiye)|Ankara",
+"Turkey (Türkiye)|Antalya",
+"Turkey (Türkiye)|Gaziantep",
+"Turkey (Türkiye)|Istanbul",
+"Turkey (Türkiye)|İzmir",
+"Turkey (Türkiye)|Malatya",
+"Turkey (Türkiye)|Mersin",
+"Turkey (Türkiye)|",
+"United Kingdom|Glasgow City",
+"United Kingdom|Oxfordshire",
+"United Kingdom|United Kingdom",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT07211958 · Study recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia (aml)",
+"title:AML",
+"condition:acute myeloid leukemias",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT06459024",
+"kind": "trial",
+"title": "Master Framework For Relapse or Refractory Acute Myeloid Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT06459024",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Germany|",
+"Italy|BO",
+"Italy|BR",
+"Italy|BS",
+"Italy|CN",
+"Italy|CO",
+"Italy|CR",
+"Italy|FE",
+"Italy|GE",
+"Italy|MI",
+"Italy|PA",
+"Italy|PG",
+"Italy|RA",
+"Italy|RM",
+"Italy|RN",
+"Italy|SA",
+"Italy|TO",
+"Italy|TV",
+"Italy|VA",
+"Italy|",
+"Jordan|",
+"Lithuania|",
+"Poland|",
+"Romania|",
+"Spain|Valencia"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Years",
+"maxAge": "",
+"meta": "NCT06459024 · Study recruiting · Age range: 6 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05453903",
+"kind": "trial",
+"title": "A Study of Bleximenib in Combination With Acute Myeloid Leukemia (AML) Directed Therapies",
+"url": "https://clinicaltrials.gov/study/NCT05453903",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"Australia|",
+"Canada|Ontario",
+"France|",
+"Germany|",
+"Italy|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT05453903 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia (aml)",
+"title:AML",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05350748",
+"kind": "trial",
+"title": "Comprehensive Molecular and Clinical Evaluation of Pediatric and Adult MDS",
+"url": "https://clinicaltrials.gov/study/NCT05350748",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "120 Years",
+"meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT05105152",
+"kind": "trial",
+"title": "PLAT-08: A Study Of SC-DARIC33 CAR T Cells In Pediatric And Young Adults With Relapsed Or Refractory CD33+ AML",
+"url": "https://clinicaltrials.gov/study/NCT05105152",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Washington"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "",
+"maxAge": "30 Years",
+"meta": "NCT05105152 · Completed · Age range: up to 30 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:AML",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"condition:acute myeloid leukemia"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT04065399",
+"kind": "trial",
+"title": "A Study of Revumenib in R/R Leukemias Including Those With an MLL/KMT2A Gene Rearrangement or NPM1 Mutation",
+"url": "https://clinicaltrials.gov/study/NCT04065399",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Missouri",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"Australia|",
+"Canada|",
+"France|Paris",
+"France|Pessac",
+"France|",
+"Germany|Baden-Wurttemberg",
+"Germany|Free and Hanseatic City of Hamburg",
+"Germany|Leipzig",
+"Germany|",
+"Israel|",
+"Italy|Milan",
+"Italy|Roma",
+"Italy|",
+"Lithuania|",
+"Puerto Rico|Puerto Rico",
+"Spain|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "30 Days",
+"maxAge": "",
+"meta": "NCT04065399 · Study recruiting · Age range: 30 Days or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43243887",
 "kind": "paper",
@@ -31,13 +444,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13915385",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1002/cnr2.70811"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -324,36 +737,6 @@
 }
 },
 {
-"id": "nct:NCT05870995",
-"kind": "trial",
-"title": "Chemotherapy CLAGE-Ven Sequential With Reduced Intensity Conditioning for Refractory Acute Myelodi Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT05870995",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|Shanghai Municipality",
-"China|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "65 Years",
-"meta": "NCT05870995 · Completed · Age range: 16 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT05656248",
 "kind": "trial",
 "title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
@@ -509,77 +892,6 @@
 "title:AML",
 "condition:acute myeloid leukemia (aml)",
 "condition:AML",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03591510",
-"kind": "trial",
-"title": "A Global Study of Midostaurin in Combination With Chemotherapy to Evaluate Safety, Efficacy and Pharmacokinetics in Newly Diagnosed Pediatric Patients With FLT3 Mutated AML",
-"url": "https://clinicaltrials.gov/study/NCT03591510",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Czechia|",
-"Germany|",
-"Italy|PV",
-"Italy|RM",
-"Italy|TO",
-"Italy|",
-"Japan|",
-"Jordan|",
-"Poland|",
-"Russia|",
-"Slovenia|",
-"South Korea|",
-"Turkey (Türkiye)|Adana"
-],
-"ageGroups": [
-"CHILD"
-],
-"minAge": "3 Months",
-"maxAge": "17 Years",
-"meta": "NCT03591510 · Active, not recruiting · Age range: 3 Months to 17 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"title:AML",
-"condition:acute myeloid leukemia",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07116356",
-"kind": "trial",
-"title": "Molecular Characterization of Carbapenemase-Producing Enterobacterales",
-"url": "https://clinicaltrials.gov/study/NCT07116356",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"Egypt|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Years",
-"maxAge": "80 Years",
-"meta": "NCT07116356 · Completed · Age range: 4 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute myeloid leukemia",
 "mesh:Leukemia, Myeloid, Acute"
 ],
 "age": "registry age group:CHILD"
@@ -1026,35 +1338,6 @@
 "title:AML"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT05350748",
-"kind": "trial",
-"title": "Comprehensive Molecular and Clinical Evaluation of Pediatric and Adult MDS",
-"url": "https://clinicaltrials.gov/study/NCT05350748",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "120 Years",
-"meta": "NCT05350748 · Study recruiting · Age range: 1 Day to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -1543,67 +1826,6 @@
 }
 },
 {
-"id": "nct:NCT06510868",
-"kind": "trial",
-"title": "Evaluating Myelodysplastic Syndrome Risks in NET Patients Planned for Peptide Radionuclide Therapy",
-"url": "https://clinicaltrials.gov/study/NCT06510868",
-"date": "2026-11-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Canada|Ontario"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT06510868 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute myeloid leukemia",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07961187",
-"kind": "trial",
-"title": "Multicenter Study of Treatment for Pediatric Acute Myeloid Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT07961187",
-"date": "2026-11-27",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Zhejiang"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "18 Years",
-"meta": "NCT07961187 · Study recruiting · Age range: up to 18 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"title:pediatric acute myeloid leukemia",
-"condition:acute myeloid leukemia (aml)",
-"condition:AML",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "pmid:43082050",
 "kind": "paper",
 "title": "Pre-Emptive Azacitidine for Molecular Relapse in Pediatric AML: Results of the AMoRe2017 Trial.",
@@ -1649,135 +1871,6 @@
 "keyword:AML"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT07211958",
-"kind": "trial",
-"title": "Study of Revumenib in Combination With Intensive Chemotherapy in Newly Diagnosed Acute Myeloid Leukemia (AML) With a NPM1 Mutation",
-"url": "https://clinicaltrials.gov/study/NCT07211958",
-"date": "2026-11-25",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Indiana",
-"United States|Louisiana",
-"United States|Mississippi",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Oregon",
-"United States|Rhode Island",
-"United States|South Carolina",
-"United States|Texas",
-"Argentina|Buenos Aires",
-"Argentina|Buenos Aires F.D.",
-"Argentina|Córdoba Province",
-"Argentina|",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Victoria",
-"Australia|Western Australia",
-"Australia|",
-"Austria|Kaerten",
-"Austria|Lower Austria",
-"Austria|Styria",
-"Austria|Tyrol",
-"Austria|",
-"Belgium|",
-"Brazil|Estado de Bahia",
-"Brazil|Paraná",
-"Brazil|São Paulo",
-"Brazil|",
-"Canada|Ontario",
-"Canada|",
-"France|Alpes-Maritimes",
-"France|Bas-Rhin",
-"France|Bouches-Du-Rhône",
-"France|Calvados",
-"France|Haute-Normandie",
-"France|Haute-Vienne",
-"France|Loire-Atlantique",
-"France|Nord",
-"France|Pas-de-Calais",
-"France|Rhône",
-"France|Somme",
-"France|Yvelines",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Lower Saxony",
-"Germany|North Rhine-Westphalia",
-"Germany|Saxony",
-"Germany|Thuringia",
-"Germany|",
-"Greece|Attica",
-"Greece|North Aegean",
-"Hungary|Gyor-Moson-Sopron Varmegye",
-"Hungary|Hajdú-Bihar",
-"Hungary|Tolna County",
-"Hungary|",
-"Israel|Central District",
-"Israel|Jerusalem",
-"Israel|Tel Aviv",
-"Israel|",
-"Italy|Monza E Brianza",
-"Italy|Pesaro E Urbino",
-"Italy|",
-"Lithuania|",
-"Malaysia|Johor",
-"Malaysia|Sabah",
-"Malaysia|Selangor",
-"Malaysia|",
-"Poland|Kuyavian-Pomeranian Voivodeship",
-"Poland|Opole Voivodeship",
-"Poland|Warmian-Masurian Voivodeship",
-"Portugal|",
-"Romania|Mureș County",
-"Romania|Timiș County",
-"Romania|",
-"Serbia|Vojvodina",
-"Serbia|",
-"Singapore|Central Singapore",
-"Singapore|South West",
-"South Korea|Busan Gwang'yeogsi [Pusan-Kwangyokshi]",
-"South Korea|Daegu Gwang'yeogsi [Taegu-Kwangyokshi]",
-"South Korea|",
-"Spain|Asturias",
-"Spain|Barcelona",
-"Spain|Canary Islands",
-"Spain|Cantabria",
-"Spain|Madrid",
-"Spain|",
-"Turkey (Türkiye)|Istanbul",
-"Turkey (Türkiye)|İzmir",
-"Turkey (Türkiye)|Mersin",
-"Turkey (Türkiye)|",
-"United Kingdom|Oxfordshire",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT07211958 · Study recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"title:acute myeloid leukemia (aml)",
-"title:AML",
-"condition:acute myeloid leukemias",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

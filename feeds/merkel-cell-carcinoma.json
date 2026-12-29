@@ -1,8 +1,134 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07749586",
+"kind": "trial",
+"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07749586",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05269381",
+"kind": "trial",
+"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05269381",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05120271",
+"kind": "trial",
+"title": "BOXR1030 T Cells in Subjects With Advanced GPC3-Positive Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05120271",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|California",
+"United States|Texas",
+"United States|Washington",
+"United States|Wisconsin",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "80 Years",
+"meta": "NCT05120271 · Terminated · Age range: 18 Years to 80 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04975152",
+"kind": "trial",
+"title": "Neoadjuvant Cemiplimab in Newly Diagnosed or Recurrent Stage I-II Merkel Cell Carcinoma and Locoregionally Advanced Cutaneous Squamous Cell Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT04975152",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04975152 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43235041",
 "kind": "paper",
@@ -29,13 +155,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13899638",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1002/cam4.72490"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -609,79 +735,6 @@
 }
 },
 {
-"id": "nct:NCT03712605",
-"kind": "trial",
-"title": "Testing Pembrolizumab Versus Observation in Patients With Merkel Cell Carcinoma After Surgery, STAMP Trial",
-"url": "https://clinicaltrials.gov/study/NCT03712605",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"United States|Wyoming"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03712605 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"title:merkel cell carcinoma",
-"condition:merkel cell carcinoma",
-"condition:merkel cell carcinoma",
-"condition:merkel cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43159611",
 "kind": "paper",
 "title": "Correlation of CK20 Immunostaining Patterns and Merkel Cell Polyomavirus Status in Merkel Cell Carcinoma.",
@@ -852,35 +905,6 @@
 "evidence": [
 "title:merkel cell carcinoma",
 "keyword:merkel cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04157985",
-"kind": "trial",
-"title": "Evaluating Length of Treatment With PD-1/PD-L1 Inhibitor in Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04157985",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04157985 · Terminated · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1257,38 +1281,6 @@
 }
 },
 {
-"id": "nct:NCT07749586",
-"kind": "trial",
-"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07749586",
-"date": "2026-11-19",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Massachusetts",
-"United States|New York",
-"United States|North Carolina",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Carcinoma, Merkel Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07600476",
 "kind": "trial",
 "title": "A First-in-Human Study to Evaluate the Safety, Pharmacokinetics and Pharmacodynamics of KUP-101A in Patients With Selected Advanced Solid Tumors",
@@ -1650,72 +1642,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell cancer",
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07006727",
-"kind": "trial",
-"title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07006727",
-"date": "2026-09-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Iowa",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Washington",
-"Canada|Quebec",
-"Japan|Tokyo",
-"South Korea|Seoul",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06021626",
-"kind": "trial",
-"title": "A Study of CRD3874-SI in People With Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06021626",
-"date": "2026-09-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06021626 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
 "condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
 ],

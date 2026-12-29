@@ -1,8 +1,99 @@
 {
 "name": "Penile Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06104618",
+"kind": "trial",
+"title": "Enfortumab Vedotin for the Treatment of Patients With Metastatic or Unresectable Squamous Cell Carcinoma of the Penis",
+"url": "https://clinicaltrials.gov/study/NCT06104618",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Florida",
+"United States|Minnesota"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06104618 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"title:carcinoma of the penis",
+"condition:penile cancer",
+"condition:penile cancer",
+"mesh:Penile Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03866382",
+"kind": "trial",
+"title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
+"url": "https://clinicaltrials.gov/study/NCT03866382",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|California",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Texas",
+"United States|Washington",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9061",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Penile Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43239551",
 "kind": "paper",
@@ -31,13 +122,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13910641",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.3390/vaccines14121066"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -237,65 +328,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:penile cancer",
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03866382",
-"kind": "trial",
-"title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03866382",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|California",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Penile Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -765,36 +797,6 @@
 }
 },
 {
-"id": "nct:NCT02817958",
-"kind": "trial",
-"title": "Evaluation of Lymphadenectomy and Chemotherapy TIP on Inguinal Lymph Nodes in Squamous Cell Carcinoma of the Penis",
-"url": "https://clinicaltrials.gov/study/NCT02817958",
-"date": "2026-11-24",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02817958 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
-"title:carcinoma of the penis",
-"condition:penile cancer",
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43073111",
 "kind": "paper",
 "title": "Contemporary Penile Cancer Guidelines Compared: Pathology, Initial Staging, Primary Tumour Management, and Models of Care.",
@@ -1150,39 +1152,6 @@
 "ncit": "C9061",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Penile Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06104618",
-"kind": "trial",
-"title": "Enfortumab Vedotin for the Treatment of Patients With Metastatic or Unresectable Squamous Cell Carcinoma of the Penis",
-"url": "https://clinicaltrials.gov/study/NCT06104618",
-"date": "2026-06-08",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Florida",
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06104618 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9061",
-"rule": "specific-mention",
-"evidence": [
-"title:carcinoma of the penis",
-"condition:penile cancer",
-"condition:penile cancer",
 "mesh:Penile Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

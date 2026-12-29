@@ -1,8 +1,362 @@
 {
 "name": "Childhood Soft Tissue Sarcomas",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43246655",
+"kind": "paper",
+"title": "MYOD1-mutant rhabdomyosarcoma in children and adolescents: molecular insights, diagnostic pitfalls and therapeutic gaps.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246655/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in oncology · 2026",
+"c": {
+"au": [
+"Chen X",
+"Liu S",
+"Yan H",
+"Tao T",
+"Wang J",
+"Liu Y"
+],
+"more": false,
+"j": "Front Oncol",
+"y": "2026",
+"v": "16",
+"i": "",
+"p": "1995487",
+"doi": "10.3389/fonc.2026.1995487",
+"pmid": "43246655"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13911606",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+],
+"age": "title:children"
+}
+},
+{
+"id": "pmid:43246015",
+"kind": "paper",
+"title": "Embryonal Rhabdomyosarcoma of the Cervix in a 13-Year-Old Girl: A Rare Pediatric Gynecologic Malignancy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246015/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Cureus · 2026 Nov",
+"c": {
+"au": [
+"Escobales-Cabrera PL",
+"Mercado Figueroa HN",
+"Morales-Jimenez LE",
+"Seguinot-Tarafa II",
+"Ortiz Oramas A"
+],
+"more": false,
+"j": "Cureus",
+"y": "2026 Nov",
+"v": "18",
+"i": "11",
+"p": "e120192",
+"doi": "10.7759/cureus.120192",
+"pmid": "43246015"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13906869",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"title:rhabdomyosarcoma",
+"keyword:rhabdomyosarcoma"
+],
+"age": "title:13-year-old"
+}
+},
+{
+"id": "nct:NCT07725380",
+"kind": "trial",
+"title": "Domatinostat With Sirolimus for Relapsed, Refractory Sarcoma and Osteosarcoma",
+"url": "https://clinicaltrials.gov/study/NCT07725380",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Florida",
+"United States|Ohio"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "40 Years",
+"meta": "NCT07725380 · Study recruiting · Age range: 12 Years to 40 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03698994",
+"kind": "trial",
+"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03698994",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma",
+"mesh:Rhabdomyosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03093116",
+"kind": "trial",
+"title": "A Study of Repotrectinib (TPX-0005) in Patients With Advanced Solid Tumors Harboring ALK, ROS1, or NTRK1-3 Rearrangements",
+"url": "https://clinicaltrials.gov/study/NCT03093116",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Australia|New South Wales",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|",
+"Belgium|",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Heilongjiang",
+"China|HONG KONG",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jilin",
+"China|Liaoning",
+"China|Shan3xi",
+"China|Shanxi",
+"China|Sichuan",
+"China|Zhejiang",
+"China|",
+"Denmark|",
+"France|Bouches-du-Rhône",
+"France|",
+"Germany|",
+"Hong Kong|",
+"Hungary|",
+"Italy|MI",
+"Italy|",
+"Japan|Ehime",
+"Japan|Hokkaido",
+"Japan|Kanagawa",
+"Japan|Osaka",
+"Japan|Tokyo",
+"Japan|Tottori",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"Singapore|",
+"South Korea|Gangnam-gu",
+"South Korea|Jeollanam-do",
+"South Korea|Seodaemun-gu",
+"South Korea|Seoul-teukbyeolsi [Seoul]",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT03093116 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01109394",
+"kind": "trial",
+"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
+"url": "https://clinicaltrials.gov/study/NCT01109394",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Weeks",
+"maxAge": "",
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Sarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00924196",
+"kind": "trial",
+"title": "Natural History Study of Patients With Neurofibromatosis Type I",
+"url": "https://clinicaltrials.gov/study/NCT00924196",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Weeks",
+"maxAge": "",
+"meta": "NCT00924196 · Active, not recruiting · Age range: 4 Weeks or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7715",
+"rule": "specific-mention",
+"evidence": [
+"condition:malignant peripheral nerve sheath tumor",
+"mesh:Neurofibrosarcoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43240675",
 "kind": "paper",
@@ -92,37 +446,6 @@
 }
 },
 {
-"id": "nct:NCT04890093",
-"kind": "trial",
-"title": "Vincristine and Temozolomide in Combination With PEN-866 for Adolescents and Young Adults With Relapsed or Refractory Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04890093",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|District of Columbia",
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "39 Years",
-"meta": "NCT04890093 · Suspended · Age range: 12 Years to 39 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"mesh:Sarcoma",
-"mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT03715933",
 "kind": "trial",
 "title": "Phase 1 Study of INBRX-109 in Subjects With Locally Advanced or Metastatic Solid Tumors Including Sarcomas",
@@ -163,242 +486,6 @@
 "rule": "specific-mention",
 "evidence": [
 "mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT02211768",
-"kind": "trial",
-"title": "Transformation of Plexiform Neurofibromas to Malignant Peripheral Nerve Sheath Tumors in Neurofibromatosis Type 1",
-"url": "https://clinicaltrials.gov/study/NCT02211768",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "10 Years",
-"maxAge": "",
-"meta": "NCT02211768 · Completed · Age range: 10 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"title:malignant peripheral nerve sheath tumors",
-"mesh:Neurofibrosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT08004009",
-"kind": "trial",
-"title": "Autologous Drug-Regulatable Chimeric Antigen Receptor T Cells In Adolescents And Adults With B7-H3- Expressing Solid Tumors.",
-"url": "https://clinicaltrials.gov/study/NCT08004009",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT08004009 · Not yet recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT02650401",
-"kind": "trial",
-"title": "Study Of Entrectinib (Rxdx-101) in Children and Adolescents With Locally Advanced Or Metastatic Solid Or Primary CNS Tumors And/Or Who Have No Satisfactory Treatment Options",
-"url": "https://clinicaltrials.gov/study/NCT02650401",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New York",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"Canada|Ontario",
-"China|Shanghai Municipality",
-"China|",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Hong Kong|",
-"Italy|Lombardy",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "0 Years",
-"maxAge": "18 Years",
-"meta": "NCT02650401 · Active, not recruiting · Age range: 0 Years to 18 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT04094610",
-"kind": "trial",
-"title": "A Study of Repotrectinib in Pediatric and Young Adult Subjects Harboring ALK, ROS1, OR NTRK1-3 Alterations",
-"url": "https://clinicaltrials.gov/study/NCT04094610",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Florida",
-"United States|Georgia",
-"United States|Maine",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Denmark|",
-"France|",
-"Italy|",
-"Singapore|",
-"South Korea|Seodaemun-gu",
-"South Korea|",
-"Spain|Barcelona",
-"Spain|Navarre",
-"Spain|",
-"Taiwan|",
-"United Kingdom|England",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "",
-"maxAge": "25 Years",
-"meta": "NCT04094610 · Active, not recruiting · Age range: up to 25 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma",
-"mesh:Rhabdomyosarcoma"
 ],
 "age": "registry age group:CHILD"
 }
@@ -512,35 +599,6 @@
 "keyword:soft-tissue sarcoma"
 ],
 "age": "abstract:childhood"
-}
-},
-{
-"id": "nct:NCT01109394",
-"kind": "trial",
-"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
-"url": "https://clinicaltrials.gov/study/NCT01109394",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Weeks",
-"maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -824,41 +882,6 @@
 }
 },
 {
-"id": "nct:NCT06441331",
-"kind": "trial",
-"title": "Phase I Trial to Determine the Dose and Evaluate the PK and Safety of Lutetium Lu 177 Edotreotide Therapy in Pediatric Participants With SSTR-positive Tumors",
-"url": "https://clinicaltrials.gov/study/NCT06441331",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"France|",
-"Italy|",
-"Spain|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "24 Months",
-"maxAge": "18 Years",
-"meta": "NCT06441331 · Study recruiting · Age range: 24 Months to 18 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "pmid:43122563",
 "kind": "paper",
 "title": "Signaling granules formed by oncogenic NTRK2 fusion proteins sequester and activate proteins that regulate multiple cellular processes to drive oncogenic activity.",
@@ -899,67 +922,6 @@
 "keyword:soft tissue sarcoma"
 ],
 "age": "keyword:pediatric"
-}
-},
-{
-"id": "nct:NCT07129317",
-"kind": "trial",
-"title": "Pediatric Radiation Therapy Registry",
-"url": "https://clinicaltrials.gov/study/NCT07129317",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|District of Columbia",
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "0 Years",
-"maxAge": "26 Years",
-"meta": "NCT07129317 · Study recruiting · Age range: 0 Years to 26 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Sarcoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06709495",
-"kind": "trial",
-"title": "Phase 1/2 Trial to Evaluate the Safety and Efficacy of PEEL-224 in Combination With Vincristine and Temozolomide in Adolescents and Young Adults With Relapsed or Refractory Sarcomas",
-"url": "https://clinicaltrials.gov/study/NCT06709495",
-"date": "2026-12-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Massachusetts",
-"United States|Pennsylvania"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "49 Years",
-"meta": "NCT06709495 · Study recruiting · Age range: 12 Years to 49 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7715",
-"rule": "specific-mention",
-"evidence": [
-"condition:rhabdomyosarcoma",
-"mesh:Sarcoma",
-"mesh:Rhabdomyosarcoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {

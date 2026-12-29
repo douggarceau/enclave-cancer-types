@@ -1,8 +1,37 @@
 {
 "name": "Childhood Ovarian Tumors",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT01441089",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer, Other Tumors, or Tumor Predisposition Syndromes for Genetic Analysis",
+"url": "https://clinicaltrials.gov/study/NCT01441089",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "",
+"meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4984",
+"rule": "specific-mention",
+"evidence": [
+"condition:ovarian cancer"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT05057013",
 "kind": "trial",
@@ -355,35 +384,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:ovarian cancer",
-"condition:ovarian cancer"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT01441089",
-"kind": "trial",
-"title": "Collection of Blood From Patients With Cancer, Other Tumors, or Tumor Predisposition Syndromes for Genetic Analysis",
-"url": "https://clinicaltrials.gov/study/NCT01441089",
-"date": "2026-10-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "",
-"meta": "NCT01441089 · Study recruiting · Age range: 3 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4984",
-"rule": "specific-mention",
-"evidence": [
 "condition:ovarian cancer"
 ],
 "age": "registry age group:CHILD"

@@ -1,8 +1,200 @@
 {
 "name": "Lynch Syndrome",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43247232",
+"kind": "paper",
+"title": "Risk-reducing surgery in women with hereditary cancer predisposition: focus on BRCA1/BRCA2, PALB2, and Lynch syndrome.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247232/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Oncology reviews · 2026",
+"c": {
+"au": [
+"Ivanova L",
+"Upane Java A",
+"Futcher F",
+"Centini G",
+"Bakar J",
+"Habib N"
+],
+"more": false,
+"j": "Oncol Rev",
+"y": "2026",
+"v": "20",
+"i": "",
+"p": "1975913",
+"doi": "10.3389/or.2026.1975913",
+"pmid": "43247232"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13912196",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43247175",
+"kind": "paper",
+"title": "Case Report: Multiple intestinal fistulae as a rare mechanical complication of immunotherapy in Lynch syndrome-associated colorectal cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43247175/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in immunology · 2026",
+"c": {
+"au": [
+"Wu T",
+"Wu X",
+"He L",
+"Wang F",
+"Yin L",
+"Chen C"
+],
+"more": false,
+"j": "Front Immunol",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2006778",
+"doi": "10.3389/fimmu.2026.2006778",
+"pmid": "43247175"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13912160",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome",
+"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43246594",
+"kind": "paper",
+"title": "A retrospective study of fertility-sparing treatment for lynch syndrome-associated endometrial lesions: challenges and opportunities.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246594/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in oncology · 2026",
+"c": {
+"au": [
+"Wang B",
+"Huang Y",
+"Xiao Y",
+"Liu J",
+"Liao J",
+"Shao W"
+],
+"more": true,
+"j": "Front Oncol",
+"y": "2026",
+"v": "16",
+"i": "",
+"p": "2015599",
+"doi": "10.3389/fonc.2026.2015599",
+"pmid": "43246594"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13911599",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"title:lynch syndrome",
+"keyword:lynch syndrome"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43246085",
+"kind": "paper",
+"title": "Diagnostic value of long-read sequencing in unexplained mismatch repair deficient (dMMR) cancer cases.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43246085/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Frontiers in genetics · 2026",
+"c": {
+"au": [
+"van Dijk-Bos KK",
+"Niemeijer T",
+"van der Beek L",
+"Heijink AM",
+"Johansson LF",
+"de Boer EN"
+],
+"more": true,
+"j": "Front Genet",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2020344",
+"doi": "10.3389/fgene.2026.2020344",
+"pmid": "43246085"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13907847",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8494",
+"rule": "specific-mention",
+"evidence": [
+"keyword:lynch syndrome"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43242284",
 "kind": "paper",
@@ -1062,32 +1254,6 @@
 }
 },
 {
-"id": "nct:NCT07936682",
-"kind": "trial",
-"title": "PreCharge: An Innovative Digital Program to Increase Coping, Resilience, and Health Care Engagement Among Cancer Previvors",
-"url": "https://clinicaltrials.gov/study/NCT07936682",
-"date": "2026-11-13",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07936682 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8494",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT05129605",
 "kind": "trial",
 "title": "Prostate Cancer Genetic Risk Evaluation and Screening Study",
@@ -1496,37 +1662,6 @@
 "ncit": "C8494",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07201012",
-"kind": "trial",
-"title": "Determining the Prevalence of Muir-Torre Syndrome in Patients With Lynch Syndrome",
-"url": "https://clinicaltrials.gov/study/NCT07201012",
-"date": "2026-06-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"France|Gard"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT07201012 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8494",
-"rule": "specific-mention",
-"evidence": [
-"title:lynch syndrome",
-"condition:lynch syndrome",
 "mesh:Colorectal Neoplasms, Hereditary Nonpolyposis"
 ],
 "age": "not required (adult or all-age diagnosis)"

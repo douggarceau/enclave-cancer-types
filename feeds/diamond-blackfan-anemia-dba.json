@@ -1,8 +1,38 @@
 {
 "name": "Diamond-Blackfan Anemia (DBA)",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT00027274",
+"kind": "trial",
+"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
+"url": "https://clinicaltrials.gov/study/NCT00027274",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Day",
+"maxAge": "100 Years",
+"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C61236",
+"rule": "specific-mention",
+"evidence": [
+"condition:diamond blackfan anemia",
+"mesh:Anemia, Diamond-Blackfan"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "nct:NCT01962415",
 "kind": "trial",
@@ -26,36 +56,6 @@
 "ncit": "C61236",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Anemia, Diamond-Blackfan"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00027274",
-"kind": "trial",
-"title": "Cancer in Inherited Bone Marrow Failure Syndromes",
-"url": "https://clinicaltrials.gov/study/NCT00027274",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Day",
-"maxAge": "100 Years",
-"meta": "NCT00027274 · Study recruiting · Age range: 1 Day to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C61236",
-"rule": "specific-mention",
-"evidence": [
-"condition:diamond blackfan anemia",
 "mesh:Anemia, Diamond-Blackfan"
 ],
 "age": "registry age group:CHILD"

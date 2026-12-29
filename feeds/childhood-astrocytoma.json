@@ -1,8 +1,38 @@
 {
 "name": "Childhood Astrocytoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07891286",
+"kind": "trial",
+"title": "Mirdametinib to Reduce the Size of Large/Giant Congenital Melanocytic Nevi in Children, Adolescents and Young Adults",
+"url": "https://clinicaltrials.gov/study/NCT07891286",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "3 Years",
+"maxAge": "40 Years",
+"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124275",
+"rule": "specific-mention",
+"evidence": [
+"condition:astrocytoma",
+"mesh:Astrocytoma",
+"mesh:Astrocytoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43241297",
 "kind": "paper",
@@ -236,36 +266,6 @@
 "condition:childhood anaplastic astrocytoma",
 "condition:astrocytoma",
 "condition:childhood anaplastic astrocytoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07891286",
-"kind": "trial",
-"title": "Mirdametinib to Reduce the Size of Large/Giant Congenital Melanocytic Nevi in Children, Adolescents and Young Adults",
-"url": "https://clinicaltrials.gov/study/NCT07891286",
-"date": "2026-12-03",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "3 Years",
-"maxAge": "40 Years",
-"meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124275",
-"rule": "specific-mention",
-"evidence": [
-"condition:astrocytoma",
-"mesh:Astrocytoma",
-"mesh:Astrocytoma"
 ],
 "age": "registry age group:CHILD"
 }

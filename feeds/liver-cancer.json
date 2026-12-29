@@ -1,27 +1,509 @@
 {
 "name": "Liver Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT08007649",
+"id": "pmid:43249326",
+"kind": "paper",
+"title": "Advancing the clinical utility of prognostic artificial intelligence in hepatocellular carcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249326/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "ILIVER · 2027 Mar",
+"c": {
+"au": [
+"Wang GW",
+"Gu JY",
+"Kow AWC",
+"Yang T"
+],
+"more": false,
+"j": "ILIVER",
+"y": "2027 Mar",
+"v": "6",
+"i": "1",
+"p": "100289",
+"doi": "10.1016/j.iliver.2026.100289",
+"pmid": "43249326"
+},
+"x": {
+"pt": [
+"Editorial"
+],
+"pmc": "PMC13915278",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43248943",
+"kind": "paper",
+"title": "E2F1-driven RBBP7 promotes hepatocellular carcinoma progression via Wnt/β-catenin and MAPK signaling.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248943/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Biochemistry and biophysics reports · 2027 Mar",
+"c": {
+"au": [
+"You K",
+"Du X",
+"Wang S",
+"Zhou Y",
+"Sun M",
+"Li W"
+],
+"more": true,
+"j": "Biochem Biophys Rep",
+"y": "2027 Mar",
+"v": "49",
+"i": "",
+"p": "102941",
+"doi": "10.1016/j.bbrep.2026.102941",
+"pmid": "43248943"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13914712",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43248858",
+"kind": "paper",
+"title": "Allogeneic CRISPR-engineered CAR-T cells drive potent antitumor activity in solid tumors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43248858/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Molecular therapy. Oncology · 2027 Mar 18",
+"c": {
+"au": [
+"Huo M",
+"Li D",
+"Li N",
+"Quan A",
+"Liang T",
+"Henderson D"
+],
+"more": true,
+"j": "Mol Ther Oncol",
+"y": "2027 Mar 18",
+"v": "35",
+"i": "1",
+"p": "201389",
+"doi": "10.1016/j.omton.2026.201389",
+"pmid": "43248858"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13914692",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"keyword:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43245565",
+"kind": "paper",
+"title": "[Expression of Concern] MicroRNA-200a and microRNA-141 have a synergetic effect on the suppression of epithelial-mesenchymal transition in liver cancer by targeting STAT4.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245565/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Oncology letters · 2027 Feb",
+"c": {
+"au": [
+"Chen S",
+"Zhang J",
+"Chen Q",
+"Cheng J",
+"Chen X",
+"Mao Y"
+],
+"more": true,
+"j": "Oncol Lett",
+"y": "2027 Feb",
+"v": "33",
+"i": "2",
+"p": "67",
+"doi": "10.3892/ol.2026.16002",
+"pmid": "43245565"
+},
+"x": {
+"pt": [
+"Expression of Concern"
+],
+"pmc": "PMC13899910",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"nk": "concern-notice",
+"about": "33552256"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08013980",
 "kind": "trial",
-"title": "Artificial Intelligence Assistance for Physician Treatment Decision-Making in Hepatocellular Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT08007649",
-"date": "2026-12-22",
+"title": "Study to Evaluate the Safety of KITE-512 Cell Therapy in People With Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08013980",
+"date": "2026-12-28",
 "label": "New trial",
 "st": "NOT_YET_RECRUITING",
-"loc": [
-"China|Guangdong"
-],
+"loc": [],
 "ageGroups": [
-"CHILD",
 "ADULT",
 "OLDER_ADULT"
 ],
-"minAge": "",
+"minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT08007649 · Not yet recruiting · Age range: check registry",
+"meta": "NCT08013980 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08010418",
+"kind": "trial",
+"title": "Exploring the Clinical Value of PD-L1-Targeted PET Imaging in Malignant Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08010418",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"China|Hubei"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT08010418 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"mesh:Liver Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07823348",
+"kind": "trial",
+"title": "JS207 Plus JS007 Versus Toripalimab Plus Bevacizumab as First-Line Treatment for Advanced Liver Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07823348",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Heilongjiang",
+"China|Shanghai Municipality"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT07823348 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07749586",
+"kind": "trial",
+"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07749586",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|New York",
+"United States|North Carolina",
+"United States|Texas",
+"United States|Virginia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07669727",
+"kind": "trial",
+"title": "A Post Approval Study to Evaluate Safety and Effectiveness of Multicompartmental Dosimetry Planning.",
+"url": "https://clinicaltrials.gov/study/NCT07669727",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07669727 · Not yet recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:HCC",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07419841",
+"kind": "trial",
+"title": "A Phase 1 Study of the Safety and Tolerability of CTX-10726",
+"url": "https://clinicaltrials.gov/study/NCT07419841",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Florida",
+"United States|Minnesota",
+"United States|Nebraska",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07419841 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:HCC",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06990620",
+"kind": "trial",
+"title": "TACE Plus Ivonescimab for Unresectable Non-Metastatic HCC",
+"url": "https://clinicaltrials.gov/study/NCT06990620",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Jingan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT06990620 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:HCC"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06984718",
+"kind": "trial",
+"title": "A Phase II Study of AK104 Combination With Lenvatinib Versus Lenvatinib for Second-line HCC",
+"url": "https://clinicaltrials.gov/study/NCT06984718",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Shanghai Municipality"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06984718 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06717919",
+"kind": "trial",
+"title": "HOPE Against Cancer Recurrence in HCC",
+"url": "https://clinicaltrials.gov/study/NCT06717919",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Austria|",
+"Belgium|",
+"Croatia|",
+"Czechia|",
+"Denmark|",
+"Italy|",
+"Poland|",
+"Sweden|",
+"Switzerland|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06717919 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06478719",
+"kind": "trial",
+"title": "To Evaluate Safety and Efficacy of FB-1603 in Hepatocellular Carcinoma Patient Receiving Transarterial Chemoembolization",
+"url": "https://clinicaltrials.gov/study/NCT06478719",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Taiwan|Taiwan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "85 Years",
+"meta": "NCT06478719 · Study recruiting · Age range: 18 Years to 85 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C190593",
@@ -31,6 +513,401 @@
 "title:hepatocellular carcinoma",
 "condition:hepatocellular carcinoma",
 "condition:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06371157",
+"kind": "trial",
+"title": "A Study of AK104+Lenvatinib in Combination With Transarterial Chemoembolization (TACE) Versus TACE in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT06371157",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Henan",
+"China|Hunan",
+"China|Jiangsu",
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT06371157 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06066138",
+"kind": "trial",
+"title": "A Study of Therapeutic Drug Monitoring-Based Atezolizumab Dosing",
+"url": "https://clinicaltrials.gov/study/NCT06066138",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT06066138 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05698459",
+"kind": "trial",
+"title": "OH2 Oncolytic Viral Therapy Via Transcatheter Intraarterial Infusion in Patients With Advanced Liver Cancer",
+"url": "https://clinicaltrials.gov/study/NCT05698459",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Hubei"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05698459 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:liver cancer",
+"condition:liver cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05489289",
+"kind": "trial",
+"title": "A Phase III Study of AK104 as Adjuvant Therapy in HCC With High Risk of Recurrence After Curative Resection",
+"url": "https://clinicaltrials.gov/study/NCT05489289",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"China|Shanghai Municipality"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT05489289 · Active, not recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:HCC",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05440708",
+"kind": "trial",
+"title": "A Study of TTI-101 as Monotherapy and in Combination in Participants With Locally Advanced or Metastatic, and Unresectable Hepatocellular Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT05440708",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Maryland",
+"United States|Michigan",
+"United States|Missouri",
+"United States|Oklahoma",
+"United States|Texas",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05440708 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"title:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma",
+"condition:hepatocellular carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05269381",
+"kind": "trial",
+"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05269381",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05150691",
+"kind": "trial",
+"title": "A Phase 1/2a Study of DB-1303/BNT323 in Advanced/Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05150691",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Changchun",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Gansu",
+"China|Guangdong",
+"China|Guangxi",
+"China|Hebei",
+"China|Hehan",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Liaoning",
+"China|Shaanxi",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Tianjin Municipality",
+"China|Yunnan",
+"China|Zhejiang",
+"South Korea|Bundang-gu",
+"South Korea|Gangnam-gu",
+"South Korea|Ilsandong-gu",
+"South Korea|Seodaemun-gu",
+"South Korea|Songpa-gu",
+"Taiwan|Beitou District",
+"Taiwan|Changhua County",
+"Taiwan|Xinyi District",
+"Taiwan|Zhonghe District",
+"Taiwan|Zhongshan District",
+"Taiwan|Zhongzheng District",
+"Taiwan|Zuoying District"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05150691 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Liver Neoplasms",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04785287",
+"kind": "trial",
+"title": "Anti-CTLA4-NF mAb (BMS986218), Nivolumab, and Stereotactic Body Radiation Therapy for the Treatment of Metastatic Solid Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT04785287",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04785287 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"condition:liver cancer",
+"mesh:Liver Neoplasms",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03432806",
+"kind": "trial",
+"title": "A Study of Imaging, Blood, and Tissue Samples to Guide Treatment of Colon Cancer and Related Liver Tumors",
+"url": "https://clinicaltrials.gov/study/NCT03432806",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|New Jersey",
+"United States|New York"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03432806 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02119065",
+"kind": "trial",
+"title": "Pilot Study to Assess Lung Shunting of Yttrium-90 Microspheres Using PET/CT",
+"url": "https://clinicaltrials.gov/study/NCT02119065",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02119065 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"condition:liver cancer",
+"condition:liver cancer",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT00034216",
+"kind": "trial",
+"title": "Collection of Blood From Patients With Cancer",
+"url": "https://clinicaltrials.gov/study/NCT00034216",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT00034216 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C190593",
+"rule": "specific-mention",
+"evidence": [
+"condition:liver cancer",
+"mesh:Liver Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -92,37 +969,6 @@
 "title:hepatocellular carcinoma",
 "title:hepatocellular carcinoma",
 "condition:HCC"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07265271",
-"kind": "trial",
-"title": "Project for Multi-Omics-Based Early Detection of Hepatocellular Carcinoma (PROMETHEA Study)",
-"url": "https://clinicaltrials.gov/study/NCT07265271",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07265271 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -209,428 +1055,6 @@
 }
 },
 {
-"id": "nct:NCT05057013",
-"kind": "trial",
-"title": "A Phase I/IIa Trial of HMBD-001 in Advanced HER3 Positive Solid Tumours",
-"url": "https://clinicaltrials.gov/study/NCT05057013",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT05057013 · Completed · Age range: 16 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:HCC",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04233840",
-"kind": "trial",
-"title": "P1101 and Anti-PD1(Nivolumab) for After Curative Surgery of Hepatitis B-related Hepatocellular Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT04233840",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "",
-"meta": "NCT04233840 · Active, not recruiting · Age range: 20 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07793253",
-"kind": "trial",
-"title": "Phase 2 Study of Daraxonrasib in Recurrent KRAS-Mutant Biliary Tract Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07793253",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07793253 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"condition:intrahepatic cholangiocarcinoma",
-"mesh:Liver Neoplasms",
-"mesh:Cholangiocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07324473",
-"kind": "trial",
-"title": "Ivarmacitinib Combined With Camrelizumab and Apatinib for Unresectable Advanced Hepatocellular Carcinoma With Acquired Resistance to Immune Checkpoint Therapy: A Single-Arm Exploratory Clinical Study",
-"url": "https://clinicaltrials.gov/study/NCT07324473",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Chongqing Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07324473 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinomas",
-"condition:hepatocellular carcinomas"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06600321",
-"kind": "trial",
-"title": "A Study to Evaluate ALN-BCAT in Patients With Hepatocellular Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT06600321",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|New York",
-"United States|Ohio",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Virginia",
-"Italy|",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06600321 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06084884",
-"kind": "trial",
-"title": "Phase I/II Study of AZD5851 or AZD7003 in GPC3+ Unresectable/ Metastatic Hepatocellular Carcinoma.",
-"url": "https://clinicaltrials.gov/study/NCT06084884",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "130 Years",
-"meta": "NCT06084884 · Study recruiting · Age range: 18 Years to 130 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05914116",
-"kind": "trial",
-"title": "A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05914116",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Kentucky",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Nevada",
-"United States|New York",
-"United States|Ohio",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Queensland",
-"Australia|Western Australia",
-"China|Anhui",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Guangxi",
-"China|Hebei",
-"China|Heilongjiang",
-"China|Henan",
-"China|Hubei",
-"China|Hunan",
-"China|Jiangsu",
-"China|Jiangxi",
-"China|Jilin",
-"China|Liaoning",
-"China|Nanjing",
-"China|Shandong",
-"China|Shanghai Municipality",
-"China|Shanxi",
-"China|Sichuan",
-"China|Tianjin Municipality",
-"China|Zhejiang",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05914116 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05781568",
-"kind": "trial",
-"title": "Use of Blood Biomarkers for the Early Diagnosis of Hepatocellular Carcinoma (HCC)",
-"url": "https://clinicaltrials.gov/study/NCT05781568",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|Bari"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05781568 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"title:HCC"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05176483",
-"kind": "trial",
-"title": "Study of Zanzalintinib in Combination With Immuno-Oncology or Other Agents in Participants With Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05176483",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia",
-"United States|Wisconsin",
-"Australia|",
-"Austria|",
-"Belgium|",
-"France|",
-"Germany|",
-"Israel|",
-"Italy|",
-"New Zealand|",
-"Poland|",
-"Spain|",
-"Switzerland|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05176483 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:HCC",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00451022",
-"kind": "trial",
-"title": "Follow-Up Study of Subjects Previously Enrolled in Poxviral Vector Gene Transfer Studies",
-"url": "https://clinicaltrials.gov/study/NCT00451022",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00451022 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"condition:liver cancer",
-"mesh:Liver Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00034216",
-"kind": "trial",
-"title": "Collection of Blood From Patients With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00034216",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT00034216 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"condition:liver cancer",
-"mesh:Liver Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43209148",
 "kind": "paper",
 "title": "Association analysis of HELQ expression with immune infiltration and clinicopathological features in liver cancer.",
@@ -675,202 +1099,6 @@
 "keyword:liver cancer",
 "mesh:Liver Neoplasms",
 "mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08002930",
-"kind": "trial",
-"title": "The Prognostic Effect of Anatomic Resection vs Non-anatomic Resection for Hepatoma",
-"url": "https://clinicaltrials.gov/study/NCT08002930",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "30 Years",
-"maxAge": "80 Years",
-"meta": "NCT08002930 · Study recruiting · Age range: 30 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07377487",
-"kind": "trial",
-"title": "TheraSphere Japan Pre-Market Study",
-"url": "https://clinicaltrials.gov/study/NCT07377487",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Japan|Hyōgo",
-"Japan|Ishikawa-ken",
-"Japan|Nara",
-"Japan|Osaka",
-"Japan|Tokyo"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07377487 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Liver Neoplasms",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06921785",
-"kind": "trial",
-"title": "Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT06921785",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|California",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Louisiana",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|New Jersey",
-"United States|New York",
-"United States|Pennsylvania",
-"United States|Texas",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|",
-"Brazil|",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"China|",
-"France|",
-"Germany|",
-"Hong Kong|",
-"India|",
-"Italy|",
-"Japan|",
-"Netherlands|",
-"Poland|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"Thailand|",
-"Turkey (Türkiye)|",
-"United Kingdom|",
-"Vietnam|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06921785 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06557213",
-"kind": "trial",
-"title": "a Cohort Study (Gut Microbiota and HCC)",
-"url": "https://clinicaltrials.gov/study/NCT06557213",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT06557213 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:HCC",
-"condition:liver cancer",
-"mesh:Liver Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05304481",
-"kind": "trial",
-"title": "Efficacy and Safety of Activated T Lymphocytes (ATL) in Hepatocellular Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT05304481",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Taiwan|Taiwan",
-"Taiwan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "",
-"meta": "NCT05304481 · Study recruiting · Age range: 20 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C190593",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

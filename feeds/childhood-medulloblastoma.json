@@ -1,8 +1,147 @@
 {
 "name": "Childhood Medulloblastoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43245253",
+"kind": "paper",
+"title": "Beyond Survival in Childhood Medulloblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245253/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "JAMA network open · 2026 Dec 1",
+"c": {
+"au": [
+"Manzar GS"
+],
+"more": false,
+"j": "JAMA Netw Open",
+"y": "2026 Dec 1",
+"v": "9",
+"i": "12",
+"p": "e2650720",
+"doi": "10.1001/jamanetworkopen.2026.50720",
+"pmid": "43245253"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1001/jamanetworkopen.2026.50720"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:childhood medulloblastoma"
+],
+"age": "title:childhood"
+}
+},
+{
+"id": "nct:NCT08013902",
+"kind": "trial",
+"title": "Medulloblastoma Biomarker Study: Blood Proteins and Metabolites in Children With Medulloblastoma and Healthy Children",
+"url": "https://clinicaltrials.gov/study/NCT08013902",
+"date": "2026-12-28",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"CHILD"
+],
+"minAge": "2 Years",
+"maxAge": "17 Years",
+"meta": "NCT08013902 · Study recruiting · Age range: 2 Years to 17 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"title:medulloblastoma",
+"title:medulloblastoma",
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03698994",
+"kind": "trial",
+"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03698994",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Nebraska",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "12 Months",
+"maxAge": "21 Years",
+"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3997",
+"rule": "specific-mention",
+"evidence": [
+"condition:medulloblastoma",
+"mesh:Medulloblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43242314",
 "kind": "paper",
@@ -122,6 +261,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13899454",
 "ev": {
 "g": "Observational study",
 "l": [
@@ -573,74 +713,6 @@
 "ncit": "C3997",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Medulloblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03698994",
-"kind": "trial",
-"title": "Ulixertinib in Treating Patients With Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With MAPK Pathway Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT03698994",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "21 Years",
-"meta": "NCT03698994 · Active, not recruiting · Age range: 12 Months to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
-"condition:medulloblastoma",
 "mesh:Medulloblastoma"
 ],
 "age": "registry age group:CHILD"
@@ -1855,35 +1927,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:medulloblastoma",
-"condition:medulloblastoma",
-"mesh:Medulloblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05298995",
-"kind": "trial",
-"title": "GD2-CAR T Cells for Pediatric Brain Tumours",
-"url": "https://clinicaltrials.gov/study/NCT05298995",
-"date": "2026-09-30",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|Italy"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "6 Months",
-"maxAge": "30 Years",
-"meta": "NCT05298995 · Study recruiting · Age range: 6 Months to 30 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3997",
-"rule": "specific-mention",
-"evidence": [
 "condition:medulloblastoma",
 "mesh:Medulloblastoma"
 ],

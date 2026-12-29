@@ -1,8 +1,293 @@
 {
 "name": "Childhood Thyroid Carcinoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43245910",
+"kind": "paper",
+"title": "Outcomes of Lobectomy Versus Total Thyroidectomy in Pediatric Low-Risk Papillary Thyroid Cancer: A Systematic Review and Meta-Analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43245910/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Laryngoscope investigative otolaryngology · 2026 Dec",
+"c": {
+"au": [
+"Finnegan E",
+"Shakerdi AL",
+"Suleiman M",
+"Lazzeroni M",
+"Azevedo M"
+],
+"more": false,
+"j": "Laryngoscope Investig Otolaryngol",
+"y": "2026 Dec",
+"v": "11",
+"i": "6",
+"p": "e70641",
+"doi": "10.1002/lio2.70641",
+"pmid": "43245910"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13901837",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer",
+"keyword:thyroid cancer"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "nct:NCT04031339",
+"kind": "trial",
+"title": "Study of Clinical Outcomes of Thyroid Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04031339",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Italy|Biella",
+"Italy|Brescia",
+"Italy|Cagliari",
+"Italy|Catanzaro",
+"Italy|Ferrara",
+"Italy|Messina",
+"Italy|Milano",
+"Italy|Milan",
+"Italy|Padova",
+"Italy|Pavia",
+"Italy|Pisa",
+"Italy|RM",
+"Italy|Roma",
+"Italy|Salerno",
+"Italy|Udine",
+"Italy|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT04031339 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT03093116",
+"kind": "trial",
+"title": "A Study of Repotrectinib (TPX-0005) in Patients With Advanced Solid Tumors Harboring ALK, ROS1, or NTRK1-3 Rearrangements",
+"url": "https://clinicaltrials.gov/study/NCT03093116",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"United States|Wisconsin",
+"Australia|New South Wales",
+"Australia|South Australia",
+"Australia|Victoria",
+"Australia|",
+"Belgium|",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Heilongjiang",
+"China|HONG KONG",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jilin",
+"China|Liaoning",
+"China|Shan3xi",
+"China|Shanxi",
+"China|Sichuan",
+"China|Zhejiang",
+"China|",
+"Denmark|",
+"France|Bouches-du-Rhône",
+"France|",
+"Germany|",
+"Hong Kong|",
+"Hungary|",
+"Italy|MI",
+"Italy|",
+"Japan|Ehime",
+"Japan|Hokkaido",
+"Japan|Kanagawa",
+"Japan|Osaka",
+"Japan|Tokyo",
+"Japan|Tottori",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"Singapore|",
+"South Korea|Gangnam-gu",
+"South Korea|Jeollanam-do",
+"South Korea|Seodaemun-gu",
+"South Korea|Seoul-teukbyeolsi [Seoul]",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT03093116 · Active, not recruiting · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01660984",
+"kind": "trial",
+"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
+"url": "https://clinicaltrials.gov/study/NCT01660984",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "4 Months",
+"maxAge": "",
+"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"condition:thyroid cancer",
+"mesh:Thyroid Neoplasms"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT01247597",
+"kind": "trial",
+"title": "DICER1-related Pleuropulmonary Blastoma Cancer Predisposition Syndrome: A Natural History Study",
+"url": "https://clinicaltrials.gov/study/NCT01247597",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Month",
+"maxAge": "99 Years",
+"meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Thyroid Neoplasms"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "nct:NCT00001160",
+"kind": "trial",
+"title": "Studies on Tumors of the Thyroid",
+"url": "https://clinicaltrials.gov/study/NCT00001160",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "6 Months",
+"maxAge": "98 Years",
+"meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer",
+"condition:thyroid cancer",
+"condition:thyroid cancer",
+"condition:thyroid cancer"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43234124",
 "kind": "paper",
@@ -124,37 +409,6 @@
 }
 },
 {
-"id": "nct:NCT01660984",
-"kind": "trial",
-"title": "Natural History Study of Children and Adults With Medullary Thyroid Cancer",
-"url": "https://clinicaltrials.gov/study/NCT01660984",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Months",
-"maxAge": "",
-"meta": "NCT01660984 · Active, not recruiting · Age range: 4 Months or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C118827",
-"rule": "specific-mention",
-"evidence": [
-"title:thyroid cancer",
-"condition:thyroid cancer",
-"mesh:Thyroid Neoplasms"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "pmid:43194433",
 "kind": "paper",
 "title": "Recognizing Cancer Predisposition Syndromes in Children With Thyroid Carcinoma.",
@@ -244,38 +498,6 @@
 "keyword:thyroid cancer"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT00001160",
-"kind": "trial",
-"title": "Studies on Tumors of the Thyroid",
-"url": "https://clinicaltrials.gov/study/NCT00001160",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Months",
-"maxAge": "98 Years",
-"meta": "NCT00001160 · Study recruiting · Age range: 6 Months to 98 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C118827",
-"rule": "specific-mention",
-"evidence": [
-"condition:thyroid cancer",
-"condition:thyroid cancer",
-"condition:thyroid cancer",
-"condition:thyroid cancer"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -398,35 +620,6 @@
 "keyword:thyroid cancer"
 ],
 "age": "title:pediatric"
-}
-},
-{
-"id": "nct:NCT01247597",
-"kind": "trial",
-"title": "DICER1-related Pleuropulmonary Blastoma Cancer Predisposition Syndrome: A Natural History Study",
-"url": "https://clinicaltrials.gov/study/NCT01247597",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Month",
-"maxAge": "99 Years",
-"meta": "NCT01247597 · Study recruiting · Age range: 1 Month to 99 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C118827",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Thyroid Neoplasms"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
@@ -1280,75 +1473,6 @@
 "evidence": [
 "title:thyroid cancer",
 "condition:thyroid cancer",
-"mesh:Thyroid Neoplasms"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT03093116",
-"kind": "trial",
-"title": "A Study of Repotrectinib (TPX-0005) in Patients With Advanced Solid Tumors Harboring ALK, ROS1, or NTRK1-3 Rearrangements",
-"url": "https://clinicaltrials.gov/study/NCT03093116",
-"date": "2026-05-27",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Massachusetts",
-"United States|Missouri",
-"United States|Ohio",
-"United States|Tennessee",
-"United States|Texas",
-"Australia|New South Wales",
-"Australia|Victoria",
-"China|Beijing Municipality",
-"China|Chongqing Municipality",
-"China|Fujian",
-"China|Guangdong",
-"China|Heilongjiang",
-"China|Hunan",
-"China|Jiangsu",
-"China|Jilin",
-"China|Liaoning",
-"China|Shan3xi",
-"China|Shanxi",
-"China|Sichuan",
-"China|Zhejiang",
-"China|",
-"France|",
-"Italy|MI",
-"Italy|",
-"Japan|Ehime",
-"Japan|Hokkaido",
-"Japan|Kanagawa",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|Tottori",
-"Japan|",
-"Poland|",
-"Singapore|",
-"South Korea|Jeollanam-do",
-"South Korea|Seoul-teukbyeolsi [Seoul]",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT03093116 · Study recruiting · Age range: 12 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C118827",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Thyroid Neoplasms"
 ],
 "age": "registry age group:CHILD"

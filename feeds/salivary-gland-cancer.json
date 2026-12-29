@@ -1,8 +1,69 @@
 {
 "name": "Salivary Gland Cancer",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07667400",
+"kind": "trial",
+"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07667400",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"condition:salivary gland cancer",
+"mesh:Salivary Gland Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06145308",
+"kind": "trial",
+"title": "Precision Treatment of Recurrent/Metastatic Salivary Gland Carcinoma Guided by Molecular Typing",
+"url": "https://clinicaltrials.gov/study/NCT06145308",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality",
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT06145308 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9272",
+"rule": "specific-mention",
+"evidence": [
+"title:salivary gland carcinoma",
+"condition:salivary gland carcinoma",
+"mesh:Salivary Gland Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07682675",
 "kind": "trial",
@@ -55,36 +116,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:salivary gland carcinoma",
-"mesh:Salivary Gland Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07667400",
-"kind": "trial",
-"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07667400",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9272",
-"rule": "specific-mention",
-"evidence": [
-"title:salivary gland carcinoma",
-"condition:salivary gland cancer",
 "mesh:Salivary Gland Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -974,37 +1005,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:carcinoma of the salivary gland"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06145308",
-"kind": "trial",
-"title": "Precision Treatment of Recurrent/Metastatic Salivary Gland Carcinoma Guided by Molecular Typing",
-"url": "https://clinicaltrials.gov/study/NCT06145308",
-"date": "2026-04-02",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality",
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT06145308 · Study recruiting · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9272",
-"rule": "specific-mention",
-"evidence": [
-"title:salivary gland carcinoma",
-"condition:salivary gland carcinoma",
-"mesh:Salivary Gland Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

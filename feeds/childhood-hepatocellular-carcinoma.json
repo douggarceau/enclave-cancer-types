@@ -1,8 +1,131 @@
 {
 "name": "Childhood Hepatocellular Carcinoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249813",
+"kind": "paper",
+"title": "Development and validation of a machine learning-based nomogram for early postoperative prediction of posthepatectomy liver failure in patients with hepatocellular carcinoma or hepatic alveolar echinococcosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249813/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in surgery · 2026",
+"c": {
+"au": [
+"Wu J",
+"Azhati Y",
+"Zhang YF",
+"Tuersunmaimaiti A",
+"Mamuti A",
+"Maimaiti M"
+],
+"more": true,
+"j": "Front Surg",
+"y": "2026",
+"v": "13",
+"i": "",
+"p": "1973911",
+"doi": "10.3389/fsurg.2026.1973911",
+"pmid": "43249813"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915789",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+],
+"age": "abstract:child"
+}
+},
+{
+"id": "pmid:43249050",
+"kind": "paper",
+"title": "Reduced-dose cabozantinib with protocol-driven escalation in advanced hepatocellular carcinoma: the CaboRISE phase II trial of the German liver group.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249050/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "ESMO gastrointestinal oncology · 2027 Mar",
+"c": {
+"au": [
+"Koch C",
+"Waldschmidt D",
+"Ehmer U",
+"Goetze T",
+"Ertl S",
+"Schmidt H"
+],
+"more": true,
+"j": "ESMO Gastrointest Oncol",
+"y": "2027 Mar",
+"v": "15",
+"i": "",
+"p": "100436",
+"doi": "10.1016/j.esmogo.2026.100436",
+"pmid": "43249050"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13914769",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"keyword:hepatocellular carcinoma"
+],
+"age": "abstract:child"
+}
+},
+{
+"id": "nct:NCT05269381",
+"kind": "trial",
+"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT05269381",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43240470",
 "kind": "paper",
@@ -1313,35 +1436,6 @@
 }
 },
 {
-"id": "nct:NCT05269381",
-"kind": "trial",
-"title": "Personalized Neoantigen Peptide-Based Vaccine in Combination With Pembrolizumab for Treatment of Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT05269381",
-"date": "2026-08-20",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "16 Years",
-"maxAge": "",
-"meta": "NCT05269381 · Study recruiting · Age range: 16 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
 "id": "nct:NCT03959800",
 "kind": "trial",
 "title": "Molecular Basis of Pediatric Liver Cancer",
@@ -1390,41 +1484,6 @@
 "minAge": "1 Year",
 "maxAge": "21 Years",
 "meta": "NCT04634357 · Study recruiting · Age range: 1 Year to 21 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7955",
-"rule": "specific-mention",
-"evidence": [
-"title:hepatocellular carcinoma",
-"condition:hepatocellular carcinoma",
-"mesh:Carcinoma, Hepatocellular"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06636435",
-"kind": "trial",
-"title": "A Phase I, First in Human Study of CBA-1205, Anti-DLK1 Monoclonal Antibody in Patients With Advanced Solid Tumors, Hepatocellular Carcinoma (HCC), Melanoma, and Pediatric Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06636435",
-"date": "2026-06-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Japan|Chiba",
-"Japan|Kanagawa",
-"Japan|Niigata",
-"Japan|Tokyo",
-"Japan|Yamanashi"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Years",
-"maxAge": "",
-"meta": "NCT06636435 · Study recruiting · Age range: 2 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C7955",

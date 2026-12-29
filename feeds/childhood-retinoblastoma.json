@@ -1,8 +1,85 @@
 {
 "name": "Childhood Retinoblastoma",
-"updated": "2026-12-28T10:22Z",
+"updated": "2026-12-29T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43249487",
+"kind": "paper",
+"title": "Access to retinoblastoma care in Brazil: insights from a prospective multicenter Brazilian cohort.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43249487/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Frontiers in oncology · 2026",
+"c": {
+"au": [
+"Rabelo BS",
+"de Alvarenga KAF",
+"Ribeiro AG",
+"de Aguirre Neto JC",
+"Macedo CRPD",
+"de Morais AL"
+],
+"more": true,
+"j": "Front Oncol",
+"y": "2026",
+"v": "16",
+"i": "",
+"p": "2009704",
+"doi": "10.3389/fonc.2026.2009704",
+"pmid": "43249487"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13915498",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"title:retinoblastoma",
+"keyword:retinoblastoma"
+],
+"age": "abstract:children"
+}
+},
+{
+"id": "nct:NCT01109394",
+"kind": "trial",
+"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
+"url": "https://clinicaltrials.gov/study/NCT01109394",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "2 Weeks",
+"maxAge": "",
+"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7541",
+"rule": "specific-mention",
+"evidence": [
+"condition:retinoblastoma",
+"mesh:Retinoblastoma"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43223664",
 "kind": "paper",
@@ -231,36 +308,6 @@
 "keyword:retinoblastoma"
 ],
 "age": "abstract:pediatric"
-}
-},
-{
-"id": "nct:NCT01109394",
-"kind": "trial",
-"title": "Comprehensive Omics Analysis of Pediatric and Adult Solid Tumors and Establishment of a Repository for Related Biological Studies",
-"url": "https://clinicaltrials.gov/study/NCT01109394",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "2 Weeks",
-"maxAge": "",
-"meta": "NCT01109394 · Study recruiting · Age range: 2 Weeks or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7541",
-"rule": "specific-mention",
-"evidence": [
-"condition:retinoblastoma",
-"mesh:Retinoblastoma"
-],
-"age": "registry age group:CHILD"
 }
 },
 {
