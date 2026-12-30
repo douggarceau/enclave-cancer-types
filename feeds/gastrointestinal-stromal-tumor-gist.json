@@ -1,8 +1,95 @@
 {
 "name": "Gastrointestinal Stromal Tumor (GIST)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT04908176",
+"kind": "trial",
+"title": "A Drug-drug Interaction Study of Avapritinib and Midazolam",
+"url": "https://clinicaltrials.gov/study/NCT04908176",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Florida",
+"United States|Michigan",
+"United States|Pennsylvania"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04908176 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"condition:gastrointestinal stromal tumors",
+"condition:gist",
+"mesh:Gastrointestinal Stromal Tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04714086",
+"kind": "trial",
+"title": "Expanded Access Program for Avapritinib",
+"url": "https://clinicaltrials.gov/study/NCT04714086",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "NO_LONGER_AVAILABLE",
+"loc": [],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04714086 · No Longer Available · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Gastrointestinal Stromal Tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03862885",
+"kind": "trial",
+"title": "Early Access Program (EAP) for Avapritinib in Patients With Locally Advanced Unresectable or Metastatic GIST",
+"url": "https://clinicaltrials.gov/study/NCT03862885",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "APPROVED_FOR_MARKETING",
+"loc": [],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "16 Years",
+"maxAge": "",
+"meta": "NCT03862885 · Approved For Marketing · Age range: 16 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3868",
+"rule": "specific-mention",
+"evidence": [
+"title:gist",
+"title:GIST",
+"condition:gist"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249733",
 "kind": "paper",
@@ -916,37 +1003,6 @@
 "title:GIST",
 "condition:gist",
 "condition:gastrointestinal stromal tumor"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01991379",
-"kind": "trial",
-"title": "MEK162 in Combination With Imatinib Mesylate in Patients With Untreated Advanced Gastrointestinal Stromal Tumor (GIST)",
-"url": "https://clinicaltrials.gov/study/NCT01991379",
-"date": "2026-12-10",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01991379 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3868",
-"rule": "specific-mention",
-"evidence": [
-"title:gastrointestinal stromal tumor (gist)",
-"title:GIST",
-"condition:gastrointestinal stromal tumor (gist)",
-"condition:GIST"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

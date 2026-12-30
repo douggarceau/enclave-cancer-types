@@ -1,8 +1,55 @@
 {
 "name": "Childhood Osteosarcoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43252699",
+"kind": "paper",
+"title": "Timosaponin A-III Induces Apoptosis in Osteosarcoma in Association With Upregulation of NCF4 and Suppression of the TLR-PI3K-NF-κB Signaling Axis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252699/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Frontiers in bioscience (Landmark edition) · 2026 Dec 11",
+"c": {
+"au": [
+"Chen Q",
+"Yang Z",
+"Liu N",
+"Lin S",
+"Zhao W"
+],
+"more": false,
+"j": "Front Biosci (Landmark Ed)",
+"y": "2026 Dec 11",
+"v": "31",
+"i": "12",
+"p": "56297",
+"doi": "10.31083/FBL56297",
+"pmid": "43252699"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.31083/fbl56297"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "abstract:adolescents"
+}
+},
 {
 "id": "pmid:43246299",
 "kind": "paper",
@@ -718,6 +765,52 @@
 "mesh:Osteosarcoma"
 ],
 "age": "keyword:pediatric"
+}
+},
+{
+"id": "pmid:43149485",
+"kind": "paper",
+"title": "Surgical management of bone sarcomas of the head and neck: An institutional comparison of traditional and computer-assisted techniques.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149485/",
+"date": "2026-12-07",
+"pediatricQuery": true,
+"meta": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery · 2027 Jan",
+"c": {
+"au": [
+"Marzi Manfroni A",
+"Lucchi E",
+"Ricotta F",
+"Leucci AC",
+"Pirini MG",
+"Querzoli G"
+],
+"more": true,
+"j": "J Craniomaxillofac Surg",
+"y": "2027 Jan",
+"v": "55",
+"i": "1",
+"p": "109957",
+"doi": "10.1016/j.jcms.2026.109957",
+"pmid": "43149485"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C6585",
+"rule": "specific-mention",
+"evidence": [
+"keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "mesh:Adolescent"
 }
 },
 {

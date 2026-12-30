@@ -1,8 +1,339 @@
 {
 "name": "Skin Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254486",
+"kind": "paper",
+"title": "Changes in Sun-related Behaviour One Year After Melanoma Diagnosis: A Prospective Longitudinal Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254486/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Fragkou-Dragka M",
+"Sahin C",
+"Falk M",
+"Anderson CD",
+"Micu E"
+],
+"more": false,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "278-284",
+"doi": "10.21873/anticanres.18542",
+"pmid": "43254486"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"keyword:skin cancer",
+"mesh:Skin Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43254163",
+"kind": "paper",
+"title": "Epidermólisis ampollosa: manifestaciones clínicas y morbimortalidad en una serie de 7 casos.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254163/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Actas dermo-sifiliograficas · 2026 Dec 29",
+"c": {
+"au": [
+"Benítez García E",
+"Dorta Alom S",
+"Morales Moreno HJ",
+"Herrero Moyano M",
+"Hernández Hernández MN",
+"Suárez Hernández J"
+],
+"more": false,
+"j": "Actas Dermosifiliogr",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "104798",
+"doi": "10.1016/j.ad.2026.104798",
+"pmid": "43254163"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.1016/j.ad.2026.104798"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cutaneous squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43254069",
+"kind": "paper",
+"title": "Incremental value of gene expression in cSCC risk prediction: Comment on Ratner et al.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254069/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Journal of the American Academy of Dermatology · 2026 Dec 29",
+"c": {
+"au": [
+"Veenstra J",
+"Friedman BJ"
+],
+"more": false,
+"j": "J Am Acad Dermatol",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.jaad.2026.09.162",
+"pmid": "43254069"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cutaneous squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251914",
+"kind": "paper",
+"title": "Locally advanced cutaneous squamous cell carcinoma associated with dystrophic epidermolysis bullosa: A case report.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251914/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Biomedical reports · 2027 Feb",
+"c": {
+"au": [
+"Vasilev P",
+"Has C",
+"Yordanova I",
+"Dimitrov D",
+"Kamburova Z"
+],
+"more": false,
+"j": "Biomed Rep",
+"y": "2027 Feb",
+"v": "26",
+"i": "2",
+"p": "10",
+"doi": "10.3892/br.2026.2232",
+"pmid": "43251914"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13916164",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:cutaneous squamous cell carcinoma",
+"keyword:cutaneous squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07684066",
+"kind": "trial",
+"title": "D-TECT: Pretreatment D-dimers and Disease Control in Advanced cSCC Treated With Cemiplimab",
+"url": "https://clinicaltrials.gov/study/NCT07684066",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Austria|",
+"Germany|",
+"Switzerland|Canton of Zurich"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07684066 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"condition:cutaneous squamous cell carcinoma",
+"condition:cutaneous squamous cell carcinoma",
+"condition:cutaneous squamous cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05727904",
+"kind": "trial",
+"title": "Study to Investigate Lifileucel Regimen Plus Pembrolizumab Compared With Pembrolizumab Alone in Participants With Untreated Advanced Melanoma.",
+"url": "https://clinicaltrials.gov/study/NCT05727904",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Maryland",
+"United States|Minnesota",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Utah",
+"United States|Washington",
+"Australia|Queensland",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Australia|",
+"Belgium|",
+"Canada|Quebec",
+"Canada|",
+"Finland|Finland",
+"France|",
+"Germany|Germany",
+"Germany|",
+"Israel|",
+"Italy|Forlì-Cesena",
+"Italy|Friuli Venezia Giulia",
+"Italy|Napoli",
+"Italy|Tuscany",
+"Italy|",
+"Netherlands|",
+"Singapore|Singapore",
+"South Korea|Gyeonggi-do",
+"South Korea|South Korea",
+"South Korea|",
+"Spain|Cantabria",
+"Spain|Málaga",
+"Spain|Spain",
+"Spain|",
+"Sweden|Västra Götaland County",
+"Switzerland|",
+"United Kingdom|England",
+"United Kingdom|London",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT05727904 · Study recruiting · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Skin Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251259",
+"kind": "paper",
+"title": "Role of Radiation Therapy and Analysis of Treatment Trends in Elderly Patients With Facial Non-melanoma Skin Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251259/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "In vivo (Athens, Greece) · 2027 Jan-Feb",
+"c": {
+"au": [
+"Choi J",
+"Park SH"
+],
+"more": false,
+"j": "In Vivo",
+"y": "2027 Jan-Feb",
+"v": "41",
+"i": "1",
+"p": "371-378",
+"doi": "10.21873/invivo.14562",
+"pmid": "43251259"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.21873/invivo.14562"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2920",
+"rule": "specific-mention",
+"evidence": [
+"title:skin cancer",
+"keyword:skin cancer",
+"mesh:Skin Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43246168",
 "kind": "paper",
@@ -34,6 +365,7 @@
 "Review"
 ],
 "pmc": "PMC13911145",
+"emb": "2027-01-18",
 "ev": {
 "g": "Narrative review",
 "l": [
@@ -140,97 +472,6 @@
 }
 },
 {
-"id": "nct:NCT07988799",
-"kind": "trial",
-"title": "CaTeVac in Patients With Skin Melanoma and Soft Tissue Sarcomas",
-"url": "https://clinicaltrials.gov/study/NCT07988799",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Russia|Sankt-Peterburg"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07988799 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"condition:skin cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07749586",
-"kind": "trial",
-"title": "A Study to Evaluate ARV-6723 Alone and With Pembrolizumab in Participants With Advanced Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT07749586",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Connecticut",
-"United States|Massachusetts",
-"United States|New York",
-"United States|North Carolina",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07749586 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Carcinoma, Merkel Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07715734",
-"kind": "trial",
-"title": "Cemiplimab for Kidney Transplant Recipients With Advanced Cutaneous Squamous Cell Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07715734",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Missouri"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07715734 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"title:cutaneous squamous cell carcinoma",
-"condition:cutaneous squamous cell carcinoma",
-"condition:cutaneous squamous cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07661966",
 "kind": "trial",
 "title": "Bright Light Therapy in Patients With Melanoma, Cutaneous Squamous Cell Carcinoma (cSCC) or Non-small Cell Lung Cancer (NSCLC) Who Are Receiving First-Line Immune Checkpoint Blockade",
@@ -255,63 +496,6 @@
 "evidence": [
 "title:cutaneous squamous cell carcinoma",
 "condition:skin cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06532279",
-"kind": "trial",
-"title": "Testing the Addition of the Drug BMX-001, a Radioprotector, or a Placebo to the Usual Chemoradiation Therapy for Patients With Head and Neck Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06532279",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|Tennessee",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06532279 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"condition:cutaneous squamous cell carcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -401,64 +585,6 @@
 "title:merkel cell carcinoma",
 "condition:merkel cell carcinoma",
 "condition:cutaneous squamous cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00040352",
-"kind": "trial",
-"title": "Clinical, Laboratory, and Epidemiologic Characterization of Individuals and Families at High Risk of Melanoma",
-"url": "https://clinicaltrials.gov/study/NCT00040352",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "4 Weeks",
-"maxAge": "99 Years",
-"meta": "NCT00040352 · Study recruiting · Age range: 4 Weeks to 99 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Skin Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00001813",
-"kind": "trial",
-"title": "Examination of Clinical and Laboratory Abnormalities in Patients With Defective DNA Repair: Xeroderma Pigmentosum, Cockayne Syndrome, or Trichothiodystrophy",
-"url": "https://clinicaltrials.gov/study/NCT00001813",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "6 Weeks",
-"maxAge": "100 Years",
-"meta": "NCT00001813 · Completed · Age range: 6 Weeks to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2920",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Skin Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

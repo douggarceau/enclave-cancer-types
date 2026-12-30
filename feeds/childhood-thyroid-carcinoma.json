@@ -1,8 +1,82 @@
 {
 "name": "Childhood Thyroid Carcinoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254487",
+"kind": "paper",
+"title": "Novel DICER1 Mutation-associated Follicular Cell-derived Thyroid Carcinoma With Numerous Adenomatoid Nodules.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254487/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Zhu J",
+"Lai J"
+],
+"more": false,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "501-505",
+"doi": "10.21873/anticanres.18561",
+"pmid": "43254487"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.21873/anticanres.18561"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid carcinoma",
+"keyword:thyroid carcinoma",
+"keyword:thyroid carcinoma",
+"mesh:Thyroid Neoplasms"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "nct:NCT04204928",
+"kind": "trial",
+"title": "Pre-Approval Access Program (PAAP) for Pralsetinib (BLU-667) in Patients With Unresectable or Metastatic NSCLC or MTC",
+"url": "https://clinicaltrials.gov/study/NCT04204928",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "APPROVED_FOR_MARKETING",
+"loc": [],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "",
+"meta": "NCT04204928 · Approved For Marketing · Age range: 12 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C118827",
+"rule": "specific-mention",
+"evidence": [
+"condition:thyroid cancer"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43245910",
 "kind": "paper",
@@ -629,7 +703,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43160132/",
 "date": "2026-12-09",
 "pediatricQuery": true,
-"meta": "European journal of cancer (Oxford, England : 1990) · 2026 Dec 3",
+"meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan 17",
 "c": {
 "au": [
 "Piovesan T",
@@ -641,7 +715,7 @@
 ],
 "more": true,
 "j": "Eur J Cancer",
-"y": "2026 Dec 3",
+"y": "2027 Jan 17",
 "v": "251",
 "i": "",
 "p": "118221",
@@ -664,9 +738,10 @@
 "rule": "specific-mention",
 "evidence": [
 "title:thyroid cancer",
-"keyword:thyroid cancer"
+"keyword:thyroid cancer",
+"mesh:Thyroid Neoplasms"
 ],
-"age": "title:childhood"
+"age": "mesh:Adolescent"
 }
 },
 {

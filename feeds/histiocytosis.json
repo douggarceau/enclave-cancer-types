@@ -1,8 +1,100 @@
 {
 "name": "Histiocytosis",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43250841",
+"kind": "paper",
+"title": "Cutaneous histiocytoses: a current clinicopathological and molecular approach.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250841/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Actas dermo-sifiliograficas · 2026 Dec 28",
+"c": {
+"au": [
+"Garrido M",
+"Colmenero I",
+"Fernandez-Figueras M",
+"Llamas-Velasco M",
+"Monteagudo C",
+"Onrubia J"
+],
+"more": true,
+"j": "Actas Dermosifiliogr",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "104809",
+"doi": "10.1016/j.ad.2026.104809",
+"pmid": "43250841"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/j.ad.2026.104809"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis",
+"keyword:histiocytosis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43250296",
+"kind": "paper",
+"title": "Indeterminate Dendritic Cell Tumor: A Clinicopathologic Analysis of 178 Patients With Emphasis on the CD1a/CD207 Diagnostic Spectrum.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250296/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "The American Journal of dermatopathology · 2026 Dec 28",
+"c": {
+"au": [
+"Zhao M",
+"He T"
+],
+"more": false,
+"j": "Am J Dermatopathol",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/DAD.0000000000003519",
+"pmid": "43250296"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
+"keyword:histiocytosis",
+"keyword:langerhans cell histiocytosis"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43245403",
 "kind": "paper",
@@ -1215,6 +1307,35 @@
 "title:hemophagocytic lymphohistiocytosis",
 "condition:hemophagocytic lymphohistiocytosis",
 "condition:HLH",
+"mesh:Lymphohistiocytosis, Hemophagocytic"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT01793168",
+"kind": "trial",
+"title": "Rare Disease Patient Registry & Natural History Study - Coordination of Rare Diseases at Sanford",
+"url": "https://clinicaltrials.gov/study/NCT01793168",
+"date": "2026-10-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|South Dakota"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT01793168 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3106",
+"rule": "specific-mention",
+"evidence": [
 "mesh:Lymphohistiocytosis, Hemophagocytic"
 ],
 "age": "not required (adult or all-age diagnosis)"

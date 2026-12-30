@@ -1,8 +1,420 @@
 {
 "name": "Pancreatic Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254516",
+"kind": "paper",
+"title": "Heterogeneity in Observed Survival Associations With Gemcitabine Plus Nab-paclitaxel Versus Gemcitabine in Older Patients With Advanced Pancreatic Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254516/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Lee L",
+"Niina Y",
+"Hisano T",
+"Sugimoto R",
+"Furukawa M"
+],
+"more": false,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "410-427",
+"doi": "10.21873/anticanres.18554",
+"pmid": "43254516"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43254457",
+"kind": "paper",
+"title": "Biotin-targeted NIR fluorescent probe for dual imaging of H(2)S and viscosity in pancreatic tumor detection and image-guided resection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254457/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Analytica chimica acta · 2027 Feb 8",
+"c": {
+"au": [
+"Qin J",
+"Bian X",
+"Kong F",
+"Shen Y",
+"Zou B",
+"Yang M"
+],
+"more": true,
+"j": "Anal Chim Acta",
+"y": "2027 Feb 8",
+"v": "1434",
+"i": "",
+"p": "346674",
+"doi": "10.1016/j.aca.2026.346674",
+"pmid": "43254457"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"keyword:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251713",
+"kind": "paper",
+"title": "ENO2 promotes pancreatic cancer metastasis through neutrophil recruitment and NET formation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251713/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Clinical and translational medicine · 2027 Jan",
+"c": {
+"au": [
+"Chen X",
+"Gao Z",
+"Song Y",
+"Feng Z",
+"Han L",
+"Ma Q"
+],
+"more": true,
+"j": "Clin Transl Med",
+"y": "2027 Jan",
+"v": "17",
+"i": "1",
+"p": "",
+"doi": "10.1002/ctm2.70915",
+"pmid": "43251713"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1002/ctm2.70915"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"keyword:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07963059",
+"kind": "trial",
+"title": "A Phase 3 Study to Evaluate VS-7375 in Participants With Newly Diagnosed Metastatic Pancreatic Ductal Adenocarcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07963059",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida",
+"United States|Michigan",
+"United States|Nebraska"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07963059 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic ductal adenocarcinoma",
+"condition:pancreatic ductal adenocarcinoma",
+"condition:PDAC",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07671937",
+"kind": "trial",
+"title": "INtegrating Systematic PatIent-Reported Evaluations in Multi-Disciplinary Tumor Boards: The INSPIRE Study",
+"url": "https://clinicaltrials.gov/study/NCT07671937",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07671937 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"condition:pancreas cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07283705",
+"kind": "trial",
+"title": "A Phase II Study Evaluating BMS-986504 in MTAP-deleted Pancreatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07283705",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Louisiana",
+"United States|Texas"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07283705 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07090499",
+"kind": "trial",
+"title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07090499",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|Tennessee",
+"United States|Texas",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|",
+"Spain|Barcelona [barcelona]",
+"Spain|Madrid, Comunidad de",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04115163",
+"kind": "trial",
+"title": "Biologically Optimized Infusion Schedule of Gemcitabine and Nab-Paclitaxel for the Treatment of Metastatic Pancreatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04115163",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04115163 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03910387",
+"kind": "trial",
+"title": "Telotristat Ethyl to Promote Weight Stability in Patients With Advanced Stage Pancreatic Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03910387",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Georgia"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03910387 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"condition:pancreatic cancer",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249187",
 "kind": "paper",
@@ -136,64 +548,6 @@
 }
 },
 {
-"id": "nct:NCT08014110",
-"kind": "trial",
-"title": "Tumor-Associated Antigen (TAA)-Specific Cytotoxic T Lymphocytes Administered in Patients With Pancreatic Cancer (TACTOPS 2.0)",
-"url": "https://clinicaltrials.gov/study/NCT08014110",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08014110 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"title:pancreatic cancer",
-"condition:pancreatic cancer",
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08012628",
-"kind": "trial",
-"title": "A Study of Sentire Surgical System (C5000) in Urological, Hepato-Biliary & Pancreatic, and Lower Gastrointestinal Surgeries",
-"url": "https://clinicaltrials.gov/study/NCT08012628",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT08012628 · Not yet recruiting · Age range: 18 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT08010236",
 "kind": "trial",
 "title": "Assessment of the Impact of Anatomical Factors on Outcomes in Biliary Drainage",
@@ -211,64 +565,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT08010236 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"condition:pancreatic cancer",
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08009534",
-"kind": "trial",
-"title": "Anti-Pancreatic Cancer Efficacy and Underlying Mechanisms of Hypocrellin A",
-"url": "https://clinicaltrials.gov/study/NCT08009534",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT08009534 · Completed · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"title:pancreatic cancer",
-"condition:pancreatic cancer",
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07906691",
-"kind": "trial",
-"title": "A Study to Assess the Effect of Itraconazole on the Pharmacokinetics of HRS-4642 Following Intravenous Infusion in Healthy Participants",
-"url": "https://clinicaltrials.gov/study/NCT07906691",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"China|Hunan"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "45 Years",
-"meta": "NCT07906691 · Active, not recruiting · Age range: 18 Years to 45 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C207229",
@@ -314,90 +610,30 @@
 }
 },
 {
-"id": "nct:NCT07898813",
+"id": "nct:NCT07689539",
 "kind": "trial",
-"title": "Daraxonrasib in Resectable PDAC",
-"url": "https://clinicaltrials.gov/study/NCT07898813",
+"title": "Trial of DN022150 Versus Chemotherapy in Previously Treated Advanced Pancreatic Cancer With KRAS G12D Mutation",
+"url": "https://clinicaltrials.gov/study/NCT07689539",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Massachusetts"
+"China|Shanghai Municipality"
 ],
 "ageGroups": [
 "ADULT",
 "OLDER_ADULT"
 ],
 "minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07898813 · Study recruiting · Age range: 18 Years or older",
+"maxAge": "75 Years",
+"meta": "NCT07689539 · Study recruiting · Age range: 18 Years to 75 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
-"title:PDAC",
-"condition:pancreatic ductal adenocarcinoma",
+"title:pancreatic cancer",
 "condition:pancreatic cancer",
-"condition:pancreatic ductal adenocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07824960",
-"kind": "trial",
-"title": "Neoadjuvant Avutometinib/Defactinib and mFOLFIRINOX Combination Therapy in Pancreatic Adenocarcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07824960",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07824960 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"condition:pancreatic cancer",
-"condition:pancreatic ductal adenocarcinoma",
-"condition:PDAC",
-"condition:pancreatic carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07670871",
-"kind": "trial",
-"title": "Exocrine-Endocrine Pancreatic Crosstalk: Precision Pathways to Reframe Diabetes Pathophysiology",
-"url": "https://clinicaltrials.gov/study/NCT07670871",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Italy|Rome"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "78 Years",
-"meta": "NCT07670871 · Study recruiting · Age range: 20 Years to 78 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Pancreatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -580,97 +816,6 @@
 }
 },
 {
-"id": "nct:NCT07409272",
-"kind": "trial",
-"title": "A Study to Evaluate the Effectiveness and Safety of Setidegrasib, Given With Either mFOLFIRINOX or NALIRIFOX Chemotherapies, in People With Pancreatic Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07409272",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Connecticut",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington",
-"United States|Wisconsin",
-"Brazil|",
-"China|Guangdong",
-"China|Shanghai Municipality",
-"France|",
-"Germany|Baden-Wurttemberg",
-"Germany|Lower Saxony",
-"Germany|North Rhine-Westphalia",
-"Germany|Saxony",
-"Germany|Saxony-Anhalt",
-"Germany|",
-"Italy|",
-"Japan|Chiba",
-"Japan|Ehime",
-"Japan|Fukuoka",
-"Japan|Hokkaido",
-"Japan|Nara",
-"Japan|Osaka",
-"Japan|Tokyo",
-"Japan|Yamaguchi",
-"Japan|",
-"Poland|",
-"South Korea|",
-"Spain|Andalusia",
-"Spain|Barcelona",
-"Spain|Cantabria",
-"Spain|Catalonia",
-"Spain|Galicia",
-"Spain|Navarra, Comunidad Foral de",
-"Spain|",
-"Taiwan|",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07409272 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
-"title:pancreatic cancer",
-"condition:pancreatic cancer",
-"condition:pancreatic cancer",
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06913218",
 "kind": "trial",
 "title": "A Study of mRNA Vaccines AK154 Monotherapy or in Combination With AK104/AK112,and Sequential mFOLFIRINOX in Surgically Resected PDAC",
@@ -702,15 +847,33 @@
 }
 },
 {
-"id": "nct:NCT06043713",
+"id": "nct:NCT06465069",
 "kind": "trial",
-"title": "T Cell Receptor T Cells for Advanced KRAS G12V-mutant Non-small Cell Lung Cancer, Pancreas Cancer, Colon Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06043713",
+"title": "A Study of LY4052031 in Participants With Advanced or Metastatic Urothelial Cancer or Other Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06465069",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|Washington"
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Australia|",
+"China|",
+"France|",
+"Japan|",
+"South Korea|",
+"Spain|",
+"United Kingdom|"
 ],
 "ageGroups": [
 "ADULT",
@@ -718,14 +881,13 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06043713 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06465069 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C207229",
 "rule": "specific-mention",
 "evidence": [
-"title:pancreas cancer",
-"condition:pancreas cancer",
+"condition:pancreatic cancer",
 "mesh:Pancreatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -827,6 +989,36 @@
 }
 },
 {
+"id": "nct:NCT03487016",
+"kind": "trial",
+"title": "First-line Therapy in Metastatic PDAC",
+"url": "https://clinicaltrials.gov/study/NCT03487016",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Germany|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT03487016 · Completed · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:PDAC",
+"condition:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT03190941",
 "kind": "trial",
 "title": "Administering Peripheral Blood Lymphocytes Transduced With a Murine T-Cell Receptor Recognizing the G12V Variant of Mutated RAS in HLA-A*11:01 Patients",
@@ -880,34 +1072,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:pancreas cancer",
-"mesh:Pancreatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01352962",
-"kind": "trial",
-"title": "Gemcitabine, Carboplatin, and Lenalidomide for Treatment of Advanced/Metastatic Urothelial Cancer and Other Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01352962",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01352962 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C207229",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Pancreatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1215,6 +1379,54 @@
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43171787",
+"kind": "paper",
+"title": "RAS-targeted therapies in pancreatic cancer, a rapidly evolving field.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43171787/",
+"date": "2026-12-11",
+"pediatricQuery": false,
+"meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan 17",
+"c": {
+"au": [
+"Boilève A",
+"Facchinetti F",
+"Carné Trécesson S",
+"Blanchet-Deverly S",
+"Swales L",
+"Smolenschi C"
+],
+"more": true,
+"j": "Eur J Cancer",
+"y": "2027 Jan 17",
+"v": "251",
+"i": "",
+"p": "118225",
+"doi": "10.1016/j.ejca.2026.118225",
+"pmid": "43171787"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"title:pancreatic cancer",
+"mesh:Pancreatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

@@ -1,6 +1,6 @@
 {
 "name": "Ewing Sarcoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -606,33 +606,46 @@
 }
 },
 {
-"id": "nct:NCT02243605",
+"id": "nct:NCT04851119",
 "kind": "trial",
-"title": "Cabozantinib S-malate in Treating Patients With Relapsed Osteosarcoma or Ewing Sarcoma",
-"url": "https://clinicaltrials.gov/study/NCT02243605",
+"title": "Tegavivint for the Treatment of Recurrent or Refractory Solid Tumors, Including Lymphomas and Desmoid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT04851119",
 "date": "2026-12-14",
 "label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
+"st": "SUSPENDED",
 "loc": [
-"France|"
+"United States|Alabama",
+"United States|California",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Pennsylvania",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington"
 ],
 "ageGroups": [
 "CHILD",
-"ADULT",
-"OLDER_ADULT"
+"ADULT"
 ],
-"minAge": "12 Years",
-"maxAge": "",
-"meta": "NCT02243605 · Active, not recruiting · Age range: 12 Years or older",
+"minAge": "12 Months",
+"maxAge": "30 Years",
+"meta": "NCT04851119 · Suspended · Age range: 12 Months to 30 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4817",
 "rule": "specific-mention",
 "evidence": [
-"title:ewing sarcoma",
 "condition:ewing sarcoma",
-"condition:ewing sarcoma",
-"condition:ewing sarcoma"
+"mesh:Sarcoma, Ewing"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

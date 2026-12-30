@@ -1,8 +1,166 @@
 {
 "name": "Anal Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254697",
+"kind": "paper",
+"title": "Radiation Dose to Pelvic musculature and Its Association With Fecal Incontinence in Anal Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254697/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Clinical colorectal cancer · 2026 Dec 4",
+"c": {
+"au": [
+"Sehrawat K",
+"Velten C",
+"Gjini M",
+"Brodin NP",
+"Tomé WA",
+"Ohri N"
+],
+"more": true,
+"j": "Clin Colorectal Cancer",
+"y": "2026 Dec 4",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.clcc.2026.11.003",
+"pmid": "43254697"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9291",
+"rule": "specific-mention",
+"evidence": [
+"title:anal cancer",
+"keyword:anal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07407647",
+"kind": "trial",
+"title": "Vaginal DHEA to Improve Vaginal Health After Radiation for Women With Gynecologic, Anal or Rectal Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07407647",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "50 Years",
+"maxAge": "",
+"meta": "NCT07407647 · Study recruiting · Age range: 50 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9291",
+"rule": "specific-mention",
+"evidence": [
+"condition:anal carcinoma",
+"mesh:Anus Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03233711",
+"kind": "trial",
+"title": "Nivolumab After Combined Modality Therapy in Treating Patients With High Risk Stage II-IIIB Anal Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03233711",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Canada|Alberta",
+"Canada|British Columbia",
+"Canada|Newfoundland and Labrador",
+"Canada|Ontario",
+"Canada|Saskatchewan"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03233711 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9291",
+"rule": "specific-mention",
+"evidence": [
+"title:anal cancer",
+"condition:anal cancer",
+"condition:anal cancer",
+"mesh:Anus Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249235",
 "kind": "paper",
@@ -544,89 +702,6 @@
 }
 },
 {
-"id": "nct:NCT03233711",
-"kind": "trial",
-"title": "Nivolumab After Combined Modality Therapy in Treating Patients With High Risk Stage II-IIIB Anal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03233711",
-"date": "2026-12-11",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Hawaii",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|Nebraska",
-"United States|Nevada",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Canada|Alberta",
-"Canada|British Columbia",
-"Canada|Newfoundland and Labrador",
-"Canada|Ontario",
-"Canada|Saskatchewan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03233711 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9291",
-"rule": "specific-mention",
-"evidence": [
-"title:anal cancer",
-"condition:anal cancer",
-"condition:anal cancer",
-"mesh:Anus Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43166266",
 "kind": "paper",
 "title": "Effective communication about anal human papillomavirus in gynecological care.",
@@ -793,7 +868,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43160131/",
 "date": "2026-12-09",
 "pediatricQuery": false,
-"meta": "European journal of cancer (Oxford, England : 1990) · 2026 Dec 4",
+"meta": "European journal of cancer (Oxford, England : 1990) · 2027 Jan 17",
 "c": {
 "au": [
 "Martin D",
@@ -805,7 +880,7 @@
 ],
 "more": true,
 "j": "Eur J Cancer",
-"y": "2026 Dec 4",
+"y": "2027 Jan 17",
 "v": "251",
 "i": "",
 "p": "118217",
@@ -815,9 +890,9 @@
 "x": {
 "pt": [],
 "ev": {
-"g": "Research article",
+"g": "Observational study",
 "l": [
-"Study type not yet indexed by PubMed."
+"Shows associations, not cause and effect."
 ]
 },
 "oa": "https://doi.org/10.1016/j.ejca.2026.118217"
@@ -828,32 +903,7 @@
 "rule": "specific-mention",
 "evidence": [
 "title:anal cancer",
-"keyword:anal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07680088",
-"kind": "trial",
-"title": "Phase 2 Study of Pembrolizumab and Lenvatinib in Anal Squamous Cell Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07680088",
-"date": "2026-12-09",
-"label": "Trial update",
-"st": "WITHDRAWN",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07680088 · Withdrawn · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9291",
-"rule": "specific-mention",
-"evidence": [
+"keyword:anal cancer",
 "mesh:Anus Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1665,34 +1715,6 @@
 "evidence": [
 "title:anal cancer",
 "keyword:anal cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04907643",
-"kind": "trial",
-"title": "Virtual Reality for GI Cancer Pain to Improve Patient Reported Outcomes",
-"url": "https://clinicaltrials.gov/study/NCT04907643",
-"date": "2026-11-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "99 Years",
-"meta": "NCT04907643 · Study recruiting · Age range: 18 Years to 99 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9291",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Anus Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

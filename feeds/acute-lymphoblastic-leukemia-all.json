@@ -1,34 +1,96 @@
 {
 "name": "Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
-"id": "nct:NCT08012108",
-"kind": "trial",
-"title": "Romiplostim N01 for Cancer Treatment-Induced Thrombocytopenia in Adults With Acute Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT08012108",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"China|Anhui"
+"id": "pmid:43252062",
+"kind": "paper",
+"title": "An Unusual Cytogenetic Landscape in Early T-Cell Precursor Acute Lymphoblastic Leukemia/Lymphoma (ETP-ALL).",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252062/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Case reports in hematology · 2026",
+"c": {
+"au": [
+"Song SG",
+"Gomez AS",
+"Akhtar Z",
+"Gong JZ",
+"Liu J"
 ],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT08012108 · Not yet recruiting · Age range: 18 Years to 75 Years · Registered condition: Acute Lymphoblastic Leukemia",
-"matchedCondition": "Acute Lymphoblastic Leukemia",
+"more": false,
+"j": "Case Rep Hematol",
+"y": "2026",
+"v": "2026",
+"i": "",
+"p": "5453880",
+"doi": "10.1155/crh/5453880",
+"pmid": "43252062"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13916404",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4967",
 "rule": "specific-mention",
 "evidence": [
-"condition:acute lymphoblastic leukemia",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251793",
+"kind": "paper",
+"title": "Real-world later-line use of asciminib in Philadelphia-positive acute lymphoblastic leukaemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251793/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "British journal of haematology · 2026 Dec 28",
+"c": {
+"au": [
+"Ali H",
+"Tarhini A",
+"St Martin EC",
+"McCullough KB",
+"Alvarez-Wurdeman KM",
+"Yi CA"
+],
+"more": true,
+"j": "Br J Haematol",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1111/bjh.71034",
+"pmid": "43251793"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:acute lymphoblastic leukemia",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -39,7 +101,7 @@
 "kind": "trial",
 "title": "Anti-CRLF2-R/TSLPR Chimeric Antigen Receptor T Cells (TSLPR-CART) in Participants With Recurrent or Refractory CRLF2-R/TSLPR-Overexpressing B-Cell Acute Lymphoblastic Leukemia (B-ALL)",
 "url": "https://clinicaltrials.gov/study/NCT07572136",
-"date": "2026-12-28",
+"date": "2026-12-29",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
@@ -60,6 +122,197 @@
 "title:acute lymphoblastic leukemia",
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06649006",
+"kind": "trial",
+"title": "Study to Investigate Intravenous Blinatumomab in Japanese Adult Participants With Newly Diagnosed Philadelphia-negative B-precursor Acute Lymphoblastic Leukemia (B-ALL)",
+"url": "https://clinicaltrials.gov/study/NCT06649006",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Japan|Akita",
+"Japan|Fukuoka",
+"Japan|Fukushima",
+"Japan|Ishikawa-ken",
+"Japan|Yamagata"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "70 Years",
+"meta": "NCT06649006 · Completed · Age range: 18 Years to 70 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06581081",
+"kind": "trial",
+"title": "Bridging Allogeneic Hematopoietic Stem Cell Transplantation or Not After CD19 CAR - T (S1904) Cell Therapy for r/r B-cell Acute Lymphoblastic Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT06581081",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "65 Years",
+"meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:adult all",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03739814",
+"kind": "trial",
+"title": "Inotuzumab Ozogamicin and Blinatumomab With or Without Ponatinib in Treating Patients With Newly Diagnosed, Recurrent, or Refractory CD22-Positive B-Lineage Acute Lymphoblastic Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT03739814",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Virginia",
+"United States|Wisconsin",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03739814 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03128034",
+"kind": "trial",
+"title": "211^At-BC8-B10 Before Donor Stem Cell Transplant in Treating Patients With High-Risk Acute Myeloid Leukemia, Acute Lymphoblastic Leukemia, Myelodysplastic Syndrome, or Mixed-Phenotype Acute Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT03128034",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT03128034 · Study recruiting · Age range: 18 Years to 75 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia",
+"condition:acute lymphoblastic leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43250996",
+"kind": "paper",
+"title": "Salvage Therapy and Allogeneic Transplantation After Failure of CAR T-Cell Therapy Strategies Targeting Both CD19 and CD22 in R/R B-ALL.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250996/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Transplantation and cellular therapy · 2026 Dec 28",
+"c": {
+"au": [
+"Zhang M",
+"Lang WJ",
+"Yang JF",
+"Zhang X",
+"Zhang GW",
+"Wu H"
+],
+"more": true,
+"j": "Transplant Cell Ther",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.jtct.2026.12.033",
+"pmid": "43250996"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4967",
+"rule": "specific-mention",
+"evidence": [
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -310,55 +563,6 @@
 "condition:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03739814",
-"kind": "trial",
-"title": "Inotuzumab Ozogamicin and Blinatumomab With or Without Ponatinib in Treating Patients With Newly Diagnosed, Recurrent, or Refractory CD22-Positive B-Lineage Acute Lymphoblastic Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT03739814",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Delaware",
-"United States|District of Columbia",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Michigan",
-"United States|Missouri",
-"United States|New York",
-"United States|North Carolina",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Virginia",
-"United States|Wisconsin",
-"Puerto Rico|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03739814 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"title:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia",
-"condition:acute lymphoblastic leukemia"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -948,66 +1152,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:acute lymphoblastic leukemia",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08003385",
-"kind": "trial",
-"title": "Ponatinib Maintenance Dosing After CD19 CAR T-Cell Consolidation in Newly Diagnosed BCR::ABL1-Positive ALL",
-"url": "https://clinicaltrials.gov/study/NCT08003385",
-"date": "2026-12-18",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Shanghai Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08003385 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"condition:acute lymphoblastic leukemia (all)",
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06551584",
-"kind": "trial",
-"title": "Trial for Patients w/ Advanced Hematologic Malignancies Undergoing Allogeneic HCT",
-"url": "https://clinicaltrials.gov/study/NCT06551584",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "70 Years",
-"meta": "NCT06551584 · Study recruiting · Age range: 18 Years to 70 Years · Registered condition: Acute Lymphoid Leukemia",
-"matchedCondition": "Acute Lymphoid Leukemia",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4967",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"

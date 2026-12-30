@@ -1,8 +1,54 @@
 {
 "name": "Childhood Atypical Teratoid Rhabdoid Tumor (ATRT)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43252293",
+"kind": "paper",
+"title": "Preclinical evaluation of ixazomib for high-risk pediatric brain tumors.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252293/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Neuro-oncology pediatrics · 2026 Oct",
+"c": {
+"au": [
+"Janko E",
+"Walker FM",
+"Slade M",
+"Danis E",
+"Bompada P",
+"Sobral LM"
+],
+"more": true,
+"j": "Neurooncol Pediatr",
+"y": "2026 Oct",
+"v": "2",
+"i": "4",
+"p": "wuag071",
+"doi": "10.1093/neuped/wuag071",
+"pmid": "43252293"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13917146",
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C68634",
+"rule": "specific-mention",
+"evidence": [
+"keyword:atypical teratoid/rhabdoid tumor"
+],
+"age": "title:pediatric"
+}
+},
 {
 "id": "nct:NCT07447076",
 "kind": "trial",

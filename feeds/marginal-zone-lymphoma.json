@@ -1,8 +1,128 @@
 {
 "name": "Marginal Zone Lymphoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43252509",
+"kind": "paper",
+"title": "Primary Cutaneous Marginal Zone Lymphoma With a Prominent CD4(+) T-Cell-Rich Infiltrate Mimicking CD4(+) T-Cell Lymphoproliferative Disorder.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252509/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Journal of cutaneous pathology · 2026 Dec 29",
+"c": {
+"au": [
+"Lee PD",
+"Bertlich I"
+],
+"more": false,
+"j": "J Cutan Pathol",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1111/cup.70277",
+"pmid": "43252509"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.1111/cup.70277"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07008053",
+"kind": "trial",
+"title": "BR Combined With OR in Treatment-naïve Marginal Zone Lymphoma",
+"url": "https://clinicaltrials.gov/study/NCT07008053",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07008053 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"condition:marginal zone lymphomas"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43250286",
+"kind": "paper",
+"title": "Systemic Histiocytic Sarcoma With Cutaneous Involvement Following Nodal Marginal Zone Lymphoma: Evidence of Transdifferentiation and Divergent Clonal Evolution.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250286/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "The American Journal of dermatopathology · 2026 Dec 28",
+"c": {
+"au": [
+"Castro-Martín J",
+"Cañueto-Álvarez J",
+"Gutiérrez NC",
+"Chinchilla-Tábora LM",
+"Blanco Muñez Ó",
+"Sarasquete ME"
+],
+"more": true,
+"j": "Am J Dermatopathol",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/DAD.0000000000003518",
+"pmid": "43250286"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4341",
+"rule": "specific-mention",
+"evidence": [
+"title:marginal zone lymphoma",
+"keyword:marginal zone lymphoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43248342",
 "kind": "paper",
@@ -538,36 +658,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:marginal zone lymphoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04542824",
-"kind": "trial",
-"title": "Trial of the Safety and Efficacy of Epcoritamab in Japanese Subjects With Relapsed or Refractory (R/R) B-Cell Non-Hodgkin Lymphoma (R/R B-NHL)",
-"url": "https://clinicaltrials.gov/study/NCT04542824",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"Japan|Miyagi",
-"Japan|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "20 Years",
-"maxAge": "",
-"meta": "NCT04542824 · Active, not recruiting · Age range: 20 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"condition:marginal zone lymphoma",
-"mesh:Lymphoma, B-Cell, Marginal Zone"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1456,36 +1546,6 @@
 "ncit": "C4341",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Lymphoma, B-Cell, Marginal Zone"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07029217",
-"kind": "trial",
-"title": "A Study of Reduced Dose Radiation Therapy for People With B-Cell Lymphomas",
-"url": "https://clinicaltrials.gov/study/NCT07029217",
-"date": "2026-10-26",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07029217 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4341",
-"rule": "specific-mention",
-"evidence": [
-"condition:marginal zone lymphoma",
 "mesh:Lymphoma, B-Cell, Marginal Zone"
 ],
 "age": "not required (adult or all-age diagnosis)"

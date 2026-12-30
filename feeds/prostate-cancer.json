@@ -1,8 +1,593 @@
 {
 "name": "Prostate Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253365",
+"kind": "paper",
+"title": "Respiratory supercomplex assembly factor COX7RP transcriptionally regulated by ERRα and PGC-1α contributes to prostate cancer growth.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253365/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Proceedings of the National Academy of Sciences of the United States of America · 2027 Jan 5",
+"c": {
+"au": [
+"Ikeda K",
+"Suzuki T",
+"Horie K",
+"Inoue S"
+],
+"more": false,
+"j": "Proc Natl Acad Sci U S A",
+"y": "2027 Jan 5",
+"v": "124",
+"i": "1",
+"p": "e2627165124",
+"doi": "10.1073/pnas.2627165124",
+"pmid": "43253365"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1073/pnas.2627165124"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07902921",
+"kind": "trial",
+"title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07902921",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07667400",
+"kind": "trial",
+"title": "Docetaxel and SX-682 in Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma, Salivary Gland Carcinoma, and Advanced Prostate Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07667400",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07667400 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07574541",
+"kind": "trial",
+"title": "Multitargeted Recombinant Ad5 PSA/MUC-1/Brachyury-Based Immunotherapy (TriAdeno) Vaccine With IL-15 Superagonist N-803 in Participants With Clinically Localized Prostate Cancer Undergoing Active Surveillance",
+"url": "https://clinicaltrials.gov/study/NCT07574541",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07574541 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07328516",
+"kind": "trial",
+"title": "Natural History Study of Early Life Exposures in Agriculture (ELEA)",
+"url": "https://clinicaltrials.gov/study/NCT07328516",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ENROLLING_BY_INVITATION",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "99 Years",
+"meta": "NCT07328516 · Enrolling by invitation · Age range: 18 Years to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07006727",
+"kind": "trial",
+"title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07006727",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Washington",
+"Canada|Quebec",
+"Japan|Tokyo",
+"South Korea|Seoul",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05691465",
+"kind": "trial",
+"title": "Testing the Safety and Effectiveness of Radiation-based Treatment (Lutetium Lu 177 Dotatate) for Metastatic Prostate Cancer That Has Neuroendocrine Cells",
+"url": "https://clinicaltrials.gov/study/NCT05691465",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Texas",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05691465 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate adenocarcinoma",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04821622",
+"kind": "trial",
+"title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+"url": "https://clinicaltrials.gov/study/NCT04821622",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|California",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New Jersey",
+"United States|New York",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Argentina|Buenos Aires",
+"Argentina|Río Negro Province",
+"Argentina|Tucumán Province",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|South Australia",
+"Australia|Victoria",
+"Belgium|",
+"Bulgaria|",
+"Canada|Alberta",
+"Canada|Nova Scotia",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Gansu",
+"China|Guangdong",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Jilin",
+"China|Shaanxi",
+"China|Shanghai Municipality",
+"China|Sichuan",
+"China|Tianjin Municipality",
+"China|Zhejiang",
+"China|",
+"Czechia|",
+"Finland|",
+"France|Brittany Region",
+"France|Pays de la Loire Region",
+"France|",
+"France|Île-de-France Region",
+"Germany|Lower Saxony",
+"Germany|North Rhine-Westphalia",
+"Germany|Thuringia",
+"Germany|",
+"Hungary|",
+"India|Gujarat",
+"India|Haryana",
+"India|Maharashtra",
+"India|National Capital Territory of Delhi",
+"India|Uttar Pradesh",
+"India|West Bengal",
+"India|",
+"Italy|BO",
+"Italy|CR",
+"Italy|FC",
+"Italy|FG",
+"Italy|Naples",
+"Italy|PN",
+"Italy|TN",
+"Italy|Trentino-Alto Adige",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Aomori",
+"Japan|Chiba",
+"Japan|Ehime",
+"Japan|Fukuoka",
+"Japan|Hiroshima",
+"Japan|Hokkaido",
+"Japan|Ishikawa-ken",
+"Japan|Kanagawa",
+"Japan|Osaka",
+"Japan|Shizuoka",
+"Japan|Tokyo",
+"Japan|",
+"Mexico|Guanajuato",
+"Mexico|Nuevo León",
+"Mexico|Oaxaca",
+"Mexico|State of Mexico",
+"Mexico|",
+"Netherlands|Utrecht",
+"Netherlands|",
+"Norway|",
+"Russia|Kaluga Oblast",
+"Russia|Sankt-Peterburg",
+"Russia|Stavropol Kray",
+"Russia|",
+"Slovakia|",
+"South Africa|Gauteng",
+"South Korea|Gyeonggi-do",
+"South Korea|Jeollanam-do",
+"South Korea|Kyǒnggi-do",
+"South Korea|",
+"Spain|Alicante",
+"Spain|Asturias",
+"Spain|Barcelona [barcelona]",
+"Spain|Barcelona",
+"Spain|Galicia",
+"Spain|Madrid, Comunidad de",
+"Spain|Navarre",
+"Spain|Tarragona",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Taiwan|",
+"Turkey (Türkiye)|",
+"Ukraine|Dnipropetrovsk Oblast",
+"Ukraine|Kyiv Oblast",
+"Ukraine|Kyivska Oblast",
+"Ukraine|",
+"United Kingdom|Devon",
+"United Kingdom|KENT",
+"United Kingdom|Lancashire",
+"United Kingdom|Midlothian",
+"United Kingdom|Scotland",
+"United Kingdom|South Yorkshire",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04821622 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03972657",
+"kind": "trial",
+"title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castration-Resistant Prostate Cancer and Other Tumors",
+"url": "https://clinicaltrials.gov/study/NCT03972657",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|Texas",
+"United States|Virginia",
+"United States|West Virginia",
+"South Korea|Gyeonggi-do",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03972657 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03574571",
+"kind": "trial",
+"title": "A Study to Test Radium-223 With Docetaxel in Patients With Prostate Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03574571",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|Florida",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Louisiana",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Texas",
+"United States|Washington",
+"Brazil|Dr. Paulo Prata",
+"Brazil|Pernambuco",
+"Brazil|State of São Paulo",
+"Brazil|",
+"Netherlands|Plesmanlaan",
+"Netherlands|",
+"Spain|Avenida de Roma S/n",
+"Spain|Madrid",
+"Spain|Valencia",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03574571 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"condition:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249920",
 "kind": "paper",
@@ -238,121 +823,6 @@
 }
 },
 {
-"id": "nct:NCT08014682",
-"kind": "trial",
-"title": "Prostate Specific Membrane Antigen-Targeted Multimodal PET and Opical Imaging for Intraoperative Navigation",
-"url": "https://clinicaltrials.gov/study/NCT08014682",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"China|Tianjin Municipality"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08014682 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"condition:prostate cancer",
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08014526",
-"kind": "trial",
-"title": "Dermocosmetics and Quality of Life in Cancer Patients Undergoing Endocrine Therapy",
-"url": "https://clinicaltrials.gov/study/NCT08014526",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"France|Île-de-France Region"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08014526 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"condition:prostate cancer",
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08013135",
-"kind": "trial",
-"title": "Feasibility of Dual-radiotracer Imaging Using J-PET",
-"url": "https://clinicaltrials.gov/study/NCT08013135",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "COMPLETED",
-"loc": [
-"Poland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT08013135 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08012628",
-"kind": "trial",
-"title": "A Study of Sentire Surgical System (C5000) in Urological, Hepato-Biliary & Pancreatic, and Lower Gastrointestinal Surgeries",
-"url": "https://clinicaltrials.gov/study/NCT08012628",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "80 Years",
-"meta": "NCT08012628 · Not yet recruiting · Age range: 18 Years to 80 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"condition:prostate cancer",
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT08010158",
 "kind": "trial",
 "title": "B7-H3-Targeted PET/CT Imaging in Prostate Cancer",
@@ -378,36 +848,6 @@
 "title:prostate cancer",
 "condition:prostate cancer",
 "mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07980830",
-"kind": "trial",
-"title": "A Clinical Trial of MK-1568 in Participants With Prostate Cancer (MK-1568-001)",
-"url": "https://clinicaltrials.gov/study/NCT07980830",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Israel|",
-"Netherlands|Gelderland",
-"Netherlands|North Holland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "79 Years",
-"meta": "NCT07980830 · Study recruiting · Age range: 18 Years to 79 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -473,19 +913,15 @@
 }
 },
 {
-"id": "nct:NCT07824349",
+"id": "nct:NCT07639086",
 "kind": "trial",
-"title": "JUR-003 in Adult Patients With Metastatic Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07824349",
+"title": "Sacituzumab Tirumotecan in Pts w/ NEPC After Progression on Prior Chemotherapy",
+"url": "https://clinicaltrials.gov/study/NCT07639086",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"United States|California",
-"United States|Michigan",
-"United States|New York",
-"United States|Tennessee",
-"United States|Texas"
+"United States|Virginia"
 ],
 "ageGroups": [
 "ADULT",
@@ -493,56 +929,15 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07824349 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT07639086 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
-"title:prostate cancer",
 "condition:prostate cancer",
 "condition:prostate cancer",
-"condition:prostate cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07745361",
-"kind": "trial",
-"title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07745361",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Colorado",
-"United States|Kansas",
-"United States|Nebraska",
-"United States|New Jersey",
-"United States|Pennsylvania",
-"United States|Tennessee",
-"United States|Utah",
-"United States|Virginia",
-"United States|Washington"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07745361 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer",
-"condition:prostate cancer",
-"condition:prostate cancer",
-"condition:prostate cancer"
+"mesh:Prostatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -580,39 +975,6 @@
 }
 },
 {
-"id": "nct:NCT07529717",
-"kind": "trial",
-"title": "First-in-Human Study to Evaluate AZD8359 STEAP2 TCE in Participants With Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07529717",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Rhode Island",
-"Australia|",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT07529717 · Active, not recruiting · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer",
-"condition:prostate cancer",
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07427043",
 "kind": "trial",
 "title": "Robotic Opioid-free Prostatectomy Enhanced Strategy (ROPES)",
@@ -642,15 +1004,164 @@
 }
 },
 {
-"id": "nct:NCT07296042",
+"id": "nct:NCT06925737",
 "kind": "trial",
-"title": "Targeted And Perilesional Or Systematic Biopsy In Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07296042",
+"title": "A Clinical Study of Ifinatamab Deruxtecan (I-DXd) in People With Metastatic Prostate Cancer (MK-2400-001)",
+"url": "https://clinicaltrials.gov/study/NCT06925737",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"France|"
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Montana",
+"United States|Nevada",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|Ohio",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"United States|Wisconsin",
+"Argentina|Buenos Aires",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Australia|Western Australia",
+"Austria|Upper Austria",
+"Austria|",
+"Brazil|Minas Gerais",
+"Brazil|Paraná",
+"Brazil|Rio Grande do Sul",
+"Brazil|São Paulo",
+"Brazil|",
+"Chile|Region M. de Santiago",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Guangxi",
+"China|Henan",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jilin",
+"China|Shaanxi",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Shanxi",
+"China|Sichuan",
+"China|Xinjiang",
+"China|Zhejiang",
+"Colombia|Antioquia",
+"Colombia|Atlántico",
+"Colombia|Bogota D.C.",
+"Colombia|Cesar Department",
+"Colombia|Cundinamarca",
+"Colombia|Risaralda Department",
+"Czechia|Brno-mesto",
+"Czechia|Moravian-Silesian Region",
+"Czechia|Praha 5",
+"Czechia|",
+"Denmark|Capital Region",
+"Denmark|North Denmark",
+"Denmark|Region Syddanmark",
+"France|Ain",
+"France|Bas-Rhin",
+"France|Bouches-du-Rhone",
+"France|Calvados",
+"France|Gard",
+"France|Haute-Vienne",
+"France|Meurthe-et-Moselle",
+"France|Seine-Maritime",
+"France|Île-de-France Region",
+"Germany|Baden-Wurttemberg",
+"Germany|Bavaria",
+"Germany|Brandenburg",
+"Germany|Hesse",
+"Germany|North Rhine-Westphalia",
+"Germany|Rhineland-Palatinate",
+"Germany|Schleswig-Holstein",
+"Germany|",
+"Greece|Attica",
+"Guatemala|",
+"Hong Kong|",
+"Ireland|Dublin",
+"Ireland|",
+"Israel|",
+"Italy|Lombardy",
+"Italy|Milano",
+"Italy|Roma",
+"Italy|Tuscany",
+"Italy|",
+"Japan|Aichi-ken",
+"Japan|Chiba",
+"Japan|Ehime",
+"Japan|Fukuoka",
+"Japan|Hokkaido",
+"Japan|Hyōgo",
+"Japan|Ishikawa-ken",
+"Japan|Kanagawa",
+"Japan|Oita Prefecture",
+"Japan|Okinawa",
+"Japan|Osaka",
+"Japan|Saitama",
+"Japan|Shizuoka",
+"Japan|Tokyo",
+"Japan|Yamaguchi",
+"Japan|Yamanashi",
+"Japan|",
+"Malaysia|Sarawak",
+"Malaysia|Selangor",
+"Mexico|Hidalgo",
+"Mexico|Jalisco",
+"Mexico|Mexico City",
+"Mexico|Nuevo León",
+"Mexico|Oaxaca",
+"Netherlands|Gelderland",
+"Netherlands|Limburg",
+"Netherlands|North Holland",
+"Netherlands|Overijssel",
+"Netherlands|South Holland",
+"Netherlands|Utrecht",
+"Netherlands|",
+"Norway|Akershus",
+"Norway|Oppland",
+"Norway|Sor-Trondelag",
+"Norway|",
+"Peru|Piura",
+"Peru|",
+"Poland|Kuyavian-Pomeranian Voivodeship",
+"Poland|Lesser Poland Voivodeship",
+"Poland|Masovian Voivodeship",
+"Poland|Silesian Voivodeship",
+"Singapore|Central Singapore",
+"South Africa|Gauteng",
+"South Korea|Jeonranamdo",
+"South Korea|Seoul",
+"South Korea|Ulsan-Kwangyokshi",
+"South Korea|",
+"Spain|Cantabria",
+"Spain|La Coruna",
+"Spain|Madrid",
+"Spain|Madrid, Comunidad de"
 ],
 "ageGroups": [
 "ADULT",
@@ -658,7 +1169,7 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07296042 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06925737 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
@@ -667,35 +1178,6 @@
 "title:prostate cancer",
 "condition:prostate cancer",
 "mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06890832",
-"kind": "trial",
-"title": "A Study to Investigate Efficacy and Safety of Different Dose Regimen of Oral Cabazitaxel Tablet in Adult Participants With Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT06890832",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"India|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06890832 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer",
-"condition:prostate cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -745,15 +1227,33 @@
 }
 },
 {
-"id": "nct:NCT06029998",
+"id": "nct:NCT06465069",
 "kind": "trial",
-"title": "Bortezomib in Patients With Metastatic Castration-Resistant Prostate Cancer With PTEN Deletion",
-"url": "https://clinicaltrials.gov/study/NCT06029998",
+"title": "A Study of LY4052031 in Participants With Advanced or Metastatic Urothelial Cancer or Other Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06465069",
 "date": "2026-12-28",
 "label": "Trial update",
-"st": "WITHDRAWN",
+"st": "RECRUITING",
 "loc": [
-"United States|Utah"
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Missouri",
+"United States|New York",
+"United States|Ohio",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"Australia|",
+"China|",
+"France|",
+"Japan|",
+"South Korea|",
+"Spain|",
+"United Kingdom|"
 ],
 "ageGroups": [
 "ADULT",
@@ -761,42 +1261,12 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT06029998 · Withdrawn · Age range: 18 Years or older",
+"meta": "NCT06465069 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
-"title:prostate cancer",
-"condition:prostate cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05478694",
-"kind": "trial",
-"title": "Outcomes of Focal Ablation for Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05478694",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "90 Years",
-"meta": "NCT05478694 · Study recruiting · Age range: 18 Years to 90 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer",
 "condition:prostate cancer",
 "mesh:Prostatic Neoplasms"
 ],
@@ -804,93 +1274,162 @@
 }
 },
 {
-"id": "nct:NCT04606446",
+"id": "nct:NCT06136624",
 "kind": "trial",
-"title": "Study of PF-07248144 in Advanced or Metastatic Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT04606446",
+"title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)",
+"url": "https://clinicaltrials.gov/study/NCT06136624",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
 "loc": [
 "United States|California",
+"United States|Colorado",
 "United States|Connecticut",
-"United States|Kentucky",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Washington",
-"Australia|South Australia",
-"Australia|Victoria",
-"Australia|Western Australia",
-"China|Beijing Municipality",
-"China|Guangdong",
-"China|Jilin",
-"China|Shaanxi",
-"Japan|Aichi-ken",
-"Japan|Chiba",
-"Japan|Kanagawa",
-"Japan|Tokyo",
-"South Korea|Gyeonggi-do",
-"South Korea|Seoul-teukbyeolsi [seoul]",
-"South Korea|Taegu-kwangyǒkshi",
-"South Korea|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04606446 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"condition:prostate cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03866382",
-"kind": "trial",
-"title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
-"url": "https://clinicaltrials.gov/study/NCT03866382",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|California",
-"United States|District of Columbia",
 "United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
 "United States|Illinois",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Louisiana",
 "United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
 "United States|Minnesota",
 "United States|Mississippi",
 "United States|Missouri",
-"United States|Montana",
 "United States|Nebraska",
+"United States|Nevada",
 "United States|New Jersey",
 "United States|New York",
-"United States|North Carolina",
 "United States|Ohio",
-"United States|Oklahoma",
 "United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
 "United States|Texas",
+"United States|Virginia",
 "United States|Washington",
-"United States|Wisconsin"
+"United States|Wisconsin",
+"Argentina|Buenos Aires F.D.",
+"Argentina|Santa Fe Province",
+"Argentina|",
+"Australia|New South Wales",
+"Australia|Queensland",
+"Australia|Victoria",
+"Austria|Styria",
+"Austria|Upper Austria",
+"Brazil|Espírito Santo",
+"Brazil|Estado de Bahia",
+"Brazil|Minas Gerais",
+"Brazil|Paraná",
+"Brazil|Santa Catarina",
+"Brazil|São Paulo",
+"Canada|Alberta",
+"Canada|Ontario",
+"Canada|Quebec",
+"Chile|Maule Region",
+"Chile|Region M. de Santiago",
+"Chile|",
+"China|Anhui",
+"China|Beijing Municipality",
+"China|Chongqing Municipality",
+"China|Fujian",
+"China|Guangdong",
+"China|Hubei",
+"China|Hunan",
+"China|Jiangsu",
+"China|Jiangxi",
+"China|Shaanxi",
+"China|Shandong",
+"China|Shanghai Municipality",
+"China|Sichuan",
+"China|Tianjin Municipality",
+"China|Xinjiang",
+"China|Yunnan",
+"China|Zhejiang",
+"Colombia|Bogota D.C.",
+"Colombia|Cesar Department",
+"Colombia|Departamento de Córdoba",
+"Colombia|Santander Department",
+"Colombia|Valle del Cauca Department",
+"Czechia|Brno-mesto",
+"Czechia|Moravian-Silesian Region",
+"Czechia|Olomouc Region",
+"Denmark|Capital Region",
+"Denmark|Region Syddanmark",
+"Finland|Pirkanmaa",
+"Finland|Southwest Finland",
+"France|Ain",
+"France|Bas-Rhin",
+"France|Ille-et-Vilaine",
+"France|Puy-de-Dome",
+"France|Pyrenees-Atlantiques",
+"France|Val-de-Marne",
+"Germany|Mecklenburg-Vorpommern",
+"Germany|North Rhine-Westphalia",
+"Germany|Schleswig-Holstein",
+"Germany|Thuringia",
+"Germany|",
+"Hungary|Bács-Kiskun county",
+"Hungary|Nógrád megye",
+"Hungary|Pest County",
+"Hungary|",
+"Ireland|Dublin",
+"Ireland|",
+"Israel|",
+"Italy|Emilia-Romagna",
+"Italy|Lombardy",
+"Italy|",
+"Japan|Chiba",
+"Japan|Ehime",
+"Japan|Fukuoka",
+"Japan|Hokkaido",
+"Japan|Hyōgo",
+"Japan|Ishikawa-ken",
+"Japan|Kagawa-ken",
+"Japan|Kanagawa",
+"Japan|Nagasaki",
+"Japan|Okinawa",
+"Japan|Osaka",
+"Japan|Saga-ken",
+"Japan|",
+"Malaysia|Johor",
+"Malaysia|Putrajaya",
+"Malaysia|Sarawak",
+"Malaysia|",
+"Mexico|Jalisco",
+"Mexico|Mexico City",
+"Mexico|Nuevo León",
+"Netherlands|Gelderland",
+"Netherlands|Limburg",
+"Netherlands|North Brabant",
+"Netherlands|North Holland",
+"Netherlands|South Holland",
+"Netherlands|Utrecht",
+"New Zealand|Bay of Plenty",
+"New Zealand|Otago",
+"Norway|Akershus",
+"Peru|Departamento de Junín",
+"Peru|La Libertad",
+"Peru|",
+"Poland|Masovian Voivodeship",
+"Poland|West Pomeranian Voivodeship",
+"Poland|Świętokrzyskie Voivodeship",
+"Puerto Rico|",
+"Singapore|Central Singapore",
+"South Korea|Seoul",
+"South Korea|",
+"Spain|Cadiz",
+"Spain|Madrid, Comunidad de",
+"Spain|Orense",
+"Spain|Valenciana, Comunitat",
+"Spain|",
+"Sweden|Uppsala County",
+"Sweden|Västra Götaland County",
+"Taiwan|",
+"Thailand|Bangkok",
+"Thailand|Changwat Khon Kaen",
+"Thailand|Changwat Songkhla",
+"Turkey (Türkiye)|",
+"United Kingdom|Cambridgeshire",
+"United Kingdom|England",
+"United Kingdom|Glasgow City",
+"United Kingdom|Hammersmith and Fulham",
+"United Kingdom|London, City of",
+"United Kingdom|"
 ],
 "ageGroups": [
 "ADULT",
@@ -898,52 +1437,22 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06136624 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Prostatic Neoplasms"
+"condition:prostate cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
 },
 {
-"id": "nct:NCT02759744",
+"id": "nct:NCT05616650",
 "kind": "trial",
-"title": "Fusion Guided Focal Laser Ablation of Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT02759744",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ENROLLING_BY_INVITATION",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT02759744 · Enrolling by invitation · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4863",
-"rule": "specific-mention",
-"evidence": [
-"title:prostate cancer",
-"condition:prostate cancer",
-"mesh:Prostatic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01834001",
-"kind": "trial",
-"title": "Imaging Studies to Check the Local Response of Prostate Cancer to Radiation Therapy",
-"url": "https://clinicaltrials.gov/study/NCT01834001",
+"title": "Focal Therapy With Stereotactic Body Radiation Therapy (SBRT) for Patients With a Single Prostate Tumor",
+"url": "https://clinicaltrials.gov/study/NCT05616650",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
@@ -956,7 +1465,42 @@
 ],
 "minAge": "18 Years",
 "maxAge": "120 Years",
-"meta": "NCT01834001 · Study recruiting · Age range: 18 Years to 120 Years",
+"meta": "NCT05616650 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"condition:prostate cancer",
+"condition:prostate adenocarcinoma",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04706663",
+"kind": "trial",
+"title": "Precision-Based Genomics in Prostate Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04706663",
+"date": "2026-12-28",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Illinois",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|New York",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT04706663 · Study recruiting · Age range: 18 Years to 120 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
@@ -1000,10 +1544,10 @@
 }
 },
 {
-"id": "nct:NCT00923221",
+"id": "nct:NCT00034216",
 "kind": "trial",
-"title": "Collection of Blood From Patients With Prostate Cancer",
-"url": "https://clinicaltrials.gov/study/NCT00923221",
+"title": "Collection of Blood From Patients With Cancer",
+"url": "https://clinicaltrials.gov/study/NCT00034216",
 "date": "2026-12-28",
 "label": "Trial update",
 "st": "RECRUITING",
@@ -1016,14 +1560,12 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT00923221 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT00034216 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
-"title:prostate cancer",
-"condition:prostate cancer",
 "condition:prostate cancer",
 "mesh:Prostatic Neoplasms"
 ],
@@ -1615,6 +2157,53 @@
 "ncit": "C4863",
 "rule": "specific-mention",
 "evidence": [
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43118838",
+"kind": "paper",
+"title": "Alkyl chain engineering of imidazolium ionic liquids enhances PLGA-mediated anti-GOLPH3 siRNA delivery in prostate cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43118838/",
+"date": "2026-12-01",
+"pediatricQuery": false,
+"meta": "Biomaterials advances · 2027 Apr",
+"c": {
+"au": [
+"Liguori F",
+"Zuppardi F",
+"Mariano A",
+"Schrekker CML",
+"Schrekker HS",
+"Ambrosio L"
+],
+"more": true,
+"j": "Biomater Adv",
+"y": "2027 Apr",
+"v": "193",
+"i": "",
+"p": "215336",
+"doi": "10.1016/j.bioadv.2026.215336",
+"pmid": "43118838"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.bioadv.2026.215336"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
 "mesh:Prostatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

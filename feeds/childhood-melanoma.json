@@ -1,8 +1,86 @@
 {
 "name": "Childhood Melanoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07005297",
+"kind": "trial",
+"title": "Clinical Genetics Branch Eligibility Screening Survey",
+"url": "https://clinicaltrials.gov/study/NCT07005297",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "1 Year",
+"maxAge": "99 Years",
+"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"condition:melanoma",
+"mesh:Melanoma"
+],
+"age": "registry age group:CHILD"
+}
+},
+{
+"id": "pmid:43250252",
+"kind": "paper",
+"title": "Expert Recommendations for the Diagnosis, Management and Follow-Up of Atypical Melanocytic Lesions and Melanoma in Special Populations.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250252/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Dermatology practical & conceptual · 2026 Dec 1",
+"c": {
+"au": [
+"Michelerio A",
+"Barruscotti S",
+"Baraldi C",
+"Dika E",
+"Savoia P",
+"Soglia S"
+],
+"more": true,
+"j": "Dermatol Pract Concept",
+"y": "2026 Dec 1",
+"v": "16",
+"i": "S2",
+"p": "",
+"doi": "10.5826/dpc.16S2a8293",
+"pmid": "43250252"
+},
+"x": {
+"pt": [
+"Review"
+],
+"pmc": "PMC13917136",
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"title:melanoma"
+],
+"age": "abstract:children"
+}
+},
 {
 "id": "nct:NCT07891286",
 "kind": "trial",
@@ -21,36 +99,6 @@
 "minAge": "3 Years",
 "maxAge": "40 Years",
 "meta": "NCT07891286 · Not yet recruiting · Age range: 3 Years to 40 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C131506",
-"rule": "specific-mention",
-"evidence": [
-"condition:melanoma",
-"mesh:Melanoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT07005297",
-"kind": "trial",
-"title": "Clinical Genetics Branch Eligibility Screening Survey",
-"url": "https://clinicaltrials.gov/study/NCT07005297",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "99 Years",
-"meta": "NCT07005297 · Not yet recruiting · Age range: 1 Year to 99 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C131506",

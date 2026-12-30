@@ -1,8 +1,177 @@
 {
 "name": "Mesothelioma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254326",
+"kind": "paper",
+"title": "Prognostic performance of the ninth versus eighth edition Tumor-Node-Metastasis staging system in surgically treated pleural mesothelioma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254326/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "The Annals of thoracic surgery · 2026 Dec 29",
+"c": {
+"au": [
+"Watanabe H",
+"Nakamura S",
+"Hashimoto M",
+"Kinoshita F",
+"Huang H",
+"Kiriyama R"
+],
+"more": true,
+"j": "Ann Thorac Surg",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.athoracsur.2026.12.013",
+"pmid": "43254326"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.athoracsur.2026.12.013"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:pleural mesothelioma",
+"keyword:pleural mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43253824",
+"kind": "paper",
+"title": "Prognostic significance of the neutrophil-to-lymphocyte ratio in patients with pleural mesothelioma treated with nivolumab plus ipilimumab: a retrospective single-institution study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253824/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Respiratory investigation · 2026 Dec 29",
+"c": {
+"au": [
+"Harada A",
+"Otsuki T",
+"Nakamura T",
+"Kubota A",
+"Kandori T",
+"Kondo T"
+],
+"more": true,
+"j": "Respir Investig",
+"y": "2026 Dec 29",
+"v": "65",
+"i": "1",
+"p": "101561",
+"doi": "10.1016/j.resinv.2026.101561",
+"pmid": "43253824"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.resinv.2026.101561"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:pleural mesothelioma",
+"keyword:pleural mesothelioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"condition:pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251292",
+"kind": "paper",
+"title": "Clinical and Prognostic Significance of EZH2, c-MYC, and Merlin Expression in Malignant Pleural Mesothelioma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251292/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "In vivo (Athens, Greece) · 2027 Jan-Feb",
+"c": {
+"au": [
+"Arslan AM",
+"Mirili C",
+"Bağir EK",
+"Paydas S"
+],
+"more": false,
+"j": "In Vivo",
+"y": "2027 Jan-Feb",
+"v": "41",
+"i": "1",
+"p": "614-623",
+"doi": "10.21873/invivo.14583",
+"pmid": "43251292"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.21873/invivo.14583"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4456",
+"rule": "specific-mention",
+"evidence": [
+"title:malignant pleural mesothelioma",
+"keyword:malignant pleural mesothelioma",
+"mesh:Mesothelioma, Malignant"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT06538376",
 "kind": "trial",
@@ -65,35 +234,6 @@
 }
 },
 {
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4456",
-"rule": "specific-mention",
-"evidence": [
-"condition:pleural mesothelioma",
-"mesh:Mesothelioma, Malignant"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04431024",
 "kind": "trial",
 "title": "Prospective Evaluation of High Resolution Dual Energy Computed Tomographic Imaging, Noninvasive (Liquid) Biopsies, and Minimally Invasive Surgical Surveillance for Early Detection of Mesotheliomas in Patients With BAP1 Tumor Predisposition Syndrome",
@@ -126,7 +266,7 @@
 {
 "id": "pmid:43234258",
 "kind": "paper",
-"title": "A Four-Tier Spatial Immune Classification Integrating Tertiary Lymphoid Structures Reveals Prognostic Heterogeneity in Mesothelioma: A 22-Year Retrospective Analysis from the National Cancer Center, China.",
+"title": "A four-tier spatial immune classification integrating tertiary lymphoid structures reveals prognostic heterogeneity in mesothelioma: A 22-year retrospective analysis from the National Cancer Center, China.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43234258/",
 "date": "2026-12-23",
 "pediatricQuery": false,
@@ -143,7 +283,7 @@
 "more": true,
 "j": "Cancer Lett",
 "y": "2026 Dec 23",
-"v": "",
+"v": "668",
 "i": "",
 "p": "219058",
 "doi": "10.1016/j.canlet.2026.219058",

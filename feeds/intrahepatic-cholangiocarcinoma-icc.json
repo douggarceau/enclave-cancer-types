@@ -1,8 +1,178 @@
 {
 "name": "Intrahepatic Cholangiocarcinoma (ICC)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254513",
+"kind": "paper",
+"title": "L1000-based Repositioning Using a BAP1 Mutation Signature Identifies Rottlerin as a Candidate for Intrahepatic Cholangiocarcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254513/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Takahashi J",
+"Hu Q",
+"Masuda T",
+"Kitagawa A",
+"Iwata M",
+"Ando Y"
+],
+"more": true,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "85-96",
+"doi": "10.21873/anticanres.18527",
+"pmid": "43254513"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.21873/anticanres.18527"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43253762",
+"kind": "paper",
+"title": "Molecular classification of intrahepatic cholangiocarcinoma: biological diversity and clinical implications.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253762/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Cancer genetics · 2026 Dec 24",
+"c": {
+"au": [
+"Yuza K",
+"Pawlik TM"
+],
+"more": false,
+"j": "Cancer Genet",
+"y": "2026 Dec 24",
+"v": "310-311",
+"i": "",
+"p": "247-260",
+"doi": "10.1016/j.cancergen.2026.12.018",
+"pmid": "43253762"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/j.cancergen.2026.12.018"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:intrahepatic cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43252806",
+"kind": "paper",
+"title": "EccDNA-CAMKK2 drives malignant progression of intrahepatic cholangiocarcinoma by interacting with RNF40 to mediate APC ubiquitination and activate Wnt/β-catenin signalling.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252806/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Clinical and translational medicine · 2027 Jan",
+"c": {
+"au": [
+"Wang J",
+"Ling X",
+"Li Z",
+"Shi Y",
+"Wang K",
+"Jia W"
+],
+"more": true,
+"j": "Clin Transl Med",
+"y": "2027 Jan",
+"v": "17",
+"i": "1",
+"p": "",
+"doi": "10.1002/ctm2.70948",
+"pmid": "43252806"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1002/ctm2.70948"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"title:intrahepatic cholangiocarcinoma",
+"keyword:icca",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07715903",
+"kind": "trial",
+"title": "Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy",
+"url": "https://clinicaltrials.gov/study/NCT07715903",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C35417",
+"rule": "specific-mention",
+"evidence": [
+"condition:intrahepatic cholangiocarcinoma",
+"mesh:Cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43247498",
 "kind": "paper",
@@ -46,35 +216,6 @@
 "evidence": [
 "title:intrahepatic cholangiocarcinoma",
 "keyword:intrahepatic cholangiocarcinoma",
-"mesh:Cholangiocarcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07715903",
-"kind": "trial",
-"title": "Hepatic Artery Infusion of Carfilzomib in Participants With Liver Metastatic Disease Previously Treated With Hepatic Artery Infusion Pump Therapy",
-"url": "https://clinicaltrials.gov/study/NCT07715903",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07715903 · Study recruiting · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C35417",
-"rule": "specific-mention",
-"evidence": [
-"condition:intrahepatic cholangiocarcinoma",
 "mesh:Cholangiocarcinoma"
 ],
 "age": "not required (adult or all-age diagnosis)"

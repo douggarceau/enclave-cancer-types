@@ -1,8 +1,95 @@
 {
 "name": "Merkel Cell Carcinoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07006727",
+"kind": "trial",
+"title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07006727",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Washington",
+"Canada|Quebec",
+"Japan|Tokyo",
+"South Korea|Seoul",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"condition:merkel cell carcinoma",
+"mesh:Carcinoma, Merkel Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43250844",
+"kind": "paper",
+"title": "Panniculitic Merkel cell carcinoma: a multicenter case series of 5 new cases from Spain.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250844/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Actas dermo-sifiliograficas · 2026 Dec 28",
+"c": {
+"au": [
+"Ríos-Viñuela E",
+"Mercader-García P",
+"Olmos-García MN",
+"Montis-Palos MC",
+"Martínez-Fernández S",
+"Olivares Guerrero M"
+],
+"more": true,
+"j": "Actas Dermosifiliogr",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "104807",
+"doi": "10.1016/j.ad.2026.104807",
+"pmid": "43250844"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+},
+"oa": "https://doi.org/10.1016/j.ad.2026.104807"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9231",
+"rule": "specific-mention",
+"evidence": [
+"title:merkel cell carcinoma",
+"keyword:merkel cell carcinoma",
+"keyword:merkel cell",
+"keyword:merkel cell carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07749586",
 "kind": "trial",
@@ -608,36 +695,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:merkel cell carcinoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05859074",
-"kind": "trial",
-"title": "A Study of MQ710 With and Without Pembrolizumab in People With Solid Tumor Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05859074",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|New Jersey",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05859074 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"condition:merkel cell carcinoma",
-"mesh:Carcinoma, Merkel Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1611,38 +1668,6 @@
 "ncit": "C9231",
 "rule": "specific-mention",
 "evidence": [
-"mesh:Carcinoma, Merkel Cell"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05583708",
-"kind": "trial",
-"title": "Phase II Study of Peptide Receptor Radionuclide Therapy in Combination With Immunotherapy for Patients With Merkel Cell Cancer",
-"url": "https://clinicaltrials.gov/study/NCT05583708",
-"date": "2026-09-25",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|Iowa",
-"United States|New York"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05583708 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9231",
-"rule": "specific-mention",
-"evidence": [
-"title:merkel cell cancer",
-"condition:merkel cell carcinoma",
 "mesh:Carcinoma, Merkel Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"

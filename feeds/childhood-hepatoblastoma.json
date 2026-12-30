@@ -1,8 +1,54 @@
 {
 "name": "Childhood Hepatoblastoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43252087",
+"kind": "paper",
+"title": "Living Donor Liver Transplantation for Paediatric Unresectable Hepatoblastoma With a History of Tumour Bleeding, Rupture and Portal Vein Ligation.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252087/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Case reports in transplantation · 2026",
+"c": {
+"au": [
+"Yılmaz TU",
+"Uçar SE",
+"Polat A",
+"Aygün F",
+"Karakayalı H"
+],
+"more": false,
+"j": "Case Rep Transplant",
+"y": "2026",
+"v": "2026",
+"i": "",
+"p": "8004207",
+"doi": "10.1155/crit/8004207",
+"pmid": "43252087"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13916405",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C213351",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatoblastoma",
+"keyword:hepatoblastoma"
+],
+"age": "title:pediatric"
+}
+},
 {
 "id": "pmid:43249917",
 "kind": "paper",
@@ -996,10 +1042,10 @@
 }
 },
 {
-"id": "nct:NCT04195555",
+"id": "nct:NCT03213652",
 "kind": "trial",
-"title": "Ivosidenib in Treating Patients With Advanced Solid Tumors, Lymphoma, or Histiocytic Disorders With IDH1 Mutations (A Pediatric MATCH Treatment Trial)",
-"url": "https://clinicaltrials.gov/study/NCT04195555",
+"title": "Ensartinib in Treating Patients With Relapsed or Refractory Advanced Solid Tumors, Non-Hodgkin Lymphoma, or Histiocytic Disorders With ALK or ROS1 Genomic Alterations (A Pediatric MATCH Treatment Trial)",
+"url": "https://clinicaltrials.gov/study/NCT03213652",
 "date": "2026-11-24",
 "label": "Trial update",
 "st": "ACTIVE_NOT_RECRUITING",
@@ -1015,7 +1061,6 @@
 "United States|District of Columbia",
 "United States|Florida",
 "United States|Georgia",
-"United States|Hawaii",
 "United States|Idaho",
 "United States|Illinois",
 "United States|Indiana",
@@ -1031,7 +1076,6 @@
 "United States|Missouri",
 "United States|Nebraska",
 "United States|Nevada",
-"United States|New Hampshire",
 "United States|New Jersey",
 "United States|New York",
 "United States|North Carolina",
@@ -1040,7 +1084,6 @@
 "United States|Oklahoma",
 "United States|Oregon",
 "United States|Pennsylvania",
-"United States|Rhode Island",
 "United States|South Carolina",
 "United States|South Dakota",
 "United States|Tennessee",
@@ -1052,6 +1095,7 @@
 "United States|West Virginia",
 "United States|Wisconsin",
 "Australia|Western Australia",
+"Canada|Quebec",
 "Puerto Rico|"
 ],
 "ageGroups": [
@@ -1060,7 +1104,7 @@
 ],
 "minAge": "12 Months",
 "maxAge": "21 Years",
-"meta": "NCT04195555 · Active, not recruiting · Age range: 12 Months to 21 Years",
+"meta": "NCT03213652 · Active, not recruiting · Age range: 12 Months to 21 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C213351",

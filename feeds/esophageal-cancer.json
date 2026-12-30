@@ -1,8 +1,342 @@
 {
 "name": "Esophageal Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254504",
+"kind": "paper",
+"title": "Abdominal Aortic Calcification and Anastomotic Leakage After Esophagectomy: Potential Implications for Host Vulnerability.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254504/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Sasaki K",
+"Noda M",
+"Tsuruda Y",
+"Shimonosono M",
+"Okubo K",
+"Baba K"
+],
+"more": true,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "398-409",
+"doi": "10.21873/anticanres.18553",
+"pmid": "43254504"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43254477",
+"kind": "paper",
+"title": "Direct Feeding Gastrostomy Through the Epigastric Incision After Esophagectomy in Esophageal Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254477/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Ohgaki K",
+"Nakanoko T",
+"Ryujin K",
+"Kawazoe T",
+"Tsuda Y",
+"Otsu H"
+],
+"more": true,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "304-313",
+"doi": "10.21873/anticanres.18545",
+"pmid": "43254477"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07090499",
+"kind": "trial",
+"title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07090499",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|Tennessee",
+"United States|Texas",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|",
+"Spain|Barcelona [barcelona]",
+"Spain|Madrid, Comunidad de",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"condition:esophageal squamous cell carcinoma",
+"condition:esophageal adenocarcinoma",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"condition:esophageal carcinoma",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251296",
+"kind": "paper",
+"title": "Reconstruction Route After Minimally Invasive Esophagectomy With Cervical Circular Esophagogastric Anastomosis: A Propensity Score-matched Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251296/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "In vivo (Athens, Greece) · 2027 Jan-Feb",
+"c": {
+"au": [
+"Ebihara Y",
+"Saikawa D",
+"Okawa Y",
+"Okuda Y",
+"Sekiya S",
+"Kushibiki T"
+],
+"more": true,
+"j": "In Vivo",
+"y": "2027 Jan-Feb",
+"v": "41",
+"i": "1",
+"p": "507-519",
+"doi": "10.21873/invivo.14573",
+"pmid": "43251296"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.21873/invivo.14573"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal cancer",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43250761",
+"kind": "paper",
+"title": "Diet and the Dietitian in Foregut Disorders: From Symptom Management to Surgical Preparation and Recovery.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250761/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract · 2026 Dec 28",
+"c": {
+"au": [
+"DeWitt AM",
+"Gardner ME"
+],
+"more": false,
+"j": "J Gastrointest Surg",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "102718",
+"doi": "10.1016/j.gassur.2026.102718",
+"pmid": "43250761"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"keyword:esophageal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43245659",
 "kind": "paper",
@@ -299,35 +633,6 @@
 }
 },
 {
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT04656041",
 "kind": "trial",
 "title": "Folfox+Irinotecan+Chemort In Esophageal Cancer",
@@ -409,35 +714,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer",
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT00342654",
-"kind": "trial",
-"title": "Nutrition Intervention Trials in Linxian Follow-up Study",
-"url": "https://clinicaltrials.gov/study/NCT00342654",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"China|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "100 Years",
-"meta": "NCT00342654 · Completed · Age range: 18 Years to 100 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
 "condition:esophageal cancer",
 "mesh:Esophageal Neoplasms"
 ],
@@ -1617,40 +1893,6 @@
 }
 },
 {
-"id": "nct:NCT05055648",
-"kind": "trial",
-"title": "PROton Versus Photon Therapy for Esophageal Cancer - a Trimodality Strategy",
-"url": "https://clinicaltrials.gov/study/NCT05055648",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Belgium|",
-"Denmark|",
-"Germany|",
-"Italy|",
-"Switzerland|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05055648 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3513",
-"rule": "specific-mention",
-"evidence": [
-"title:esophageal cancer",
-"condition:esophageal cancer",
-"mesh:Esophageal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43181625",
 "kind": "paper",
 "title": "Comparison of short-term outcomes between total intravenous anesthesia and volatile anesthesia in minimally invasive esophagectomy for esophageal cancer: a nationwide inpatient cohort study.",
@@ -1832,6 +2074,103 @@
 "rule": "specific-mention",
 "evidence": [
 "title:esophageal cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43159804",
+"kind": "paper",
+"title": "Immune suppression and exclusion in the evolving tumor microenvironment of esophageal squamous cell carcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43159804/",
+"date": "2026-12-09",
+"pediatricQuery": false,
+"meta": "International immunopharmacology · 2027 Jan 1",
+"c": {
+"au": [
+"Jin CY",
+"Hua PY",
+"Wang B",
+"Zhang Y"
+],
+"more": false,
+"j": "Int Immunopharmacol",
+"y": "2027 Jan 1",
+"v": "192",
+"i": "",
+"p": "117809",
+"doi": "10.1016/j.intimp.2026.117809",
+"pmid": "43159804"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/j.intimp.2026.117809"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal squamous cell carcinoma",
+"keyword:esophageal squamous cell carcinoma",
+"mesh:Esophageal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43148829",
+"kind": "paper",
+"title": "Ultrasound elastography for lymph-node assessment in esophageal cancer: A size-morphology-stiffness framework for tissue characterization and biopsy targeting.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43148829/",
+"date": "2026-12-07",
+"pediatricQuery": false,
+"meta": "Critical reviews in oncology/hematology · 2027 Jan",
+"c": {
+"au": [
+"Tan Q",
+"Chang J",
+"Shi Z",
+"Wang Y",
+"Wang H",
+"Zhang W"
+],
+"more": true,
+"j": "Crit Rev Oncol Hematol",
+"y": "2027 Jan",
+"v": "229",
+"i": "",
+"p": "105746",
+"doi": "10.1016/j.critrevonc.2026.105746",
+"pmid": "43148829"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3513",
+"rule": "specific-mention",
+"evidence": [
+"title:esophageal cancer",
+"keyword:esophageal cancer",
+"mesh:Esophageal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

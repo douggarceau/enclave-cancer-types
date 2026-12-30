@@ -1,8 +1,653 @@
 {
 "name": "Bladder Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253276",
+"kind": "paper",
+"title": "The association between plasma HSP90α levels and the outcomes for bladder cancer patients.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253276/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Biomarkers in medicine · 2026 Dec 29",
+"c": {
+"au": [
+"Yu S",
+"Qin Y",
+"Chen C",
+"Jin L",
+"Dong S",
+"Liu Y"
+],
+"more": true,
+"j": "Biomark Med",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "1-10",
+"doi": "10.1080/17520363.2026.2782633",
+"pmid": "43253276"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43253245",
+"kind": "paper",
+"title": "CTLA-4-targeted regulatory T cell depletion enhances IAP antagonist-driven antitumor immunity.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253245/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Cell reports · 2026 Dec 28",
+"c": {
+"au": [
+"Sanda T",
+"Malone K",
+"van der Merwe M",
+"Labelle MJ",
+"Michalicka MM",
+"Colizza C"
+],
+"more": true,
+"j": "Cell Rep",
+"y": "2026 Dec 28",
+"v": "46",
+"i": "1",
+"p": "118345",
+"doi": "10.1016/j.celrep.2026.118345",
+"pmid": "43253245"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.celrep.2026.118345"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"keyword:bladder cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07090499",
+"kind": "trial",
+"title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07090499",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Massachusetts",
+"United States|Tennessee",
+"United States|Texas",
+"Canada|Ontario",
+"Canada|Quebec",
+"Puerto Rico|",
+"Spain|Barcelona [barcelona]",
+"Spain|Madrid, Comunidad de",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07090499 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07061964",
+"kind": "trial",
+"title": "Combining Immunotherapy and Radiation Therapy to Help Patients Avoid Bladder Removal After Treatment Shrinks Muscle Invasive Bladder Cancer, BRIGHT Trial",
+"url": "https://clinicaltrials.gov/study/NCT07061964",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07061964 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder cancer",
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06225596",
+"kind": "trial",
+"title": "Study BT8009-230 in Participants With Locally Advanced or Metastatic Urothelial Cancer (Duravelo-2)",
+"url": "https://clinicaltrials.gov/study/NCT06225596",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Colorado",
+"United States|Florida",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Nebraska",
+"United States|New York",
+"United States|South Carolina",
+"United States|Tennessee",
+"United States|Texas",
+"Argentina|",
+"Australia|",
+"Belgium|",
+"Brazil|",
+"Canada|",
+"Chile|",
+"France|",
+"Georgia|",
+"Germany|",
+"Hungary|",
+"Israel|",
+"Italy|",
+"Poland|",
+"Serbia|",
+"Singapore|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"Turkey (Türkiye)|",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06225596 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04579224",
+"kind": "trial",
+"title": "Comparing the New Anti-cancer Drug Eribulin With Chemotherapy Against the Usual Chemotherapy Alone in Metastatic Urothelial Cancer",
+"url": "https://clinicaltrials.gov/study/NCT04579224",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04579224 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03775265",
+"kind": "trial",
+"title": "Chemoradiotherapy With or Without Atezolizumab in Treating Patients With Localized Muscle Invasive Bladder Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03775265",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03775265 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"condition:bladder carcinoma",
+"condition:bladder cancer",
+"condition:bladder cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03244384",
+"kind": "trial",
+"title": "Testing MK-3475 (Pembrolizumab) After Surgery for Localized Muscle-Invasive Bladder Cancer and Locally Advanced Urothelial Cancer",
+"url": "https://clinicaltrials.gov/study/NCT03244384",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT03244384 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"condition:bladder carcinoma",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251447",
+"kind": "paper",
+"title": "Lifestyle and Biomarkers in Relation to Bladder Cancer Outcomes: A Protocol.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251447/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "Cancer medicine · 2027 Jan",
+"c": {
+"au": [
+"Wu S",
+"Svatek R",
+"Liu Y"
+],
+"more": false,
+"j": "Cancer Med",
+"y": "2027 Jan",
+"v": "16",
+"i": "1",
+"p": "",
+"doi": "10.1002/cam4.72621",
+"pmid": "43251447"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13917450",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"title:bladder cancer",
+"keyword:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251258",
+"kind": "paper",
+"title": "Quality of Life After Radical Cystectomy: Evaluation of Intermediate-term Results in a Longitudinal Multicenter Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251258/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "In vivo (Athens, Greece) · 2027 Jan-Feb",
+"c": {
+"au": [
+"Siracusano S",
+"Magli IA",
+"Simonato A",
+"Rossanese M",
+"Montorsi F",
+"DI Maida F"
+],
+"more": true,
+"j": "In Vivo",
+"y": "2027 Jan-Feb",
+"v": "41",
+"i": "1",
+"p": "288-300",
+"doi": "10.21873/invivo.14555",
+"pmid": "43251258"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.21873/invivo.14555"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4912",
+"rule": "specific-mention",
+"evidence": [
+"keyword:bladder cancer",
+"mesh:Urinary Bladder Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT08015410",
 "kind": "trial",
@@ -233,73 +878,6 @@
 }
 },
 {
-"id": "nct:NCT07061964",
-"kind": "trial",
-"title": "Combining Immunotherapy and Radiation Therapy to Help Patients Avoid Bladder Removal After Treatment Shrinks Muscle Invasive Bladder Cancer, BRIGHT Trial",
-"url": "https://clinicaltrials.gov/study/NCT07061964",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Florida",
-"United States|Georgia",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Pennsylvania",
-"United States|Rhode Island",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Vermont",
-"United States|Virginia",
-"United States|Washington",
-"United States|West Virginia",
-"United States|Wisconsin",
-"United States|Wyoming"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07061964 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"title:bladder cancer",
-"condition:bladder cancer",
-"condition:bladder cancer",
-"mesh:Urinary Bladder Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT06465069",
 "kind": "trial",
 "title": "A Study of LY4052031 in Participants With Advanced or Metastatic Urothelial Cancer or Other Solid Tumors",
@@ -335,54 +913,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT06465069 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Urinary Bladder Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05327530",
-"kind": "trial",
-"title": "A Study of the Safety and Efficacy of Various Combinations of Avelumab as Therapy in Locally Advanced or Metastatic Urothelial Carcinoma (JAVELIN Bladder Medley)",
-"url": "https://clinicaltrials.gov/study/NCT05327530",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Idaho",
-"United States|Kansas",
-"United States|Maryland",
-"United States|Missouri",
-"United States|Washington",
-"United States|Wisconsin",
-"Australia|",
-"Belgium|",
-"Canada|",
-"France|Hauts De Seine",
-"France|",
-"Germany|North Rhine-Westphalia",
-"Germany|Saxony-Anhalt",
-"Germany|",
-"Greece|",
-"Italy|",
-"South Korea|",
-"Spain|",
-"Taiwan|",
-"United Kingdom|Greater London",
-"United Kingdom|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT05327530 · Active, not recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4912",
@@ -452,34 +982,6 @@
 }
 },
 {
-"id": "nct:NCT04004442",
-"kind": "trial",
-"title": "Avelumab in Combination With AVB-S6-500 in Patients With Advanced Urothelial Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT04004442",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Oklahoma"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04004442 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Urinary Bladder Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT03866382",
 "kind": "trial",
 "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
@@ -527,34 +1029,6 @@
 "minAge": "18 Years",
 "maxAge": "",
 "meta": "NCT03866382 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Urinary Bladder Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT01352962",
-"kind": "trial",
-"title": "Gemcitabine, Carboplatin, and Lenalidomide for Treatment of Advanced/Metastatic Urothelial Cancer and Other Solid Tumors",
-"url": "https://clinicaltrials.gov/study/NCT01352962",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT01352962 · Completed · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4912",
@@ -2670,38 +3144,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:bladder cancers",
-"mesh:Urinary Bladder Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06011954",
-"kind": "trial",
-"title": "A Study to Survey Adults in South Korea With Cancer Who Receive PADCEV Injection",
-"url": "https://clinicaltrials.gov/study/NCT06011954",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"South Korea|Gyeonggi-do",
-"South Korea|Jeollanam-do",
-"South Korea|Jeonbuk-do",
-"South Korea|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT06011954 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4912",
-"rule": "specific-mention",
-"evidence": [
 "mesh:Urinary Bladder Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

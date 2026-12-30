@@ -1,8 +1,101 @@
 {
 "name": "Thymoma/Thymic Malignancies",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT08018062",
+"kind": "trial",
+"title": "Subxiphoid Removal of Large Thymomas and Outcomes of Anterior Mediastinal Resections",
+"url": "https://clinicaltrials.gov/study/NCT08018062",
+"date": "2026-12-29",
+"label": "New trial",
+"st": "RECRUITING",
+"loc": [
+"Slovenia|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT08018062 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"title:thymomas",
+"condition:thymoma",
+"condition:thymic epithelial tumor",
+"mesh:Thymoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07902921",
+"kind": "trial",
+"title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
+"url": "https://clinicaltrials.gov/study/NCT07902921",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"title:thymic carcinoma",
+"condition:thymic epithelial tumors",
+"condition:thymic carcinomas",
+"condition:thymomas"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05642195",
+"kind": "trial",
+"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
+"url": "https://clinicaltrials.gov/study/NCT05642195",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "SUSPENDED",
+"loc": [
+"United States|Maryland"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "120 Years",
+"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3411",
+"rule": "specific-mention",
+"evidence": [
+"condition:thymic epithelial tumors",
+"condition:thymic carcinomas",
+"mesh:Thymoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249017",
 "kind": "paper",
@@ -96,67 +189,6 @@
 "title:thymic epithelial tumors",
 "keyword:thymic epithelial tumors",
 "keyword:thymoma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07902921",
-"kind": "trial",
-"title": "STAR0602 With Nivolumab in Non Small Cell Lung Cancer and in Metastatic Castrate-Resistant Prostate Cancer, and STAR0602 Alone in Thymic Carcinoma",
-"url": "https://clinicaltrials.gov/study/NCT07902921",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT07902921 · Study recruiting · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3411",
-"rule": "specific-mention",
-"evidence": [
-"title:thymic carcinoma",
-"condition:thymic epithelial tumors",
-"condition:thymic carcinomas",
-"condition:thymomas"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05642195",
-"kind": "trial",
-"title": "Phase I/II Evaluation of a Cancer Lysate Vaccine and Montanide(R) ISA-51 VG With or Without the IL-15 Super-Agonist N-803 in Subjects With Malignancies Involving Lungs, Pleura, or Mediastinum",
-"url": "https://clinicaltrials.gov/study/NCT05642195",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "SUSPENDED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT05642195 · Suspended · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3411",
-"rule": "specific-mention",
-"evidence": [
-"condition:thymic epithelial tumors",
-"condition:thymic carcinomas",
-"mesh:Thymoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

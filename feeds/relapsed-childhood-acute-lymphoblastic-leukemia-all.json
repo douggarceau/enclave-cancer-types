@@ -1,8 +1,38 @@
 {
 "name": "Relapsed Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06581081",
+"kind": "trial",
+"title": "Bridging Allogeneic Hematopoietic Stem Cell Transplantation or Not After CD19 CAR - T (S1904) Cell Therapy for r/r B-cell Acute Lymphoblastic Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT06581081",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Beijing Municipality"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "12 Years",
+"maxAge": "65 Years",
+"meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7784",
+"rule": "specific-mention",
+"evidence": [
+"condition:refractory acute lymphoblastic leukemia",
+"condition:relapsed pediatric all"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43193727",
 "kind": "paper",
@@ -631,36 +661,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:relapsed acute lymphoblastic leukemia"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT06581081",
-"kind": "trial",
-"title": "Bridging Allogeneic Hematopoietic Stem Cell Transplantation or Not After CD19 CAR - T (S1904) Cell Therapy for r/r B-cell Acute Lymphoblastic Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT06581081",
-"date": "2025-03-12",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Beijing Municipality"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "12 Years",
-"maxAge": "65 Years",
-"meta": "NCT06581081 · Study recruiting · Age range: 12 Years to 65 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C7784",
-"rule": "specific-mention",
-"evidence": [
-"condition:refractory acute lymphoblastic leukemia",
-"condition:relapsed pediatric all"
 ],
 "age": "registry age group:CHILD"
 }

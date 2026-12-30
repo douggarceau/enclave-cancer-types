@@ -1,8 +1,113 @@
 {
 "name": "Mouth (Oral Cavity) Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254491",
+"kind": "paper",
+"title": "Cell Cycle-dependent Sensitivity and Vacuole-associated Adaptation in Hypotonic Shock-induced Cell Death of Oral Cancer Cells.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254491/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Nakayama M",
+"Nojima H",
+"Kaida A",
+"Okada R",
+"Harada H",
+"Miura M"
+],
+"more": false,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "41-55",
+"doi": "10.21873/anticanres.18525",
+"pmid": "43254491"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.21873/anticanres.18525"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"title:oral cancer",
+"keyword:oral cancer",
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06589804",
+"kind": "trial",
+"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
+"url": "https://clinicaltrials.gov/study/NCT06589804",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Alaska",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Missouri",
+"United States|Montana",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Vermont",
+"United States|Virginia",
+"United States|West Virginia",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C8990",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mouth Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249181",
 "kind": "paper",
@@ -430,34 +535,6 @@
 }
 },
 {
-"id": "nct:NCT02919683",
-"kind": "trial",
-"title": "Window Study of Nivolumab With or Without Ipilimumab in Squamous Cell Carcinoma of the Oral Cavity",
-"url": "https://clinicaltrials.gov/study/NCT02919683",
-"date": "2026-12-22",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT02919683 · Completed · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"title:carcinoma of the oral cavity"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43223259",
 "kind": "paper",
 "title": "Preclinical Development of Blue-Light-Activated Photodynamic Therapy for Oral Lesions using a Commercially Available Curcumin Nanoparticle Formulation.",
@@ -497,63 +574,6 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:oral cancer"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06589804",
-"kind": "trial",
-"title": "Testing the Addition of Anti-Cancer Drug, Cetuximab, to Standard of Care Treatment (Pembrolizumab) for Returning or Spreading Head and Neck Cancer After Previous Treatment",
-"url": "https://clinicaltrials.gov/study/NCT06589804",
-"date": "2026-12-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Alaska",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Indiana",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Maryland",
-"United States|Massachusetts",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Hampshire",
-"United States|New Jersey",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Vermont",
-"United States|Virginia",
-"United States|West Virginia",
-"United States|Wisconsin"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06589804 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C8990",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Mouth Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

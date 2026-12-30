@@ -1,8 +1,122 @@
 {
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "note": "Records withheld from the site because their diagnosis match was ambiguous or their text was unsafe to process.",
 "items": [
+{
+"dx": "bladder-cancer",
+"id": "pmid:43254489",
+"title": "Lymph Node Immune Microenvironment May Contribute to the Efficacy of Photodynamic Therapy Using Talaporfin Sodium.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:bladder cancer"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "mouth-oral-cavity-cancer",
+"id": "pmid:43254268",
+"title": "DIAGNOSIS AND PROGNOSTIC VALUE OF PDL-1 AND PD-1 IN ORAL SUBMUCOUS FIBROSIS: A SYSTEMATIC REVIEW AND META-ANALYSIS.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:oral cancer",
+"abstract:oral cancer",
+"abstract:oral cancer"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "thalassemia",
+"id": "pmid:43253835",
+"title": "Preferential functional activation of PKR over PKL by etavopivat in isogenic engineered HepG2 cells.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:thalassemia"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "childhood-acute-lymphoblastic-leukemia-all",
+"id": "pmid:43252615",
+"title": "Porokeratosis Following Hematopoietic Stem Cell Transplant and Radiotherapy in Children: A Case Series and Literature Review.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:acute lymphoblastic leukemia"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "childhood-myelodysplastic-syndrome-mds",
+"id": "pmid:43252615",
+"title": "Porokeratosis Following Hematopoietic Stem Cell Transplant and Radiotherapy in Children: A Case Series and Literature Review.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:myelodysplastic syndrome"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "biliary-cancer",
+"id": "pmid:43251945",
+"title": "Research progress of cancer-associated fibroblasts in hepatocellular carcinoma: Heterogeneity, therapeutic resistance and targeting strategies (Review).",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:cholangiocarcinoma",
+"abstract:intrahepatic cholangiocarcinoma"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "intrahepatic-cholangiocarcinoma-icc",
+"id": "pmid:43251945",
+"title": "Research progress of cancer-associated fibroblasts in hepatocellular carcinoma: Heterogeneity, therapeutic resistance and targeting strategies (Review).",
+"rule": "subtype-conflict",
+"why": "title names hepatocellular-carcinoma-hcc; this diagnosis appears only elsewhere",
+"evidence": [
+"abstract:intrahepatic cholangiocarcinoma"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "gestational-trophoblastic-disease-gtd",
+"id": "nct:NCT08015956",
+"title": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
+"rule": "registry-unresolved",
+"why": "the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
+"evidence": [
+"mesh:Gestational Trophoblastic Disease"
+],
+"date": "2026-12-29"
+},
+{
+"dx": "colon-cancer",
+"id": "pmid:43251297",
+"title": "Cisplatin Alters Cell-free DNA Integrity Index Across Multiple Cell Lines With Varying Impact on Cell Viability.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:colon cancer",
+"abstract:colon cancer"
+],
+"date": "2026-12-28"
+},
+{
+"dx": "colon-cancer",
+"id": "pmid:43251286",
+"title": "Prognostic Impact of Primary Tumor Sidedness in Refractory Metastatic Colorectal Cancer Treated With Trifluridine/Tipiracil.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:colon cancer"
+],
+"date": "2026-12-28"
+},
 {
 "dx": "stomach-gastric-cancer",
 "id": "pmid:43249520",
@@ -24,41 +138,6 @@
 "evidence": [
 "keyword:langerhans cell histiocytosis (prefixed by non-)",
 "abstract:langerhans cell histiocytosis (prefixed by non-)"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "hepatocellular-carcinoma-hcc",
-"id": "pmid:43249417",
-"title": "From liver accumulation to functional delivery: Material design principles for hepatic nanomedicines.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "liver-cancer",
-"id": "pmid:43249417",
-"title": "From liver accumulation to functional delivery: Material design principles for hepatic nanomedicines.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma",
-"abstract:liver cancer",
-"abstract:hepatocellular carcinoma"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "prostate-cancer",
-"id": "pmid:43249328",
-"title": "Mucinous adenocarcinoma of the prostate: A case report and literature review.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:prostate cancer"
 ],
 "date": "2026-12-28"
 },
@@ -186,29 +265,6 @@
 "date": "2026-12-28"
 },
 {
-"dx": "melanoma",
-"id": "pmid:43246102",
-"title": "Formulation and characterization of advanced nanostructured lipid carriers (NLC) incorporating coenzyme Q10 and licorice extract to explore their synergistic anti-oxidant and antityrosinase effects.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "biliary-cancer",
-"id": "pmid:43245726",
-"title": "Prolonged Use of Terlipressin as a Stabilizer of Hepatorenal Physiology in Small-for-Size Syndrome Posthepatectomy: A Case Report.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:cholangiocarcinoma",
-"abstract:intrahepatic cholangiocarcinoma"
-],
-"date": "2026-12-28"
-},
-{
 "dx": "intrahepatic-cholangiocarcinoma-icc",
 "id": "pmid:43245726",
 "title": "Prolonged Use of Terlipressin as a Stabilizer of Hepatorenal Physiology in Small-for-Size Syndrome Posthepatectomy: A Case Report.",
@@ -216,30 +272,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:intrahepatic cholangiocarcinoma"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "thyroid-cancer",
-"id": "pmid:43244730",
-"title": "American Thyroid Association 2025 Guidelines: what's new?",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:thyroid cancer",
-"abstract:thyroid cancer"
-],
-"date": "2026-12-28"
-},
-{
-"dx": "melanoma",
-"id": "pmid:43244640",
-"title": "STEP: Prediction of TCRβ-epitope binding specificity via structure-informed physicochemical interaction maps.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:melanoma",
-"abstract:melanoma"
 ],
 "date": "2026-12-28"
 },
@@ -321,17 +353,6 @@
 "date": "2026-12-28"
 },
 {
-"dx": "gestational-trophoblastic-disease-gtd",
-"id": "nct:NCT08015956",
-"title": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
-"rule": "registry-unresolved",
-"why": "the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
-"evidence": [
-"mesh:Gestational Trophoblastic Disease"
-],
-"date": "2026-12-28"
-},
-{
 "dx": "bone-marrow-failure-in-children",
 "id": "pmid:43244022",
 "title": "[Efficacy and safety analysis of eculizumab treatment in 47 patients with paroxysmal nocturnal hemoglobinuria].",
@@ -398,17 +419,6 @@
 "date": "2026-12-26"
 },
 {
-"dx": "colon-cancer",
-"id": "pmid:43242910",
-"title": "Label salience and awareness of alcohol's cancer risk under a government-required alcohol cancer warning label directive in Canada: A controlled post-only evaluation of a natural experiment.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:colon cancer"
-],
-"date": "2026-12-26"
-},
-{
 "dx": "thalassemia",
 "id": "pmid:43242781",
 "title": "Patient Decision-Making Following Carrier Screening Results With Variable Reproductive Risk.",
@@ -431,28 +441,6 @@
 "abstract:non-hodgkin lymphoma"
 ],
 "date": "2026-12-26"
-},
-{
-"dx": "pheochromocytoma-and-paraganglioma-syndromes",
-"id": "pmid:43242063",
-"title": "Hyalinizing Trabecular Adenoma - A Rare and Controversial Thyroid Neoplasm.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:paraganglioma"
-],
-"date": "2026-12-25"
-},
-{
-"dx": "endometrial-cancer",
-"id": "pmid:43241978",
-"title": "Attraction Basin-Based Consistency Generative Model Redefines Chemical Space Exploration in Target-Specific Drug Discovery.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:endometrial cancer"
-],
-"date": "2026-12-25"
 },
 {
 "dx": "myelodysplastic-syndromes-mds",
@@ -611,17 +599,6 @@
 "date": "2026-12-24"
 },
 {
-"dx": "multiple-myeloma",
-"id": "pmid:43239742",
-"title": "XPO1: From Fundamental Cell Biology to Cancer Therapy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:multiple myeloma"
-],
-"date": "2026-12-24"
-},
-{
 "dx": "childhood-astrocytoma",
 "id": "pmid:43238063",
 "title": "Challenges in Stroke Risk Assessment and Comparison of Risk Prediction Tools in a Real-World Cohort of Childhood, Adolescent and Young Adult Cancer Survivors: A Clinical Audit at a UK Tertiary Oncolog",
@@ -688,29 +665,6 @@
 "date": "2026-12-24"
 },
 {
-"dx": "hepatocellular-carcinoma-hcc",
-"id": "pmid:43237163",
-"title": "Cuproptosis and copper homeostasis in chronic liver diseases: Intrinsic liver injury, immune crosstalk, and targeted therapeutic strategies (Review).",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma"
-],
-"date": "2026-12-24"
-},
-{
-"dx": "liver-cancer",
-"id": "pmid:43237163",
-"title": "Cuproptosis and copper homeostasis in chronic liver diseases: Intrinsic liver injury, immune crosstalk, and targeted therapeutic strategies (Review).",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma",
-"abstract:hepatocellular carcinoma"
-],
-"date": "2026-12-24"
-},
-{
 "dx": "mesothelioma",
 "id": "pmid:43237132",
 "title": "Pemetrexed induces salivary gland dysfunction associated with acinar degeneration and altered macrophage markers in mice.",
@@ -733,20 +687,6 @@
 "date": "2026-12-24"
 },
 {
-"dx": "non-small-cell-lung-cancer",
-"id": "pmid:43236801",
-"title": "Computed Patient-Specific Signaling Signatures Guide Personalized Therapies to Overcome EGFR Resistance and Enhance Antitumor Immunity in Lung Cancer.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:non-small cell lung cancer",
-"abstract:nsclc",
-"abstract:nsclc",
-"abstract:NSCLC"
-],
-"date": "2026-12-24"
-},
-{
 "dx": "kidney-cancer",
 "id": "pmid:43236299",
 "title": "Concurrent immune checkpoint inhibitor associated necrotizing myopathy and acute inflammatory demyelinating polyneuropathy following pembrolizumab therapy.",
@@ -757,28 +697,6 @@
 "abstract:renal cell carcinoma"
 ],
 "date": "2026-12-24"
-},
-{
-"dx": "bone-cancer-osteosarcoma",
-"id": "pmid:43235017",
-"title": "A scoping review of engineered carbon nanodots for therapeutic RNA delivery in cancer.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:osteosarcoma"
-],
-"date": "2026-12-23"
-},
-{
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43234838",
-"title": "Bridging immunology and nanotechnology: reshaping the landscape of oral and maxillofacial disease therapy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer"
-],
-"date": "2026-12-23"
 },
 {
 "dx": "sickle-cell-disease",
@@ -881,17 +799,6 @@
 "date": "2026-12-23"
 },
 {
-"dx": "biliary-cancer",
-"id": "pmid:43233233",
-"title": "Integration Across Primary Liver Tumors Identifies Clinically Relevant Molecular Subtypes of Hepatocellular Carcinoma (HCC).",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:cholangiocarcinoma"
-],
-"date": "2026-12-23"
-},
-{
 "dx": "skin-cancer",
 "id": "pmid:43231610",
 "title": "CT and MRI Evaluation of Eyelid Lesions.",
@@ -961,17 +868,6 @@
 "date": "2026-12-23"
 },
 {
-"dx": "mouth-oral-cavity-cancer",
-"id": "pmid:43230716",
-"title": "Machine learning-based diagnostic prediction models for oral conditions: A scoping review.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:oral cancer"
-],
-"date": "2026-12-23"
-},
-{
 "dx": "melanoma",
 "id": "pmid:43230032",
 "title": "Transarterial chemoembolisation with fluorouracil for right cheek cutaneous squamous cell carcinoma in a 94-year-old woman: A case report.",
@@ -992,17 +888,6 @@
 "abstract:adrenocortical carcinoma"
 ],
 "date": "2026-12-23"
-},
-{
-"dx": "biliary-cancer",
-"id": "pmid:43229340",
-"title": "Bayesian geostatistical modelling of the spatial distribution of Opisthorchis viverrini infection and associated risk factors in Lao PDR.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:cholangiocarcinoma"
-],
-"date": "2026-12-22"
 },
 {
 "dx": "childhood-osteosarcoma",
@@ -1056,17 +941,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:soft tissue sarcoma"
-],
-"date": "2026-12-22"
-},
-{
-"dx": "brain-tumors",
-"id": "pmid:43225569",
-"title": "Residual tumor volume and extent of resection in multifocal glioblastoma: a single-center analysis.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:brain tumor"
 ],
 "date": "2026-12-22"
 },
@@ -1189,17 +1063,6 @@
 "evidence": [
 "abstract:hdfn",
 "abstract:hdfn"
-],
-"date": "2026-12-22"
-},
-{
-"dx": "pancreatic-cancer",
-"id": "pmid:43224647",
-"title": "Exocrine pancreatic insufficiency: A fresh look at an old disease.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:pancreatic cancer"
 ],
 "date": "2026-12-22"
 },
@@ -1510,17 +1373,6 @@
 },
 {
 "dx": "childhood-acute-lymphoblastic-leukemia-all",
-"id": "pmid:43212243",
-"title": "Implementing TPMT/NUDT15 Pharmacogenomic Testing for Thiopurine Dosing: Practices and Lessons from Pediatric Oncology.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:acute lymphoblastic leukemia"
-],
-"date": "2026-12-18"
-},
-{
-"dx": "childhood-acute-lymphoblastic-leukemia-all",
 "id": "pmid:43211269",
 "title": "Cardiovascular diagnoses and outcomes in CAR T-cell therapy hospitalizations: A national inpatient sample analysis.",
 "rule": "abstract-only",
@@ -1631,17 +1483,6 @@
 "date": "2026-12-18"
 },
 {
-"dx": "sickle-cell-disease",
-"id": "pmid:43205899",
-"title": "Complement Imbalance Related to Hemolysis Is Associated With Sickle Cell Nephropathy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:sickle cell disease"
-],
-"date": "2026-12-17"
-},
-{
 "dx": "ewing-sarcoma",
 "id": "pmid:43205496",
 "title": "Personalized Circulating Tumor DNA Assays for Longitudinal Monitoring of EWSR1 Fusion-Positive Sarcomas.",
@@ -1739,20 +1580,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:egfr-mutant non-small cell lung cancer"
-],
-"date": "2026-12-16"
-},
-{
-"dx": "thalassemia",
-"id": "pmid:43198604",
-"title": "Benefits and Safety of Using Prenatal Multiple Micronutrient Supplements (MMS) in Selected Health Conditions during Pregnancy: A Narrative Review.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:thalassemia",
-"abstract:thalassemia",
-"abstract:thalassemia",
-"abstract:thalassemia"
 ],
 "date": "2026-12-16"
 },
@@ -1918,6 +1745,17 @@
 "date": "2026-12-15"
 },
 {
+"dx": "pheochromocytoma-and-paraganglioma-syndromes",
+"id": "pmid:43192227",
+"title": "Facile and sensitive detection of epinephrine based on the laccase-like activity of copper-incorporated covalent organic framework.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:pheochromocytoma"
+],
+"date": "2026-12-15"
+},
+{
 "dx": "childhood-germ-cell-tumors",
 "id": "pmid:43191479",
 "title": "Lost in Classification: The Need for a Specific ICD-O Code for Immature Teratoma-Lessons From Children's Oncology Group APEC14B1.",
@@ -1971,17 +1809,6 @@
 "evidence": [
 "abstract:endometrial cancers",
 "abstract:endometrial cancer"
-],
-"date": "2026-12-15"
-},
-{
-"dx": "egfr-mutant-lung-cancer",
-"id": "pmid:43190313",
-"title": "Cuproptosis enhances the POLQ/BRCA1-mediated synthetic lethality to overcome acquired resistance to osimertinib in lung cancer.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:egfr-mutant nsclc"
 ],
 "date": "2026-12-15"
 },
@@ -2259,17 +2086,6 @@
 "date": "2026-12-13"
 },
 {
-"dx": "kidney-cancer",
-"id": "pmid:43180638",
-"title": "Integrated evaluation of the CCCTC-binding factor across digestive system cancers reveals diagnostic, prognostic, and immune associations.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:renal-cell-carcinoma"
-],
-"date": "2026-12-13"
-},
-{
 "dx": "ewing-sarcoma",
 "id": "pmid:43180030",
 "title": "CHK1-targeted therapies in bone and soft tissue sarcomas: Preclinical rationale and emerging therapeutic potential.",
@@ -2299,17 +2115,6 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:gastric cancer"
-],
-"date": "2026-12-12"
-},
-{
-"dx": "intrahepatic-cholangiocarcinoma-icc",
-"id": "pmid:43179481",
-"title": "Risk factors for persistent pleural effusion after proton beam therapy for liver cancer.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:intrahepatic cholangiocarcinoma"
 ],
 "date": "2026-12-12"
 },
@@ -2347,18 +2152,6 @@
 "date": "2026-12-12"
 },
 {
-"dx": "histiocytosis",
-"id": "pmid:43175329",
-"title": "Longitudinal Changes in the Glenoid Fossa After Bilateral Costochondral Grafting for Mandibular Condylar Defects: A Case Report and Review of the Literature.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:histiocytosis",
-"abstract:langerhans cell histiocytosis"
-],
-"date": "2026-12-12"
-},
-{
 "dx": "childhood-chondrosarcoma",
 "id": "pmid:43174337",
 "title": "(18)F-FDG PET/CT Pitfall: Ollier Disease Mimicking Disseminated Bone Metastases in a Patient with High-Grade Glioma and an Intrathoracic Chordoma.",
@@ -2390,6 +2183,18 @@
 "keyword:acute lymphoblastic leukemia",
 "mesh:Precursor Cell Lymphoblastic Leukemia-Lymphoma",
 "abstract:acute lymphoblastic leukemia (all)"
+],
+"date": "2026-12-11"
+},
+{
+"dx": "breast-cancer",
+"id": "pmid:43171708",
+"title": "Ultrasound-activated bacterial bio-factory spatiotemporally expressing elastase for tumor killing and stroma remodeling to suppress tumor progression.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:breast cancer",
+"abstract:TNBC"
 ],
 "date": "2026-12-11"
 },
@@ -2617,17 +2422,6 @@
 "date": "2026-12-10"
 },
 {
-"dx": "mesothelioma",
-"id": "pmid:43166024",
-"title": "Normothermic intraperitoneal chemotherapy as an essential part of PM treatment.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:mesothelioma"
-],
-"date": "2026-12-10"
-},
-{
 "dx": "childhood-chronic-myeloid-leukemia-cml",
 "id": "pmid:43165061",
 "title": "Proceedings of the 2025 society for hematopathology/European association for hematopathology workshop session 3: juvenile myelomonocytic leukemia (JMML) and myeloproliferative neoplasms (MPN) in child",
@@ -2728,11 +2522,23 @@
 {
 "dx": "childhood-wilms-tumor",
 "id": "pmid:43160500",
-"title": "Challenging Multidisciplinary Management of Clear Cell Sarcoma in a Child with Presumed Solitary Kidney().",
+"title": "Challenging Multidisciplinary Management of Clear Cell Sarcoma in a Child With Presumed Solitary Kidney.",
 "rule": "abstract-only",
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:wilms tumor"
+],
+"date": "2026-12-09"
+},
+{
+"dx": "egfr-mutant-lung-cancer",
+"id": "pmid:43160340",
+"title": "First-line treatment of EGFR-mutated advanced non-small-cell lung cancer: A systematic review and network meta-analysis of randomised trials.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:egfr-mutant non-small-cell lung cancer",
+"abstract:egfr-mutant nsclc"
 ],
 "date": "2026-12-09"
 },
@@ -2802,6 +2608,17 @@
 "abstract:marginal zone lymphoma"
 ],
 "date": "2026-12-09"
+},
+{
+"dx": "non-small-cell-lung-cancer",
+"id": "pmid:43153912",
+"title": "Immune checkpoint inhibitor-induced ototoxicity in melanoma: A multicentre case series and structured narrative review.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:non-small cell lung cancer"
+],
+"date": "2026-12-08"
 },
 {
 "dx": "childhood-malignant-rhabdoid-tumor-mrt",
@@ -2904,6 +2721,18 @@
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
 "abstract:non-hodgkin lymphoma"
+],
+"date": "2026-12-06"
+},
+{
+"dx": "bladder-cancer",
+"id": "pmid:43144741",
+"title": "Liquid biopsy for minimal residual disease assessment in urological cancers: Current evidence, emerging biomarkers, and future perspectives.",
+"rule": "abstract-only",
+"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
+"evidence": [
+"abstract:bladder cancer",
+"abstract:bladder cancer"
 ],
 "date": "2026-12-06"
 },
@@ -3488,13 +3317,13 @@
 "date": "2026-11-30"
 },
 {
-"dx": "breast-cancer",
-"id": "pmid:43110044",
-"title": "DMF-DMA-derived triazine and fused triazine scaffolds as EGFR-targeting anticancer agents: synthesis, biological evaluation, and molecular modeling.",
+"dx": "pheochromocytoma-and-paraganglioma-syndromes",
+"id": "pmid:43110250",
+"title": "Disease Mutations in the PWWP Domain of DNMT3A Biochemically Affect Nucleosome and DNA Engagement Through Multiple Mechanisms.",
 "rule": "abstract-only",
 "why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
 "evidence": [
-"abstract:breast cancer"
+"abstract:paraganglioma"
 ],
 "date": "2026-11-30"
 },
@@ -3553,67 +3382,6 @@
 "abstract:myelodysplastic syndrome"
 ],
 "date": "2026-11-30"
-},
-{
-"dx": "pancreatic-cancer",
-"id": "pmid:43107379",
-"title": "Magnetic Resonance Signature Matching With Adaptive Motion Learning for Real-Time 3-Dimensional Magnetic Resonance Imaging Robust to Respiratory Motion Drifts on a 1.5 T Magnetic Resonance-Linac.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:pancreatic cancer"
-],
-"date": "2026-11-29"
-},
-{
-"dx": "hepatocellular-carcinoma-hcc",
-"id": "pmid:43107099",
-"title": "Elemental selenium promotes PD-L1 lysosomal degradation to enhance antitumor immunotherapy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma",
-"abstract:HCC",
-"abstract:HCC",
-"abstract:HCC"
-],
-"date": "2026-11-29"
-},
-{
-"dx": "liver-cancer",
-"id": "pmid:43107099",
-"title": "Elemental selenium promotes PD-L1 lysosomal degradation to enhance antitumor immunotherapy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:hepatocellular carcinoma",
-"abstract:hepatocellular carcinoma",
-"abstract:HCC",
-"abstract:HCC"
-],
-"date": "2026-11-29"
-},
-{
-"dx": "bladder-cancer",
-"id": "pmid:43106862",
-"title": "Spontaneous mycotic popliteal artery pseudoaneurysm following intravesical Bacillus Calmette-Guérin therapy.",
-"rule": "abstract-only",
-"why": "named only in the abstract; held until a title, keyword, MeSH heading or reviewer confirms it is a subject of the study",
-"evidence": [
-"abstract:bladder cancer"
-],
-"date": "2026-11-29"
-},
-{
-"dx": "childhood-white-blood-cell-disorders",
-"id": "nct:NCT07877727",
-"title": "Empowering the Clinical Management of BMFs Through a Biological and Genetically Driven Pediatric and Adult National Network",
-"rule": "registry-unresolved",
-"why": "the disease registry has no verified NCI Thesaurus concept for this diagnosis; listings are held",
-"evidence": [
-"condition:congenital neutropenia"
-],
-"date": "2026-11-18"
 },
 {
 "dx": "gestational-trophoblastic-disease-gtd",
@@ -3732,17 +3500,6 @@
 "title:verified diagnosis pattern"
 ],
 "date": "2026-02-09"
-},
-{
-"dx": "thymoma-thymic-malignancies",
-"id": "nct:NCT04182984",
-"title": "TheRapeutic Effect of Different immunosuppressAnts on Non-Thymoma Ocular Myasthenia Gravis: a Real-world Study",
-"rule": "context",
-"why": "mentioned only in a negated or excluded context",
-"evidence": [
-"title:thymoma (prefixed by non-)"
-],
-"date": "2026-01-30"
 },
 {
 "dx": "childhood-thalamic-and-hypothalamic-astrocytoma",

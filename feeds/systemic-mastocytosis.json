@@ -1,8 +1,161 @@
 {
 "name": "Systemic Mastocytosis",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT06748001",
+"kind": "trial",
+"title": "Avapritinib Rollover Study",
+"url": "https://clinicaltrials.gov/study/NCT06748001",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"Belgium|",
+"Canada|Ontario",
+"Canada|",
+"France|",
+"Germany|",
+"Italy|",
+"Netherlands|",
+"Norway|",
+"Spain|",
+"United Kingdom|"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "",
+"maxAge": "",
+"meta": "NCT06748001 · Study recruiting · Age range: check registry",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9235",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Mastocytosis, Systemic"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05609942",
+"kind": "trial",
+"title": "Study of Elenestinib (BLU-263) in Advanced Systemic Mastocytosis (AdvSM) and and Other KIT Altered Hematologic Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT05609942",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|California",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Utah",
+"Belgium|",
+"France|",
+"Germany|",
+"Netherlands|",
+"Norway|",
+"Spain|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05609942 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9235",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT04695431",
+"kind": "trial",
+"title": "Retrospective Study Assessing the Effect of Avapritinib Versus Best Available Therapy in Patients With AdvSM",
+"url": "https://clinicaltrials.gov/study/NCT04695431",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|California",
+"United States|Massachusetts",
+"Austria|State of Vienna",
+"Germany|Baden-Wurttemberg",
+"Spain|Toledo",
+"United Kingdom|England"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT04695431 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9235",
+"rule": "specific-mention",
+"evidence": [
+"condition:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02561988",
+"kind": "trial",
+"title": "(EXPLORER) Study of BLU-285 in Patients With Advanced Systemic Mastocytosis (AdvSM) and Relapsed or Refractory Myeloid Malignancies",
+"url": "https://clinicaltrials.gov/study/NCT02561988",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|Georgia",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|Texas",
+"United States|Utah",
+"United Kingdom|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02561988 · Completed · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9235",
+"rule": "specific-mention",
+"evidence": [
+"title:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"condition:systemic mastocytosis",
+"mesh:Mastocytosis, Systemic"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43249260",
 "kind": "paper",
@@ -388,43 +541,6 @@
 }
 },
 {
-"id": "nct:NCT06748001",
-"kind": "trial",
-"title": "Avapritinib Rollover Study",
-"url": "https://clinicaltrials.gov/study/NCT06748001",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"Belgium|",
-"Canada|Ontario",
-"France|",
-"Germany|",
-"Italy|",
-"Netherlands|",
-"Norway|",
-"Spain|",
-"United Kingdom|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT06748001 · Study recruiting · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9235",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Mastocytosis, Systemic"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43191142",
 "kind": "paper",
 "title": "Paclitaxel-Induced Anaphylaxis With Cardiorespiratory Arrest: A Case Suggesting Underlying Mast Cell Disease.",
@@ -585,36 +701,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:systemic mastocytosis"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07757893",
-"kind": "trial",
-"title": "Precision Medicine for Indolent Systemic Mastocytosis (PRISM)",
-"url": "https://clinicaltrials.gov/study/NCT07757893",
-"date": "2026-12-04",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"United States|Minnesota"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07757893 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9235",
-"rule": "specific-mention",
-"evidence": [
-"title:systemic mastocytosis",
-"condition:systemic mastocytosis",
-"mesh:Mastocytosis, Systemic"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

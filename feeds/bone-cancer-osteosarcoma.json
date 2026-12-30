@@ -1,8 +1,97 @@
 {
 "name": "Bone Cancer (Osteosarcoma)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253589",
+"kind": "paper",
+"title": "Distinct DNA repair-associated transcriptional interactions of two HDAC inhibitors with doxorubicin in 143B osteosarcoma cells.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253589/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Journal of chemotherapy (Florence, Italy) · 2026 Dec 29",
+"c": {
+"au": [
+"Shao W",
+"Lin Y"
+],
+"more": false,
+"j": "J Chemother",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "1-8",
+"doi": "10.1080/1120009X.2026.2785284",
+"pmid": "43253589"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251311",
+"kind": "paper",
+"title": "NTRK fusions in osteosarcoma: distinguishing passenger events from actionable drivers.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251311/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "The journal of pathology. Clinical research · 2027 Jan",
+"c": {
+"au": [
+"Skok K",
+"Reichinger A",
+"Leithner A",
+"Hasenschwandtner S",
+"Liegl-Atzwanger B"
+],
+"more": false,
+"j": "J Pathol Clin Res",
+"y": "2027 Jan",
+"v": "13",
+"i": "1",
+"p": "",
+"doi": "10.1002/2056-4538.70131",
+"pmid": "43251311"
+},
+"x": {
+"pt": [
+"Letter"
+],
+"pmc": "PMC13917451",
+"ev": {
+"g": "Commentary or letter",
+"l": [
+"Opinion or brief report."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT08012212",
 "kind": "trial",
@@ -539,6 +628,37 @@
 }
 },
 {
+"id": "nct:NCT08008559",
+"kind": "trial",
+"title": "Microtransplantation Combined With Allogeneic Natural Killer Cells for Unresectable Recurrent or Metastatic High-Grade Osteosarcoma",
+"url": "https://clinicaltrials.gov/study/NCT08008559",
+"date": "2026-12-22",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Guangxi"
+],
+"ageGroups": [
+"CHILD",
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "10 Years",
+"maxAge": "65 Years",
+"meta": "NCT08008559 · Not yet recruiting · Age range: 10 Years to 65 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"condition:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43219684",
 "kind": "paper",
 "title": "Symptomatic tibial tug lesion at the soleus origin in a patient with osteopoikilosis mimicking melorheostosis or parosteal osteosarcoma.",
@@ -592,7 +712,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43216358/",
 "date": "2026-12-19",
 "pediatricQuery": false,
-"meta": "Biomaterials · 2026 Dec 17",
+"meta": "Biomaterials · 2027 May",
 "c": {
 "au": [
 "Liu C",
@@ -604,7 +724,7 @@
 ],
 "more": true,
 "j": "Biomaterials",
-"y": "2026 Dec 17",
+"y": "2027 May",
 "v": "340",
 "i": "",
 "p": "124851",
@@ -627,7 +747,9 @@
 "rule": "specific-mention",
 "evidence": [
 "title:osteosarcoma",
-"keyword:osteosarcoma"
+"keyword:osteosarcoma",
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -1148,6 +1270,54 @@
 }
 },
 {
+"id": "pmid:43181117",
+"kind": "paper",
+"title": "A near-infrared fluorescent probe for imaging hypoxia-associated nitroreductive activity in osteosarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43181117/",
+"date": "2026-12-13",
+"pediatricQuery": false,
+"meta": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy · 2027 Mar 15",
+"c": {
+"au": [
+"Yuan J",
+"Song Y",
+"Tian B",
+"Yang G",
+"Yang Y",
+"Wang X"
+],
+"more": false,
+"j": "Spectrochim Acta A Mol Biomol Spectrosc",
+"y": "2027 Mar 15",
+"v": "369",
+"i": "",
+"p": "129296",
+"doi": "10.1016/j.saa.2026.129296",
+"pmid": "43181117"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43179378",
 "kind": "paper",
 "title": "A Tumorigenesis Model of Osteosarcoma and Neuroblastoma Derived from Human iPSC-Derived Cranial Neural Crest Cells.",
@@ -1344,6 +1514,53 @@
 }
 },
 {
+"id": "pmid:43149485",
+"kind": "paper",
+"title": "Surgical management of bone sarcomas of the head and neck: An institutional comparison of traditional and computer-assisted techniques.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43149485/",
+"date": "2026-12-07",
+"pediatricQuery": false,
+"meta": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery · 2027 Jan",
+"c": {
+"au": [
+"Marzi Manfroni A",
+"Lucchi E",
+"Ricotta F",
+"Leucci AC",
+"Pirini MG",
+"Querzoli G"
+],
+"more": true,
+"j": "J Craniomaxillofac Surg",
+"y": "2027 Jan",
+"v": "55",
+"i": "1",
+"p": "109957",
+"doi": "10.1016/j.jcms.2026.109957",
+"pmid": "43149485"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"keyword:osteosarcoma",
+"mesh:Bone Neoplasms",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT07888244",
 "kind": "trial",
 "title": "Effect of Medical Payment Case Management Service on Financial Toxicity and Catastrophic Health Expenditure in Patients With Bone Tumors",
@@ -1414,6 +1631,51 @@
 "rule": "specific-mention",
 "evidence": [
 "keyword:osteosarcoma",
+"mesh:Osteosarcoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43143295",
+"kind": "paper",
+"title": "Cross-modal localization of osteoporosis-associated monocyte signals in a single-cell PBMC atlas of osteosarcoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43143295/",
+"date": "2026-12-05",
+"pediatricQuery": false,
+"meta": "Experimental cell research · 2027 Feb 1",
+"c": {
+"au": [
+"Han J",
+"Zhang T",
+"Ma Y"
+],
+"more": false,
+"j": "Exp Cell Res",
+"y": "2027 Feb 1",
+"v": "465",
+"i": "1",
+"p": "115264",
+"doi": "10.1016/j.yexcr.2026.115264",
+"pmid": "43143295"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9145",
+"rule": "specific-mention",
+"evidence": [
+"title:osteosarcoma",
+"keyword:osteosarcoma",
+"mesh:Bone Neoplasms",
 "mesh:Osteosarcoma"
 ],
 "age": "not required (adult or all-age diagnosis)"

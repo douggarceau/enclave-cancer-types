@@ -1,8 +1,275 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254493",
+"kind": "paper",
+"title": "The Role of Cannabinoids in Glioblastoma Multiforme: Molecular Mechanisms, Preclinical Evidence, and Clinical Perspectives.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254493/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Anticancer research · 2027 Jan",
+"c": {
+"au": [
+"Bimonte S",
+"Lombardi A",
+"Cuomo A"
+],
+"more": false,
+"j": "Anticancer Res",
+"y": "2027 Jan",
+"v": "47",
+"i": "1",
+"p": "17-29",
+"doi": "10.21873/anticanres.18523",
+"pmid": "43254493"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT08016827",
+"kind": "trial",
+"title": "Resistance Exercise and Protein Supplementation in Young Adult Survivors of Pediatric Brain Tumors",
+"url": "https://clinicaltrials.gov/study/NCT08016827",
+"date": "2026-12-29",
+"label": "New trial",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"United States|Massachusetts"
+],
+"ageGroups": [
+"ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "45 Years",
+"meta": "NCT08016827 · Not yet recruiting · Age range: 18 Years to 45 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors",
+"condition:brain tumor",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05669352",
+"kind": "trial",
+"title": "CA-4948 in Combination With Pembrolizumab and Stereotactic Radiosurgery to Improve Treatment of Melanoma Brain Metastases",
+"url": "https://clinicaltrials.gov/study/NCT05669352",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Florida"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05669352 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05432804",
+"kind": "trial",
+"title": "Testing the Addition of an Anti-cancer Drug, Selinexor, to the Usual Chemotherapy Treatment (Temozolomide) for Brain Tumors That Have Returned After Previous Treatment",
+"url": "https://clinicaltrials.gov/study/NCT05432804",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Colorado",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Kentucky",
+"United States|Minnesota",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Pennsylvania",
+"United States|Wisconsin"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05432804 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumors"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05241873",
+"kind": "trial",
+"title": "(Concerto) Study of BLU-451 in Advanced Cancers With EGFR Exon 20 Insertion Mutations",
+"url": "https://clinicaltrials.gov/study/NCT05241873",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|California",
+"United States|Colorado",
+"United States|District of Columbia",
+"United States|Illinois",
+"United States|Massachusetts",
+"United States|New York",
+"United States|Pennsylvania",
+"United States|Texas",
+"United States|Virginia",
+"United States|Washington",
+"Canada|Ontario",
+"Japan|Chiba",
+"Japan|Kanagawa",
+"Japan|Tokyo",
+"South Korea|",
+"Taiwan|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05241873 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"condition:glioma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43248903",
 "kind": "paper",
@@ -48,33 +315,6 @@
 "evidence": [
 "title:glioma",
 "keyword:glioma"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08015800",
-"kind": "trial",
-"title": "Comparing Dexmedetomidine and Lignocaine to Prevent Emergence Cough in Elective Craniotomy",
-"url": "https://clinicaltrials.gov/study/NCT08015800",
-"date": "2026-12-28",
-"label": "New trial",
-"st": "NOT_YET_RECRUITING",
-"loc": [
-"Pakistan|Sindh"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "60 Years",
-"meta": "NCT08015800 · Not yet recruiting · Age range: 18 Years to 60 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -353,105 +593,6 @@
 }
 },
 {
-"id": "nct:NCT04165941",
-"kind": "trial",
-"title": "Novel Gamma-Delta (γδ)T Cell Therapy for Treatment of Patients With Newly Diagnosed Glioblastoma",
-"url": "https://clinicaltrials.gov/study/NCT04165941",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04165941 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:brain tumor"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04114981",
-"kind": "trial",
-"title": "Single Fraction Stereotactic Radiosurgery or Three to Five Fraction Stereotactic Radiosurgery in Treating Patients With Brain Metastasis That Has Been Removed by Surgery",
-"url": "https://clinicaltrials.gov/study/NCT04114981",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Alabama",
-"United States|Alaska",
-"United States|Arizona",
-"United States|Arkansas",
-"United States|California",
-"United States|Colorado",
-"United States|Connecticut",
-"United States|Delaware",
-"United States|Florida",
-"United States|Georgia",
-"United States|Idaho",
-"United States|Illinois",
-"United States|Iowa",
-"United States|Kansas",
-"United States|Kentucky",
-"United States|Louisiana",
-"United States|Maine",
-"United States|Maryland",
-"United States|Michigan",
-"United States|Minnesota",
-"United States|Mississippi",
-"United States|Missouri",
-"United States|Montana",
-"United States|New Jersey",
-"United States|New Mexico",
-"United States|New York",
-"United States|North Carolina",
-"United States|North Dakota",
-"United States|Ohio",
-"United States|Oklahoma",
-"United States|Oregon",
-"United States|Pennsylvania",
-"United States|South Carolina",
-"United States|South Dakota",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Utah",
-"United States|Virginia",
-"United States|Wisconsin",
-"United States|Wyoming",
-"Canada|Alberta",
-"Canada|Ontario",
-"Canada|Quebec",
-"Canada|Saskatchewan"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT04114981 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT00060541",
 "kind": "trial",
 "title": "Evaluation and Treatment of Neurosurgical Disorders",
@@ -560,6 +701,53 @@
 ]
 },
 "oa": "https://doi.org/10.1080/10717544.2026.2784494"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43233564",
+"kind": "paper",
+"title": "In situ engineering of M-MDSCs into CAR-M-like myeloid cells by a transformable supramolecular nano-immunoengager for glioma therapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43233564/",
+"date": "2026-12-23",
+"pediatricQuery": false,
+"meta": "Biomaterials · 2027 May",
+"c": {
+"au": [
+"Chen Y",
+"Xiong Y",
+"Wang Y",
+"Cheng W",
+"Wu B",
+"Shang H"
+],
+"more": true,
+"j": "Biomaterials",
+"y": "2027 May",
+"v": "340",
+"i": "",
+"p": "124842",
+"doi": "10.1016/j.biomaterials.2026.124842",
+"pmid": "43233564"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Laboratory or animal study",
+"l": [
+"Results may not apply to people."
+]
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -707,36 +895,6 @@
 "evidence": [
 "title:brain tumor",
 "keyword:glioma",
-"mesh:Brain Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT08008442",
-"kind": "trial",
-"title": "Topography and Patterned Stimulation for Brain Disorders Using Novel Flexible Electrodes",
-"url": "https://clinicaltrials.gov/study/NCT08008442",
-"date": "2026-12-22",
-"label": "New trial",
-"st": "RECRUITING",
-"loc": [
-"United States|Texas"
-],
-"ageGroups": [
-"ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "64 Years",
-"meta": "NCT08008442 · Study recruiting · Age range: 18 Years to 64 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C2907",
-"rule": "specific-mention",
-"evidence": [
-"condition:brain tumor",
-"condition:brain neoplasm",
-"condition:gliomas",
 "mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -964,6 +1122,51 @@
 "evidence": [
 "title:brain tumors",
 "keyword:brain tumor",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43186460",
+"kind": "paper",
+"title": "Engineered macrophage exosome-modified lipid nanoparticles enable co-delivery of YTHDF2 siRNA and IFN-γ mRNA for glioblastoma immunotherapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43186460/",
+"date": "2026-12-14",
+"pediatricQuery": false,
+"meta": "Biomaterials · 2027 May",
+"c": {
+"au": [
+"Wang C",
+"Sun Z",
+"Liu J",
+"Zhao Q",
+"Qiu C",
+"Chi N"
+],
+"more": true,
+"j": "Biomaterials",
+"y": "2027 May",
+"v": "340",
+"i": "",
+"p": "124840",
+"doi": "10.1016/j.biomaterials.2026.124840",
+"pmid": "43186460"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
 "mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1251,6 +1454,52 @@
 }
 },
 {
+"id": "pmid:43126265",
+"kind": "paper",
+"title": "Tumor glycocalyx mediates unique growth inhibition responses to pulsed magnetic fields.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43126265/",
+"date": "2026-12-02",
+"pediatricQuery": false,
+"meta": "Experimental cell research · 2027 Feb 1",
+"c": {
+"au": [
+"Banisadr A",
+"Al Dikka D",
+"Lee YH",
+"Johns SC",
+"Friend J",
+"Li X"
+],
+"more": true,
+"j": "Exp Cell Res",
+"y": "2027 Feb 1",
+"v": "465",
+"i": "1",
+"p": "115260",
+"doi": "10.1016/j.yexcr.2026.115260",
+"pmid": "43126265"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.yexcr.2026.115260"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43126262",
 "kind": "paper",
 "title": "Development of imiquimod loaded dissolving microneedle patches for localised drug delivery to ex vivo pig brain tissue: a proof-of-concept study for glioblastoma resection site therapy.",
@@ -1290,6 +1539,100 @@
 "ncit": "C2907",
 "rule": "specific-mention",
 "evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43119269",
+"kind": "paper",
+"title": "RBMX promotes glioma progression by stabilizing COL8A1 mRNA in an m(6)A-dependent manner.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43119269/",
+"date": "2026-12-01",
+"pediatricQuery": false,
+"meta": "Experimental cell research · 2027 Feb 1",
+"c": {
+"au": [
+"Fan S",
+"Yang Q",
+"Li H",
+"Ding W",
+"Chen Y",
+"Wu S"
+],
+"more": false,
+"j": "Exp Cell Res",
+"y": "2027 Feb 1",
+"v": "465",
+"i": "1",
+"p": "115261",
+"doi": "10.1016/j.yexcr.2026.115261",
+"pmid": "43119269"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43110377",
+"kind": "paper",
+"title": "Tryptophan enhances temozolomide efficacy in glioma through modulation of tumor-associated macrophages.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43110377/",
+"date": "2026-11-30",
+"pediatricQuery": false,
+"meta": "Experimental neurology · 2027 Mar",
+"c": {
+"au": [
+"Fang Q",
+"Deng Y",
+"Fan L",
+"Feng J",
+"Chen S",
+"Zhang X"
+],
+"more": true,
+"j": "Exp Neurol",
+"y": "2027 Mar",
+"v": "409",
+"i": "",
+"p": "116139",
+"doi": "10.1016/j.expneurol.2026.116139",
+"pmid": "43110377"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:glioma",
+"keyword:glioma",
 "mesh:Brain Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

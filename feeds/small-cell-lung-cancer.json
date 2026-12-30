@@ -1,8 +1,249 @@
 {
 "name": "Small Cell Lung Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253269",
+"kind": "paper",
+"title": "18F-FDG PET/CT Metabolic Response Predicts Pathological Response After Neoadjuvant Immunochemotherapy in Potentially Resectable Small Cell Lung Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253269/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "Clinical nuclear medicine · 2026 Dec 22",
+"c": {
+"au": [
+"Chen Z",
+"Cheng Y",
+"Zhong Q",
+"Zhong W",
+"Shao D"
+],
+"more": false,
+"j": "Clin Nucl Med",
+"y": "2026 Dec 22",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/RLU.0000000000006795",
+"pmid": "43253269"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:sclc",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43253011",
+"kind": "paper",
+"title": "Second-Line Treatment Patterns and Outcomes Following First-Line Atezolizumab Plus Platinum-Etoposide in Extensive-Stage Small-Cell Lung Cancer: A Turkish Oncology Group Multicenter Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253011/",
+"date": "2026-12-29",
+"pediatricQuery": false,
+"meta": "The Kaohsiung journal of medical sciences · 2026 Dec 29",
+"c": {
+"au": [
+"Agaoglu AB",
+"Erdogan AP",
+"Sahbazlar M",
+"Kemal Y",
+"Turkoz FP",
+"Kilickap S"
+],
+"more": true,
+"j": "Kaohsiung J Med Sci",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/kjm2.70341",
+"pmid": "43253011"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1002/kjm2.70341"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"keyword:small cell lung carcinoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT07006727",
+"kind": "trial",
+"title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07006727",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Iowa",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Washington",
+"Canada|Quebec",
+"Japan|Tokyo",
+"South Korea|Seoul",
+"South Korea|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "100 Years",
+"meta": "NCT07006727 · Study recruiting · Age range: 18 Years to 100 Years · Registered condition: Small Cell Lung Carcinoma",
+"matchedCondition": "Small Cell Lung Carcinoma",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"condition:small cell lung carcinoma",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT06424665",
+"kind": "trial",
+"title": "A Study of FZ-AD005 in Patients With Advanced Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT06424665",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"China|Hunan",
+"China|Shanghai Municipality",
+"China|Zhejiang"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "75 Years",
+"meta": "NCT06424665 · Study recruiting · Age range: 18 Years to 75 Years · Registered condition: Advanced Solid Tumor, SCLC(Small Cell Lung Cancer) or LCNEC (Large Cell Neuroendocrine Carcinoma)",
+"matchedCondition": "Advanced Solid Tumor, SCLC(Small Cell Lung Cancer) or LCNEC (Large Cell Neuroendocrine Carcinoma)",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"condition:sclc",
+"condition:small cell lung cancer",
+"condition:SCLC",
+"mesh:Small Cell Lung Carcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT03703297",
+"kind": "trial",
+"title": "Study of Durvalumab + Tremelimumab, Durvalumab, and Placebo in Limited Stage Small-Cell Lung Cancer in Patients Who Have Not Progressed Following Concurrent Chemoradiation Therapy",
+"url": "https://clinicaltrials.gov/study/NCT03703297",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"United States|Arizona",
+"United States|California",
+"United States|Connecticut",
+"United States|Florida",
+"United States|Georgia",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Kentucky",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|New Jersey",
+"United States|New York",
+"United States|North Carolina",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"Argentina|",
+"Belgium|",
+"Canada|Alberta",
+"Canada|CA",
+"Canada|Manitoba",
+"Canada|Ontario",
+"Canada|Quebec",
+"China|",
+"Czechia|",
+"Germany|",
+"India|",
+"Italy|",
+"Japan|",
+"Netherlands|",
+"Poland|",
+"Russia|",
+"South Korea|",
+"Spain|",
+"Taiwan|",
+"Turkey (Türkiye)|",
+"United Kingdom|",
+"Vietnam|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "130 Years",
+"meta": "NCT03703297 · Completed · Age range: 18 Years to 130 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small-cell lung cancer",
+"condition:small cell lung cancer",
+"mesh:Small Cell Lung Carcinoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07485920",
 "kind": "trial",
@@ -242,73 +483,6 @@
 "title:small cell lung cancer",
 "condition:small cell lung cancer",
 "condition:sclc",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT05588388",
-"kind": "trial",
-"title": "Study of Bevacizumab in Combination With Chemoimmunotherapy and Atezolizumab in Patients With Extensive Stage Small Cell Lung Cancer and Liver Metastases",
-"url": "https://clinicaltrials.gov/study/NCT05588388",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|California",
-"United States|Michigan"
-],
-"ageGroups": [
-"CHILD",
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "",
-"maxAge": "",
-"meta": "NCT05588388 · Terminated · Age range: check registry",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:small cell lung cancer",
-"condition:small-cell lung cancer",
-"mesh:Small Cell Lung Carcinoma",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04745689",
-"kind": "trial",
-"title": "Study of AZD2811 + Durvalumab in ES-SCLC",
-"url": "https://clinicaltrials.gov/study/NCT04745689",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "TERMINATED",
-"loc": [
-"United States|Michigan",
-"Poland|",
-"South Korea|",
-"Spain|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "130 Years",
-"meta": "NCT04745689 · Terminated · Age range: 18 Years to 130 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:sclc",
-"condition:small-cell lung cancer",
-"mesh:Small Cell Lung Carcinoma",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1622,37 +1796,6 @@
 }
 },
 {
-"id": "nct:NCT07103408",
-"kind": "trial",
-"title": "A Study Evaluating Concurrent Chemoradiotherapy Combined With Dual Immune Checkpoint Blockade for Limited-stage Small Cell Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07103408",
-"date": "2026-12-17",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"China|Guangdong"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "75 Years",
-"meta": "NCT07103408 · Study recruiting · Age range: 18 Years to 75 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:small cell lung cancer",
-"condition:small-cell lung cancer",
-"condition:sclc",
-"condition:SCLC"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "pmid:43197284",
 "kind": "paper",
 "title": "Organoid-based screening identifies pristimerin as an inducer of STAU1-dependent DNA-damage response and apoptosis in small cell lung cancer.",
@@ -1742,54 +1885,6 @@
 "evidence": [
 "title:small cell lung cancer",
 "keyword:small cell lung cancer",
-"title:verified diagnosis pattern"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT06598306",
-"kind": "trial",
-"title": "Subcutaneous Tarlatamab in Participants With Extensive Stage Small Cell Lung Cancer (DeLLphi-308)",
-"url": "https://clinicaltrials.gov/study/NCT06598306",
-"date": "2026-12-15",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|California",
-"United States|South Dakota",
-"United States|Texas",
-"United States|Washington",
-"Australia|New South Wales",
-"Australia|Victoria",
-"Belgium|",
-"China|Jilin",
-"China|Shanghai Municipality",
-"Germany|",
-"Japan|Wakayama",
-"Poland|",
-"Spain|Andalusia",
-"Spain|Catalonia",
-"Spain|Valencia",
-"Spain|",
-"Switzerland|",
-"Turkey (Türkiye)|"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT06598306 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4917",
-"rule": "specific-mention",
-"evidence": [
-"title:small cell lung cancer",
-"condition:small cell lung cancer",
-"mesh:Small Cell Lung Carcinoma",
 "title:verified diagnosis pattern"
 ],
 "age": "not required (adult or all-age diagnosis)"

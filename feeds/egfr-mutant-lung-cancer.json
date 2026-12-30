@@ -1,8 +1,41 @@
 {
 "name": "EGFR Mutant Lung Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT05153408",
+"kind": "trial",
+"title": "(HARMONY) Study of BLU-701 in EGFR-mutant NSCLC",
+"url": "https://clinicaltrials.gov/study/NCT05153408",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "TERMINATED",
+"loc": [
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|New York",
+"United States|Tennessee",
+"United States|Virginia",
+"United States|Washington"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT05153408 · Terminated · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant nsclc"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT04780568",
 "kind": "trial",
@@ -689,7 +722,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43166776/",
 "date": "2026-12-10",
 "pediatricQuery": false,
-"meta": "Critical reviews in oncology/hematology · 2026 Dec 10",
+"meta": "Critical reviews in oncology/hematology · 2027 Jan",
 "c": {
 "au": [
 "Tao M",
@@ -701,7 +734,7 @@
 ],
 "more": false,
 "j": "Crit Rev Oncol Hematol",
-"y": "2026 Dec 10",
+"y": "2027 Jan",
 "v": "229",
 "i": "",
 "p": "105755",
@@ -833,6 +866,52 @@
 }
 },
 {
+"id": "pmid:43126426",
+"kind": "paper",
+"title": "Antigen presentation in EGFR-mutant non-small cell lung cancer: Immune escape and restoration strategies.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43126426/",
+"date": "2026-12-02",
+"pediatricQuery": false,
+"meta": "Critical reviews in oncology/hematology · 2027 Jan",
+"c": {
+"au": [
+"Zhang W",
+"Li K",
+"Ma M",
+"Zhou J",
+"Xing S"
+],
+"more": false,
+"j": "Crit Rev Oncol Hematol",
+"y": "2027 Jan",
+"v": "229",
+"i": "",
+"p": "105740",
+"doi": "10.1016/j.critrevonc.2026.105740",
+"pmid": "43126426"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C227199",
+"rule": "specific-mention",
+"evidence": [
+"title:egfr-mutant non-small cell lung cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "nct:NCT04545710",
 "kind": "trial",
 "title": "Osimertinib and Abemaciclib in EGFR Mutant Non-Small Cell Lung Cancer After Osimertinib Resistance",
@@ -885,34 +964,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:egfr mutant nsclc"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT03122717",
-"kind": "trial",
-"title": "Osimertinib and Gefitinib in EGFR Inhibitor naïve Advanced EGFR Mutant Lung Cancer",
-"url": "https://clinicaltrials.gov/study/NCT03122717",
-"date": "2026-11-30",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Massachusetts"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT03122717 · Active, not recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C227199",
-"rule": "specific-mention",
-"evidence": [
-"title:egfr mutant lung cancer"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

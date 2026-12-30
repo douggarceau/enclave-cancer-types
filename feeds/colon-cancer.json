@@ -1,8 +1,204 @@
 {
 "name": "Colon Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07318805",
+"kind": "trial",
+"title": "A Study to Learn About the Study Medicine Called PF-08032562 in People With Advanced or Metastatic Solid Tumors",
+"url": "https://clinicaltrials.gov/study/NCT07318805",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|California",
+"United States|Connecticut",
+"United States|Michigan",
+"United States|New York",
+"United States|Texas",
+"United States|Utah",
+"France|VAL-DE-MARNE",
+"France|",
+"Spain|Barcelona [barcelona]",
+"Spain|Madrid",
+"Spain|Valenciana, Comunitat"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT07318805 · Study recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT05713903",
+"kind": "trial",
+"title": "Laparoscopic Versus Open Right Colectomy for Right Colon Cancer",
+"url": "https://clinicaltrials.gov/study/NCT05713903",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "COMPLETED",
+"loc": [
+"Greece|Larissa"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "90 Years",
+"meta": "NCT05713903 · Completed · Age range: 18 Years to 90 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"condition:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "nct:NCT02465060",
+"kind": "trial",
+"title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Trial)",
+"url": "https://clinicaltrials.gov/study/NCT02465060",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "ACTIVE_NOT_RECRUITING",
+"loc": [
+"United States|Alabama",
+"United States|Alaska",
+"United States|Arizona",
+"United States|Arkansas",
+"United States|California",
+"United States|Colorado",
+"United States|Connecticut",
+"United States|Delaware",
+"United States|District of Columbia",
+"United States|Florida",
+"United States|Georgia",
+"United States|Hawaii",
+"United States|Idaho",
+"United States|Illinois",
+"United States|Indiana",
+"United States|Iowa",
+"United States|Kansas",
+"United States|Kentucky",
+"United States|Louisiana",
+"United States|Maine",
+"United States|Maryland",
+"United States|Massachusetts",
+"United States|Michigan",
+"United States|Minnesota",
+"United States|Mississippi",
+"United States|Missouri",
+"United States|Montana",
+"United States|Nebraska",
+"United States|Nevada",
+"United States|New Hampshire",
+"United States|New Jersey",
+"United States|New Mexico",
+"United States|New York",
+"United States|North Carolina",
+"United States|North Dakota",
+"United States|Ohio",
+"United States|Oklahoma",
+"United States|Oregon",
+"United States|Pennsylvania",
+"United States|Rhode Island",
+"United States|South Carolina",
+"United States|South Dakota",
+"United States|Tennessee",
+"United States|Texas",
+"United States|Utah",
+"United States|Vermont",
+"United States|Virginia",
+"United States|Washington",
+"United States|West Virginia",
+"United States|Wisconsin",
+"United States|Wyoming",
+"Guam|",
+"Puerto Rico|"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "18 Years",
+"maxAge": "",
+"meta": "NCT02465060 · Active, not recruiting · Age range: 18 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"condition:colon carcinoma",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43251257",
+"kind": "paper",
+"title": "Real-world Treatment Adherence, Toxicity, and Outcomes of Six-month Adjuvant CAPOX in Korean Patients With Colon Cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43251257/",
+"date": "2026-12-28",
+"pediatricQuery": false,
+"meta": "In vivo (Athens, Greece) · 2027 Jan-Feb",
+"c": {
+"au": [
+"Lee J",
+"Jeon Y",
+"Baek JH",
+"Kang SI",
+"Jeong WK",
+"Kim S"
+],
+"more": true,
+"j": "In Vivo",
+"y": "2027 Jan-Feb",
+"v": "41",
+"i": "1",
+"p": "592-602",
+"doi": "10.21873/invivo.14581",
+"pmid": "43251257"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.21873/invivo.14581"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"mesh:Colonic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43245503",
 "kind": "paper",
@@ -169,13 +365,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13916290",
 "ev": {
 "g": "Observational study",
 "l": [
 "Shows associations, not cause and effect."
 ]
-},
-"oa": "https://doi.org/10.1002/cam4.72614"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -349,35 +545,6 @@
 }
 },
 {
-"id": "nct:NCT07673393",
-"kind": "trial",
-"title": "Improving Prognostication in Colon Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07673393",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "NOT_YET_RECRUITING",
-"loc": [],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07673393 · Not yet recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
-"title:colon cancer",
-"condition:colon cancer",
-"condition:colon adenocarcinoma",
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
 "id": "nct:NCT07284849",
 "kind": "trial",
 "title": "A Study to Evaluate the Efficacy and Safety of Standard-of-Care Chemotherapy and Bevacizumab With or Without INCA33890 in the First-Line Treatment of Metastatic Microsatellite Stable Colorectal Cancer",
@@ -475,35 +642,6 @@
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
-"condition:colon cancer",
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT04465214",
-"kind": "trial",
-"title": "Mobile Sensor Technologies to Assess General Symptomology of People With Cancer",
-"url": "https://clinicaltrials.gov/study/NCT04465214",
-"date": "2026-12-28",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"United States|Maryland"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "120 Years",
-"meta": "NCT04465214 · Completed · Age range: 18 Years to 120 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
 "condition:colon cancer",
 "mesh:Colonic Neoplasms"
 ],
@@ -902,7 +1040,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43227863/",
 "date": "2026-12-22",
 "pediatricQuery": false,
-"meta": "Biomaterials · 2026 Dec 21",
+"meta": "Biomaterials · 2027 May",
 "c": {
 "au": [
 "Han AZ",
@@ -914,7 +1052,7 @@
 ],
 "more": true,
 "j": "Biomaterials",
-"y": "2026 Dec 21",
+"y": "2027 May",
 "v": "340",
 "i": "",
 "p": "124866",
@@ -936,7 +1074,8 @@
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
-"title:colon cancer"
+"title:colon cancer",
+"mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }
@@ -975,13 +1114,7 @@
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"cn": [
-{
-"t": "Published comment",
-"pmid": ""
 }
-]
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -1664,15 +1797,15 @@
 }
 },
 {
-"id": "nct:NCT07991035",
+"id": "nct:NCT06731894",
 "kind": "trial",
-"title": "China Extension Cohort: Study of Perioperative Dostarlimab in Participants With Untreated T4N0 or Stage III dMMR/MSI-H Resectable Colon Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07991035",
+"title": "Phytocannabinoids for Reducing Chronic Chemotherapy-Induced Peripheral Neuropathy in Breast and Colon Cancer Survivors",
+"url": "https://clinicaltrials.gov/study/NCT06731894",
 "date": "2026-12-14",
-"label": "New trial",
+"label": "Trial update",
 "st": "RECRUITING",
 "loc": [
-"China|"
+"United States|California"
 ],
 "ageGroups": [
 "ADULT",
@@ -1680,47 +1813,14 @@
 ],
 "minAge": "18 Years",
 "maxAge": "",
-"meta": "NCT07991035 · Study recruiting · Age range: 18 Years or older",
+"meta": "NCT06731894 · Study recruiting · Age range: 18 Years or older",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C4910",
 "rule": "specific-mention",
 "evidence": [
 "title:colon cancer",
-"mesh:Colonic Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07629960",
-"kind": "trial",
-"title": "A First-in-Human Trial of BLU-924 (SAR449336) in Advanced Solid Tumors Harboring KRAS Mutations",
-"url": "https://clinicaltrials.gov/study/NCT07629960",
-"date": "2026-12-14",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Florida",
-"United States|Louisiana",
-"United States|Massachusetts",
-"United States|New Jersey",
-"United States|Tennessee",
-"United States|Texas",
-"United States|Virginia"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "18 Years",
-"maxAge": "",
-"meta": "NCT07629960 · Study recruiting · Age range: 18 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C4910",
-"rule": "specific-mention",
-"evidence": [
+"condition:colon carcinoma",
 "mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
@@ -1812,6 +1912,54 @@
 "evidence": [
 "title:colon cancer",
 "keyword:colon cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43172351",
+"kind": "paper",
+"title": "Unleashing the regulatory crosstalk between microRNAs and ferroptosis in ulcerative colitis and colon cancer: From inflammation to malignancy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172351/",
+"date": "2026-12-11",
+"pediatricQuery": false,
+"meta": "Experimental cell research · 2027 Feb 1",
+"c": {
+"au": [
+"Al Khatib AO",
+"Gajjar TB",
+"Nosirova D",
+"Khusnuddinov N",
+"Hanumanthayya M",
+"Salh SS"
+],
+"more": true,
+"j": "Exp Cell Res",
+"y": "2027 Feb 1",
+"v": "465",
+"i": "1",
+"p": "115262",
+"doi": "10.1016/j.yexcr.2026.115262",
+"pmid": "43172351"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4910",
+"rule": "specific-mention",
+"evidence": [
+"title:colon cancer",
+"mesh:Colonic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

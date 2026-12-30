@@ -1,8 +1,87 @@
 {
 "name": "Childhood Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253195",
+"kind": "paper",
+"title": "Autologous Stem Cell Transplantation With Modified Melphalan and Busulfan-Based Conditioning Regimen in Low- or Intermediate-Risk Acute Myeloid Leukemia: A Prospective Single-Arm Trial and Historical Cohort Comparison.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253195/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Hematological oncology · 2027 Jan",
+"c": {
+"au": [
+"Chen S",
+"Wang M",
+"Zhang X",
+"He Y",
+"Feng S",
+"Han M"
+],
+"more": true,
+"j": "Hematol Oncol",
+"y": "2027 Jan",
+"v": "45",
+"i": "1",
+"p": "",
+"doi": "10.1002/hon.70316",
+"pmid": "43253195"
+},
+"x": {
+"pt": [
+"Clinical Trial"
+],
+"ev": {
+"g": "Early-phase or non-randomized trial",
+"l": [
+"Small or without a randomized comparison."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "nct:NCT07980141",
+"kind": "trial",
+"title": "GnRH Agonist and Vitamin D to Improve Fertility in Women After Chemotherapy for Acute Myeloid Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT07980141",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "NOT_YET_RECRUITING",
+"loc": [
+"China|Zhejiang"
+],
+"ageGroups": [
+"CHILD",
+"ADULT"
+],
+"minAge": "15 Years",
+"maxAge": "39 Years",
+"meta": "NCT07980141 · Not yet recruiting · Age range: 15 Years to 39 Years",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9160",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"condition:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
+],
+"age": "registry age group:CHILD"
+}
+},
 {
 "id": "pmid:43249758",
 "kind": "paper",
@@ -707,53 +786,25 @@
 }
 },
 {
-"id": "nct:NCT07980141",
+"id": "nct:NCT05870995",
 "kind": "trial",
-"title": "GnRH Agonist and Vitamin D to Improve Fertility in Women After Chemotherapy for Acute Myeloid Leukemia",
-"url": "https://clinicaltrials.gov/study/NCT07980141",
+"title": "Chemotherapy CLAGE-Ven Sequential With Reduced Intensity Conditioning for Refractory Acute Myelodi Leukemia",
+"url": "https://clinicaltrials.gov/study/NCT05870995",
 "date": "2026-12-18",
 "label": "Trial update",
-"st": "NOT_YET_RECRUITING",
+"st": "COMPLETED",
 "loc": [
-"China|Zhejiang"
+"China|Shanghai Municipality",
+"China|"
 ],
 "ageGroups": [
 "CHILD",
-"ADULT"
+"ADULT",
+"OLDER_ADULT"
 ],
-"minAge": "15 Years",
-"maxAge": "39 Years",
-"meta": "NCT07980141 · Not yet recruiting · Age range: 15 Years to 39 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C9160",
-"rule": "specific-mention",
-"evidence": [
-"title:acute myeloid leukemia",
-"condition:acute myeloid leukemia",
-"mesh:Leukemia, Myeloid, Acute"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT05656248",
-"kind": "trial",
-"title": "Study of CPX-351 (VYXEOS) in Individuals < 22 Years With Secondary Myeloid Neoplasms",
-"url": "https://clinicaltrials.gov/study/NCT05656248",
-"date": "2026-12-18",
-"label": "Trial update",
-"st": "ACTIVE_NOT_RECRUITING",
-"loc": [
-"United States|Tennessee"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "1 Year",
-"maxAge": "21 Years",
-"meta": "NCT05656248 · Active, not recruiting · Age range: 1 Year to 21 Years",
+"minAge": "16 Years",
+"maxAge": "65 Years",
+"meta": "NCT05870995 · Completed · Age range: 16 Years to 65 Years",
 "cls": {
 "v": "0.11.2+names-1.2.0",
 "ncit": "C9160",

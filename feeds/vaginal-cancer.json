@@ -1,8 +1,37 @@
 {
 "name": "Vaginal Cancer",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "nct:NCT07407647",
+"kind": "trial",
+"title": "Vaginal DHEA to Improve Vaginal Health After Radiation for Women With Gynecologic, Anal or Rectal Cancer",
+"url": "https://clinicaltrials.gov/study/NCT07407647",
+"date": "2026-12-29",
+"label": "Trial update",
+"st": "RECRUITING",
+"loc": [
+"United States|Ohio"
+],
+"ageGroups": [
+"ADULT",
+"OLDER_ADULT"
+],
+"minAge": "50 Years",
+"maxAge": "",
+"meta": "NCT07407647 · Study recruiting · Age range: 50 Years or older",
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3917",
+"rule": "specific-mention",
+"evidence": [
+"condition:vaginal carcinoma",
+"mesh:Vaginal Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT05371353",
 "kind": "trial",
@@ -898,35 +927,6 @@
 "rule": "specific-mention",
 "evidence": [
 "condition:vaginal cancers",
-"mesh:Vaginal Neoplasms"
-],
-"age": "not required (adult or all-age diagnosis)"
-}
-},
-{
-"id": "nct:NCT07407647",
-"kind": "trial",
-"title": "Vaginal DHEA to Improve Vaginal Health After Radiation for Women With Gynecologic, Anal or Rectal Cancer",
-"url": "https://clinicaltrials.gov/study/NCT07407647",
-"date": "2026-04-21",
-"label": "Trial update",
-"st": "RECRUITING",
-"loc": [
-"United States|Ohio"
-],
-"ageGroups": [
-"ADULT",
-"OLDER_ADULT"
-],
-"minAge": "50 Years",
-"maxAge": "",
-"meta": "NCT07407647 · Study recruiting · Age range: 50 Years or older",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C3917",
-"rule": "specific-mention",
-"evidence": [
-"condition:vaginal carcinoma",
 "mesh:Vaginal Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"

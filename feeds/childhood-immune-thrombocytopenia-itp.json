@@ -1,8 +1,99 @@
 {
 "name": "Childhood Immune Thrombocytopenia (ITP)",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253582",
+"kind": "paper",
+"title": "Long-Term Outcomes of Splenectomy in Children With Chronic Immune Thrombocytopenia: A 24-Year Single-Center Experience.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253582/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Journal of pediatric hematology/oncology · 2027 Jan 1",
+"c": {
+"au": [
+"Apaydın Ş",
+"Çavuşoğlu M",
+"Koç A",
+"Genç DB",
+"Yıldırmak ZY"
+],
+"more": false,
+"j": "J Pediatr Hematol Oncol",
+"y": "2027 Jan 1",
+"v": "49",
+"i": "1",
+"p": "14-19",
+"doi": "10.1097/MPH.0000000000003329",
+"pmid": "43253582"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"title:immune thrombocytopenia",
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+],
+"age": "mesh:Adolescent"
+}
+},
+{
+"id": "pmid:43250312",
+"kind": "paper",
+"title": "Platelet Function in Thrombocytopenias.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250312/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Biochemistry. Biokhimiia · 2026 Dec",
+"c": {
+"au": [
+"Khaspekova SG",
+"Bodrova VV",
+"Shustova ON",
+"Suyazova SA",
+"Mazurov AV"
+],
+"more": false,
+"j": "Biochemistry (Mosc)",
+"y": "2026 Dec",
+"v": "91",
+"i": "Suppl 2",
+"p": "S750-S765",
+"doi": "10.1134/S0006297926603552",
+"pmid": "43250312"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3446",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Purpura, Thrombocytopenic, Idiopathic"
+],
+"age": "abstract:children"
+}
+},
 {
 "id": "pmid:43249640",
 "kind": "paper",

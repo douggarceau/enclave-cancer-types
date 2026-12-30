@@ -1,8 +1,189 @@
 {
 "name": "Childhood Neuroblastoma",
-"updated": "2026-12-29T10:22Z",
+"updated": "2026-12-30T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43253604",
+"kind": "paper",
+"title": "Examining Alternative Theranostic Imaging With [68Ga]Ga-DOTATATE and [68Ga]Ga-FAPI-04 PET/CT in 131I-MIBG-Refractory/Relapsed High-risk Neuroblastoma: Selection of Somatostatin Receptor-based Radionuclide Therapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253604/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Clinical nuclear medicine · 2026 Dec 24",
+"c": {
+"au": [
+"Parghane RV",
+"Mallu SR",
+"Basu S"
+],
+"more": false,
+"j": "Clin Nucl Med",
+"y": "2026 Dec 24",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/RLU.0000000000006908",
+"pmid": "43253604"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "abstract:5-year-old"
+}
+},
+{
+"id": "pmid:43253282",
+"kind": "paper",
+"title": "18F-MFBG Physiological Uptake of Accessory Parotid Gland in a Pediatric Patient With Neuroblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43253282/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "Clinical nuclear medicine · 2026 Dec 21",
+"c": {
+"au": [
+"Zhang K",
+"Zhao L",
+"Zheng L",
+"Wang W",
+"Yang J"
+],
+"more": false,
+"j": "Clin Nucl Med",
+"y": "2026 Dec 21",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1097/RLU.0000000000006806",
+"pmid": "43253282"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "title:pediatric"
+}
+},
+{
+"id": "pmid:43252457",
+"kind": "paper",
+"title": "Plasma Exosomal Proteins CHD1, HSP90AB1 and LAMP2: Potential Liquid Biopsy Biomarkers for Neuroblastoma Diagnosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43252457/",
+"date": "2026-12-29",
+"pediatricQuery": true,
+"meta": "International journal of cancer · 2026 Dec 29",
+"c": {
+"au": [
+"Jiang C",
+"Wu X",
+"Yang W",
+"Jia L",
+"Su Y",
+"Yu Y"
+],
+"more": true,
+"j": "Int J Cancer",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1002/ijc.70895",
+"pmid": "43252457"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma",
+"keyword:neuroblastoma"
+],
+"age": "abstract:children"
+}
+},
+{
+"id": "pmid:43250858",
+"kind": "paper",
+"title": "Exercise reprograms tumor bioenergetics and lowers the apoptotic threshold in high-risk neuroblastoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43250858/",
+"date": "2026-12-28",
+"pediatricQuery": true,
+"meta": "Journal of sport and health science · 2026 Dec 28",
+"c": {
+"au": [
+"Hernández-Belmonte A",
+"Fiuza-Luces C",
+"Plaza-Florido A",
+"Sererols M",
+"Kamalinejad F",
+"Santos-Lozano A"
+],
+"more": true,
+"j": "J Sport Health Sci",
+"y": "2026 Dec 28",
+"v": "",
+"i": "",
+"p": "101206",
+"doi": "10.1016/j.jshs.2026.101206",
+"pmid": "43250858"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.1016/j.jshs.2026.101206"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C124270",
+"rule": "specific-mention",
+"evidence": [
+"title:neuroblastoma"
+],
+"age": "abstract:pediatric"
+}
+},
 {
 "id": "pmid:43250199",
 "kind": "paper",
@@ -840,35 +1021,6 @@
 "condition:neuroblastoma",
 "condition:neuroblastoma",
 "condition:neuroblastoma"
-],
-"age": "registry age group:CHILD"
-}
-},
-{
-"id": "nct:NCT00180947",
-"kind": "trial",
-"title": "Study of Vinorelbine and Cyclofosfamide Among Patients With Refractory Tumours or in Relapse",
-"url": "https://clinicaltrials.gov/study/NCT00180947",
-"date": "2026-12-16",
-"label": "Trial update",
-"st": "COMPLETED",
-"loc": [
-"France|"
-],
-"ageGroups": [
-"CHILD",
-"ADULT"
-],
-"minAge": "12 Months",
-"maxAge": "25 Years",
-"meta": "NCT00180947 · Completed · Age range: 12 Months to 25 Years",
-"cls": {
-"v": "0.11.2+names-1.2.0",
-"ncit": "C124270",
-"rule": "specific-mention",
-"evidence": [
-"condition:neuroblastomas",
-"mesh:Neuroblastoma"
 ],
 "age": "registry age group:CHILD"
 }
