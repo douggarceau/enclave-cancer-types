@@ -1,6 +1,6 @@
 {
 "name": "Acute Myeloid Leukemia (AML)",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -1568,6 +1568,55 @@
 "evidence": [
 "title:acute myeloid leukemia",
 "keyword:acute myeloid leukemia"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43138828",
+"kind": "paper",
+"title": "Targeted therapy resistance in acute myeloid leukemia: Mechanisms of clonal escape and emerging therapeutic strategies.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43138828/",
+"date": "2026-12-04",
+"pediatricQuery": false,
+"meta": "Pathology, research and practice · 2027 Feb",
+"c": {
+"au": [
+"Sharma A",
+"Raut SS",
+"Shukla A",
+"Yadav P",
+"Sharma A",
+"Singh A"
+],
+"more": true,
+"j": "Pathol Res Pract",
+"y": "2027 Feb",
+"v": "290",
+"i": "",
+"p": "156773",
+"doi": "10.1016/j.prp.2026.156773",
+"pmid": "43138828"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9154",
+"rule": "specific-mention",
+"evidence": [
+"title:acute myeloid leukemia",
+"keyword:acute myeloid leukemia",
+"mesh:Leukemia, Myeloid, Acute"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

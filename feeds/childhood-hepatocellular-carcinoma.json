@@ -1,8 +1,54 @@
 {
 "name": "Childhood Hepatocellular Carcinoma",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43255061",
+"kind": "paper",
+"title": "[Development and validation of a Transformer attention-based MRI radiomics model for predicting early recurrence of hepatocellular carcinoma after radiofrequency ablation].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255061/",
+"date": "2026-12-30",
+"pediatricQuery": true,
+"meta": "Zhonghua yi xue za zhi · 2026 Dec 29",
+"c": {
+"au": [
+"Xu Q",
+"Li ZA",
+"Zhai XY",
+"Gao Y",
+"Wang LF",
+"Shan N"
+],
+"more": true,
+"j": "Zhonghua Yi Xue Za Zhi",
+"y": "2026 Dec 29",
+"v": "106",
+"i": "48",
+"p": "5444-5455",
+"doi": "10.3760/cma.j.cn112137-20260612-01523",
+"pmid": "43255061"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7955",
+"rule": "specific-mention",
+"evidence": [
+"title:hepatocellular carcinoma",
+"mesh:Carcinoma, Hepatocellular"
+],
+"age": "abstract:child"
+}
+},
 {
 "id": "pmid:43249813",
 "kind": "paper",

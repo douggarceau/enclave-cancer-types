@@ -1,6 +1,6 @@
 {
 "name": "Prostate Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -1980,6 +1980,53 @@
 }
 },
 {
+"id": "pmid:43166222",
+"kind": "paper",
+"title": "Integrative genomic and epigenomic analysis of the prostate-breast cancer axis: Convergent networks of endocrine signaling, genomic instability, and epigenetic reprogramming.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43166222/",
+"date": "2026-12-10",
+"pediatricQuery": false,
+"meta": "Pathology, research and practice · 2027 Feb",
+"c": {
+"au": [
+"Mukherjee AG",
+"Bharti AK",
+"Mathew DM",
+"Varma BM",
+"Pradhan S",
+"Gopalakrishnan AV"
+],
+"more": true,
+"j": "Pathol Res Pract",
+"y": "2027 Feb",
+"v": "290",
+"i": "",
+"p": "156780",
+"doi": "10.1016/j.prp.2026.156780",
+"pmid": "43166222"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
 "id": "pmid:43160989",
 "kind": "paper",
 "title": "Entropy-driven catalysis DNA circuit-amplified synchronous dual-mode biosensor for sensitive detection of urinary miRNA-375 in prostate cancer.",
@@ -2102,6 +2149,51 @@
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4863",
+"rule": "specific-mention",
+"evidence": [
+"title:prostate cancer",
+"keyword:prostate cancer",
+"mesh:Prostatic Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43138827",
+"kind": "paper",
+"title": "Immuno-epigenetic landscape of T-cell reprograming in prostate cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43138827/",
+"date": "2026-12-04",
+"pediatricQuery": false,
+"meta": "Pathology, research and practice · 2027 Feb",
+"c": {
+"au": [
+"Sakthi Dharshini B",
+"Sarkar K"
+],
+"more": false,
+"j": "Pathol Res Pract",
+"y": "2027 Feb",
+"v": "290",
+"i": "",
+"p": "156779",
+"doi": "10.1016/j.prp.2026.156779",
+"pmid": "43138827"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
 ]
 }
 },

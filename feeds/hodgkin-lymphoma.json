@@ -1,8 +1,50 @@
 {
 "name": "Hodgkin Lymphoma",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43255131",
+"kind": "paper",
+"title": "Unresolved issues in classic Hodgkin lymphoma type Richter transformation of chronic lymphocytic leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255131/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Haematologica · 2026 Dec 30",
+"c": {
+"au": [
+"Naresh KN"
+],
+"more": false,
+"j": "Haematologica",
+"y": "2026 Dec 30",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.3324/haematol.2026.302568",
+"pmid": "43255131"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+},
+"oa": "https://doi.org/10.3324/haematol.2026.302568"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7702",
+"rule": "specific-mention",
+"evidence": [
+"title:hodgkin lymphoma",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT03907488",
 "kind": "trial",
@@ -1036,13 +1078,13 @@
 "pt": [
 "Case Reports"
 ],
+"pmc": "PMC13926146",
 "ev": {
 "g": "Case report",
 "l": [
 "Describes one or a few patients."
 ]
-},
-"oa": "https://doi.org/10.2340/1651-226x.2026.47071"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",

@@ -1,8 +1,55 @@
 {
 "name": "Childhood Acute Lymphoblastic Leukemia (ALL)",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43256698",
+"kind": "paper",
+"title": "Impact of somatic single nucleotide variants in pediatric B-cell precursor acute lymphoblastic leukemia.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256698/",
+"date": "2026-12-30",
+"pediatricQuery": true,
+"meta": "Cancer · 2027 Jan 1",
+"c": {
+"au": [
+"Bruno LP",
+"Silvestri D",
+"Aliquò M",
+"Rebellato S",
+"Buldini B",
+"Locatelli F"
+],
+"more": true,
+"j": "Cancer",
+"y": "2027 Jan 1",
+"v": "133",
+"i": "1",
+"p": "",
+"doi": "10.1002/cncr.70721",
+"pmid": "43256698"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13925336",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3168",
+"rule": "specific-mention",
+"evidence": [
+"title:acute lymphoblastic leukemia",
+"keyword:childhood acute lymphoblastic leukemia"
+],
+"age": "mesh:Adolescent"
+}
+},
 {
 "id": "nct:NCT06581081",
 "kind": "trial",

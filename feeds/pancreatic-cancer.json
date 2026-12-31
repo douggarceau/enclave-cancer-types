@@ -1,6 +1,6 @@
 {
 "name": "Pancreatic Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
 {
@@ -123,13 +123,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13918005",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1002/ctm2.70915"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -1336,6 +1336,51 @@
 "evidence": [
 "title:pancreatic cancer",
 "keyword:pancreatic cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43192516",
+"kind": "paper",
+"title": "Identification of S100P ligands using chemical arrays.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43192516/",
+"date": "2026-12-15",
+"pediatricQuery": false,
+"meta": "Biochemical and biophysical research communications · 2027 Jan 18",
+"c": {
+"au": [
+"Takemoto Y",
+"Kawatani M",
+"Honda K",
+"Sanada E",
+"Takagi M",
+"Osada H"
+],
+"more": true,
+"j": "Biochem Biophys Res Commun",
+"y": "2027 Jan 18",
+"v": "848",
+"i": "",
+"p": "155056",
+"doi": "10.1016/j.bbrc.2026.155056",
+"pmid": "43192516"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C207229",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Pancreatic Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

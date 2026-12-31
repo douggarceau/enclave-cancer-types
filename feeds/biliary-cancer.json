@@ -1,8 +1,192 @@
 {
 "name": "Biliary Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43259062",
+"kind": "paper",
+"title": "Catheter stabilization workflow for endobiliary HDR brachytherapy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43259062/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Brachytherapy · 2026 Dec 30",
+"c": {
+"au": [
+"Aghili M",
+"Foroush AM",
+"Siavashpour Z"
+],
+"more": false,
+"j": "Brachytherapy",
+"y": "2026 Dec 30",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1016/j.brachy.2026.11.012",
+"pmid": "43259062"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C156781",
+"rule": "specific-mention",
+"evidence": [
+"keyword:cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43257611",
+"kind": "paper",
+"title": "Unraveling the Obesity Paradox in Oncology Within Intrahepatic Cholangiocarcinoma.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257611/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "JAMA oncology · 2026 Dec 30",
+"c": {
+"au": [
+"Moore VA",
+"Lam AB",
+"Nipp RD"
+],
+"more": false,
+"j": "JAMA Oncol",
+"y": "2026 Dec 30",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1001/jamaoncol.2026.5347",
+"pmid": "43257611"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C156781",
+"rule": "specific-mention",
+"evidence": [
+"title:cholangiocarcinoma",
+"title:intrahepatic cholangiocarcinoma"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43256728",
+"kind": "paper",
+"title": "Longitudinal biopsies reveal robust immune activation following PD1/TIM3 blockade despite limited clinical responses in biliary tract cancer.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256728/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Oncoimmunology · 2027 Dec 31",
+"c": {
+"au": [
+"Geronimi J",
+"Cousin C",
+"Boucher M",
+"Darcel P",
+"Skartved NJ",
+"Luo Y"
+],
+"more": true,
+"j": "Oncoimmunology",
+"y": "2027 Dec 31",
+"v": "16",
+"i": "1",
+"p": "2781706",
+"doi": "10.1080/2162402X.2026.2781706",
+"pmid": "43256728"
+},
+"x": {
+"pt": [
+"Clinical Trial, Phase I"
+],
+"ev": {
+"g": "Early-phase or non-randomized trial",
+"l": [
+"Small or without a randomized comparison."
+]
+},
+"oa": "https://doi.org/10.1080/2162402x.2026.2781706"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C156781",
+"rule": "specific-mention",
+"evidence": [
+"title:biliary tract cancer",
+"keyword:biliary tract cancer",
+"mesh:Biliary Tract Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43255792",
+"kind": "paper",
+"title": "Survival Benefit of Locoregional Intensification in Recurrent Biliary Tract Cancer: Real-World Evidence From a Multicentric Western Cohort.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255792/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "World journal of oncology · 2027",
+"c": {
+"au": [
+"Filippi R",
+"Candido-Todesco L",
+"Fenocchio E",
+"Rimini M",
+"Parisi A",
+"Faloppi L"
+],
+"more": true,
+"j": "World J Oncol",
+"y": "2027",
+"v": "18",
+"i": "",
+"p": "e2840",
+"doi": "10.14740/wjon2840",
+"pmid": "43255792"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13917704",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C156781",
+"rule": "specific-mention",
+"evidence": [
+"title:biliary tract cancer",
+"keyword:biliary tract cancer",
+"keyword:cholangiocarcinoma",
+"keyword:gallbladder cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43254708",
 "kind": "paper",
@@ -171,13 +355,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13918580",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1002/ctm2.70948"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",

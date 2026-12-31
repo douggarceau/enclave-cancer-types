@@ -1,8 +1,54 @@
 {
 "name": "Childhood Anaplastic Large Cell Lymphoma",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43255031",
+"kind": "paper",
+"title": "[Short-term efficacy of brentuximab vedotin combined with chemotherapy in eight children with relapsed or refractory ALK-positive anaplastic large cell lymphoma].",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255031/",
+"date": "2026-12-30",
+"pediatricQuery": true,
+"meta": "Zhonghua xue ye xue za zhi = Zhonghua xueyexue zazhi · 2026 Oct 14",
+"c": {
+"au": [
+"Zhang M",
+"Li N",
+"Dang WY",
+"Gao HX",
+"Yang XL",
+"Zhang YM"
+],
+"more": true,
+"j": "Zhonghua Xue Ye Xue Za Zhi",
+"y": "2026 Oct 14",
+"v": "47",
+"i": "10",
+"p": "1005-1009",
+"doi": "10.3760/cma.j.cn121090-20260611-00290",
+"pmid": "43255031"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C5636",
+"rule": "specific-mention",
+"evidence": [
+"title:anaplastic large cell lymphoma",
+"mesh:Lymphoma, Large-Cell, Anaplastic"
+],
+"age": "mesh:Child"
+}
+},
 {
 "id": "pmid:43249550",
 "kind": "paper",

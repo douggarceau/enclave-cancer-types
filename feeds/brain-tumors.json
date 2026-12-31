@@ -1,8 +1,147 @@
 {
 "name": "Brain Tumors",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43258588",
+"kind": "paper",
+"title": "A prognostic consensus for surgical resectability in diffuse gliomas: a report of the RANO resect group.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258588/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "The Lancet. Oncology · 2027 Jan",
+"c": {
+"au": [
+"Kueckelhaus J",
+"Youssef G",
+"Young JS",
+"Blobner J",
+"Wagner A",
+"Le Rhun E"
+],
+"more": true,
+"j": "Lancet Oncol",
+"y": "2027 Jan",
+"v": "28",
+"i": "1",
+"p": "e40-e50",
+"doi": "10.1016/S1470-2045(26)00451-1",
+"pmid": "43258588"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+},
+"oa": "https://doi.org/10.1016/s1470-2045(26)00451-1"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:gliomas",
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43256775",
+"kind": "paper",
+"title": "Exosome-Coated Gadolinium-Doped Prussian Blue Nanoparticles as a Multifunctional Theranostic Agent for Glioblastoma Treatment.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256775/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Chembiochem : a European journal of chemical biology · 2027 Jan 14",
+"c": {
+"au": [
+"Lee M",
+"Kumar PPP",
+"Hill M",
+"Cabral G",
+"Xu JH",
+"Lee I"
+],
+"more": true,
+"j": "Chembiochem",
+"y": "2027 Jan 14",
+"v": "28",
+"i": "1",
+"p": "",
+"doi": "10.1002/cbic.70653",
+"pmid": "43256775"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13925950",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"mesh:Brain Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43256023",
+"kind": "paper",
+"title": "Hybrid Deep-Feature and Radiomics Fusion With Geometric-Mean Stacking for Four-Class Brain Tumor MRI Classification After Removal of Train-Test Duplicates: A Retrospective Diagnostic Accuracy Study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43256023/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Health science reports · 2027 Jan",
+"c": {
+"au": [
+"Yagnesh B",
+"Tenneti S",
+"Pradhan SK"
+],
+"more": false,
+"j": "Health Sci Rep",
+"y": "2027 Jan",
+"v": "10",
+"i": "1",
+"p": "e73723",
+"doi": "10.1002/hsr2.73723",
+"pmid": "43256023"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13918312",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2907",
+"rule": "specific-mention",
+"evidence": [
+"title:brain tumor",
+"keyword:brain neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43254493",
 "kind": "paper",

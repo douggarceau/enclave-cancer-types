@@ -1,8 +1,55 @@
 {
 "name": "Small Cell Lung Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43258688",
+"kind": "paper",
+"title": "Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258688/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer · 2026 Dec 30",
+"c": {
+"au": [
+"Núñez-Buiza Á",
+"Gracia JM",
+"Garrido-Martín EM",
+"Nadeem W",
+"Rosado A",
+"Gómez-Sánchez D"
+],
+"more": true,
+"j": "J Thorac Oncol",
+"y": "2026 Dec 30",
+"v": "",
+"i": "",
+"p": "106477",
+"doi": "10.1016/j.jtho.2026.106477",
+"pmid": "43258688"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4917",
+"rule": "specific-mention",
+"evidence": [
+"title:small cell lung cancer",
+"keyword:small cell lung cancer",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43253269",
 "kind": "paper",
@@ -77,13 +124,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13918904",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1002/kjm2.70341"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",

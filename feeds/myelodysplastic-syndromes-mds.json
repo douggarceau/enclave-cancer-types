@@ -1,8 +1,56 @@
 {
 "name": "Myelodysplastic Syndromes (MDS)",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43254856",
+"kind": "paper",
+"title": "Temporal patterns of routine blood count abnormalities preceding myelodysplastic syndromes: a population-based cohort study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43254856/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Hematology (Amsterdam, Netherlands) · 2027 Dec 31",
+"c": {
+"au": [
+"Mu Y",
+"Liu H",
+"Li Y",
+"Yan W",
+"Qiao Y",
+"Zhu G"
+],
+"more": true,
+"j": "Hematology",
+"y": "2027 Dec 31",
+"v": "32",
+"i": "1",
+"p": "2784617",
+"doi": "10.1080/16078454.2026.2784617",
+"pmid": "43254856"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+},
+"oa": "https://doi.org/10.1080/16078454.2026.2784617"
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C3247",
+"rule": "specific-mention",
+"evidence": [
+"title:myelodysplastic syndromes",
+"keyword:myelodysplastic syndromes",
+"mesh:Myelodysplastic Syndromes"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07719348",
 "kind": "trial",
@@ -1256,7 +1304,7 @@
 {
 "id": "pmid:43179982",
 "kind": "paper",
-"title": "Clinical and Molecular Determinants of Outcome after PTCy-Based Transplantation for Myelodysplastic Syndromes.",
+"title": "Clinical and Molecular Determinants of Outcome after Post-Transplant Cyclophosphamide-Based Transplantation for Myelodysplastic Syndromes.",
 "url": "https://pubmed.ncbi.nlm.nih.gov/43179982/",
 "date": "2026-12-12",
 "pediatricQuery": false,

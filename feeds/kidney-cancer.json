@@ -1,8 +1,56 @@
 {
 "name": "Kidney Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43258584",
+"kind": "paper",
+"title": "HIF-2α inhibitors in renal cell carcinoma: efficacy, safety, and practical management of treatment-related toxicities.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258584/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "The Lancet. Oncology · 2027 Jan",
+"c": {
+"au": [
+"Ayanambakkam A",
+"Balkhi SS",
+"Chen YW",
+"McGregor BA",
+"McKay RR"
+],
+"more": false,
+"j": "Lancet Oncol",
+"y": "2027 Jan",
+"v": "28",
+"i": "1",
+"p": "e21-e30",
+"doi": "10.1016/S1470-2045(26)00389-X",
+"pmid": "43258584"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43254512",
 "kind": "paper",
@@ -1671,7 +1719,9 @@
 "rule": "specific-mention",
 "evidence": [
 "title:renal cell carcinoma",
-"keyword:renal cell carcinoma"
+"keyword:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
 ],
 "age": "not required (adult or all-age diagnosis)"
 }

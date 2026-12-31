@@ -1,8 +1,55 @@
 {
 "name": "Childhood Langerhans Cell Histiocytosis (LCH)",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43258571",
+"kind": "paper",
+"title": "A Case of Sporotrichoid Langerhans Cell Histiocytosis Mimicking Infection.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43258571/",
+"date": "2026-12-30",
+"pediatricQuery": true,
+"meta": "Pediatric dermatology · 2026 Dec 30",
+"c": {
+"au": [
+"Chajecki A",
+"Kube P",
+"Shah N",
+"Sirotnikov S",
+"Wistinghausen B",
+"Rossi C"
+],
+"more": true,
+"j": "Pediatr Dermatol",
+"y": "2026 Dec 30",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1111/pde.70406",
+"pmid": "43258571"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C114483",
+"rule": "specific-mention",
+"evidence": [
+"title:langerhans cell histiocytosis"
+],
+"age": "keyword:pediatric"
+}
+},
 {
 "id": "nct:NCT05828069",
 "kind": "trial",

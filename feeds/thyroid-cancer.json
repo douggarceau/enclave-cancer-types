@@ -1,8 +1,51 @@
 {
 "name": "Thyroid Cancer",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43257678",
+"kind": "paper",
+"title": "Selpercatinib Triggers Thyroid Cancer Cell Senescence via the SIRT3/p53 Axis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43257678/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Journal of biochemical and molecular toxicology · 2027 Jan",
+"c": {
+"au": [
+"Yu Z",
+"Duan C"
+],
+"more": false,
+"j": "J Biochem Mol Toxicol",
+"y": "2027 Jan",
+"v": "41",
+"i": "1",
+"p": "",
+"doi": "10.1002/jbt.71240",
+"pmid": "43257678"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13926565",
+"ev": {
+"g": "Research article",
+"l": [
+"Study type not yet indexed by PubMed."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4815",
+"rule": "specific-mention",
+"evidence": [
+"title:thyroid cancer",
+"keyword:thyroid cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "nct:NCT07006727",
 "kind": "trial",
@@ -201,13 +244,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13917687",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1002/ctm2.70939"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",

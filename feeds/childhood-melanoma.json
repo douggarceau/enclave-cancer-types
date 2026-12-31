@@ -1,8 +1,55 @@
 {
 "name": "Childhood Melanoma",
-"updated": "2026-12-30T10:23Z",
+"updated": "2026-12-31T10:23Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43255016",
+"kind": "paper",
+"title": "Nodular Proliferation Arising in a Congenital Melanocytic Nevus With MYO5A::NTRK3 Fusion.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43255016/",
+"date": "2026-12-30",
+"pediatricQuery": true,
+"meta": "Journal of cutaneous pathology · 2026 Dec 29",
+"c": {
+"au": [
+"Kim I",
+"Shah J",
+"Gagan J",
+"Raffeld M",
+"Barr FG",
+"Xi L"
+],
+"more": true,
+"j": "J Cutan Pathol",
+"y": "2026 Dec 29",
+"v": "",
+"i": "",
+"p": "",
+"doi": "10.1111/cup.70283",
+"pmid": "43255016"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C131506",
+"rule": "specific-mention",
+"evidence": [
+"keyword:melanoma"
+],
+"age": "abstract:3-year-old"
+}
+},
 {
 "id": "nct:NCT07005297",
 "kind": "trial",
@@ -451,7 +498,7 @@
 "url": "https://pubmed.ncbi.nlm.nih.gov/43181084/",
 "date": "2026-12-13",
 "pediatricQuery": true,
-"meta": "Hellenic journal of nuclear medicine · 2026 Dec 15",
+"meta": "Hellenic journal of nuclear medicine · 2026 Sep-Dec",
 "c": {
 "au": [
 "Zhou H",
@@ -462,19 +509,21 @@
 ],
 "more": false,
 "j": "Hell J Nucl Med",
-"y": "2026 Dec 15",
-"v": "",
-"i": "",
-"p": "",
+"y": "2026 Sep-Dec",
+"v": "29",
+"i": "3",
+"p": "203-204",
 "doi": "10.1967/s002449913037",
 "pmid": "43181084"
 },
 "x": {
-"pt": [],
+"pt": [
+"Case Reports"
+],
 "ev": {
-"g": "Research article",
+"g": "Case report",
 "l": [
-"Study type not yet indexed by PubMed."
+"Describes one or a few patients."
 ]
 }
 },
@@ -483,9 +532,10 @@
 "ncit": "C131506",
 "rule": "specific-mention",
 "evidence": [
-"title:melanoma"
+"title:melanoma",
+"mesh:Melanoma"
 ],
-"age": "abstract:14-year-old"
+"age": "mesh:Adolescent"
 }
 },
 {
