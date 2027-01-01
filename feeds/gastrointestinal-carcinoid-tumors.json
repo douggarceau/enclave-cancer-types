@@ -1,8 +1,55 @@
 {
 "name": "Gastrointestinal Carcinoid Tumors",
-"updated": "2026-12-31T10:23Z",
+"updated": "2027-01-01T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43260864",
+"kind": "paper",
+"title": "Recognition of Proton Pump Inhibitor-Associated Gastric Neuroendocrine Tumor Saved a Stomach From Gastrectomy.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43260864/",
+"date": "2026-12-31",
+"pediatricQuery": false,
+"meta": "AACE endocrinology and diabetes · 2027 Jan-Feb",
+"c": {
+"au": [
+"Yu R",
+"Issa D",
+"Hecht JR"
+],
+"more": false,
+"j": "AACE Endocrinol Diabetes",
+"y": "2027 Jan-Feb",
+"v": "14",
+"i": "1",
+"p": "100653",
+"doi": "10.1016/j.aed.2026.08.004",
+"pmid": "43260864"
+},
+"x": {
+"pt": [
+"Case Reports"
+],
+"pmc": "PMC13925050",
+"ev": {
+"g": "Case report",
+"l": [
+"Describes one or a few patients."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C7709",
+"rule": "specific-mention",
+"evidence": [
+"title:gastric neuroendocrine tumor",
+"keyword:gastric neuroendocrine tumor",
+"title:verified diagnosis pattern"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43253275",
 "kind": "paper",

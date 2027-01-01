@@ -1,8 +1,55 @@
 {
 "name": "Sickle Cell Disease",
-"updated": "2026-12-31T10:23Z",
+"updated": "2027-01-01T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43263160",
+"kind": "paper",
+"title": "Sickle cell disease trials redefined: towards unified clinical endpoints through an international consensus.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43263160/",
+"date": "2026-12-31",
+"pediatricQuery": false,
+"meta": "The Lancet. Haematology · 2027 Jan",
+"c": {
+"au": [
+"Yassin M",
+"Shah N",
+"Campbell A",
+"AlKindi S",
+"Smith WR",
+"Jonassaint C"
+],
+"more": true,
+"j": "Lancet Haematol",
+"y": "2027 Jan",
+"v": "14",
+"i": "1",
+"p": "e52-e62",
+"doi": "10.1016/S2352-3026(26)00217-6",
+"pmid": "43263160"
+},
+"x": {
+"pt": [
+"Review"
+],
+"ev": {
+"g": "Narrative review",
+"l": [
+"Summarizes other work; not a systematic search."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"title:sickle cell disease"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43259105",
 "kind": "paper",
@@ -75,6 +122,7 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13926950",
 "ev": {
 "g": "Observational study",
 "l": [
@@ -166,13 +214,13 @@
 },
 "x": {
 "pt": [],
+"pmc": "PMC13931323",
 "ev": {
 "g": "Research article",
 "l": [
 "Study type not yet indexed by PubMed."
 ]
-},
-"oa": "https://doi.org/10.1136/bmjopen-2026-127397"
+}
 },
 "cls": {
 "v": "0.11.2+names-1.2.0",
@@ -1705,6 +1753,54 @@
 "evidence": [
 "title:sickle cell disease",
 "condition:sickle cell disease",
+"mesh:Anemia, Sickle Cell"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
+{
+"id": "pmid:43172227",
+"kind": "paper",
+"title": "Etavopivat for adolescents and adults with sickle cell disease (HIBISCUS): results of the phase 2 part of a randomised, double-blind, placebo-controlled phase 2/3 study.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43172227/",
+"date": "2026-12-11",
+"pediatricQuery": false,
+"meta": "The Lancet. Haematology · 2027 Jan",
+"c": {
+"au": [
+"Delicou S",
+"El Rassi F",
+"Andemariam B",
+"Inati A",
+"Abboud MR",
+"Eisenberger A"
+],
+"more": true,
+"j": "Lancet Haematol",
+"y": "2027 Jan",
+"v": "14",
+"i": "1",
+"p": "e8-e21",
+"doi": "10.1016/S2352-3026(26)00302-9",
+"pmid": "43172227"
+},
+"x": {
+"pt": [
+"Randomized Controlled Trial",
+"Clinical Trial, Phase II",
+"Clinical Trial, Phase III"
+],
+"ev": {
+"g": "Randomized or phase 3 trial",
+"l": []
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C34383",
+"rule": "specific-mention",
+"evidence": [
+"title:sickle cell disease",
 "mesh:Anemia, Sickle Cell"
 ],
 "age": "not required (adult or all-age diagnosis)"

@@ -1,8 +1,56 @@
 {
 "name": "Kidney Cancer",
-"updated": "2026-12-31T10:23Z",
+"updated": "2027-01-01T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43259162",
+"kind": "paper",
+"title": "Immunohistochemical Expression of Vascular Endothelial Growth Factor (VEGF) in Renal Cell Carcinoma and its Association with Histological Grade and Pathological Stage.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43259162/",
+"date": "2026-12-30",
+"pediatricQuery": false,
+"meta": "Mymensingh medical journal : MMJ · 2027 Jan",
+"c": {
+"au": [
+"Akhter T",
+"Chowdhury G",
+"Choudhury T",
+"Jahan N",
+"Bhuiyan MSH",
+"Rahman M"
+],
+"more": true,
+"j": "Mymensingh Med J",
+"y": "2027 Jan",
+"v": "36",
+"i": "1",
+"p": "147-156",
+"doi": "",
+"pmid": "43259162"
+},
+"x": {
+"pt": [],
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C9385",
+"rule": "specific-mention",
+"evidence": [
+"title:renal cell carcinoma",
+"keyword:renal cell carcinoma",
+"mesh:Carcinoma, Renal Cell",
+"mesh:Kidney Neoplasms"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43258584",
 "kind": "paper",

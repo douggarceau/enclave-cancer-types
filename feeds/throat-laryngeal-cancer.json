@@ -1,8 +1,57 @@
 {
 "name": "Throat (Laryngeal) Cancer",
-"updated": "2026-12-31T10:23Z",
+"updated": "2027-01-01T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43260101",
+"kind": "paper",
+"title": "Smoking and laryngeal cancer: evidence from a comprehensive systematic review and meta-analysis.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43260101/",
+"date": "2026-12-31",
+"pediatricQuery": false,
+"meta": "Oncology reviews · 2026",
+"c": {
+"au": [
+"Romelli M",
+"Campera G",
+"Possenti I",
+"Bagnardi V",
+"Specchia C",
+"Gallus S"
+],
+"more": true,
+"j": "Oncol Rev",
+"y": "2026",
+"v": "20",
+"i": "",
+"p": "2021969",
+"doi": "10.3389/or.2026.2021969",
+"pmid": "43260101"
+},
+"x": {
+"pt": [
+"Systematic Review"
+],
+"pmc": "PMC13920057",
+"ev": {
+"g": "Systematic review or meta-analysis",
+"l": [
+"Only as reliable as the studies it combines."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C4855",
+"rule": "specific-mention",
+"evidence": [
+"title:laryngeal cancer",
+"keyword:larynx cancer"
+],
+"age": "not required (adult or all-age diagnosis)"
+}
+},
 {
 "id": "pmid:43254371",
 "kind": "paper",

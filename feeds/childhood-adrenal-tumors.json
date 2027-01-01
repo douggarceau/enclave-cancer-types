@@ -1,8 +1,57 @@
 {
 "name": "Childhood Adrenal Tumors",
-"updated": "2026-12-31T10:23Z",
+"updated": "2027-01-01T10:22Z",
 "registry": "0.11.2+names-1.2.0",
 "items": [
+{
+"id": "pmid:43260356",
+"kind": "paper",
+"title": "Conjugated steroids as biomarkers for adrenocortical tumours: plasma reference values in healthy individuals and diagnostic performance.",
+"url": "https://pubmed.ncbi.nlm.nih.gov/43260356/",
+"date": "2026-12-31",
+"pediatricQuery": true,
+"meta": "Frontiers in endocrinology · 2026",
+"c": {
+"au": [
+"North E",
+"Gessner A",
+"Maas R",
+"Kurlbaum M",
+"Kimpel O",
+"Fromm MF"
+],
+"more": true,
+"j": "Front Endocrinol (Lausanne)",
+"y": "2026",
+"v": "17",
+"i": "",
+"p": "2031614",
+"doi": "10.3389/fendo.2026.2031614",
+"pmid": "43260356"
+},
+"x": {
+"pt": [],
+"pmc": "PMC13920366",
+"ev": {
+"g": "Observational study",
+"l": [
+"Shows associations, not cause and effect."
+]
+}
+},
+"cls": {
+"v": "0.11.2+names-1.2.0",
+"ncit": "C2859",
+"rule": "specific-mention",
+"evidence": [
+"title:adrenocortical tumors",
+"keyword:adrenocortical carcinoma",
+"keyword:adrenocortical carcinoma",
+"mesh:Adrenocortical Carcinoma"
+],
+"age": "mesh:Adolescent"
+}
+},
 {
 "id": "pmid:43246201",
 "kind": "paper",
